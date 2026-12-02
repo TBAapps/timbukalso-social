@@ -142,7 +142,7 @@ def glow(size, color=(255, 255, 255), strength=150):
     d.ellipse((size * 0.2, size * 0.2, size * 0.8, size * 0.8), fill=color + (strength,))
     return g.filter(ImageFilter.GaussianBlur(size * 0.12))
 
-CTA = ['FOLLOW FOR A NEW', 'PRITTER EVERY DAY!']  # end-of-video call to action (Nick, Dec 2)
+CTA = ['FOLLOW + SUBSCRIBE', 'FOR DAILY PRITTERS!']  # end-of-video call to action (Nick, Dec 2)
 YESTERDAY_LABEL = "Yesterday's Pritter was"
 YESTERDAY = None  # set from --yesterday: last video's Pritter, revealed at the very end (never at the start)
 

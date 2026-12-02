@@ -32,5 +32,5 @@ The guessing video the day after a tier list uses `--yesterday-label "Last time'
 - No answer choices and never the name of today's Pritter. Prompt: "Know its name? Comment it! Or what would YOU name it?"
 - Yesterday's answer only on the end screen (`--yesterday`), never at the start. Only when the posts are on back-to-back days.
 - The cast is just a natural cast (pull back, whip, splash); no cast bar, no NICE/PERFECT, no waiting for the bite.
-- End: "FOLLOW FOR A NEW PRITTER EVERY DAY!" + logo + "Play free on the App Store".
+- End: "FOLLOW + SUBSCRIBE FOR DAILY PRITTERS!" + logo + "Play free on the App Store". Captions: "Follow for a new Pritter every day!" on TikTok, "Subscribe for a new Pritter every day!" on YouTube.
 - Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
