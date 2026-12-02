@@ -99,6 +99,7 @@ def main():
     elif a.mode == 'tier':
         sfx += [(off + t, 'tap.wav', 0.8) for t in info['pops']]
         sfx += [(off + t, 'stop_hit.wav', 0.7) for t in info['drops']]
+        sfx += [(off + t, 'tap.wav', 0.5) for t in info.get('calls', [])]
         sfx.append((off + info['done'], 'celebrate.wav', 0.8))
     else:
         sfx += [(off + t, 'flip.wav', 0.8) for t in info['flips']]

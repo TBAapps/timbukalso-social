@@ -340,32 +340,94 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
 
 TIER_COLORS = {'S': (255, 95, 95), 'A': (255, 160, 70), 'B': (255, 214, 80), 'C': (140, 215, 110), 'D': (110, 190, 235)}
 
-def render_tier(topic, ranks, writer, show_names=True):
-    """Weekly tier list (Nick, Dec 2): each Pritter pops up big, then drops into its row. Ends on 'Do you agree?'."""
+HARRY = {}
+def harry(pose, h=400):
+    key = (pose, h)
+    if key not in HARRY:
+        im = Image.open(ROOT + f'elder/harry-{pose}.png').convert('RGBA')
+        im = im.crop(im.getbbox())
+        HARRY[key] = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
+    return HARRY[key]
+
+def wrap(d, text, fo, max_w):
+    words, lines, cur = text.split(), [], ''
+    for w_ in words:
+        test = (cur + ' ' + w_).strip()
+        if d.textlength(test, font=fo) <= max_w:
+            cur = test
+        else:
+            lines.append(cur); cur = w_
+    if cur:
+        lines.append(cur)
+    return lines
+
+def speech(frame, text, t_in, x0=330, y0=1215, x1=1010):
+    """Elder Harry's speech bubble, in the game's style (cream, gold border, 'Elder Harry' name)."""
+    if t_in <= 0:
+        return
+    p = ease_back(min(1, t_in))
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    fo = font(50, BODY)
+    lines = wrap(d, text, fo, x1 - x0 - 60)
+    h = 84 + 60 * len(lines)
+    d.rounded_rectangle((x0 + 5, y0 + 9, x1 + 5, y0 + h + 9), 34, fill=(0, 0, 0, 80))
+    d.rounded_rectangle((x0, y0, x1, y0 + h), 34, fill=CREAM, outline=GOLD, width=7)
+    d.polygon([(x0 + 4, y0 + h - 70), (x0 - 40, y0 + h - 18), (x0 + 4, y0 + h - 30)], fill=CREAM)
+    d.line([(x0 + 2, y0 + h - 72), (x0 - 40, y0 + h - 18), (x0 + 2, y0 + h - 28)], fill=GOLD, width=7)
+    d.text((x0 + 30, y0 + 14), 'Elder Harry', font=font(42), fill=(184, 122, 0))
+    for i, l in enumerate(lines):
+        d.text((x0 + 30, y0 + 70 + i * 60), l, font=fo, fill=INK)
+    if p < 1:
+        lay = lay.resize((W, H))  # keep size; fade + slight rise instead of scaling text
+        lay.putalpha(lay.getchannel('A').point(lambda v, k=min(1, t_in * 2): int(v * k)))
+    frame.alpha_composite(lay, (0, round((1 - min(1, p)) * 30)))
+
+TIER_LINES = {
+    'S': ["{n}? S tier, no question!", "Oh, {n}! Straight to S!", "{n} goes right to the top. S!"],
+    'A': ["{n}... that's an A for sure.", "A tier for {n}. So close!", "I'll give {n} an A."],
+    'B': ["{n}? Hmm... a solid B.", "B tier for {n}.", "{n}, you're a B. Sorry, friend!"],
+    'C': ["Sorry, {n}... C tier.", "{n} goes in C. Don't tell it I said that!", "C for {n}. I said what I said!"],
+    'D': ["{n}... D. Oh dear.", "D tier for {n}. Sorry!"],
+}
+THINK_LINES = ["Hmm, now {n}...", "Ooh, look at {n}!", "Next up, {n}...", "And here's {n}...", "Let me think about {n}..."]
+TIER_POSE = {'S': 'cheer', 'A': 'laugh', 'B': 'point', 'C': 'whisper', 'D': 'whisper'}
+
+def render_tier(topic, ranks, writer, show_names=True, lines=None):
+    """Weekly tier list (Nick, Dec 2): Elder Harry narrates. Each Pritter pops up and wiggles for about 2 seconds while
+    Harry thinks it over, then he calls the tier and it drops into its row. Ends on Harry asking 'Do you agree?'."""
+    rnd = random.Random(topic)
     bg = background()
     rows = list(ranks.keys())
     items = [(r, n) for r in rows for n in ranks[r]]
-    bx0, bx1, by0 = 60, 1020, 470
+    bx0, bx1, by0 = 60, 1020, 420
     RH, GAPR, LAB = 172, 12, 150
     SLOT = 150
-    art = {n: fit_art(load_clean(n), 300) for _, n in items}
+    art = {n: fit_art(load_clean(n), 380) for _, n in items}
     small = {n: fit_art(load_clean(n), SLOT - 16) for _, n in items}
-    T0, PER = 0.9, 1.35
-    T_DONE = T0 + len(items) * PER
-    total = T_DONE + 2.4 + 3.0
+    label = lambda n: n if show_names else 'this one'
+    say_think = {n: rnd.choice(THINK_LINES).format(n=label(n)) for _, n in items}
+    say_call = {n: rnd.choice(TIER_LINES.get(r, TIER_LINES['B'])).format(n=label(n)) for r, n in items}
+    if lines:
+        say_call.update(lines)
+    T_INTRO = 2.2
+    PER, WIG, FLY = 3.3, 2.1, 0.4
+    T_DONE = T_INTRO + len(items) * PER
+    T_ASK = T_DONE + 0.2
+    T_END = T_ASK + 3.2
+    total = T_END + 3.0
     slot_pos = {}
     for r in rows:
         for k, n in enumerate(ranks[r]):
-            ri = rows.index(r)
-            slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + ri * (RH + GAPR) + (RH - SLOT) // 2)
+            slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + rows.index(r) * (RH + GAPR) + (RH - SLOT) // 2)
+    cy_big = 790
     for f in range(int(total * FPS)):
         t = f / FPS
         frame = bg.copy()
-        e = ease_out((t - T_DONE - 2.4) / 0.5) if t > T_DONE + 2.4 else 0
+        e = ease_out((t - T_END) / 0.5) if t > T_END else 0
         if e < 1:
-            title(frame, ['RANKING PRITTERS', topic.upper()], 1 - e, y=140)
+            title(frame, ['RANKING PRITTERS', topic.upper()], 1 - e, y=130)
         if e > 0:
-            title(frame, CTA, e, y=140)
+            title(frame, CTA, e, y=130)
         board = Image.new('RGBA', (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(board)
         for ri, r in enumerate(rows):
             y = by0 + ri * (RH + GAPR)
@@ -373,61 +435,72 @@ def render_tier(topic, ranks, writer, show_names=True):
             bd.rounded_rectangle((bx0, y, bx0 + LAB, y + RH), 24, fill=TIER_COLORS.get(r, GOLD), outline=CREAM, width=4)
             fo = font(96); w = bd.textlength(r, font=fo)
             bd.text((bx0 + (LAB - w) / 2, y + RH / 2 - 66), r, font=fo, fill=(255, 255, 255), stroke_width=7, stroke_fill=INK)
-        # cream tiles behind the Pritters already placed, so dark ones still read
         for k, (r, n) in enumerate(items):
-            if t >= T0 + k * PER + 1.1:
+            if t >= T_INTRO + k * PER + WIG + FLY:
                 sx, sy = slot_pos[n]
                 bd.rounded_rectangle((sx, sy, sx + SLOT, sy + SLOT), 20, fill=CREAM + (255,))
         frame.alpha_composite(board)
+        # Harry: which line and pose right now
+        pose, line, line_t = 'wave', f"Let's rank Pritters {topic}!", t / 0.4
+        cur = None
         for k, (r, n) in enumerate(items):
-            st = T0 + k * PER
+            st = T_INTRO + k * PER
             if t < st:
                 continue
             p = t - st
             sx, sy = slot_pos[n]
-            if p < 0.75:  # big in the middle
+            if p < PER:
+                cur = (k, r, n, p)
+            if p < WIG:  # big in the middle, wiggling while Harry thinks
                 pop = ease_back(p / 0.35)
+                wig = math.sin(p * 9) * 7 + math.sin(p * 2.3) * 3
+                sq = 1 + 0.05 * math.sin(p * 11)
                 a = art[n]
                 sc = max(0.05, pop)
-                img = a.resize((max(1, round(a.width * sc)), max(1, round(a.height * sc))), Image.LANCZOS)
-                dim = Image.new('RGBA', (W, H), (0, 0, 0, int(110 * min(1, p / 0.2))))
-                frame.alpha_composite(dim)
-                frame.alpha_composite(glow(560, (255, 245, 200), 140), ((W - 560) // 2, 860 - 280))
-                frame.alpha_composite(img, ((W - img.width) // 2, 860 - img.height // 2))
-                if show_names:
-                    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
-                    text_center(ld, W / 2, 1040, n.upper(), fit_size(n.upper(), 900, 84), fill=(255, 255, 255))
-                    frame.alpha_composite(lay)
+                img = a.resize((max(1, round(a.width * sc / sq)), max(1, round(a.height * sc * sq))), Image.BICUBIC)
+                img = img.rotate(wig, resample=Image.BICUBIC, expand=True)
+                frame.alpha_composite(Image.new('RGBA', (W, H), (0, 0, 0, int(120 * min(1, p / 0.2)))))
+                frame.alpha_composite(glow(640, (255, 245, 200), 140), ((W - 640) // 2, cy_big - 320))
+                bob = math.sin(p * 4) * 16
+                frame.alpha_composite(img, ((W - img.width) // 2, round(cy_big - img.height / 2 + bob)))
             else:  # fly into its slot
-                q = ease_out((p - 0.75) / 0.35)
+                q = ease_out((p - WIG) / FLY)
                 a = small[n]
-                cx0, cy0 = W / 2, 860
-                cx1, cy1 = sx + SLOT / 2, sy + SLOT / 2
-                scale0 = 300 / max(a.width, a.height) * (max(a.width, a.height) / (SLOT - 16))
-                sc = scale0 + (1 - scale0) * q
-                img = a.resize((max(1, round(a.width * sc)), max(1, round(a.height * sc))), Image.LANCZOS)
-                cx, cy = cx0 + (cx1 - cx0) * q, cy0 + (cy1 - cy0) * q
+                start_sc = max(art[n].width, art[n].height) / max(a.width, a.height)
+                sc = start_sc + (1 - start_sc) * q
                 if q >= 1:
-                    bump = 1 + 0.15 * math.sin(math.pi * min(1, (p - 1.1) / 0.25)) if p < 1.35 else 1
-                    img = a.resize((max(1, round(a.width * bump)), max(1, round(a.height * bump))), Image.LANCZOS)
+                    sc = 1 + 0.15 * math.sin(math.pi * min(1, (p - WIG - FLY) / 0.25)) if p < WIG + FLY + 0.25 else 1
+                img = a.resize((max(1, round(a.width * sc)), max(1, round(a.height * sc))), Image.LANCZOS)
+                cx = W / 2 + (sx + SLOT / 2 - W / 2) * q
+                cy = cy_big + (sy + SLOT / 2 - cy_big) * q
                 frame.alpha_composite(img, (round(cx - img.width / 2), round(cy - img.height / 2)))
-        # prompt under the board
-        if t > T_DONE - 0.2:
-            k2 = ease_back((t - T_DONE + 0.2) / 0.5)
-            out = max(0, (t - T_DONE - 2.4) / 0.35)
-            if out < 1:
-                lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-                y0 = 1300 + (1 - k2) * 200
-                d.rounded_rectangle((95, y0 + 10, 995, y0 + 210), 56, fill=(0, 0, 0, 90))
-                d.rounded_rectangle((90, y0, 990, y0 + 200), 56, fill=CREAM, outline=INK, width=7)
-                text_center(d, W / 2, y0 + 24, 'Do you agree?', 74, fill=INK, stroke=CREAM, sw=0)
-                text_center(d, W / 2, y0 + 108, 'Comment your ranking!', 66, fill=(230, 110, 40), stroke=CREAM, sw=0)
-                lay.putalpha(lay.getchannel('A').point(lambda v, kk=min(1, k2) * (1 - out): int(v * max(0, kk))))
-                frame.alpha_composite(lay)
-        if t > T_DONE + 2.4:
-            end_card(frame, ease_out((t - T_DONE - 2.4) / 0.5))
+        if cur:
+            k, r, n, p = cur
+            if p < 1.15:
+                pose, line, line_t = 'neutral', say_think[n], p / 0.3
+            else:
+                pose, line, line_t = TIER_POSE.get(r, 'point'), say_call[n], (p - 1.15) / 0.3
+        if t >= T_ASK:
+            pose, line, line_t = 'cheer', 'Do you agree? Tell me your ranking in the comments!', (t - T_ASK) / 0.3
+        # Harry (bottom left) with a little hop when his pose changes
+        hop = 0
+        if cur and 1.15 <= cur[3] < 1.45:
+            hop = -26 * math.sin(math.pi * (cur[3] - 1.15) / 0.3)
+        out = ease_out((t - T_END) / 0.4) if t > T_END else 0
+        if out < 1:
+            hi = harry(pose, 420)
+            breathe = math.sin(t * 2.2) * 4
+            layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            layer.alpha_composite(hi, (40 - round(out * 400), round(1610 - hi.height + hop + breathe)))
+            speech(layer, line, line_t)
+            if out > 0:
+                layer.putalpha(layer.getchannel('A').point(lambda v, k=1 - out: int(v * k)))
+            frame.alpha_composite(layer)
+        if t > T_END:
+            end_card(frame, ease_out((t - T_END - 0.2) / 0.5))
         writer(frame)
-    return {'drops': [T0 + k * PER + 1.1 for k in range(len(items))], 'pops': [T0 + k * PER for k in range(len(items))], 'done': T_DONE, 'total': total}
+    return {'pops': [T_INTRO + k * PER for k in range(len(items))], 'drops': [T_INTRO + k * PER + WIG + FLY for k in range(len(items))],
+            'calls': [T_INTRO + k * PER + 1.15 for k in range(len(items))], 'done': T_ASK, 'total': total}
 
 def main():
     ap = argparse.ArgumentParser()

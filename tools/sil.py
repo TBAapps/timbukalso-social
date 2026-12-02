@@ -20,17 +20,26 @@ def load_clean(name):
         mx,mn=max(p[:3]),min(p[:3])
         if mx-mn<38 and 95<mx<240: return True
         return sr is not None and abs(p[0]-sr)+abs(p[1]-sg)+abs(p[2]-sb)<70
+    orig=im.copy()
+    removed=[]
     seen=set(); stack=[(x,y) for x in range(bb[0],bb[2]) for y in range(bottom-3,bottom+1)]
     while stack:
         x,y=stack.pop()
         if (x,y) in seen or y<top or x<0 or y>=h or x>=w: continue
         seen.add((x,y)); p=px[x,y]
         if not shadowy(p): continue
-        px[x,y]=(0,0,0,0)
+        px[x,y]=(0,0,0,0); removed.append((x,y))
         stack+= [(x+1,y),(x-1,y),(x,y+1),(x,y-1)]
-    # clear thin antialias leftovers of the shadow: semi-transparent pixels in the shadow band with no solid neighbours
-    for y in range(top,h):
-        for x in range(w):
+    if not removed:
+        return orig
+    rx0=min(x for x,_ in removed); rx1=max(x for x,_ in removed); ry0=min(y for _,y in removed); ry1=max(y for _,y in removed)
+    opaque=sum(1 for v in orig.getchannel('A').tobytes() if v>0)
+    # a ground shadow is a flat, wide strip at the very bottom; anything else is part of the Pritter (e.g. Mistwisp's pale body)
+    if (ry1-ry0) > 0.16*(bb[3]-bb[1]) or (rx1-rx0) < 1.8*(ry1-ry0+1) or len(removed) > 0.25*opaque:
+        return orig
+    # clear the shadow's soft edge, only around the removed strip
+    for y in range(max(0,ry0-4),min(h,ry1+5)):
+        for x in range(max(0,rx0-6),min(w,rx1+7)):
             p=px[x,y]
             if 0<p[3]<200 and max(p[:3])-min(p[:3])<38: px[x,y]=(0,0,0,0)
     return im
