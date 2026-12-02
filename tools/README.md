@@ -24,7 +24,7 @@ python3 compose.py tiles --pritter Thuddie --order 2157634 [--yesterday Shrimpin
 ```
 python3 compose.py tier --topic "by cuteness" --ranks "S:Peartle,Squecho;A:Mistwisp,Flipple;B:Gupgulp,Gillzard;C:Deweaver,Haibyss" --out out.mp4
 ```
-Elder Harry narrates: each Pritter wiggles about 2 s while he thinks, then he calls the tier (his lines are picked automatically). 6 to 8 Pritters (about 30 to 35 s). Names show by default; add `--no-names` if any of them hasn't been revealed in a guessing video yet
+Elder Harry narrates: each Pritter wiggles about 2 s while he thinks, then he calls the tier (his lines are picked automatically). Reveal order jumps around: starts in B, never the same tier twice in a row, an S last. 6 to 8 Pritters (about 30 to 35 s). Names show by default; add `--no-names` if any of them hasn't been revealed in a guessing video yet
 (so the daily guesses aren't spoiled). Topic ideas: by cuteness, as a pet, who'd win in a fight, coolest design, best name,
 scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.

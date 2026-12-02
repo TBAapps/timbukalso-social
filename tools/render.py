@@ -392,21 +392,40 @@ TIER_LINES = {
 THINK_LINES = ["Hmm, now {n}...", "Ooh, look at {n}!", "Next up, {n}...", "And here's {n}...", "Let me think about {n}..."]
 TIER_POSE = {'S': 'cheer', 'A': 'laugh', 'B': 'point', 'C': 'whisper', 'D': 'whisper'}
 
+def reveal_order(items, rnd):
+    """Jump around the board (Nick, Dec 2): start in B, never the same tier twice in a row, save an S for last."""
+    for _ in range(2000):
+        order = items[:]
+        rnd.shuffle(order)
+        if any(r == 'B' for r, _ in items) and order[0][0] != 'B':
+            continue
+        if any(r == 'S' for r, _ in items) and order[-1][0] != 'S':
+            continue
+        if any(order[i][0] == order[i + 1][0] for i in range(len(order) - 1)):
+            continue
+        return order
+    return items
+
 def render_tier(topic, ranks, writer, show_names=True, lines=None):
     """Weekly tier list (Nick, Dec 2): Elder Harry narrates. Each Pritter pops up and wiggles for about 2 seconds while
     Harry thinks it over, then he calls the tier and it drops into its row. Ends on Harry asking 'Do you agree?'."""
     rnd = random.Random(topic)
     bg = background()
     rows = list(ranks.keys())
-    items = [(r, n) for r in rows for n in ranks[r]]
+    items = reveal_order([(r, n) for r in rows for n in ranks[r]], rnd)
     bx0, bx1, by0 = 60, 1020, 420
     RH, GAPR, LAB = 172, 12, 150
     SLOT = 150
     art = {n: fit_art(load_clean(n), 380) for _, n in items}
     small = {n: fit_art(load_clean(n), SLOT - 16) for _, n in items}
     label = lambda n: n if show_names else 'this one'
-    say_think = {n: rnd.choice(THINK_LINES).format(n=label(n)) for _, n in items}
-    say_call = {n: rnd.choice(TIER_LINES.get(r, TIER_LINES['B'])).format(n=label(n)) for r, n in items}
+    pools = {}
+    def pick(key, opts):  # no repeated line until every option has been used
+        if not pools.get(key):
+            pools[key] = opts[:]; rnd.shuffle(pools[key])
+        return pools[key].pop()
+    say_think = {n: pick('think', THINK_LINES).format(n=label(n)) for _, n in items}
+    say_call = {n: pick(r, TIER_LINES.get(r, TIER_LINES['B'])).format(n=label(n)) for r, n in items}
     if lines:
         say_call.update(lines)
     T_INTRO = 2.2
@@ -416,9 +435,10 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     T_END = T_ASK + 3.2
     total = T_END + 3.0
     slot_pos = {}
-    for r in rows:
-        for k, n in enumerate(ranks[r]):
-            slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + rows.index(r) * (RH + GAPR) + (RH - SLOT) // 2)
+    filled = {r: 0 for r in rows}
+    for r, n in items:  # slots fill left to right in the order Harry places them
+        k = filled[r]; filled[r] += 1
+        slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + rows.index(r) * (RH + GAPR) + (RH - SLOT) // 2)
     cy_big = 790
     for f in range(int(total * FPS)):
         t = f / FPS
