@@ -180,7 +180,7 @@ def render_which(name, names, writer, ask=5):
     halo = glow(900, (190, 235, 255), 120)
     T_RISE, T_ASK = 0.6, ask
     T_REVEAL = T_RISE + T_ASK
-    total = T_REVEAL + 4.0
+    total = T_REVEAL + 8.0  # 2 s more on the reveal and 2 s more on the ending (Nick, Dec 2)
     feet = 1160
     for f in range(int(total * FPS)):
         t = f / FPS
@@ -221,7 +221,7 @@ def render_which(name, names, writer, ask=5):
             rip = Image.new('RGBA', (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(rip)
             rd.ellipse((W / 2 - rw, feet + 6 - rh, W / 2 + rw, feet + 6 + rh), outline=(255, 255, 255, a), width=6)
             frame.alpha_composite(rip)
-        e = ease_out((t - T_REVEAL - 1.6) / 0.5) if t > T_REVEAL + 1.6 else 0
+        e = ease_out((t - T_REVEAL - 3.6) / 0.5) if t > T_REVEAL + 3.6 else 0
         if e < 1:
             title(frame, ['WHICH PRITTER', 'IS THAT?'], 1 - e)
         if e > 0:
@@ -230,9 +230,9 @@ def render_which(name, names, writer, ask=5):
             n = T_ASK - int(t - T_RISE) if t >= T_RISE else T_ASK
             frac = (t - T_RISE) % 1 if t >= T_RISE else 0
             countdown(frame, max(1, n), frac)
-        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 1.6) / 0.35))
-        if t > T_REVEAL + 1.6:
-            end_card(frame, ease_out((t - T_REVEAL - 1.6) / 0.5))
+        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 3.6) / 0.35))
+        if t > T_REVEAL + 3.6:
+            end_card(frame, ease_out((t - T_REVEAL - 3.6) / 0.5))
         if 0 <= t - T_REVEAL < 0.18:
             fl = Image.new('RGBA', (W, H), (255, 255, 255, int(200 * (1 - (t - T_REVEAL) / 0.18))))
             frame.alpha_composite(fl)
@@ -292,7 +292,7 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
     flips.update({tile: T1 + k * per for k, tile in enumerate(order)})  # the most telling tile (face) last
     T_FULL = T1 + (len(order) - 1) * per + 0.34  # whole silhouette showing
     T_REVEAL = T_FULL + 1.0  # then the colour pops
-    total = T_REVEAL + 4.0
+    total = T_REVEAL + 8.0  # 2 s more on the reveal and 2 s more on the ending (Nick, Dec 2)
     FLIP = 0.34
     for f in range(int(total * FPS)):
         t = f / FPS
@@ -327,14 +327,14 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
             frame.alpha_composite(cp, (x0 - (cp.width - side) // 2, y0 - (cp.height - side) // 2))
             if k < 0.18:
                 frame.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(210 * (1 - k / 0.18)))))
-        e = ease_out((t - T_REVEAL - 1.8) / 0.5) if t > T_REVEAL + 1.8 else 0
+        e = ease_out((t - T_REVEAL - 3.8) / 0.5) if t > T_REVEAL + 3.8 else 0
         if e < 1:
             title(frame, ['CAN YOU NAME', 'THIS PRITTER?'], 1 - e, y=150)
         if e > 0:
             title(frame, CTA, e, y=150)
-        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 1.8) / 0.35))
-        if t > T_REVEAL + 1.8:
-            end_card(frame, ease_out((t - T_REVEAL - 1.8) / 0.5))
+        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 3.8) / 0.35))
+        if t > T_REVEAL + 3.8:
+            end_card(frame, ease_out((t - T_REVEAL - 3.8) / 0.5))
         writer(frame)
     return {'reveal': T_REVEAL, 'flips': sorted(flips.values()), 'total': total}
 
