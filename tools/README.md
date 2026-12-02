@@ -20,7 +20,7 @@ python3 compose.py tiles --pritter Thuddie --order 2157634 [--yesterday Shrimpin
 ```
 `--order`: tiles to flip in order, most telling (the face) last; tiles left out are near-empty and flip first.
 
-**Weekly tier list** (once a week, Sundays; a new topic every week):
+**Weekly tier list** (once a week, Saturdays; a new topic every week):
 ```
 python3 compose.py tier --topic "by cuteness" --ranks "S:Peartle,Squecho;A:Mistwisp,Flipple;B:Gupgulp,Gillzard;C:Deweaver,Haibyss" --out out.mp4
 ```
