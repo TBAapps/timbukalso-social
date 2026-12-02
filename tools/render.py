@@ -393,11 +393,14 @@ THINK_LINES = ["Hmm, now {n}...", "Ooh, look at {n}!", "Next up, {n}...", "And h
 TIER_POSE = {'S': 'cheer', 'A': 'laugh', 'B': 'point', 'C': 'whisper', 'D': 'whisper'}
 
 def reveal_order(items, rnd):
-    """Jump around the board (Nick, Dec 2): start in B, never the same tier twice in a row, save an S for last."""
-    for _ in range(2000):
+    """Jump around the board (Nick, Dec 2): never open with an S, never the same tier twice in a row, save an S for
+    last. The opening tier and the whole order change every week (seeded by the topic), so no two weeks match."""
+    starts = [r for r in ('B', 'A', 'C', 'D') if any(x == r for x, _ in items)]
+    first = rnd.choice(starts) if starts else None
+    for _ in range(4000):
         order = items[:]
         rnd.shuffle(order)
-        if any(r == 'B' for r, _ in items) and order[0][0] != 'B':
+        if first and order[0][0] != first:
             continue
         if any(r == 'S' for r, _ in items) and order[-1][0] != 'S':
             continue
