@@ -1,0 +1,28 @@
+# Pritters clip tools
+
+Used by the Social Media Manager (and Claude) to make the Pritters shorts. Formats approved by Nick on Dec 2, 2026.
+
+## Setup (cloud session)
+1. Clone `TBAapps/Pritters` branch `v2` to `/home/claude/pritters-v2` (or set `PRITTERS_DIR`). `npm ci` (npm needs the proxy: `npm_config_noproxy=localhost NO_PROXY=localhost no_proxy=localhost npm ci`).
+2. Web dev build: `npm_config_noproxy='*' NO_PROXY='*' no_proxy='*' CI=1 EXPO_NO_TELEMETRY=1 ./node_modules/.bin/expo export --platform web --dev --output-dir <scratch>/web`
+3. Serve it: `python3 serve2.py <scratch>/web 8767` (run detached with setsid).
+
+## Formats
+**"Which Pritter is that?"** (cast + silhouette): record a cast once per run, then:
+```
+cd tools && NODE_PATH=$(npm root -g) node realrec.js <scratch>/rec      # retries until the 3 STOPs land; ~1 min
+python3 compose.py which --pritter Shrimpington --intro <scratch>/rec [--yesterday Thuddie] --out out.mp4
+```
+**"Can you name this Pritter?"** (tiles flip to a silhouette, color pops 1 s later):
+```
+python3 render.py tiles --pritter Thuddie --out x.mp4 --grid grid.png   # look at grid.png: tiles numbered 0-8
+python3 compose.py tiles --pritter Thuddie --order 2157634 [--yesterday Shrimpington] --out out.mp4
+```
+`--order`: tiles to flip in order, most telling (the face) last; tiles left out are near-empty and flip first.
+
+## Rules Nick set
+- No answer choices and never the name of today's Pritter. Prompt: "Know its name? Comment it! Or what would YOU name it?"
+- Yesterday's answer only on the end screen (`--yesterday`), never at the start. Only when the posts are on back-to-back days.
+- The cast is just a natural cast (pull back, whip, splash); no cast bar, no NICE/PERFECT, no waiting for the bite.
+- End: "FOLLOW FOR A NEW PRITTER EVERY DAY!" + logo + "Play free on the App Store".
+- Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
