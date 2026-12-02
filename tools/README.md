@@ -20,6 +20,15 @@ python3 compose.py tiles --pritter Thuddie --order 2157634 [--yesterday Shrimpin
 ```
 `--order`: tiles to flip in order, most telling (the face) last; tiles left out are near-empty and flip first.
 
+**Weekly tier list** (once a week, Sundays; a new topic every week):
+```
+python3 compose.py tier --topic "by cuteness" --ranks "S:Peartle,Squecho;A:Mistwisp,Flipple;B:Gupgulp,Gillzard;C:Deweaver,Haibyss" --out out.mp4
+```
+6 to 8 Pritters. Names show by default; add `--no-names` if any of them hasn't been revealed in a guessing video yet
+(so the daily guesses aren't spoiled). Topic ideas: by cuteness, as a pet, who'd win in a fight, coolest design, best name,
+scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
+The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
+
 ## Rules Nick set
 - No answer choices and never the name of today's Pritter. Prompt: "Know its name? Comment it! Or what would YOU name it?"
 - Yesterday's answer only on the end screen (`--yesterday`), never at the start. Only when the posts are on back-to-back days.

@@ -143,6 +143,7 @@ def glow(size, color=(255, 255, 255), strength=150):
     return g.filter(ImageFilter.GaussianBlur(size * 0.12))
 
 CTA = ['FOLLOW FOR A NEW', 'PRITTER EVERY DAY!']  # end-of-video call to action (Nick, Dec 2)
+YESTERDAY_LABEL = "Yesterday's Pritter was"
 YESTERDAY = None  # set from --yesterday: last video's Pritter, revealed at the very end (never at the start)
 
 def end_card(frame, a):
@@ -156,7 +157,7 @@ def end_card(frame, a):
         d.rounded_rectangle((x0, top, x1, top + h), 50, fill=CREAM, outline=INK, width=7)
         thumb = fit_art(load_clean(YESTERDAY), 170)
         layer.alpha_composite(thumb, (x0 + 30 + (170 - thumb.width) // 2, top + 15 + (170 - thumb.height) // 2))
-        d.text((x0 + 230, top + 30), "Yesterday's Pritter was", font=font(46, BODY), fill=INK)
+        d.text((x0 + 230, top + 30), YESTERDAY_LABEL, font=font(46, BODY), fill=INK)
         size = fit_size(YESTERDAY.upper() + '!', x1 - x0 - 260, 80)
         d.text((x0 + 230, top + 88), YESTERDAY.upper() + '!', font=font(size), fill=GOLD, stroke_width=6, stroke_fill=INK)
         top += h + 30
@@ -337,10 +338,105 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
         writer(frame)
     return {'reveal': T_REVEAL, 'flips': sorted(flips.values()), 'total': total}
 
+TIER_COLORS = {'S': (255, 95, 95), 'A': (255, 160, 70), 'B': (255, 214, 80), 'C': (140, 215, 110), 'D': (110, 190, 235)}
+
+def render_tier(topic, ranks, writer, show_names=True):
+    """Weekly tier list (Nick, Dec 2): each Pritter pops up big, then drops into its row. Ends on 'Do you agree?'."""
+    bg = background()
+    rows = list(ranks.keys())
+    items = [(r, n) for r in rows for n in ranks[r]]
+    bx0, bx1, by0 = 60, 1020, 470
+    RH, GAPR, LAB = 172, 12, 150
+    SLOT = 150
+    art = {n: fit_art(load_clean(n), 300) for _, n in items}
+    small = {n: fit_art(load_clean(n), SLOT - 16) for _, n in items}
+    T0, PER = 0.9, 1.35
+    T_DONE = T0 + len(items) * PER
+    total = T_DONE + 2.4 + 3.0
+    slot_pos = {}
+    for r in rows:
+        for k, n in enumerate(ranks[r]):
+            ri = rows.index(r)
+            slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + ri * (RH + GAPR) + (RH - SLOT) // 2)
+    for f in range(int(total * FPS)):
+        t = f / FPS
+        frame = bg.copy()
+        e = ease_out((t - T_DONE - 2.4) / 0.5) if t > T_DONE + 2.4 else 0
+        if e < 1:
+            title(frame, ['RANKING PRITTERS', topic.upper()], 1 - e, y=140)
+        if e > 0:
+            title(frame, CTA, e, y=140)
+        board = Image.new('RGBA', (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(board)
+        for ri, r in enumerate(rows):
+            y = by0 + ri * (RH + GAPR)
+            bd.rounded_rectangle((bx0, y, bx1, y + RH), 24, fill=(14, 34, 44, 205), outline=CREAM, width=4)
+            bd.rounded_rectangle((bx0, y, bx0 + LAB, y + RH), 24, fill=TIER_COLORS.get(r, GOLD), outline=CREAM, width=4)
+            fo = font(96); w = bd.textlength(r, font=fo)
+            bd.text((bx0 + (LAB - w) / 2, y + RH / 2 - 66), r, font=fo, fill=(255, 255, 255), stroke_width=7, stroke_fill=INK)
+        # cream tiles behind the Pritters already placed, so dark ones still read
+        for k, (r, n) in enumerate(items):
+            if t >= T0 + k * PER + 1.1:
+                sx, sy = slot_pos[n]
+                bd.rounded_rectangle((sx, sy, sx + SLOT, sy + SLOT), 20, fill=CREAM + (255,))
+        frame.alpha_composite(board)
+        for k, (r, n) in enumerate(items):
+            st = T0 + k * PER
+            if t < st:
+                continue
+            p = t - st
+            sx, sy = slot_pos[n]
+            if p < 0.75:  # big in the middle
+                pop = ease_back(p / 0.35)
+                a = art[n]
+                sc = max(0.05, pop)
+                img = a.resize((max(1, round(a.width * sc)), max(1, round(a.height * sc))), Image.LANCZOS)
+                dim = Image.new('RGBA', (W, H), (0, 0, 0, int(110 * min(1, p / 0.2))))
+                frame.alpha_composite(dim)
+                frame.alpha_composite(glow(560, (255, 245, 200), 140), ((W - 560) // 2, 860 - 280))
+                frame.alpha_composite(img, ((W - img.width) // 2, 860 - img.height // 2))
+                if show_names:
+                    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+                    text_center(ld, W / 2, 1040, n.upper(), fit_size(n.upper(), 900, 84), fill=(255, 255, 255))
+                    frame.alpha_composite(lay)
+            else:  # fly into its slot
+                q = ease_out((p - 0.75) / 0.35)
+                a = small[n]
+                cx0, cy0 = W / 2, 860
+                cx1, cy1 = sx + SLOT / 2, sy + SLOT / 2
+                scale0 = 300 / max(a.width, a.height) * (max(a.width, a.height) / (SLOT - 16))
+                sc = scale0 + (1 - scale0) * q
+                img = a.resize((max(1, round(a.width * sc)), max(1, round(a.height * sc))), Image.LANCZOS)
+                cx, cy = cx0 + (cx1 - cx0) * q, cy0 + (cy1 - cy0) * q
+                if q >= 1:
+                    bump = 1 + 0.15 * math.sin(math.pi * min(1, (p - 1.1) / 0.25)) if p < 1.35 else 1
+                    img = a.resize((max(1, round(a.width * bump)), max(1, round(a.height * bump))), Image.LANCZOS)
+                frame.alpha_composite(img, (round(cx - img.width / 2), round(cy - img.height / 2)))
+        # prompt under the board
+        if t > T_DONE - 0.2:
+            k2 = ease_back((t - T_DONE + 0.2) / 0.5)
+            out = max(0, (t - T_DONE - 2.4) / 0.35)
+            if out < 1:
+                lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+                y0 = 1300 + (1 - k2) * 200
+                d.rounded_rectangle((95, y0 + 10, 995, y0 + 210), 56, fill=(0, 0, 0, 90))
+                d.rounded_rectangle((90, y0, 990, y0 + 200), 56, fill=CREAM, outline=INK, width=7)
+                text_center(d, W / 2, y0 + 24, 'Do you agree?', 74, fill=INK, stroke=CREAM, sw=0)
+                text_center(d, W / 2, y0 + 108, 'Comment your ranking!', 66, fill=(230, 110, 40), stroke=CREAM, sw=0)
+                lay.putalpha(lay.getchannel('A').point(lambda v, kk=min(1, k2) * (1 - out): int(v * max(0, kk))))
+                frame.alpha_composite(lay)
+        if t > T_DONE + 2.4:
+            end_card(frame, ease_out((t - T_DONE - 2.4) / 0.5))
+        writer(frame)
+    return {'drops': [T0 + k * PER + 1.1 for k in range(len(items))], 'pops': [T0 + k * PER for k in range(len(items))], 'done': T_DONE, 'total': total}
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['which', 'tiles'])
-    ap.add_argument('--pritter', required=True)
+    ap.add_argument('mode', choices=['which', 'tiles', 'tier'])
+    ap.add_argument('--pritter', default='')
+    ap.add_argument('--topic', help='tier: what the list ranks, e.g. "by cuteness"')
+    ap.add_argument('--ranks', help='tier: "S:Peartle,Mistwisp;A:Thuddie;B:Gupgulp;C:Squecho"')
+    ap.add_argument('--no-names', action='store_true')
+    ap.add_argument('--yesterday-label', help="end-card label, default \"Yesterday's Pritter was\"")
     ap.add_argument('--choices', default='')
     ap.add_argument('--out', required=True)
     ap.add_argument('--order', help='tiles: flip order as digits, e.g. 51764 3 = face last; tiles left out flip first as near-empty')
@@ -351,6 +447,9 @@ def main():
     names = [n for n in a.choices.split(',') if n]
     global YESTERDAY
     YESTERDAY = a.yesterday
+    global YESTERDAY_LABEL
+    if a.yesterday_label:
+        YESTERDAY_LABEL = a.yesterday_label
     if a.mode == 'tiles' and a.grid:
         render_tiles(a.pritter, names, None, grid_preview=a.grid); return
     if a.still:
@@ -364,7 +463,12 @@ def main():
                                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', a.out], stdin=subprocess.PIPE)
         def writer(fr):
             ff.stdin.write(fr.convert('RGB').tobytes())
-    if a.mode == 'which':
+    if a.mode == 'tier':
+        ranks = {}
+        for part in a.ranks.split(';'):
+            r, ns = part.split(':'); ranks[r.strip()] = [n.strip() for n in ns.split(',') if n.strip()]
+        info = render_tier(a.topic, ranks, writer, show_names=not a.no_names)
+    elif a.mode == 'which':
         info = render_which(a.pritter, names, writer)
     else:
         info = render_tiles(a.pritter, names, writer, order=[int(c) for c in a.order] if a.order else None)
