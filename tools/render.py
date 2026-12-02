@@ -501,7 +501,7 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
             else:
                 pose, line, line_t = TIER_POSE.get(r, 'point'), say_call[n], (p - 1.15) / 0.3
         if t >= T_ASK:
-            pose, line, line_t = 'cheer', 'Do you agree? Tell me your ranking in the comments!', (t - T_ASK) / 0.3
+            pose, line, line_t = 'cheer', 'What did I get wrong? Tell me in the comments!', (t - T_ASK) / 0.3
         # Harry (bottom left) with a little hop when his pose changes
         hop = 0
         if cur and 1.15 <= cur[3] < 1.45:
