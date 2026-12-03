@@ -1,0 +1,602 @@
+{
+ "Peartle": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It has a smooth, bulbous pink shell that it sheds as it grows. Its empty shells are often collected and made into jewelry."
+ },
+ "Flipple": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It's a natural acrobat, often seen doing flips and making big splashes across the pond."
+ },
+ "Splirt": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It lives at the surface and loves to spit little bursts of water into the air. It's easiest to spot at dusk, during feeding time."
+ },
+ "Shoral": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "Its shell looks like a piece of coral. It moves very slowly, but its shell is so hard and sharp that predators leave it alone."
+ },
+ "Driplet": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It swims through the calmest parts of ponds and lakes in schools of 20 to 50 at a time."
+ },
+ "Plotter": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It's round, fat and will eat any food it can find. Young ones sometimes steal anglers' lunchboxes, but older ones get too big and slow to try."
+ },
+ "Gupgulp": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "Its big mouth and fun tail markings make it easy to spot as it scavenges food floating on the surface of the pond."
+ },
+ "Deweaver": {
+  "rarity": "Common",
+  "area": "fanwart",
+  "lore": "It lays its eggs in the dew drops on its webs over the water. When the drops get heavy, they fall into the pond and sink, keeping the babies safe until they hatch."
+ },
+ "Mistwisp": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "Its body is nearly invisible, which makes it one of the best hiders in the pond."
+ },
+ "Gillzard": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "It basks on rocks around the pond, but it spends most of its time hiding in the leaves and roots of water plants."
+ },
+ "Shrimpington": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "It looks extra fancy, with a black circle around one eye and tuxedo-like markings on its body."
+ },
+ "Belboggan": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "It's round and covered in mud. During rainstorms, it slides on its belly from the mucky shore straight into the water."
+ },
+ "Haibyss": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "It lives in the dark deeps. Its eyes and face scare people, but it's just a scavenger and never attacks anyone."
+ },
+ "Thuddie": {
+  "rarity": "Uncommon",
+  "area": "fanwart",
+  "lore": "It smacks the ground with its extra-large tail to talk to other Thuddies, even up to 5 miles away."
+ },
+ "Currentail": {
+  "rarity": "Rare",
+  "area": "fanwart",
+  "lore": "It's speedy and extremely elusive, with brilliant color patterns. Many believe it brings great fortune to anyone who sees one."
+ },
+ "Xolmander": {
+  "rarity": "Rare",
+  "area": "fanwart",
+  "lore": "Some believe the slime on its skin has healing powers. It's rare in nature, and people try to catch it as a pet so they can use its slime as an ointment."
+ },
+ "Squecho": {
+  "rarity": "Rare",
+  "area": "fanwart",
+  "lore": "It's extremely friendly and loves to play with people. It has even shown up to help people in distress."
+ },
+ "Kelpromancer": {
+  "rarity": "Epic",
+  "area": "fanwart",
+  "lore": "It wraps itself in kelp like a little robe. It's said to have powerful magic that can raise fish from the dead."
+ },
+ "Mermatee": {
+  "rarity": "Epic",
+  "area": "fanwart",
+  "lore": "Sailors tell tales of mermaids, while others insist they only saw a big, gentle creature floating near the surface. Neither may be wrong..."
+ },
+ "Leviatitan": {
+  "rarity": "Legendary",
+  "area": "fanwart",
+  "lore": "It's a giant monster from legend and folklore. No one knows where it lives or how it lives, or whether it's even real at all."
+ },
+ "Croaket": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "Its song sounds just like a cricket's. On quiet nights, a whole chorus can be heard across the swamp."
+ },
+ "Crawbabble": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "It makes bubbles that babble when they break the water's surface. The bigger the Crawbabble, the bigger and louder the bubbles."
+ },
+ "Mossquack": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "It's covered in soft green down that looks just like moss. You won't spot one until it quacks."
+ },
+ "Snaipple": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "Its round, shiny shell is the color of an apple. It lays bright pink eggs on cypress trunks just above the waterline."
+ },
+ "Skeetiny": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "It's so small it can be hard to see. Any lantern shining at night is sure to attract a bunch of them."
+ },
+ "Stildy": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "Its extremely long legs look like stilts. They help it easily spring onto half-submerged logs and trees."
+ },
+ "Sapphish": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "Its cheeks and gills shimmer sapphire blue. It's a very popular Pritter for kids to keep as their first pet."
+ },
+ "Flittargon": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "It has tiny spikes down its spine and tail. It uses little bursts of flame to defend itself when necessary."
+ },
+ "Plunderch": {
+  "rarity": "Common",
+  "area": "swamp",
+  "lore": "It's scrappy, with an eye-patch marking over one eye and a sail-like fin. It's known for raiding other Pritters' food stashes."
+ },
+ "Capybarga": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It's so calm that other Pritters ride on its back as it floats through the swamp."
+ },
+ "Slippreed": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It hides by standing straight up in the reeds and swaying with them."
+ },
+ "Wooskel": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It's big and fat and hides in muddy holes under sunken logs. Brave anglers try to catch one by hand, but the Wooskel usually wins."
+ },
+ "Crunchal": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It's grumpy, with a hooked beak and a spiky, mossy shell. It snaps at anything that gets close, so grab your line carefully."
+ },
+ "Gargrin": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "Its mouth full of tiny teeth always looks like it's grinning. It floats just under the surface like a sunken stick."
+ },
+ "Sloopire": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It swoops over the swamp at dusk. It drains the juices of the berries and fruit found throughout the swamps."
+ },
+ "Lunaflage": {
+  "rarity": "Uncommon",
+  "area": "swamp",
+  "lore": "It hides by day, perfectly camouflaged against the swamp leaves. It only comes out on nights when the moon is bright."
+ },
+ "Platypal": {
+  "rarity": "Rare",
+  "area": "swamp",
+  "lore": "It swims right up to fishing boats to say hi. It treats every angler like its new best friend."
+ },
+ "Tuleconda": {
+  "rarity": "Rare",
+  "area": "swamp",
+  "lore": "It hides up in the swamp trees. Its body looks just like a branch, and the leafy tuft on its tail finishes the disguise."
+ },
+ "Aroughcun": {
+  "rarity": "Rare",
+  "area": "swamp",
+  "lore": "Its extra-long fingers help it climb trees and swim through the swamp. It keeps its nails trimmed by scratching them on tree bark."
+ },
+ "Estryx": {
+  "rarity": "Rare",
+  "area": "swamp",
+  "lore": "Its enormous eyes can see everything that happens in the swamp, even under the water. Nothing gets past it."
+ },
+ "Grimmator": {
+  "rarity": "Epic",
+  "area": "swamp",
+  "lore": "It's grim and hooded, drifting silently through the darkest parts of the swamp. It's best not to be the one it's looking for."
+ },
+ "Mucklog": {
+  "rarity": "Epic",
+  "area": "swamp",
+  "lore": "It's huge and perfectly still, and only appears to travelers lost deep in the swamp. If you see one, it's proof you're lost."
+ },
+ "Lemunk": {
+  "rarity": "Epic",
+  "area": "swamp",
+  "lore": "It's small and shaggy, with a striped tail and a smell you'll never forget. You can smell it long before you see it."
+ },
+ "Murkelpie": {
+  "rarity": "Legendary",
+  "area": "swamp",
+  "lore": "It lures travelers into climbing on its back, then carries them deep into the swamp. The few who come back never agree on what they saw."
+ },
+ "Wampurros": {
+  "rarity": "Legendary",
+  "area": "swamp",
+  "lore": "It walks on six legs and is known only from stories told by the people native to the swamp. Many have heard it, but no one has ever seen one."
+ },
+ "Flot": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "It hovers over the hot springs all day, warming its toes in the steam. Swatting at one only makes it float higher."
+ },
+ "Sprish": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "It darts through the warm shallows in big, glittering schools. It's so used to warm water that a cool breeze makes it shiver."
+ },
+ "Skippud": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "It hops across the warm mud on its fins, gulping air with a big grin."
+ },
+ "Newmber": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "Its black body is covered in orange spots like glowing embers. The spots glow brighter as the water heats up, making it easy to find in the hottest pools."
+ },
+ "Fuegorber": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "It spins its webs at the water's edge. The steam leaves them dripping with tiny drops that sparkle like fire in the sun."
+ },
+ "Dytiscald": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "Little flippers at the end of each leg make it an exceptional swimmer."
+ },
+ "Pipesc": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "Its straw-like body sips in water and filters out the minerals. Pipesc help keep the thermal pools extremely clean and clear."
+ },
+ "Fizzleech": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "It's red and black and constantly fizzes tiny bubbles out of the pores all over its body to stay cool in the hot water."
+ },
+ "Pyrobiid": {
+  "rarity": "Common",
+  "area": "geyser",
+  "lore": "Its glowing, red-hot shell clings to the rocks closest to the geyser vents. It moves so slowly that minerals crust over its shell, so no two look alike."
+ },
+ "Steamarm": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "It suns itself on warm rocks and whistles a warning whenever a geyser is about to blow."
+ },
+ "Cichlidoscope": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "It comes in every color of the rainbow. Schools of them move through the water like living kaleidoscopes."
+ },
+ "Helioral": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "It grows in colonies in the hottest parts of the pools. The little rings at the end of each arm soak up sunlight all day, then glow at night."
+ },
+ "Sintonata": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "Its wings hum as it flies. A swarm of them sounds like a mini geyser erupting."
+ },
+ "Fernobelly": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "Its glowing belly is full of rocks it swallows to hold in the heat. It swaps them out over time, so an extra-hot rock was probably just given up by a Fernobelly."
+ },
+ "Sulfins": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "Its egg-shaped body smells just like rotten eggs. Catch one and you may never get the smell off your hook."
+ },
+ "Ketteel": {
+  "rarity": "Uncommon",
+  "area": "geyser",
+  "lore": "It's round and chubby, shaped just like an old teakettle. When the water heats up it whistles louder and louder, so anglers know to back away from any pool that's singing."
+ },
+ "Eruptile": {
+  "rarity": "Rare",
+  "area": "geyser",
+  "lore": "It rides geyser blasts into the sky, then glides back down on webbing stretched between its front and back legs."
+ },
+ "Geodillo": {
+  "rarity": "Rare",
+  "area": "geyser",
+  "lore": "It breathes through gills at the bottom of the geyser pools. From above it looks like a boring old rock, but flip one over and its belly sparkles like a cracked-open geode."
+ },
+ "Thermango": {
+  "rarity": "Rare",
+  "area": "geyser",
+  "lore": "Its body feathers look like a flickering flame, topped with a burnt-looking black head. Its legs have so few nerves that it barely feels the heat."
+ },
+ "Crotaley": {
+  "rarity": "Rare",
+  "area": "geyser",
+  "lore": "It can easily be heard swimming across the ponds as the rattle on its tail moves back and forth."
+ },
+ "Crouger": {
+  "rarity": "Epic",
+  "area": "geyser",
+  "lore": "Its legs are longer on one side than the other. It lives along the steep shorelines and underwater slopes."
+ },
+ "Wasbar": {
+  "rarity": "Epic",
+  "area": "geyser",
+  "lore": "It walks on eight legs and seems most comfortable in the harshest of geyser basins."
+ },
+ "Prismoth": {
+  "rarity": "Epic",
+  "area": "geyser",
+  "lore": "Its huge wings throw rainbows across the steam. Some say the pools got their colors from its wing dust."
+ },
+ "Calderon": {
+  "rarity": "Legendary",
+  "area": "geyser",
+  "lore": "The people native to the basin believe it sleeps beneath the hot earth. It only rises to stir up giant storms."
+ },
+ "Dracorno": {
+  "rarity": "Legendary",
+  "area": "geyser",
+  "lore": "It lives deep under the earth, giving the water its heat and minerals. It protects the sacred hot pools from anyone who would harm them."
+ },
+ "Killiwink": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "Its eggs can wait in dry sand for years. The moment the rain comes, the whole shore wiggles to life."
+ },
+ "Mummussel": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "It wraps itself in strands of pale water weed like old bandages. Some are said to be thousands of years old."
+ },
+ "Rowepede": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "Its many legs work like tiny oars. It rows across the spring in perfect rhythm, leaving neat little lines behind it."
+ },
+ "Scarabubble": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "Its shell shines emerald green like a polished gem. It rolls little balls of wet sand along the shore and hides food inside them for later."
+ },
+ "Uromite": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "It's dark and sluggish on the cold desert nights. Then it warms up with the sun, shifting to a bright yellow and moving freely again."
+ },
+ "Strideon": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "It skates across the spring so lightly that it never leaves a ripple behind."
+ },
+ "Snapsand": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "One snap of its giant claw sends ripples across the whole spring. It tends to be mischievous, messing with other Pritters when it gets bored."
+ },
+ "Shnozer": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "Its long, bendy nose works as a snorkel in the water and as a straw for sipping water hidden under the sand."
+ },
+ "Gravelion": {
+  "rarity": "Common",
+  "area": "oasis",
+  "lore": "Its body looks like it's made of rock. It can go months without a drink, waiting perfectly still at the bottom of its sand pit."
+ },
+ "Plecorkle": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "It has lungs instead of gills. Its hollow, horn-like nose lets it come to the surface to breathe air."
+ },
+ "Nibnile": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "Its head is bigger than its body. It tends to have a temper, even though it looks cute."
+ },
+ "Welapid": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "It rises out of the spring with its hood spread wide like a sail. Instead of swimming, it lets the breeze push it across the water."
+ },
+ "Ibiscus": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "It wades through the shallows with a big crest that looks just like a blooming flower. It fans the crest out wide whenever it wants to show off."
+ },
+ "Canteeflo": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "It stores water in its oversized belly to handle the harsh desert."
+ },
+ "Fluttercan": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "Its big beak pouch can carry a lot of water. It likes to use that water to help thirsty desert flowers."
+ },
+ "Kiemeleon": {
+  "rarity": "Uncommon",
+  "area": "oasis",
+  "lore": "It spends its whole life underwater, breathing through frilly gills. It can change colors instantly to blend into its underwater surroundings."
+ },
+ "Sprinxy": {
+  "rarity": "Rare",
+  "area": "oasis",
+  "lore": "Its two head fins are shaped like a pharaoh's headdress. It props itself up on clawed front fins and rests at the bottom of the spring like a stone statue."
+ },
+ "Scorpiray": {
+  "rarity": "Rare",
+  "area": "oasis",
+  "lore": "It buries itself in the sandy bottom with only its scorpion-like tail showing. Watch your step when wading in."
+ },
+ "Skimeow": {
+  "rarity": "Rare",
+  "area": "oasis",
+  "lore": "Its extremely wide webbed paws let it walk across water and sand without any trouble."
+ },
+ "Padapoto": {
+  "rarity": "Rare",
+  "area": "oasis",
+  "lore": "It's lazy and flat, spending its life floating around the surface of the oasis, no matter how shallow it gets."
+ },
+ "Geneel": {
+  "rarity": "Epic",
+  "area": "oasis",
+  "lore": "It lives in an old oil lamp at the bottom of the spring, trailing smoke as it swims. Rub the lamp at your own risk."
+ },
+ "Owhalis": {
+  "rarity": "Epic",
+  "area": "oasis",
+  "lore": "It can live both under water and under the sand. A sudden puff of sand in the desert is just an Owhalis breathing out of its blowhole."
+ },
+ "Chelomel": {
+  "rarity": "Epic",
+  "area": "oasis",
+  "lore": "Its two-humped shell stores water for the long walk between oases."
+ },
+ "Fountauro": {
+  "rarity": "Legendary",
+  "area": "oasis",
+  "lore": "Legend says it can make a watering hole anywhere just by piercing the ground with its single horn."
+ },
+ "Silarage": {
+  "rarity": "Legendary",
+  "area": "oasis",
+  "lore": "She shapeshifts to protect the oasis. If she senses a threat, she may conjure a mirage to trick them."
+ },
+ "Gloocadd": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "It builds a tiny igloo out of ice crystals around its body and carries it everywhere it goes."
+ },
+ "Brrbot": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "It thrives in the coldest areas of the lake and stays there, so it's never bothered by the harsh winter storms above the surface."
+ },
+ "Flyflake": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "It flies in sparkling swarms, and no two ever look the same. A swarm drifting over the lake looks just like falling snow."
+ },
+ "Snowiggle": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "It wiggles through snowbanks on shore and even through icebergs, using its sharp, drill-like teeth."
+ },
+ "Ptarmitten": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "It's one of the few Pritters able to keep itself warm enough to handle the needling cold on the lake."
+ },
+ "Frostong": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "Its legs are wrapped in icy musical strings. When it rubs them together to stay warm in the snow, they play what the village knows as the Snow Songs of the lake."
+ },
+ "Blizzbulb": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "The clear globe on its tail is full of tiny snowflakes that swirl whenever it flies."
+ },
+ "Pikeaxe": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "Its head is shaped like an axe blade. It has no trouble swimming through waters covered in thin ice."
+ },
+ "Slithice": {
+  "rarity": "Common",
+  "area": "lake",
+  "lore": "Its body is so clear it looks carved from ice, ending in a sharp, pointy tail. It slips through cracks in the lake ice with ease."
+ },
+ "Paleogeon": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "Its skin is deeply wrinkled, and its bony plates look like chunks of old ice. Some in the lake are older than the village."
+ },
+ "Balllooon": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "It's so round it bobs on the water like a ball. When it dives, it pops right back up a second later."
+ },
+ "Quillcicle": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "It's covered in frozen spikes from head to tail. Its quills are said to never melt, even in summer."
+ },
+ "Desirbis": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "Its pale, spotted fur blends right into the snowy shore. It steers with its long, fluffy tail when it swims."
+ },
+ "Glacemy": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "It walks the shore on stubby icy legs and floats on the lake when it gets tired. It seems to shrink in the summers but grows much larger through the winters."
+ },
+ "Zoggy": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "Its body is frozen inside a block of ice, with only its face and legs sticking out. It takes quick little hops because of its heavy weight."
+ },
+ "Pupine": {
+  "rarity": "Uncommon",
+  "area": "lake",
+  "lore": "Its body is covered in light brown scales that help shield it from threats. It secretes a golden sap between its scales that helps hold in body heat."
+ },
+ "Smichar": {
+  "rarity": "Rare",
+  "area": "lake",
+  "lore": "Its two long saber teeth make it look ancient. Legend says a few thawed out of the ice one spring and started the entire population of Smichar seen today."
+ },
+ "Bubow": {
+  "rarity": "Rare",
+  "area": "lake",
+  "lore": "It drills holes in the lake ice with its powerful beak, then dives right through to snatch fish from below."
+ },
+ "Parvoso": {
+  "rarity": "Rare",
+  "area": "lake",
+  "lore": "Its head and paws are much too big for its little body. Its shape may not show it, but it's fierce when it's in a bad mood."
+ },
+ "Verterridle": {
+  "rarity": "Rare",
+  "area": "lake",
+  "lore": "It hardly ever moves and may never grow old. Some drifting in the deep today were already ancient when the first anglers arrived."
+ },
+ "Lodgel": {
+  "rarity": "Epic",
+  "area": "lake",
+  "lore": "It finds dead trees and carries them into the lake to build its underwater lodge. Some lodges get so big they poke through the surface of the lake."
+ },
+ "Woolchot": {
+  "rarity": "Epic",
+  "area": "lake",
+  "lore": "Its thick wool keeps it warm through the worst storms. The curlier its horns, the more it catches the eye of other Woolchots."
+ },
+ "Trisnog": {
+  "rarity": "Epic",
+  "area": "lake",
+  "lore": "Fishermen spot it on distant ice drifts and think the snow just piled up that way. No one has studied it enough to understand what it truly is."
+ },
+ "Orcanine": {
+  "rarity": "Legendary",
+  "area": "lake",
+  "lore": "It changes shape with the shoreline. In the water it becomes a giant black-and-white hunter of the deep. On land it's a great woolly beast that howls at the moon."
+ },
+ "Baikalusud": {
+  "rarity": "Legendary",
+  "area": "lake",
+  "lore": "It rules the deepest, darkest waters of the lake. The low groans heard through the thick ice are said to be its warning to stay away."
+ }
+}

@@ -54,9 +54,9 @@ def fit_size(s, max_w, size, f=FONT):
         size -= 4
     return size
 
-def title(frame, lines, alpha=1.0, y=SAFE_TOP):
+def title(frame, lines, alpha=1.0, y=SAFE_TOP, max_size=108):
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    size = min(fit_size(l, 940, 108) for l in lines)
+    size = min(fit_size(l, 940, max_size) for l in lines)
     for i, l in enumerate(lines):
         text_center(d, W / 2, y + i * (size + 14), l, size)
     if alpha < 1:
@@ -717,9 +717,210 @@ def render_lore(name, writer, art_path=None, display=None, lines=None, heading=(
         writer(frame)
     return {'pops': [0.05] + starts, 'total': total}
 
+def brush_sprite(tip_color):
+    """A small paintbrush, tip at the bottom-right corner of the image (handle up-left)."""
+    L = 260
+    im = Image.new('RGBA', (L + 40, L + 40), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    # draw pointing straight down, then rotate
+    b = Image.new('RGBA', (60, L), (0, 0, 0, 0)); bd = ImageDraw.Draw(b)
+    bd.rounded_rectangle((18, 0, 42, L - 90), 12, fill=(196, 120, 60), outline=INK, width=4)
+    bd.rectangle((14, L - 96, 46, L - 60), fill=(205, 210, 220), outline=INK, width=4)
+    bd.polygon([(14, L - 62), (46, L - 62), (38, L - 18), (30, L - 2), (22, L - 18)], fill=tip_color, outline=INK)
+    b = b.rotate(45, resample=Image.BICUBIC, expand=True)  # handle up-left, tip down-right
+    return b
+
+def render_color(name, writer, art_path=None, display=None, seconds=25.0, heading=None, lore=None, lore_at=12.0):
+    """Color-in, the cozy satisfying one (Nick, Dec 3). A plain white page with a black-and-white Pritter and a small
+    "relax and color" header; a brush colors it in one area at a time, inside the lines (about 30 s). When it's done,
+    the pond scene pops in behind it, the name pops, then "Who should we color next? Comment a Pritter!", then the
+    usual follow + logo ending. No game sound effects; room for Nick's voiceover (compose.py --voice)."""
+    import numpy as np
+    from scipy import ndimage
+    pond = background()
+    white = Image.new('RGBA', (W, H), (255, 253, 248, 255))
+    side = 760
+    art = fit_art(load_clean(art_path or name), side - 30)
+    canvas = Image.new('RGBA', (side, side), (0, 0, 0, 0))
+    canvas.alpha_composite(art, ((side - art.width) // 2, (side - art.height) // 2))
+    A = np.array(canvas).astype(np.int32)
+    alpha = A[..., 3] > 128
+    lum = (A[..., 0] * 299 + A[..., 1] * 587 + A[..., 2] * 114) // 1000
+    lines = alpha & (lum < 85)
+    edge = alpha & ~ndimage.binary_erosion(alpha, iterations=2)
+    lines = ndimage.binary_dilation(lines | edge, iterations=1)
+    fillable = alpha & ~lines
+    lab, n = ndimage.label(fillable)
+    sizes = ndimage.sum(np.ones_like(lab), lab, index=range(1, n + 1))
+    big = [i + 1 for i, sz in enumerate(sizes) if sz >= 200]
+    coms = ndimage.center_of_mass(np.ones_like(lab), lab, big)
+    order = sorted(range(len(big)), key=lambda k: (0 if sizes[big[k] - 1] > 8000 else 1, coms[k][0]))
+    regions = [big[k] for k in order]
+    weights = [math.sqrt(sizes[r - 1]) for r in regions]
+    tot = sum(weights) or 1
+    T_HOOK = 1.3  # Nick, Dec 3: a big wiggling RELAX AND COLOR first, to stop the scroll
+    T0, R = T_HOOK + 0.6, 30
+    plan, t_cur = [], T0
+    ang = math.radians(-32)  # diagonal hatching, like real coloring strokes
+    ca, sa = math.cos(ang), math.sin(ang)
+    for r, wgt in zip(regions, weights):
+        reg = lab == r
+        near = ndimage.binary_dilation(reg, iterations=6)  # the brush only travels over the area it's coloring
+        ys, xs = np.nonzero(reg)
+        us = xs * ca + ys * sa; vs = -xs * sa + ys * ca
+        u0, u1, v0, v1 = us.min() - R, us.max() + R, vs.min(), vs.max()
+        pts, flip, v = [], False, v0
+        while v <= v1 + R * 0.5:
+            row, u = [], u0
+            while u <= u1:
+                x = u * ca - v * sa; y = u * sa + v * ca
+                xi, yi = int(round(x)), int(round(y))
+                if 0 <= xi < side and 0 <= yi < side and near[yi, xi]:
+                    row.append((x, y))
+                u += 7
+            if row:
+                pts += row[::-1] if flip else row
+                flip = not flip
+            v += R * 1.15
+        if not pts:
+            continue
+        col = tuple(int(c) for c in np.median(A[reg][:, :3], axis=0))
+        dur = seconds * wgt / tot
+        plan.append((t_cur, t_cur + dur, r, pts, col)); t_cur += dur
+    T_DONE = t_cur
+    T_ASK = T_DONE + 2.2
+    T_END = T_ASK + 3.6
+    total = T_END + 2.8
+    if lore is None:  # the Pritter's card lore (never names it, so the guess still works)
+        try:
+            lore = json.load(open(os.path.join(HERE, 'pritters.json')))[display or name]['lore']
+        except Exception:
+            lore = ''
+    if lore:  # a few lore lines name the Pritter ("other Thuddies"); hide it so the guess still works
+        import re
+        nm = re.escape(display or name)
+        lore = re.sub(rf'\b{nm}(e?s)?\b', '???', lore, flags=re.I)
+    lore_at = min(lore_at, max(T0 + 2, T_DONE - 6))
+    px0, py0 = (W - side) // 2, 465
+    painted = np.zeros(lab.shape, bool)
+    last_k = {}
+    colour_arr = A.astype(np.uint8)
+    line_layer = np.zeros((side, side, 4), np.uint8); line_layer[lines] = (30, 34, 40, 255)
+    line_img = Image.fromarray(line_layer, 'RGBA')
+    tip, tip_col = (0, 0), GOLD
+    for f in range(int(total * FPS)):
+        t = f / FPS
+        # the page: white until it's colored, then the pond pops in behind
+        bgk = ease_out((t - T_DONE - 0.2) / 0.6) if t > T_DONE + 0.2 else 0
+        if bgk <= 0:
+            frame = white.copy()
+        else:
+            sc = 1.08 - 0.08 * bgk
+            pb = pond.resize((round(W * sc), round(H * sc)), Image.BICUBIC).crop((round((W * sc - W) / 2), round((H * sc - H) / 2), round((W * sc - W) / 2) + W, round((H * sc - H) / 2) + H))
+            frame = Image.blend(white, pb, bgk)
+        d = ImageDraw.Draw(frame)
+        if t < T_HOOK + 0.35:  # the hook: big RELAX AND COLOR floating and wiggling on the white page
+            lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+            pk = ease_back(t / 0.35)
+            out = ease_out((t - T_HOOK) / 0.35) if t > T_HOOK else 0
+            for i_, word in enumerate(('RELAX AND', 'COLOR')):
+                sz = max(10, round(170 * pk * (1 - 0.4 * out)))
+                fo = font(sz); w_ = ld.textlength(word, font=fo)
+                cy_ = 860 + i_ * 190 + math.sin(t * 5 + i_) * 18
+                word_img = Image.new('RGBA', (int(w_) + 60, sz + 80), (0, 0, 0, 0))
+                ImageDraw.Draw(word_img).text((30, 20), word, font=fo, fill=GOLD, stroke_width=max(2, sz // 14), stroke_fill=INK)
+                word_img = word_img.rotate(math.sin(t * 7 + i_ * 2) * 5, resample=Image.BICUBIC, expand=True)
+                lay.alpha_composite(word_img, (round(W / 2 - word_img.width / 2), round(cy_ - word_img.height / 2)))
+            if out > 0:
+                lay.putalpha(lay.getchannel('A').point(lambda v, q=1 - out: int(v * q)))
+            frame.alpha_composite(lay)
+        # small header while coloring
+        hk = 1 - (ease_out((t - T_DONE) / 0.4) if t > T_DONE else 0)
+        if t < T_HOOK:
+            hk = 0
+        if hk > 0:
+            title(frame, ['Relax And Color', 'With Pritters'], hk * min(1, (t - T_HOOK) / 0.4), max_size=84)  # Nick, Dec 3: fun title text
+        e = ease_out((t - T_END) / 0.5) if t > T_END else 0
+        if bgk > 0 and e < 1:
+            title(frame, [(display or name).upper() + '!'], min(1, (t - T_DONE - 0.3) / 0.4) * (1 - e))
+        if e > 0:
+            title(frame, CTA, e)
+        brush_on = False
+        for st, en, r, pts, col in plan:
+            if t < st:
+                continue
+            frac = min(1, (t - st) / max(0.01, en - st))
+            upto = int(frac * (len(pts) - 1))
+            prev = last_k.get(r, -1)
+            if upto > prev:
+                tmp = Image.new('L', (side, side), 0); td = ImageDraw.Draw(tmp)
+                for (qx, qy) in pts[max(0, prev):upto + 1]:
+                    td.ellipse((qx - R, qy - R, qx + R, qy + R), fill=255)
+                painted |= (np.array(tmp) > 0) & (lab == r)
+                last_k[r] = upto
+            if frac < 1:
+                tip, tip_col, brush_on = pts[upto], col, True
+        if t >= T_DONE:
+            painted |= fillable
+        gone = ease_out((t - T_END) / 0.4) if t > T_END else 0
+        if gone < 1:
+            shown = np.zeros((side, side, 4), np.uint8)
+            shown[painted] = colour_arr[painted]
+            pic = Image.fromarray(shown, 'RGBA')
+            if t >= T_DONE:
+                k = min(1, (t - T_DONE) / 0.6)
+                pic = Image.blend(pic, canvas, k)
+            if t < T_DONE + 0.6:
+                la = line_img
+                if t >= T_DONE:
+                    la = line_img.copy(); la.putalpha(la.getchannel('A').point(lambda v, q=1 - (t - T_DONE) / 0.6: int(v * max(0, q))))
+                pic.alpha_composite(la)
+            ox, oy = px0, py0
+            if t < T_HOOK:
+                pic = None
+            elif t < T_HOOK + 0.5:
+                k = max(0.05, ease_back((t - T_HOOK) / 0.5))
+                pic = pic.resize((max(1, round(side * k)), max(1, round(side * k))), Image.BICUBIC)
+                ox, oy = px0 + (side - pic.width) // 2, py0 + (side - pic.height) // 2
+            if pic is None:
+                pass
+            elif t >= T_DONE:
+                frame.alpha_composite(glow(side + 200, (255, 240, 190), int(120 * bgk)), (px0 - 100, py0 - 100))
+                pop = 1 + 0.06 * math.sin(math.pi * min(1, (t - T_DONE - 0.2) / 0.5)) if t > T_DONE + 0.2 else 1
+                bob = math.sin((t - T_DONE) * 2.4) * 10 * bgk
+                if pop != 1:
+                    pic = pic.resize((round(side * pop), round(side * pop)), Image.LANCZOS)
+                ox, oy = px0 - (pic.width - side) // 2, round(py0 - (pic.height - side) // 2 + bob)
+            if pic is not None and gone > 0:
+                pic.putalpha(pic.getchannel('A').point(lambda v, q=1 - gone: int(v * q)))
+            if pic is not None:
+                frame.alpha_composite(pic, (ox, oy))
+            if brush_on:
+                br = brush_sprite(tip_col)
+                bx = px0 + tip[0] + 4 * math.sin(t * 20); by = py0 + tip[1]
+                frame.alpha_composite(br, (round(bx - br.width + 18), round(by - br.height + 14)))
+        if lore and lore_at <= t < T_ASK + 0.4:  # a little lore in the space under the picture
+            k = ease_out((t - lore_at) / 0.6) * (1 - ease_out((t - T_ASK + 0.1) / 0.4) if t > T_ASK - 0.1 else 1)
+            lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
+            fo = font(40, BODY)
+            ls = wrap(ld, lore, fo, 760)[:4]
+            h = 70 + 50 * len(ls)
+            y0 = SAFE_BOTTOM - h + round((1 - k) * 30)
+            ld.rounded_rectangle((SAFE_LEFT + 4, y0 + 8, 870 + 4, y0 + h + 8), 34, fill=(0, 0, 0, 40))
+            ld.rounded_rectangle((SAFE_LEFT, y0, 870, y0 + h), 34, fill=(255, 248, 225), outline=GOLD, width=5)
+            ld.text((SAFE_LEFT + 30, y0 + 14), 'Pritter lore', font=font(36), fill=(184, 122, 0))
+            for i, l in enumerate(ls):
+                ld.text((SAFE_LEFT + 30, y0 + 60 + i * 50), l, font=fo, fill=INK)
+            lay.putalpha(lay.getchannel('A').point(lambda v, q=k: int(v * max(0, q))))
+            frame.alpha_composite(lay)
+        bottom_prompt(frame, 'Who should we color next?', 'Comment a Pritter!', (t - T_ASK) / 0.5, t, max(0, (t - T_END) / 0.35))
+        if t > T_END:
+            end_card(frame, ease_out((t - T_END - 0.2) / 0.5), yesterday=False)
+        writer(frame)
+    return {'pops': [T0], 'reveal': T_DONE, 'strokes': [p[0] for p in plan], 'total': total}
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore'])
+    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore', 'color'])
     ap.add_argument('--pritter', default='')
     ap.add_argument('--topic', help='tier: what the list ranks, e.g. "by cuteness"')
     ap.add_argument('--ranks', help='tier: "S:Peartle,Mistwisp;A:Thuddie;B:Gupgulp;C:Squecho"')
@@ -731,6 +932,7 @@ def main():
     ap.add_argument('--line', action='append', help="lore: one of Harry's lines (repeat for more)")
     ap.add_argument('--heading', help='lore: two title lines split by |, default "DID YOU|KNOW?"')
     ap.add_argument('--tag', help='lore: small gold tag under the name, e.g. "LAUNCH PARTY: UNTIL JAN 1"')
+    ap.add_argument('--seconds', type=float, default=25.0, help='color: how long the coloring takes')
     ap.add_argument('--out', required=True)
     ap.add_argument('--order', help='tiles: flip order as digits, e.g. 51764 3 = face last; tiles left out flip first as near-empty')
     ap.add_argument('--grid', help='tiles: save a numbered preview of the 9 tiles to this PNG and stop')
@@ -761,6 +963,9 @@ def main():
         for part in a.ranks.split(';'):
             r, ns = part.split(':'); ranks[r.strip()] = [n.strip() for n in ns.split(',') if n.strip()]
         info = render_tier(a.topic, ranks, writer, show_names=not a.no_names)
+    elif a.mode == 'color':
+        info = render_color(a.pritter, writer, art_path=a.art, display=a.display, seconds=a.seconds,
+                            heading=None, lore=(a.line or [None])[0])
     elif a.mode == 'versus':
         info = render_versus(a.pritter, writer)
     elif a.mode == 'lore':

@@ -43,7 +43,7 @@ def intro_overlay(path, lines):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore'])
+    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore', 'color'])
     ap.add_argument('--pritter', default='')
     ap.add_argument('--topic')
     ap.add_argument('--ranks')
@@ -54,6 +54,9 @@ def main():
     ap.add_argument('--yesterday')
     ap.add_argument('--art'); ap.add_argument('--display'); ap.add_argument('--heading'); ap.add_argument('--tag')
     ap.add_argument('--line', action='append')
+    ap.add_argument('--seconds', help='color: how long the coloring takes (match it to the voiceover)')
+    ap.add_argument('--voice', help="Nick's voiceover (m4a/mp3/wav); music drops under it")
+    ap.add_argument('--voice-at', type=float, default=0.6, help='seconds into the video the voiceover starts')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     tmp = tempfile.mkdtemp(prefix='short_')
@@ -70,6 +73,8 @@ def main():
     for k in ('art', 'display', 'heading', 'tag'):
         if getattr(a, k):
             cmd += ['--' + k, getattr(a, k)]
+    if a.seconds:
+        cmd += ['--seconds', a.seconds]
     for ln in a.line or []:
         cmd += ['--line', ln]
     run(cmd)
@@ -111,6 +116,8 @@ def main():
     elif a.mode == 'versus':
         sfx += [(off + t, 'tap.wav', 0.8) for t in info['pops']]
         sfx.append((off + info['reveal'], 'catch_rare.wav', 0.9))
+    elif a.mode == 'color':
+        sfx.append((off + info['reveal'], 'catch_rare.wav', 0.9))
     elif a.mode == 'lore':
         sfx += [(off + t, 'tap.wav', 0.7) for t in info['pops']]
     else:
@@ -123,14 +130,26 @@ def main():
     video = f'{tmp}/video.mp4'
     run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', video])
     # audio: music bed + effects
-    inputs = ['-i', video, '-stream_loop', '-1', '-i', MUSIC + 'pond.mp3']
-    filt = [f'[1:a]volume=0.32,atrim=0:{total:.2f},afade=t=out:st={total - 0.8:.2f}:d=0.8[m]']
+    # color-in = the cozy, satisfying one: its own calm spa track (spa_music.py), and no game sound effects
+    track = MUSIC + 'pond.mp3'  # Nick, Dec 3: the pond scene music is the calmest, also for color-in
+    if a.mode == 'color':
+        sfx = []
+    inputs = ['-i', video, '-stream_loop', '-1', '-i', track]
+    music_vol = (0.25 if a.voice else 0.6) if a.mode == 'color' else (0.12 if a.voice else 0.32)
+    soft = ',lowpass=f=1500,lowpass=f=1500' if a.mode == 'color' else ''  # Nick: the track's squeaky highs aren't relaxing
+    filt = [f'[1:a]volume={music_vol}{soft},atrim=0:{total:.2f},afade=t=out:st={total - 0.8:.2f}:d=0.8[m]']
     labels = ['[m]']
     for i, (t, f, vol) in enumerate(sfx):
         inputs += ['-i', SFX + f]
         ms = max(0, int(t * 1000))
         filt.append(f'[{i + 2}:a]volume={vol},adelay={ms}|{ms}[s{i}]')
         labels.append(f'[s{i}]')
+    if a.voice:
+        k = len(sfx) + 2
+        inputs += ['-i', a.voice]
+        ms = int((off + a.voice_at) * 1000)
+        filt.append(f'[{k}:a]aresample=44100,volume=1.6,adelay={ms}|{ms}[vo]')
+        labels.append('[vo]')
     filt.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
     run(['ffmpeg', '-loglevel', 'error', '-y', *inputs, '-filter_complex', ';'.join(filt), '-map', '0:v', '-map', '[a]',
          '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', a.out])

@@ -28,23 +28,28 @@ Elder Harry narrates: each Pritter wiggles about 2 s while he thinks, then he ca
 scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
 
-**"Underworld or Auroral?"** (8 PM slot): the base form, then its two secret forms side by side; comments pick one.
+**"Relax And Color With Pritters"** (color-in, Nick Dec 3: the cozy, hyper-satisfying one, about 34 s):
+a big wiggling "RELAX AND COLOR" for the first second (stops the scroll), then a white page with a black-and-white Pritter under the fun title "Relax And Color With Pritters"; a brush colors it in with diagonal strokes, one area at a
+time, inside the lines (25 s). At 12 s a "Pritter lore" card (card lore from pritters.json, the Pritter's own name hidden
+as ???) appears under it. When done, the pond scene pops in behind, the name pops ("FLIPPLE!"), then "Who should we
+color next? Comment a Pritter!", then the follow + logo ending. Pond scene music with the squeaky highs filtered out,
+no game sound effects. Pick colorful Pritters (pale ones like Mistwisp look flat). Secret forms work great here.
 ```
-python3 compose.py versus --pritter Peartle --out out.mp4
+python3 compose.py color --pritter Flipple --out out.mp4
+python3 compose.py color --pritter Sareva --art Events/Launch/sareva --display Sareva --line "<her lore>" --out out.mp4
+python3 compose.py color --pritter Peartle --art auroral/A_Peartle --display "Auroral Peartle" --out out.mp4
 ```
-**"Did you know?" lore** (12 PM slot): the Pritter wiggles while Elder Harry tells true facts from its card/lore (creatures.json
-description, constants/eventArt.ts EVENT_LORE). 2 lines, about 15 to 18 s. Sareva (the Launch Party horse, until Jan 1):
-```
-python3 compose.py lore --pritter Haibyss --tag UNCOMMON --line "..." --line "..." --out out.mp4
-python3 compose.py lore --pritter Sareva --art Events/Launch/sareva --heading "MEET SAREVA,|HARRY'S HORSE!" --tag "LAUNCH PARTY: UNTIL JAN 1" --line "..." --out out.mp4
-```
-`--art` takes any art under assets/pritters (e.g. `underworld/UW_Peartle`, `auroral/A_Peartle`), so lore and guessing
-videos can use secret forms too. Use only Pritters already revealed in a post for versus and lore (they show the name).
+Optional voiceover from Nick: `--voice file.m4a [--voice-at 0.6] [--seconds N]` (music drops under it).
 
-## Daily lineup (3 a day, Nick Dec 3)
-- 12:00 PM lore ("Did you know?", Sareva and event Pritters too) · 6:00 PM guessing (which / tiles alternating) · 8:00 PM Underworld or Auroral?
-- Saturday: tier list at 11:00 AM, lore at 6:00 PM, versus at 8:00 PM.
-- Pond Pritters first (what new players see); then secret forms and the four new areas (Nick: fine to use them).
+Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Auroral?") and `lore` ("Did you know?").
+
+## Daily lineup (Nick, Dec 3)
+- 12:00 PM Relax And Color · 6:00 PM "Which Pritter is that?" · 8:00 PM "Can you name this Pritter?"
+- Saturday adds the tier list at 11:00 AM, and the color-in moves to 3:00 PM.
+- Guessing videos: two a day, never the same Pritter twice. Pond base forms first, then the other areas' base forms
+  (secret forms mostly share their base's outline, so they're a poor guess; use them in the color-in instead).
+- The end screen shows the last guessed Pritter: "Yesterday's Pritter was" when it was yesterday,
+  `--yesterday-label "Last time's Pritter was"` when it was earlier the same day (the 8 PM video) or before a tier list.
 
 ## Rules Nick set
 - **Safe area (Dec 2, both TikTok and YouTube Shorts):** the apps cover the top ~220 px (search bar), the right ~180 px
