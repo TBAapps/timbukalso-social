@@ -21,6 +21,7 @@ NAVY, PANEL, WHITE, DIM, YELLOW, RED, TRACK, GREEN = (18, 24, 43), (27, 36, 64),
 LANE_TAGS = [(51, 85, 221), (255, 214, 51), (204, 122, 51), (221, 102, 34), (255, 153, 51), (51, 170, 51)]
 PLACE = [(255, 215, 0), (192, 192, 192), (205, 127, 50)]
 PALETTES = ['BrownRedOrange', 'BrownGreenOrange', 'WhitePinkOrange', 'GrayPurple', 'BlackBlue', 'WhiteBlueRed']
+CXS = (SAFE_LEFT + SAFE_RIGHT) / 2  # center of the safe area
 SKIP_NAMES = {'Hoof Arted', 'French Kiss', 'American Gangster', 'Miss Corona'}  # keep the shorts family friendly
 
 
@@ -144,9 +145,9 @@ def render(label, seed, writer, fall=False):
         fallen[fid] = 0.3 + frnd.random() * 0.3
         order = [o for o in order if o != fid]
     ticks, tfps = race_ticks(rnd, field, order, fallen=fallen)
-    fall_t = {hid: 6.0 + fp * (len(ticks) - 1) / tfps for hid, fp in fallen.items()}
+    fall_t = {hid: 8.0 + fp * (len(ticks) - 1) / tfps for hid, fp in fallen.items()}
     win = field[order[0]]
-    T_PICK, T_RACE = 0.0, 6.0
+    T_PICK, T_RACE = 0.0, 8.0  # Nick, Dec 3: 2 more seconds to read the names
     RACE_LEN = len(ticks) / tfps
     T_RES = T_RACE + RACE_LEN + 0.6
     T_END = T_RES + 4.2
@@ -155,15 +156,15 @@ def render(label, seed, writer, fall=False):
     m = Image.new('L', icon.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 299, 299), 66, fill=255); icon.putalpha(m)
     lanes_y0, lane_h = 470, 140
     tx0, tx1 = 150, 880  # track x (finish line at tx1)
-    spr_w = 170
-    cues = dict(beeps=[1.0 + i for i in range(5)], gate=T_RACE, finish=T_RACE + RACE_LEN * 0.76, win=T_RES, falls=list(fall_t.values()))
+    spr_w = 136  # Nick, Dec 3: horses at 80% so the race feels longer (track unchanged)
+    cues = dict(beeps=[T_RACE - 5.0 + i for i in range(5)], gate=T_RACE, finish=T_RACE + RACE_LEN * 0.76, win=T_RES, falls=list(fall_t.values()))
     for f in range(int(total * FPS)):
         t = f / FPS
         fr = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(fr)
         if t < T_RACE:  # ---- pick your horse
             blink = (int(t * 2) % 2 == 0)
-            center(d, W / 2, SAFE_TOP, 'PICK YOUR HORSE!', 128, YELLOW)
-            center(d, W / 2, SAFE_TOP + 120, f'RACE {label}', 60, WHITE)
+            center(d, CXS, SAFE_TOP, 'PICK YOUR HORSE!', fit('PICK YOUR HORSE!', 820, 128), YELLOW)
+            center(d, CXS, SAFE_TOP + 120, f'RACE {label}', 60, WHITE)
             d.rectangle((SAFE_LEFT, 440, SAFE_RIGHT, 440 + 6 * 128 + 24), fill=(0, 0, 0), outline=WHITE, width=5)
             for i, h in enumerate(field):
                 y = 452 + i * 128
@@ -178,7 +179,7 @@ def render(label, seed, writer, fall=False):
                 ow = d.textlength(o, font=font(72))
                 d.text((SAFE_LEFT + 290, y + 14), nm, font=font(fit(nm, SAFE_RIGHT - 24 - ow - 24 - (SAFE_LEFT + 290), 64)), fill=WHITE)
                 d.text((SAFE_RIGHT - 24 - ow, y + 12), o, font=font(72), fill=GREEN)
-            n = max(1, 5 - int(max(0, t - 1.0))) if t >= 1.0 else 5
+            n = max(1, 5 - int(max(0, t - (T_RACE - 5.0)))) if t >= T_RACE - 5.0 else 5
             msg = f'GATE OPENS IN {n}'
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1255, msg, 88, YELLOW if blink else WHITE)
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1360, 'COMMENT YOUR HORSE #!', 64, WHITE)
@@ -187,7 +188,8 @@ def render(label, seed, writer, fall=False):
             k = min(len(ticks) - 1.0001, rt * tfps)
             i0 = int(k); fr_ = k - i0
             pos = {hid: ticks[i0][hid] * (1 - fr_) + ticks[i0 + 1][hid] * fr_ for hid in ticks[0]}
-            center(d, W / 2, SAFE_TOP, "AND THEY'RE OFF!" if rt < 3.5 else 'DOWN THE STRETCH!', 104, YELLOW)
+            ttl = "AND THEY'RE OFF!" if rt < 3.5 else 'DOWN THE STRETCH!'
+            center(d, CXS, SAFE_TOP, ttl, fit(ttl, 820, 104), YELLOW)
             d.rectangle((SAFE_LEFT, lanes_y0 - 10, SAFE_RIGHT, lanes_y0 + 6 * lane_h + 10), fill=TRACK, outline=WHITE, width=5)
             crossed = [hid for hid in order if pos[hid] >= 0.999]
             for i, h in enumerate(field):
@@ -205,10 +207,10 @@ def render(label, seed, writer, fall=False):
                     d.rectangle((bx - 6, by + 2, bx + d.textlength('DNF', font=fo) + 6, by + 58), fill=(0, 0, 0), outline=RED, width=3)
                     d.text((bx, by), 'DNF', font=fo, fill=RED)
                     continue
-                if 0.25 <= p < 0.97:
-                    nm = h['name'].upper(); fo = font(44)
-                    nw = d.textlength(nm, font=fo)
-                    d.text((max(tx0, x - nw - 8), y + lane_h / 2 - 26), nm, font=fo, fill=WHITE)
+                nm = h['name'].upper(); fo = font(44)
+                nw = d.textlength(nm, font=fo)
+                if x - nw - 8 >= tx0:  # the name trails its horse once there's room, and stays up after the finish (Nick, Dec 3)
+                    d.text((x - nw - 8, y + lane_h / 2 - 26), nm, font=fo, fill=WHITE)
                 sp = sprite(i, 0 if p >= 0.999 else int(rt * 10 + i) % 2, spr_w)
                 fr.alpha_composite(sp, (round(x), round(y + lane_h / 2 - sp.height / 2)))
                 if h['id'] in crossed[:3]:
@@ -227,9 +229,9 @@ def render(label, seed, writer, fall=False):
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1340, msg, fit(msg, 780, 72), RED if msg.startswith('OH NO') else WHITE)
         elif t < T_END:  # ---- results
             rt = t - T_RES
-            center(d, W / 2, SAFE_TOP, f"#{win['id'] + 1} WINS!", 150, YELLOW)
+            center(d, CXS, SAFE_TOP, f"#{win['id'] + 1} WINS!", 150, YELLOW)
             nm = win['name'].upper()
-            center(d, W / 2, SAFE_TOP + 150, nm, fit(nm, 820, 96), WHITE)
+            center(d, CXS, SAFE_TOP + 150, nm, fit(nm, 820, 96), WHITE)
             sp = sprite(win['id'], int(t * 6) % 2, 420)
             bob = math.sin(t * 6) * 8
             fr.alpha_composite(sp, (W // 2 - sp.width // 2 - 60, round(560 + bob)))
@@ -247,12 +249,13 @@ def render(label, seed, writer, fall=False):
                 s_ = f"#{fid_ + 1} {field[fid_]['name'].upper()}: DNF"
                 center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1192, s_, fit(s_, 780, 52), RED, shadow=False)
             if rt > 0.8:
-                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1250 if fall_t else 1230, 'DID YOU PICK RIGHT?', 84, YELLOW)
-                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1345 if fall_t else 1330, 'NEW RACE EVERY DAY!', 64, WHITE)
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1262, 'DID YOU PICK', 84, YELLOW)
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1340, 'THE WINNER TODAY?', 84, YELLOW)
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1424, 'NEW RACE EVERY DAY!', 44, WHITE, shadow=False)
         else:  # ---- ending
             e = min(1, (t - T_END) / 0.4)
-            center(d, W / 2, SAFE_TOP, 'SUBSCRIBE FOR A', 100, YELLOW)
-            center(d, W / 2, SAFE_TOP + 100, 'RACE EVERY DAY!', 100, YELLOW)
+            center(d, CXS, SAFE_TOP, 'SUBSCRIBE FOR A', 100, YELLOW)
+            center(d, CXS, SAFE_TOP + 100, 'RACE EVERY DAY!', 100, YELLOW)
             ic = icon.resize((max(1, round(300 * (0.6 + 0.4 * e))),) * 2, Image.LANCZOS)
             fr.alpha_composite(ic, (480 - ic.width // 2, 560 + (300 - ic.height) // 2))
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 920, 'DOS HORSE RACING', 92, WHITE)
