@@ -64,3 +64,14 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 - The cast is just a natural cast (pull back, whip, splash); no cast bar, no NICE/PERFECT, no waiting for the bite.
 - End: "FOLLOW + SUBSCRIBE FOR DAILY PRITTERS!" + logo + "Play free on the App Store". Captions: "Follow for a new Pritter every day!" on TikTok, "Subscribe for a new Pritter every day!" on YouTube.
 - Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
+
+## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only, 4 a day)
+```
+python3 dos.py --race 13 --out dos-race-13.mp4      # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
+```
+About 21 s: race card with names and odds + "GATE OPENS IN 5" + "COMMENT YOUR HORSE #!", the race (the game's own
+sprites, colors, VT323 font, CRT scanlines, and a port of its race engine), results top 3 + "DID YOU PICK RIGHT?",
+then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store" + "Simulated money. Just for fun."
+Race numbers count up forever (the field and winner come from the race number; never reuse a number).
+Posting times (Central): 11:00 AM, 2:00 PM, 5:00 PM, 8:00 PM, DOS Horse Racing YouTube channel only.
+Never imply real-money gambling or winnings. App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297
