@@ -19,6 +19,7 @@ W, H, FPS = 1080, 1920, 30
 ROOT = PRITTERS_DIR + '/assets/pritters/'
 FONT = HERE + '/fonts/Fredoka_700Bold.ttf'
 BODY = HERE + '/fonts/Nunito_800ExtraBold.ttf'
+BALOO = HERE + '/fonts/Baloo2_800ExtraBold.ttf'  # Nick, Dec 3: the color-in's text (rounder, open letter holes)
 # Safe area (Nick, Dec 2): TikTok and YouTube Shorts cover the top ~220 px (search bar), the right ~180 px from
 # y ~860 down (like/comment/share buttons) and everything below ~1480 (caption, sound, buttons). Nothing important
 # may sit outside SAFE_TOP..SAFE_BOTTOM, and below y 860 nothing may pass SAFE_RIGHT.
@@ -54,11 +55,11 @@ def fit_size(s, max_w, size, f=FONT):
         size -= 4
     return size
 
-def title(frame, lines, alpha=1.0, y=SAFE_TOP, max_size=108):
+def title(frame, lines, alpha=1.0, y=SAFE_TOP, max_size=108, f=FONT, sw=10, gap=14):
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    size = min(fit_size(l, 940, max_size) for l in lines)
+    size = min(fit_size(l, 940, max_size, f) for l in lines)
     for i, l in enumerate(lines):
-        text_center(d, W / 2, y + i * (size + 14), l, size)
+        text_center(d, W / 2, y + i * (size + gap), l, size, sw=sw, f=f)
     if alpha < 1:
         layer.putalpha(layer.getchannel('A').point(lambda a: int(a * alpha)))
     frame.alpha_composite(layer)
@@ -824,10 +825,10 @@ def render_color(name, writer, art_path=None, display=None, seconds=25.0, headin
             out = ease_out((t - T_HOOK) / 0.35) if t > T_HOOK else 0
             for i_, word in enumerate(('RELAX AND', 'COLOR')):
                 sz = max(10, round(170 * pk * (1 - 0.4 * out)))
-                fo = font(sz); w_ = ld.textlength(word, font=fo)
+                fo = font(sz, BALOO); w_ = ld.textlength(word, font=fo)
                 cy_ = 860 + i_ * 190 + math.sin(t * 5 + i_) * 18
                 word_img = Image.new('RGBA', (int(w_) + 60, sz + 80), (0, 0, 0, 0))
-                ImageDraw.Draw(word_img).text((30, 20), word, font=fo, fill=GOLD, stroke_width=max(2, sz // 14), stroke_fill=INK)
+                ImageDraw.Draw(word_img).text((30, 20), word, font=fo, fill=GOLD, stroke_width=max(2, sz // 20), stroke_fill=INK)
                 word_img = word_img.rotate(math.sin(t * 7 + i_ * 2) * 5, resample=Image.BICUBIC, expand=True)
                 lay.alpha_composite(word_img, (round(W / 2 - word_img.width / 2), round(cy_ - word_img.height / 2)))
             if out > 0:
@@ -838,12 +839,12 @@ def render_color(name, writer, art_path=None, display=None, seconds=25.0, headin
         if t < T_HOOK:
             hk = 0
         if hk > 0:
-            title(frame, ['Relax And Color', 'With Pritters'], hk * min(1, (t - T_HOOK) / 0.4), max_size=84)  # Nick, Dec 3: fun title text
+            title(frame, ['Relax And Color', 'With Pritters'], hk * min(1, (t - T_HOOK) / 0.4), max_size=86, f=BALOO, sw=4, gap=-8)  # Nick, Dec 3: fun title text
         e = ease_out((t - T_END) / 0.5) if t > T_END else 0
         if bgk > 0 and e < 1:
-            title(frame, [(display or name).upper() + '!'], min(1, (t - T_DONE - 0.3) / 0.4) * (1 - e))
+            title(frame, [(display or name).upper() + '!'], min(1, (t - T_DONE - 0.3) / 0.4) * (1 - e), f=BALOO, sw=7)
         if e > 0:
-            title(frame, CTA, e)
+            title(frame, CTA, e, f=BALOO, sw=7, gap=-6)
         brush_on = False
         for st, en, r, pts, col in plan:
             if t < st:
