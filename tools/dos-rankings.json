@@ -172,7 +172,13 @@
         "Logical Thinking",
         "Burn After Reading"
       ],
-      "ranking": null,
+      "ranking": [
+        "Hen House",
+        "Wallstreet Runner",
+        "Burn After Reading",
+        "Major Error",
+        "Logical Thinking"
+      ],
       "used": null
     },
     {
@@ -184,7 +190,13 @@
         "Jagged Drifter",
         "Sandy Seashell"
       ],
-      "ranking": null,
+      "ranking": [
+        "Sandy Seashell",
+        "Native Son",
+        "Adorable Daughter",
+        "Weary Vanguard",
+        "Jagged Drifter"
+      ],
       "used": null
     },
     {
@@ -196,7 +208,13 @@
         "Rowdy Rocket",
         "Thundering Highball"
       ],
-      "ranking": null,
+      "ranking": [
+        "Stable Way",
+        "Thundering Highball",
+        "Rowdy Rocket",
+        "Soaring Eagle",
+        "Rough Estimation"
+      ],
       "used": null
     },
     {
@@ -208,7 +226,13 @@
         "Running Commentary",
         "Snickerdoodle"
       ],
-      "ranking": null,
+      "ranking": [
+        "Snickerdoodle",
+        "Running Commentary",
+        "Storm Breech",
+        "Rolling Stone",
+        "Sledgehammer"
+      ],
       "used": null
     },
     {
@@ -220,7 +244,13 @@
         "Sundown Change",
         "Tom Fool"
       ],
-      "ranking": null,
+      "ranking": [
+        "Tom Fool",
+        "Rich Eddie",
+        "Lightspeed",
+        "Laughing Out Loud",
+        "Sundown Change"
+      ],
       "used": null
     },
     {
@@ -232,7 +262,13 @@
         "Tube Socks",
         "Flabbergast"
       ],
-      "ranking": null,
+      "ranking": [
+        "Flabbergast",
+        "Tube Socks",
+        "Oblivion",
+        "Full Schedule",
+        "Southern Ridge"
+      ],
       "used": null
     },
     {
@@ -244,7 +280,13 @@
         "Lazy Days",
         "Hot Honey"
       ],
-      "ranking": null,
+      "ranking": [
+        "Lazy Days",
+        "Desert Moon",
+        "Hot Honey",
+        "True Intentions",
+        "Nimble Vagabond"
+      ],
       "used": null
     },
     {
@@ -256,7 +298,13 @@
         "Shark Week",
         "Tea Time"
       ],
-      "ranking": null,
+      "ranking": [
+        "Cool Runnings",
+        "Taco Tuesday",
+        "Shark Week",
+        "Tea Time",
+        "Rusty Nail"
+      ],
       "used": null
     },
     {
@@ -268,7 +316,13 @@
         "Grease Lightning",
         "Dapper Vortex"
       ],
-      "ranking": null,
+      "ranking": [
+        "Mr. Pimbleton",
+        "Good Night Dandy",
+        "Split Personality",
+        "Grease Lightning",
+        "Dapper Vortex"
+      ],
       "used": null
     },
     {
@@ -280,7 +334,13 @@
         "Old Timer",
         "Hear It Again"
       ],
-      "ranking": null,
+      "ranking": [
+        "Jack Flash",
+        "Old Timer",
+        "Hear It Again",
+        "Punk Rocker",
+        "Iceman"
+      ],
       "used": null
     },
     {
@@ -292,7 +352,13 @@
         "Tim Tam",
         "Let It Be"
       ],
-      "ranking": null,
+      "ranking": [
+        "Tim Tam",
+        "Razzle Dazzle",
+        "Bobby's Journey",
+        "Let It Be",
+        "Old Coin"
+      ],
       "used": null
     },
     {
@@ -304,7 +370,13 @@
         "Prairie Sabertooth",
         "Pocket Watch"
       ],
-      "ranking": null,
+      "ranking": [
+        "Cabin Fever",
+        "Whiskers",
+        "Cactus Blaze",
+        "Pocket Watch",
+        "Prairie Sabertooth"
+      ],
       "used": null
     },
     {
@@ -316,7 +388,13 @@
         "Snoozer",
         "Dusty Trail"
       ],
-      "ranking": null,
+      "ranking": [
+        "Snoozer",
+        "Bing Bong",
+        "War Horse",
+        "Dusty Trail",
+        "Sophistication"
+      ],
       "used": null
     },
     {
@@ -328,7 +406,13 @@
         "Last Hope",
         "Far And Away"
       ],
-      "ranking": null,
+      "ranking": [
+        "Colorado Sun",
+        "Barn Burner",
+        "Last Hope",
+        "Far And Away",
+        "Camera Man"
+      ],
       "used": null
     },
     {
@@ -340,7 +424,13 @@
         "Rocket Ronnie",
         "First Landing"
       ],
-      "ranking": null,
+      "ranking": [
+        "Rocket Ronnie",
+        "Reading Rainbow",
+        "First Landing",
+        "Open Trail",
+        "Law And Order"
+      ],
       "used": null
     },
     {
@@ -352,7 +442,13 @@
         "Wrong Magnolia",
         "Printing Press"
       ],
-      "ranking": null,
+      "ranking": [
+        "Battle Born",
+        "American Tango",
+        "Wrong Magnolia",
+        "Black Friday",
+        "Printing Press"
+      ],
       "used": null
     },
     {
@@ -364,7 +460,13 @@
         "Bingo Bango",
         "Stormy Wanderer"
       ],
-      "ranking": null,
+      "ranking": [
+        "Bingo Bango",
+        "Buddy Brown",
+        "Spearhead",
+        "Madman",
+        "Stormy Wanderer"
+      ],
       "used": null
     },
     {
@@ -376,7 +478,13 @@
         "Night Crawler",
         "Blown In The Wind"
       ],
-      "ranking": null,
+      "ranking": [
+        "Lucky Duck",
+        "Slick Speaker",
+        "Blown In The Wind",
+        "Night Crawler",
+        "Feisty"
+      ],
       "used": null
     },
     {
@@ -388,7 +496,13 @@
         "Grand Entrance",
         "Double Trouble"
       ],
-      "ranking": null,
+      "ranking": [
+        "God Mode",
+        "Speed Walker",
+        "Grand Entrance",
+        "Double Trouble",
+        "Hazy Renegade"
+      ],
       "used": null
     },
     {
@@ -400,7 +514,13 @@
         "Face The Music",
         "Glow Worm"
       ],
-      "ranking": null,
+      "ranking": [
+        "Pay Day",
+        "Face The Music",
+        "Glow Worm",
+        "Cosmonaut",
+        "Cosmic Power"
+      ],
       "used": null
     },
     {
@@ -412,7 +532,13 @@
         "Box Of Chocolates",
         "Golden Roller"
       ],
-      "ranking": null,
+      "ranking": [
+        "Box Of Chocolates",
+        "The Finn",
+        "Peach Pie",
+        "Zero Explanation",
+        "Golden Roller"
+      ],
       "used": null
     },
     {
@@ -424,7 +550,13 @@
         "Careful Wander",
         "Pen Pal"
       ],
-      "ranking": null,
+      "ranking": [
+        "Rainbow Sky",
+        "Pen Pal",
+        "Totally In Love",
+        "Careful Wander",
+        "New State"
+      ],
       "used": null
     },
     {
@@ -436,7 +568,13 @@
         "Second Chance",
         "Instrumental"
       ],
-      "ranking": null,
+      "ranking": [
+        "Banana Bread",
+        "Sword Dancer",
+        "No Regret",
+        "Second Chance",
+        "Instrumental"
+      ],
       "used": null
     },
     {
@@ -448,7 +586,13 @@
         "Iron Liege",
         "Timely Arrival"
       ],
-      "ranking": null,
+      "ranking": [
+        "Timely Arrival",
+        "Iron Liege",
+        "Bearded Dragon",
+        "Precious Pearl",
+        "White Walls"
+      ],
       "used": null
     },
     {
@@ -460,7 +604,13 @@
         "Burn The Boats",
         "Full Throttle"
       ],
-      "ranking": null,
+      "ranking": [
+        "Carousel Horse",
+        "Galactic Fanatic",
+        "Burn The Boats",
+        "Full Throttle",
+        "Fickle Hustler"
+      ],
       "used": null
     },
     {
@@ -472,7 +622,13 @@
         "Big Brass Band",
         "Crocodile Smile"
       ],
-      "ranking": null,
+      "ranking": [
+        "Big Brass Band",
+        "Crocodile Smile",
+        "Angry Andy",
+        "Wild Notion",
+        "Feeling Fresh"
+      ],
       "used": null
     },
     {
@@ -484,7 +640,13 @@
         "Swept Away",
         "Question Answered"
       ],
-      "ranking": null,
+      "ranking": [
+        "Silent Thunder",
+        "Question Answered",
+        "Under Oath",
+        "Swept Away",
+        "Humble Legacy"
+      ],
       "used": null
     },
     {
@@ -496,7 +658,13 @@
         "Addition by Subtraction",
         "Getting Lost"
       ],
-      "ranking": null,
+      "ranking": [
+        "Tutti Frutti",
+        "Silly Goose",
+        "Addition by Subtraction",
+        "Getting Lost",
+        "Personal Comfort"
+      ],
       "used": null
     },
     {
@@ -508,7 +676,13 @@
         "Wireless Connection",
         "Delicate Destruction"
       ],
-      "ranking": null,
+      "ranking": [
+        "Wing-T",
+        "Raising Chaos",
+        "Delicate Destruction",
+        "Candy Mansion",
+        "Wireless Connection"
+      ],
       "used": null
     },
     {
@@ -520,7 +694,13 @@
         "Fiddle Sticks",
         "The Dropout"
       ],
-      "ranking": null,
+      "ranking": [
+        "Fiddle Sticks",
+        "Don't Tell Mom",
+        "Sing It Again",
+        "Catch-Up",
+        "The Dropout"
+      ],
       "used": null
     },
     {
@@ -532,7 +712,13 @@
         "County Fair",
         "Golden Race"
       ],
-      "ranking": null,
+      "ranking": [
+        "Scooter",
+        "Tanker",
+        "Conquest",
+        "County Fair",
+        "Golden Race"
+      ],
       "used": null
     },
     {
@@ -544,7 +730,13 @@
         "Conduit",
         "Page Turner"
       ],
-      "ranking": null,
+      "ranking": [
+        "Ring Leader",
+        "Mothers Love",
+        "Upon Arrival",
+        "Page Turner",
+        "Conduit"
+      ],
       "used": null
     },
     {
@@ -556,7 +748,13 @@
         "Stunted Growth",
         "Dead Ringer"
       ],
-      "ranking": null,
+      "ranking": [
+        "Steel Betty",
+        "Dead Ringer",
+        "Fire Starter",
+        "Stunted Growth",
+        "Quiet Hammer"
+      ],
       "used": null
     },
     {
@@ -568,7 +766,13 @@
         "Court TV",
         "Noodle Jamboree"
       ],
-      "ranking": null,
+      "ranking": [
+        "Noodle Jamboree",
+        "Alien Age",
+        "Court TV",
+        "Dizzy Underdog",
+        "Gallant Fox"
+      ],
       "used": null
     },
     {
@@ -580,7 +784,13 @@
         "Dictionary Definition",
         "Chokecherry"
       ],
-      "ranking": null,
+      "ranking": [
+        "Chokecherry",
+        "Talk The Talk",
+        "Dictionary Definition",
+        "Lay It All Out",
+        "Ivory Gambit"
+      ],
       "used": null
     },
     {
@@ -592,7 +802,13 @@
         "One Count",
         "Trade Secrets"
       ],
-      "ranking": null,
+      "ranking": [
+        "Trade Secrets",
+        "Junior Ranger",
+        "Remote Location",
+        "One Count",
+        "Social Outreach"
+      ],
       "used": null
     },
     {
@@ -604,7 +820,13 @@
         "Active Attack",
         "Roman Brother"
       ],
-      "ranking": null,
+      "ranking": [
+        "Coconut Delight",
+        "Hurricane Henry",
+        "Active Attack",
+        "Roman Brother",
+        "Pink Diamond"
+      ],
       "used": null
     },
     {
@@ -616,7 +838,13 @@
         "Priced Out",
         "Pure Innocence"
       ],
-      "ranking": null,
+      "ranking": [
+        "Broken Mold",
+        "Buffet Bounty",
+        "Pure Innocence",
+        "Windswept Cascade",
+        "Priced Out"
+      ],
       "used": null
     },
     {
@@ -628,7 +856,13 @@
         "Monkey See",
         "On Demand"
       ],
-      "ranking": null,
+      "ranking": [
+        "Lickity-Split",
+        "Midnight Rambler",
+        "Monkey See",
+        "On Demand",
+        "Pool Party"
+      ],
       "used": null
     },
     {
@@ -640,7 +874,13 @@
         "Fire Escape",
         "Serendipity"
       ],
-      "ranking": null,
+      "ranking": [
+        "Destined For Greatness",
+        "Reckless Runner",
+        "Fire Escape",
+        "Serendipity",
+        "Ragged Mirage"
+      ],
       "used": null
     },
     {
@@ -652,7 +892,13 @@
         "Home Cooking",
         "Hidden Trees"
       ],
-      "ranking": null,
+      "ranking": [
+        "Flying Squirrel",
+        "Home Cooking",
+        "Mount Olympus",
+        "Country Serenade",
+        "Hidden Trees"
+      ],
       "used": null
     },
     {
@@ -664,7 +910,13 @@
         "Wandering Jackpot",
         "Magna Cum Laude"
       ],
-      "ranking": null,
+      "ranking": [
+        "National Defense",
+        "Wandering Jackpot",
+        "Blue Streak",
+        "Magna Cum Laude",
+        "Graduation Day"
+      ],
       "used": null
     },
     {
@@ -676,7 +928,13 @@
         "Phoning It In",
         "Winter Magic"
       ],
-      "ranking": null,
+      "ranking": [
+        "Phoning It In",
+        "Winter Magic",
+        "Speak Now",
+        "Broken Call",
+        "Nocturnal Zephyr"
+      ],
       "used": null
     },
     {
@@ -688,7 +946,13 @@
         "Old Rosebud",
         "Shadow Outlaw"
       ],
-      "ranking": null,
+      "ranking": [
+        "Hot Rod Mama",
+        "Old Rosebud",
+        "Step Lightly",
+        "Jesse's Girl",
+        "Shadow Outlaw"
+      ],
       "used": null
     },
     {
@@ -700,7 +964,13 @@
         "Hourless",
         "Access Denied"
       ],
-      "ranking": null,
+      "ranking": [
+        "Copper Bullet",
+        "Access Denied",
+        "Prime Meridian",
+        "Hourless",
+        "Battered Jubilee"
+      ],
       "used": null
     },
     {
@@ -712,7 +982,13 @@
         "Fly Over",
         "Funny Language"
       ],
-      "ranking": null,
+      "ranking": [
+        "Funny Language",
+        "Dancing Queen",
+        "Fly Over",
+        "High Idea",
+        "Stubborn Nomad"
+      ],
       "used": null
     },
     {
@@ -724,7 +1000,13 @@
         "No Verdict",
         "Grumpy Meteor"
       ],
-      "ranking": null,
+      "ranking": [
+        "Tater Tot",
+        "Spilled Milk",
+        "Misstep",
+        "No Verdict",
+        "Grumpy Meteor"
+      ],
       "used": null
     },
     {
@@ -736,7 +1018,13 @@
         "Sting Ray",
         "Pif Paf"
       ],
-      "ranking": null,
+      "ranking": [
+        "Pumpernickel",
+        "Pif Paf",
+        "Howdy Neighbor",
+        "Counter Punch",
+        "Sting Ray"
+      ],
       "used": null
     },
     {
@@ -748,7 +1036,13 @@
         "Sunburnt Marauder",
         "Mayflower"
       ],
-      "ranking": null,
+      "ranking": [
+        "Porcelain Girl",
+        "Sunburnt Marauder",
+        "Mayflower",
+        "Tissue Paper",
+        "Amber Reverie"
+      ],
       "used": null
     },
     {
@@ -760,7 +1054,13 @@
         "Beyond Basics",
         "Mumbo Jumbo"
       ],
-      "ranking": null,
+      "ranking": [
+        "Mumbo Jumbo",
+        "Shooting Star",
+        "High Wire Act",
+        "Beyond Basics",
+        "Sea Sick"
+      ],
       "used": null
     },
     {
@@ -772,7 +1072,13 @@
         "Seaside",
         "Horseshoe Shiner"
       ],
-      "ranking": null,
+      "ranking": [
+        "Perfect Attendance",
+        "Lead The Way",
+        "Horseshoe Shiner",
+        "Hummingbird",
+        "Seaside"
+      ],
       "used": null
     },
     {
@@ -784,7 +1090,13 @@
         "Premonition",
         "Grandpa's Acres"
       ],
-      "ranking": null,
+      "ranking": [
+        "Grandpa's Acres",
+        "Premonition",
+        "Written Narrative",
+        "Dorothy",
+        "Salty Falcon"
+      ],
       "used": null
     },
     {
@@ -796,7 +1108,13 @@
         "Zamboni Ride",
         "Audacity"
       ],
-      "ranking": null,
+      "ranking": [
+        "Zamboni Ride",
+        "Money Mitch",
+        "Audacity",
+        "Loose Gold",
+        "Quick Acting"
+      ],
       "used": null
     },
     {
@@ -808,7 +1126,13 @@
         "Pumpkin Seed",
         "Time Stopper"
       ],
-      "ranking": null,
+      "ranking": [
+        "Stromboli",
+        "Lightning Speed",
+        "Time Stopper",
+        "Pumpkin Seed",
+        "Rusty Bike"
+      ],
       "used": null
     },
     {
@@ -820,7 +1144,13 @@
         "Doctors Orders",
         "Willy Nilly"
       ],
-      "ranking": null,
+      "ranking": [
+        "Hugo's Revenge",
+        "Willy Nilly",
+        "Liars Poker",
+        "Doctors Orders",
+        "Exterminator"
+      ],
       "used": null
     },
     {
@@ -832,7 +1162,13 @@
         "Cliff Jumper",
         "Ramble Man"
       ],
-      "ranking": null,
+      "ranking": [
+        "Ramble Man",
+        "Leap Of Faith",
+        "Diplomatic Way",
+        "Stalemate",
+        "Cliff Jumper"
+      ],
       "used": null
     },
     {
@@ -844,7 +1180,13 @@
         "Hail Mary",
         "Bad Turn"
       ],
-      "ranking": null,
+      "ranking": [
+        "Cats Pajamas",
+        "In A Jiffy",
+        "Hail Mary",
+        "Witch's Brew",
+        "Bad Turn"
+      ],
       "used": null
     },
     {
@@ -856,7 +1198,13 @@
         "Solid Momentum",
         "Quick Answer"
       ],
-      "ranking": null,
+      "ranking": [
+        "Food Fighter",
+        "Fabricated Confidence",
+        "Solid Momentum",
+        "Forensic Evidence",
+        "Quick Answer"
+      ],
       "used": null
     },
     {
@@ -868,7 +1216,13 @@
         "Slapdash",
         "Ranch Rebel"
       ],
-      "ranking": null,
+      "ranking": [
+        "Slapdash",
+        "Ranch Rebel",
+        "So Misunderstood",
+        "Rainy Sunday",
+        "Feisty Firebrand"
+      ],
       "used": null
     },
     {
@@ -880,7 +1234,13 @@
         "Money Right",
         "Neon Ghost"
       ],
-      "ranking": null,
+      "ranking": [
+        "Sage Runner",
+        "Neon Ghost",
+        "Northbound Storm",
+        "Message Received",
+        "Money Right"
+      ],
       "used": null
     }
   ]
