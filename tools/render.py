@@ -19,6 +19,10 @@ W, H, FPS = 1080, 1920, 30
 ROOT = PRITTERS_DIR + '/assets/pritters/'
 FONT = HERE + '/fonts/Fredoka_700Bold.ttf'
 BODY = HERE + '/fonts/Nunito_800ExtraBold.ttf'
+# Safe area (Nick, Dec 2): TikTok and YouTube Shorts cover the top ~220 px (search bar), the right ~180 px from
+# y ~860 down (like/comment/share buttons) and everything below ~1480 (caption, sound, buttons). Nothing important
+# may sit outside SAFE_TOP..SAFE_BOTTOM, and below y 860 nothing may pass SAFE_RIGHT.
+SAFE_TOP, SAFE_BOTTOM, SAFE_LEFT, SAFE_RIGHT = 230, 1470, 60, 900
 GOLD, INK, CREAM, GREEN = (255, 196, 77), (47, 74, 56), (255, 244, 200), (60, 197, 106)
 
 def font(size, f=FONT):
@@ -50,9 +54,9 @@ def fit_size(s, max_w, size, f=FONT):
         size -= 4
     return size
 
-def title(frame, lines, alpha=1.0, y=150):
+def title(frame, lines, alpha=1.0, y=SAFE_TOP):
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    size = min(fit_size(l, 960, 122) for l in lines)
+    size = min(fit_size(l, 940, 108) for l in lines)
     for i, l in enumerate(lines):
         text_center(d, W / 2, y + i * (size + 14), l, size)
     if alpha < 1:
@@ -104,14 +108,17 @@ def guess_prompt(frame, t_in, t, out=0.0):
         return
     p = ease_back(min(1, t_in))
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
-    y0, h = 1300 + (1 - p) * 260, 230
-    x0, x1 = 90, 990
+    h = 200
+    y0 = SAFE_BOTTOM - h + (1 - p) * 260
+    x0, x1 = SAFE_LEFT, 830
     d.rounded_rectangle((x0 + 5, y0 + 10, x1 + 5, y0 + h + 10), 60, fill=(0, 0, 0, 90))
     d.rounded_rectangle((x0, y0, x1, y0 + h), 60, fill=CREAM, outline=INK, width=7)
-    text_center(d, W / 2, y0 + 30, 'Know its name? Comment it!', fit_size('Know its name? Comment it!', 840, 66), fill=INK, stroke=CREAM, sw=0)
-    text_center(d, W / 2, y0 + 122, 'Or what would YOU name it?', fit_size('Or what would YOU name it?', 840, 66), fill=(230, 110, 40), stroke=CREAM, sw=0)
-    by = y0 + h + 26 + 14 * abs(math.sin(t * 5))
-    d.polygon([(W / 2 - 40, by), (W / 2 + 40, by), (W / 2, by + 46)], fill=GOLD, outline=INK, width=5)
+    cx = (x0 + x1) / 2
+    text_center(d, cx, y0 + 26, 'Know its name? Comment it!', fit_size('Know its name? Comment it!', x1 - x0 - 70, 62), fill=INK, stroke=CREAM, sw=0)
+    text_center(d, cx, y0 + 108, 'Or what would YOU name it?', fit_size('Or what would YOU name it?', x1 - x0 - 70, 62), fill=(230, 110, 40), stroke=CREAM, sw=0)
+    # arrow points right at the comment button
+    bx = x1 + 12 + 10 * abs(math.sin(t * 5)); my = y0 + h / 2 - 20
+    d.polygon([(bx, my - 34), (bx, my + 34), (bx + 40, my)], fill=GOLD, outline=INK, width=5)
     keep = p * (1 - out)
     if keep < 1:
         layer.putalpha(layer.getchannel('A').point(lambda a, k=keep: int(a * max(0, min(1, k)))))
@@ -119,7 +126,7 @@ def guess_prompt(frame, t_in, t, out=0.0):
 
 def countdown(frame, n, frac):
     """Gold timer bubble on the right of the picture; frac is 0..1 through this second."""
-    cx, cy, r = 880, 560, 78
+    cx, cy, r = 165, 640, 74
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     pop = 1 + 0.25 * (1 - ease_out(frac * 4))
     rr = r * pop
@@ -146,13 +153,21 @@ CTA = ['FOLLOW + SUBSCRIBE', 'FOR DAILY PRITTERS!']  # end-of-video call to acti
 YESTERDAY_LABEL = "Yesterday's Pritter was"
 YESTERDAY = None  # set from --yesterday: last video's Pritter, revealed at the very end (never at the start)
 
-def end_card(frame, a):
+def end_card(frame, a, box=(560, SAFE_BOTTOM), yesterday=True):
+    """Yesterday's answer + logo + 'Play free', centred inside box (top, bottom) so it stays in the safe area."""
     logo = Image.open(ROOT + 'logo-title.png').convert('RGBA')
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    top = 1290
-    if YESTERDAY:
-        x0, x1, h = 90, 990, 200
+    show_y = YESTERDAY and yesterday
+    lw = 480 if show_y else 560
+    logo_h = round(lw * logo.height / logo.width)
+    need = (200 + 50 if show_y else 0) + logo_h + 12 + 64
+    if need > box[1] - box[0]:  # small box (tier list): shrink the logo to fit
+        lw = round(lw * max(0.4, (box[1] - box[0] - need + logo_h) / logo_h)); logo_h = round(lw * logo.height / logo.width)
+        need = (250 if show_y else 0) + logo_h + 76
+    top = box[0] + (box[1] - box[0] - need) // 2
+    if show_y:
+        x0, x1, h = 110, 880, 200
         d.rounded_rectangle((x0 + 5, top + 10, x1 + 5, top + h + 10), 50, fill=(0, 0, 0, 90))
         d.rounded_rectangle((x0, top, x1, top + h), 50, fill=CREAM, outline=INK, width=7)
         thumb = fit_art(load_clean(YESTERDAY), 170)
@@ -160,10 +175,7 @@ def end_card(frame, a):
         d.text((x0 + 230, top + 30), YESTERDAY_LABEL, font=font(46, BODY), fill=INK)
         size = fit_size(YESTERDAY.upper() + '!', x1 - x0 - 260, 80)
         d.text((x0 + 230, top + 88), YESTERDAY.upper() + '!', font=font(size), fill=GOLD, stroke_width=6, stroke_fill=INK)
-        top += h + 30
-        lw = 440
-    else:
-        lw = 560
+        top += h + 50
     logo = logo.resize((lw, round(lw * logo.height / logo.width)), Image.LANCZOS)
     layer.alpha_composite(logo, ((W - logo.width) // 2, top))
     text_center(d, W / 2, top + logo.height + 12, 'Play free on the App Store', 46, fill=(255, 255, 255), stroke=INK, sw=6, f=BODY)
@@ -175,13 +187,13 @@ def end_card(frame, a):
 def render_which(name, names, writer, ask=5):
     """Silhouette in the pond: 0.6s rise, `ask` s countdown, reveal ~3.4s."""
     bg = background()
-    art = fit_art(load_clean(name), 600)
+    art = fit_art(load_clean(name), 540)
     sil = silhouette_of(art)
     halo = glow(900, (190, 235, 255), 120)
     T_RISE, T_ASK = 0.6, ask
     T_REVEAL = T_RISE + T_ASK
     total = T_REVEAL + 8.0  # 2 s more on the reveal and 2 s more on the ending (Nick, Dec 2)
-    feet = 1160
+    feet = 1050
     for f in range(int(total * FPS)):
         t = f / FPS
         frame = bg.copy()
@@ -189,7 +201,8 @@ def render_which(name, names, writer, ask=5):
         bob = math.sin(t * 2.6) * 22  # floating
         tilt = math.sin(t * 5.2) * 7 + math.sin(t * 1.3) * 3  # wiggling
         rv = (t - T_REVEAL) / 0.35 if t >= T_REVEAL else 0  # 0..1 colour fill
-        if t >= T_REVEAL:
+        gone = ease_out((t - T_REVEAL - 3.6) / 0.4) if t > T_REVEAL + 3.6 else 0  # makes room for the end card
+        if t >= T_REVEAL and gone < 1:
             frame.alpha_composite(halo, ((W - halo.width) // 2, feet - art.height // 2 - halo.height // 2))
         img = sil
         if rv > 0:
@@ -201,7 +214,10 @@ def render_which(name, names, writer, ask=5):
         img = img.rotate(tilt, resample=Image.BICUBIC, expand=True)
         x = (W - img.width) // 2
         y = int(feet - img.height + (1 - rise) * 500 + bob)
-        frame.alpha_composite(img, (x, y))
+        if gone > 0:
+            img.putalpha(img.getchannel('A').point(lambda v, k=1 - gone: int(v * k)))
+        if gone < 1:
+            frame.alpha_composite(img, (x, y))
         if t < 0.9:
             sp = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(sp)
             k = t / 0.9
@@ -216,8 +232,8 @@ def render_which(name, names, writer, ask=5):
         d = ImageDraw.Draw(frame)
         for k in range(2):
             ph = (t * 0.7 + k * 0.5) % 1
-            rw, rh = 260 + ph * 260, 40 + ph * 36
-            a = int(150 * (1 - ph))
+            rw, rh = 230 + ph * 220, 36 + ph * 32
+            a = int(150 * (1 - ph) * (1 - gone))
             rip = Image.new('RGBA', (W, H), (0, 0, 0, 0)); rd = ImageDraw.Draw(rip)
             rd.ellipse((W / 2 - rw, feet + 6 - rh, W / 2 + rw, feet + 6 + rh), outline=(255, 255, 255, a), width=6)
             frame.alpha_composite(rip)
@@ -249,9 +265,9 @@ def tile_back(size, seed):
 
 def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
     bg = background()
-    G, CELL, GAP = 3, 256, 10
+    G, CELL, GAP = 3, 226, 10
     side = G * CELL + (G - 1) * GAP
-    x0, y0 = (W - side) // 2, 472
+    x0, y0 = (W - side) // 2, 505
     art = fit_art(load_clean(name), side - 40)
     pic = Image.new('RGBA', (side, side), (0, 0, 0, 0))
     card = Image.new('RGBA', (side, side), (0, 0, 0, 0)); cd = ImageDraw.Draw(card)
@@ -297,8 +313,10 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
     for f in range(int(total * FPS)):
         t = f / FPS
         frame = bg.copy()
-        pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(pan).rounded_rectangle((x0 - 18, y0 - 18, x0 + side + 18, y0 + side + 18), 40, fill=(10, 30, 40, 150))
-        frame.alpha_composite(pan)
+        gone = ease_out((t - T_REVEAL - 3.8) / 0.4) if t > T_REVEAL + 3.8 else 0  # makes room for the end card
+        grid = Image.new('RGBA', (W, H), (0, 0, 0, 0)) if gone > 0 else frame
+        pan = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(pan).rounded_rectangle((x0 - 14, y0 - 14, x0 + side + 14, y0 + side + 14), 36, fill=(10, 30, 40, 150))
+        grid.alpha_composite(pan)
         for i in range(9):
             r, c = divmod(i, 3)
             tx, ty = x0 + c * (CELL + GAP), y0 + r * (CELL + GAP)
@@ -315,7 +333,7 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
                 continue
             if sx < 1:
                 img = img.resize((max(1, round(CELL * sx)), CELL))
-            frame.alpha_composite(img, (tx + (CELL - img.width) // 2, ty))
+            grid.alpha_composite(img, (tx + (CELL - img.width) // 2, ty))
         if t >= T_REVEAL:
             # colour pops over the whole grid with a bounce
             k = (t - T_REVEAL)
@@ -323,15 +341,20 @@ def render_tiles(name, names, writer, order=None, per=0.9, grid_preview=None):
             cp = colour_pic.resize((round(side * pop), round(side * pop)), Image.LANCZOS)
             m = Image.new('L', (side, side), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, side - 1, side - 1), 30, fill=255)
             m = m.resize(cp.size); cp.putalpha(m)
-            frame.alpha_composite(glow(side + 300, (255, 240, 190), 130), (x0 - 150 - (cp.width - side) // 2, y0 - 150 - (cp.height - side) // 2))
-            frame.alpha_composite(cp, (x0 - (cp.width - side) // 2, y0 - (cp.height - side) // 2))
+            grid.alpha_composite(glow(side + 300, (255, 240, 190), 130), (x0 - 150 - (cp.width - side) // 2, y0 - 150 - (cp.height - side) // 2))
+            grid.alpha_composite(cp, (x0 - (cp.width - side) // 2, y0 - (cp.height - side) // 2))
+        if grid is not frame and gone < 1:
+            grid.putalpha(grid.getchannel('A').point(lambda v, k=1 - gone: int(v * k)))
+            frame.alpha_composite(grid)
+        if t >= T_REVEAL:
+            k = t - T_REVEAL
             if k < 0.18:
                 frame.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(210 * (1 - k / 0.18)))))
         e = ease_out((t - T_REVEAL - 3.8) / 0.5) if t > T_REVEAL + 3.8 else 0
         if e < 1:
-            title(frame, ['CAN YOU NAME', 'THIS PRITTER?'], 1 - e, y=150)
+            title(frame, ['CAN YOU NAME', 'THIS PRITTER?'], 1 - e)
         if e > 0:
-            title(frame, CTA, e, y=150)
+            title(frame, CTA, e)
         guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 3.8) / 0.35))
         if t > T_REVEAL + 3.8:
             end_card(frame, ease_out((t - T_REVEAL - 3.8) / 0.5))
@@ -361,22 +384,23 @@ def wrap(d, text, fo, max_w):
         lines.append(cur)
     return lines
 
-def speech(frame, text, t_in, x0=330, y0=1215, x1=1010):
+def speech(frame, text, t_in, x0=290, y1=SAFE_BOTTOM, x1=SAFE_RIGHT):
     """Elder Harry's speech bubble, in the game's style (cream, gold border, 'Elder Harry' name)."""
     if t_in <= 0:
         return
     p = ease_back(min(1, t_in))
     lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    fo = font(50, BODY)
-    lines = wrap(d, text, fo, x1 - x0 - 60)
-    h = 84 + 60 * len(lines)
+    fo = font(44, BODY)
+    lines = wrap(d, text, fo, x1 - x0 - 56)
+    h = 76 + 54 * len(lines)
+    y0 = y1 - h
     d.rounded_rectangle((x0 + 5, y0 + 9, x1 + 5, y0 + h + 9), 34, fill=(0, 0, 0, 80))
     d.rounded_rectangle((x0, y0, x1, y0 + h), 34, fill=CREAM, outline=GOLD, width=7)
     d.polygon([(x0 + 4, y0 + h - 70), (x0 - 40, y0 + h - 18), (x0 + 4, y0 + h - 30)], fill=CREAM)
     d.line([(x0 + 2, y0 + h - 72), (x0 - 40, y0 + h - 18), (x0 + 2, y0 + h - 28)], fill=GOLD, width=7)
-    d.text((x0 + 30, y0 + 14), 'Elder Harry', font=font(42), fill=(184, 122, 0))
+    d.text((x0 + 28, y0 + 12), 'Elder Harry', font=font(38), fill=(184, 122, 0))
     for i, l in enumerate(lines):
-        d.text((x0 + 30, y0 + 70 + i * 60), l, font=fo, fill=INK)
+        d.text((x0 + 28, y0 + 64 + i * 54), l, font=fo, fill=INK)
     if p < 1:
         lay = lay.resize((W, H))  # keep size; fade + slight rise instead of scaling text
         lay.putalpha(lay.getchannel('A').point(lambda v, k=min(1, t_in * 2): int(v * k)))
@@ -416,9 +440,9 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     bg = background()
     rows = list(ranks.keys())
     items = reveal_order([(r, n) for r in rows for n in ranks[r]], rnd)
-    bx0, bx1, by0 = 60, 1020, 420
-    RH, GAPR, LAB = 172, 12, 150
-    SLOT = 150
+    bx0, bx1, by0 = SAFE_LEFT - 10, SAFE_RIGHT, 485
+    RH, GAPR, LAB = (132, 8, 120) if len(rows) <= 5 else (110, 6, 110)
+    SLOT = RH - 18
     art = {n: fit_art(load_clean(n), 380) for _, n in items}
     small = {n: fit_art(load_clean(n), SLOT - 16) for _, n in items}
     label = lambda n: n if show_names else 'this one'
@@ -442,22 +466,22 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     for r, n in items:  # slots fill left to right in the order Harry places them
         k = filled[r]; filled[r] += 1
         slot_pos[n] = (bx0 + LAB + 14 + k * (SLOT + 8), by0 + rows.index(r) * (RH + GAPR) + (RH - SLOT) // 2)
-    cy_big = 790
+    cy_big = 800
     for f in range(int(total * FPS)):
         t = f / FPS
         frame = bg.copy()
         e = ease_out((t - T_END) / 0.5) if t > T_END else 0
         if e < 1:
-            title(frame, ['RANKING PRITTERS', topic.upper()], 1 - e, y=130)
+            title(frame, ['RANKING PRITTERS', topic.upper()], 1 - e)
         if e > 0:
-            title(frame, CTA, e, y=130)
+            title(frame, CTA, e)
         board = Image.new('RGBA', (W, H), (0, 0, 0, 0)); bd = ImageDraw.Draw(board)
         for ri, r in enumerate(rows):
             y = by0 + ri * (RH + GAPR)
             bd.rounded_rectangle((bx0, y, bx1, y + RH), 24, fill=(14, 34, 44, 205), outline=CREAM, width=4)
             bd.rounded_rectangle((bx0, y, bx0 + LAB, y + RH), 24, fill=TIER_COLORS.get(r, GOLD), outline=CREAM, width=4)
-            fo = font(96); w = bd.textlength(r, font=fo)
-            bd.text((bx0 + (LAB - w) / 2, y + RH / 2 - 66), r, font=fo, fill=(255, 255, 255), stroke_width=7, stroke_fill=INK)
+            fo = font(round(RH * 0.6)); w = bd.textlength(r, font=fo)
+            bd.text((bx0 + (LAB - w) / 2, y + RH / 2 - RH * 0.42), r, font=fo, fill=(255, 255, 255), stroke_width=7, stroke_fill=INK)
         for k, (r, n) in enumerate(items):
             if t >= T_INTRO + k * PER + WIG + FLY:
                 sx, sy = slot_pos[n]
@@ -511,16 +535,17 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
             hop = -26 * math.sin(math.pi * (cur[3] - 1.15) / 0.3)
         out = ease_out((t - T_END) / 0.4) if t > T_END else 0
         if out < 1:
-            hi = harry(pose, 420)
+            hi = harry(pose, 330)
             breathe = math.sin(t * 2.2) * 4
             layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-            layer.alpha_composite(hi, (40 - round(out * 400), round(1610 - hi.height + hop + breathe)))
+            layer.alpha_composite(hi, (30 - round(out * 400), round(SAFE_BOTTOM + 10 - hi.height + hop + breathe)))
             speech(layer, line, line_t)
             if out > 0:
                 layer.putalpha(layer.getchannel('A').point(lambda v, k=1 - out: int(v * k)))
             frame.alpha_composite(layer)
         if t > T_END:
-            end_card(frame, ease_out((t - T_END - 0.2) / 0.5))
+            board_bottom = by0 + len(rows) * (RH + GAPR)
+            end_card(frame, ease_out((t - T_END - 0.2) / 0.5), box=(board_bottom + 20, SAFE_BOTTOM), yesterday=False)
         writer(frame)
     return {'pops': [T_INTRO + k * PER for k in range(len(items))], 'drops': [T_INTRO + k * PER + WIG + FLY for k in range(len(items))],
             'calls': [T_INTRO + k * PER + 1.15 for k in range(len(items))], 'done': T_ASK, 'total': total}

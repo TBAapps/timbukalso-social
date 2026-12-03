@@ -29,6 +29,10 @@ scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
 
 ## Rules Nick set
+- **Safe area (Dec 2, both TikTok and YouTube Shorts):** the apps cover the top ~220 px (search bar), the right ~180 px
+  from y 860 down (like/comment/share) and everything below y ~1480 (caption, buttons). render.py keeps every title, prompt,
+  timer, board, Harry and end card inside y 230-1470 and x 60-900 (`SAFE_*` constants). Never move anything outside it.
+  Before scheduling, save stills (`--still`) and check them against those zones.
 - No answer choices and never the name of today's Pritter. Prompt: "Know its name? Comment it! Or what would YOU name it?"
 - Yesterday's answer only on the end screen (`--yesterday`), never at the start. Only when the posts are on back-to-back days.
 - The cast is just a natural cast (pull back, whip, splash); no cast bar, no NICE/PERFECT, no waiting for the bite.

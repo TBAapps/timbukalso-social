@@ -34,9 +34,9 @@ def build_raw(rec):
 def intro_overlay(path, lines):
     im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     # soft dark band behind the title so it reads over the trees
-    band = Image.new('RGBA', (W, 520), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
-    for y in range(520):
-        bd.line((0, y, W, y), fill=(8, 20, 16, int(170 * (1 - y / 520) ** 1.4)))
+    band = Image.new("RGBA", (W, 640), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+    for y in range(640):
+        bd.line((0, y, W, y), fill=(8, 20, 16, int(170 * (1 - y / 640) ** 1.4)))
     im.alpha_composite(band)
     render.title(im, lines)
     im.save(path)
