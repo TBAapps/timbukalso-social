@@ -1,6 +1,7 @@
 """DOS Horse Racing vertical short: "Pick your horse!" (draft, Dec 3 2026).
 
-    python3 dos.py --race 1 --out race.mp4 [--seed 12]
+    python3 dos.py --race 13 --label 1 --out race.mp4 [--seed 12]
+(--race is the running ID that picks the field and winner, never reused; --label is the race number shown that day, 1-4)
 
 Built from the game's own pieces (TBAapps/dos-horses): the 6 horse sprite palettes (2 run frames), lane tag colors,
 CRT palette, VT323 font, scanlines + vignette, and a port of src/engine (odds 2-20 to 1, odds-weighted finish order,
@@ -127,7 +128,7 @@ def crt():
     return _CRT
 
 
-def render(race_no, seed, writer):
+def render(label, seed, writer):
     rnd = random.Random(seed)
     field = make_field(rnd)
     order = resolve(rnd, field)
@@ -150,7 +151,7 @@ def render(race_no, seed, writer):
         if t < T_RACE:  # ---- pick your horse
             blink = (int(t * 2) % 2 == 0)
             center(d, W / 2, SAFE_TOP, 'PICK YOUR HORSE!', 128, YELLOW)
-            center(d, W / 2, SAFE_TOP + 120, f'RACE #{race_no}', 60, WHITE)
+            center(d, W / 2, SAFE_TOP + 120, f'RACE {label}', 60, WHITE)
             d.rectangle((SAFE_LEFT, 440, SAFE_RIGHT, 440 + 6 * 128 + 24), fill=(0, 0, 0), outline=WHITE, width=5)
             for i, h in enumerate(field):
                 y = 452 + i * 128
@@ -281,21 +282,23 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--race', type=int, default=1)
     ap.add_argument('--seed', type=int)
+    ap.add_argument('--label', type=int, help='race number shown on screen that day (1-4); defaults to --race')
     ap.add_argument('--out', required=True)
     ap.add_argument('--still', type=float, nargs='*')
     a = ap.parse_args()
     seed = a.seed if a.seed is not None else a.race * 7919
+    label = a.label if a.label is not None else a.race
     if a.still:
         want = {round(s * FPS): s for s in a.still}; c = [0]
         def writer(fr):
             if c[0] in want:
                 fr.convert('RGB').save(f'{a.out}_{want[c[0]]:.1f}.png')
             c[0] += 1
-        print(render(a.race, seed, writer)); return
+        print(render(label, seed, writer)); return
     vid = a.out + '.video.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', vid], stdin=subprocess.PIPE)
-    info = render(a.race, seed, lambda fr: ff.stdin.write(fr.convert('RGB').tobytes()))
+    info = render(label, seed, lambda fr: ff.stdin.write(fr.convert('RGB').tobytes()))
     ff.stdin.close(); ff.wait()
     wav = a.out + '.wav'
     audio(info, wav)

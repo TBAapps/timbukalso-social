@@ -67,11 +67,13 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 
 ## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only, 4 a day)
 ```
-python3 dos.py --race 13 --out dos-race-13.mp4      # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
+python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
 ```
 About 21 s: race card with names and odds + "GATE OPENS IN 5" + "COMMENT YOUR HORSE #!", the race (the game's own
 sprites, colors, VT323 font, CRT scanlines, and a port of its race engine), results top 3 + "DID YOU PICK RIGHT?",
 then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store" + "Simulated money. Just for fun."
-Race numbers count up forever (the field and winner come from the race number; never reuse a number).
+Each day's races are named Race 1, Race 2, Race 3, Race 4 (Nick, Dec 3): --label is that number, shown on screen and used
+in the title and caption ("Race 1", no #). --race is a hidden running ID that picks the field and winner; it counts up
+forever and is never reused (Dec 3 = 1-4, Dec 4 = 5-8, Dec 5 = 9-12, Dec 6 starts at 13). File name dos-race-<id>-r<label>.mp4.
 Posting times (Central): 11:00 AM, 2:00 PM, 5:00 PM, 8:00 PM, DOS Horse Racing YouTube channel only.
 Never imply real-money gambling or winnings. App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297
