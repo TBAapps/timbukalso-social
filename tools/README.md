@@ -48,8 +48,9 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 - Saturday adds the tier list at 11:00 AM, and the color-in moves to 3:00 PM.
 - Guessing videos: two a day, never the same Pritter twice. Pond base forms first, then the other areas' base forms
   (secret forms mostly share their base's outline, so they're a poor guess; use them in the color-in instead).
-- The end screen shows the last guessed Pritter: "Yesterday's Pritter was" when it was yesterday,
-  `--yesterday-label "Last time's Pritter was"` when it was earlier the same day (the 8 PM video) or before a tier list.
+- Each guessing type answers YESTERDAY's video of the SAME type (Nick, Dec 3): the "which" end screen shows yesterday's
+  "which" Pritter (--yesterday), the "name" end screen yesterday's "name" Pritter. The video itself never says the day's
+  name; the caption says to come back tomorrow for it. Tier lists and color-ins don't take part.
 
 ## Rules Nick set
 - **Safe area (Dec 2, both TikTok and YouTube Shorts):** the apps cover the top ~220 px (search bar), the right ~180 px
