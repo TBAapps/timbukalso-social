@@ -11,8 +11,8 @@ Flow (about 29 s):
   10 s: the five names, big and shuffled, "WHICH NAME IS BEST? COMMENT YOUR #1!" (time to read them)
   the names shrink and drop into a tray at the bottom while the empty ranking board pops up
   #5, #4, #3 fly up into their slots one at a time; then #1 and #2 fly up TOGETHER and land at the same moment
-  6.5 s: the header turns into a flashing cyan "WHERE DID WE GO WRONG?" and a boxed "WHAT HORSE NAME SHOULD WE ADD
-  NEXT? COMMENT IT!" sits under the board (Nick, Dec 3)
+  6.5 s: the header turns into a flashing cyan "WHERE DID WE GO WRONG?" and a boxed "ARE THERE ANY OTHER GOOD RACE HORSE
+  NAMES WE SHOULD ADD TO THE GAME?" sits under the board (Nick, Dec 3: no "comment it", people know to comment)
   3 s ending card.
 """
 import argparse, math, os, random, subprocess, wave
@@ -163,9 +163,8 @@ def render(ranked, seed, writer):
                 ct = t - T_CTA
                 if ct > 0.8:  # one color, boxed, plain wording
                     d.rectangle((SAFE_LEFT + 30, 1150, SAFE_RIGHT - 30, 1400), fill=(0, 0, 0), outline=WHITE, width=4)
-                    center(d, CX, 1178, 'WHAT HORSE NAME', 70, WHITE, shadow=False)
-                    center(d, CX, 1250, 'SHOULD WE ADD NEXT?', 70, WHITE, shadow=False)
-                    center(d, CX, 1322, 'COMMENT IT!', 70, WHITE, shadow=False)
+                    for k_, ln in enumerate(['ARE THERE ANY OTHER GOOD', 'RACE HORSE NAMES WE SHOULD', 'ADD TO THE GAME?']):
+                        center(d, CX, 1176 + k_ * 72, ln, fit('RACE HORSE NAMES WE SHOULD', 740, 66), WHITE, shadow=False)
         else:  # ---- ending (same as the race videos)
             e = min(1, (t - T_END) / 0.4)
             center(d, CX, SAFE_TOP, 'SUBSCRIBE FOR', 100, YELLOW)

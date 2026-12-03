@@ -1,0 +1,14 @@
+{
+  "_how": "DOS 'Rank these horse names!' lists. Nick ranks every list (best first). Only lists with a 'ranking' may be made into videos; 'used' is the post date once scheduled. Never reuse a name across lists. The Social Media Manager adds new unranked lists (game names, family friendly, not used before) and asks Nick to rank them in Needs Nick.",
+  "lists": [
+    {"id": 1, "names": ["Permanent Problems", "Clown Car", "Dust Bunny", "Pork Chop", "Professor Dan"], "ranking": ["Professor Dan", "Pork Chop", "Dust Bunny", "Clown Car", "Permanent Problems"], "used": "2026-12-05"},
+    {"id": 2, "names": ["Root Cause", "Bold Talisman", "Gentle Marvel", "Kid Genius", "Luminescence"], "ranking": null, "used": null},
+    {"id": 3, "names": ["Paper Whisper", "Danger Zone", "Cornelius", "Tiger Eye", "Turkish Delight"], "ranking": null, "used": null},
+    {"id": 4, "names": ["Talent Matters", "Pirates Booty", "Real Silk", "Baby Manny", "Rough House"], "ranking": null, "used": null},
+    {"id": 5, "names": ["Sleuthhound", "Missing Memory", "Tranquil Creek", "Trots-A-Lot", "Carter's Choice"], "ranking": null, "used": null},
+    {"id": 6, "names": ["Roadrunner", "West Ender", "Campfire Story", "Go Go Sadie", "Painted Cyclone"], "ranking": null, "used": null},
+    {"id": 7, "names": ["Son of Zeus", "Fast Flyer", "Compound Interest", "Backhanded Compliment", "Velvet Compass"], "ranking": null, "used": null},
+    {"id": 8, "names": ["Daily Journaling", "Mary's Mare", "Feral Rebel", "Crimson Tide", "Irish Whisper"], "ranking": null, "used": null},
+    {"id": 9, "names": ["Pretty Red", "Hocus Pocus", "Sugar Buzz", "Susie Q", "Sassy Dash"], "ranking": null, "used": null}
+  ]
+}
