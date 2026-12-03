@@ -28,6 +28,24 @@ Elder Harry narrates: each Pritter wiggles about 2 s while he thinks, then he ca
 scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
 
+**"Underworld or Auroral?"** (8 PM slot): the base form, then its two secret forms side by side; comments pick one.
+```
+python3 compose.py versus --pritter Peartle --out out.mp4
+```
+**"Did you know?" lore** (12 PM slot): the Pritter wiggles while Elder Harry tells true facts from its card/lore (creatures.json
+description, constants/eventArt.ts EVENT_LORE). 2 lines, about 15 to 18 s. Sareva (the Launch Party horse, until Jan 1):
+```
+python3 compose.py lore --pritter Haibyss --tag UNCOMMON --line "..." --line "..." --out out.mp4
+python3 compose.py lore --pritter Sareva --art Events/Launch/sareva --heading "MEET SAREVA,|HARRY'S HORSE!" --tag "LAUNCH PARTY: UNTIL JAN 1" --line "..." --out out.mp4
+```
+`--art` takes any art under assets/pritters (e.g. `underworld/UW_Peartle`, `auroral/A_Peartle`), so lore and guessing
+videos can use secret forms too. Use only Pritters already revealed in a post for versus and lore (they show the name).
+
+## Daily lineup (3 a day, Nick Dec 3)
+- 12:00 PM lore ("Did you know?", Sareva and event Pritters too) · 6:00 PM guessing (which / tiles alternating) · 8:00 PM Underworld or Auroral?
+- Saturday: tier list at 11:00 AM, lore at 6:00 PM, versus at 8:00 PM.
+- Pond Pritters first (what new players see); then secret forms and the four new areas (Nick: fine to use them).
+
 ## Rules Nick set
 - **Safe area (Dec 2, both TikTok and YouTube Shorts):** the apps cover the top ~220 px (search bar), the right ~180 px
   from y 860 down (like/comment/share) and everything below y ~1480 (caption, buttons). render.py keeps every title, prompt,

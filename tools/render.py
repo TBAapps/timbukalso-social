@@ -550,15 +550,187 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     return {'pops': [T_INTRO + k * PER for k in range(len(items))], 'drops': [T_INTRO + k * PER + WIG + FLY for k in range(len(items))],
             'calls': [T_INTRO + k * PER + 1.15 for k in range(len(items))], 'done': T_ASK, 'total': total}
 
+
+# ---------------------------------------------------------------- Dec 3 formats (Nick approved the plan)
+
+def pill(frame, text, cy, size=56, fill=CREAM, ink=INK, alpha=1.0, max_w=760):
+    """A rounded label centred at cy (Pritter names, form names, event tags)."""
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+    size = fit_size(text, max_w, size)
+    w = d.textlength(text, font=font(size)); h = size + 34
+    x0, x1 = W / 2 - w / 2 - 36, W / 2 + w / 2 + 36
+    d.rounded_rectangle((x0 + 4, cy - h / 2 + 8, x1 + 4, cy + h / 2 + 8), h / 2, fill=(0, 0, 0, 80))
+    d.rounded_rectangle((x0, cy - h / 2, x1, cy + h / 2), h / 2, fill=fill, outline=INK, width=6)
+    d.text((W / 2 - w / 2, cy - size * 0.62), text, font=font(size), fill=ink)
+    if alpha < 1:
+        lay.putalpha(lay.getchannel('A').point(lambda v, k=alpha: int(v * max(0, k))))
+    frame.alpha_composite(lay)
+
+def bottom_prompt(frame, line1, line2, t_in, t, out=0.0):
+    """Cream prompt box at the foot of the safe area, arrow pointing at the comment button."""
+    if out >= 1 or t_in <= 0:
+        return
+    p = ease_back(min(1, t_in))
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
+    h = 200 if line2 else 120
+    y0 = SAFE_BOTTOM - h + (1 - p) * 260
+    x0, x1 = SAFE_LEFT, 830
+    d.rounded_rectangle((x0 + 5, y0 + 10, x1 + 5, y0 + h + 10), 60, fill=(0, 0, 0, 90))
+    d.rounded_rectangle((x0, y0, x1, y0 + h), 60, fill=CREAM, outline=INK, width=7)
+    cx = (x0 + x1) / 2
+    text_center(d, cx, y0 + 26, line1, fit_size(line1, x1 - x0 - 70, 62), fill=INK, stroke=CREAM, sw=0)
+    if line2:
+        text_center(d, cx, y0 + 108, line2, fit_size(line2, x1 - x0 - 70, 62), fill=(230, 110, 40), stroke=CREAM, sw=0)
+    bx = x1 + 12 + 10 * abs(math.sin(t * 5)); my = y0 + h / 2 - 20
+    d.polygon([(bx, my - 34), (bx, my + 34), (bx + 40, my)], fill=GOLD, outline=INK, width=5)
+    keep = p * (1 - out)
+    if keep < 1:
+        layer.putalpha(layer.getchannel('A').point(lambda a, k=keep: int(a * max(0, min(1, k)))))
+    frame.alpha_composite(layer)
+
+def wiggle(img, t, amp=6, speed=5.2, sq_amt=0.04):
+    sq = 1 + sq_amt * math.sin(t * speed * 1.4)
+    img = img.resize((max(1, round(img.width / sq)), max(1, round(img.height * sq))), Image.BICUBIC)
+    return img.rotate(math.sin(t * speed) * amp + math.sin(t * 1.3) * 2, resample=Image.BICUBIC, expand=True)
+
+def render_versus(name, writer):
+    """'Underworld or Auroral?': the base form, then its two secret forms side by side; comments pick one."""
+    bg = background()
+    base = fit_art(load_clean(name), 470)
+    uw = fit_art(load_clean(f'underworld/UW_{name}'), 330)
+    au = fit_art(load_clean(f'auroral/A_{name}'), 330)
+    halo = glow(700, (255, 245, 210), 120)
+    T_SPLIT, T_ASK, T_END = 2.6, 4.2, 11.0
+    total = T_END + 3.6
+    cw, ch, cy0 = 400, 520, 520  # card size and top
+    cards = {'uw': (SAFE_LEFT + 10, (30, 18, 52), (196, 150, 255), 'UNDERWORLD', uw),
+             'au': (SAFE_RIGHT - 10 - cw, (232, 246, 255), (70, 150, 200), 'AURORAL', au)}
+    for f in range(int(total * FPS)):
+        t = f / FPS
+        frame = bg.copy()
+        e = ease_out((t - T_END) / 0.5) if t > T_END else 0
+        if e < 1:
+            title(frame, ['UNDERWORLD', 'OR AURORAL?'], 1 - e)
+        if e > 0:
+            title(frame, CTA, e)
+        gone = ease_out((t - T_END) / 0.4) if t > T_END else 0
+        if t < T_SPLIT + 0.4:
+            k = ease_back(t / 0.5)
+            out = ease_out((t - T_SPLIT) / 0.4) if t > T_SPLIT else 0
+            if k > 0.05 and out < 1:
+                frame.alpha_composite(halo, ((W - halo.width) // 2, 800 - halo.height // 2))
+                img = wiggle(base, t)
+                img = img.resize((max(1, round(img.width * k * (1 - 0.5 * out))), max(1, round(img.height * k * (1 - 0.5 * out)))), Image.BICUBIC)
+                if out > 0:
+                    img.putalpha(img.getchannel('A').point(lambda v, q=1 - out: int(v * q)))
+                frame.alpha_composite(img, ((W - img.width) // 2, round(800 - img.height / 2)))
+                pill(frame, name.upper(), 1120, alpha=(1 - out) * min(1, t / 0.4))
+                if t > 0.9:
+                    text_center(ImageDraw.Draw(frame), W / 2, 1190, 'has two secret forms...', 50, fill=(255, 255, 255), stroke=INK, sw=6, f=BODY)
+        else:
+            for i, key in enumerate(('uw', 'au')):
+                x, fill, edge, label, art = cards[key]
+                p = ease_back((t - T_SPLIT - 0.2 - i * 0.25) / 0.45)
+                if p <= 0 or gone >= 1:
+                    continue
+                lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+                yy = cy0 + (1 - p) * 700
+                d.rounded_rectangle((x + 6, yy + 12, x + cw + 6, yy + ch + 12), 40, fill=(0, 0, 0, 100))
+                d.rounded_rectangle((x, yy, x + cw, yy + ch), 40, fill=fill + (245,), outline=edge, width=8)
+                lay.alpha_composite(glow(420, edge, 90), (round(x + cw / 2 - 210), round(yy + 60)))
+                img = wiggle(art, t + i * 1.7, amp=5)
+                lay.alpha_composite(img, (round(x + cw / 2 - img.width / 2), round(yy + 40 + 165 - img.height / 2)))
+                fo = font(fit_size(label, cw - 40, 58)); lw = d.textlength(label, font=fo)
+                d.text((x + cw / 2 - lw / 2, yy + ch - 100), label, font=fo, fill=edge if key == 'uw' else (30, 90, 130), stroke_width=4, stroke_fill=INK if key == 'uw' else CREAM)
+                if gone > 0:
+                    lay.putalpha(lay.getchannel('A').point(lambda v, q=1 - gone: int(v * q)))
+                frame.alpha_composite(lay)
+            if gone < 1:
+                vs = Image.new('RGBA', (W, H), (0, 0, 0, 0)); vd = ImageDraw.Draw(vs)
+                pv = ease_back((t - T_SPLIT - 0.8) / 0.4)
+                if pv > 0:
+                    r = 62 * pv; cx, cy = (SAFE_LEFT + SAFE_RIGHT) / 2, cy0 + ch / 2 - 40
+                    vd.ellipse((cx - r, cy - r, cx + r, cy + r), fill=GOLD, outline=INK, width=6)
+                    fo = font(max(10, int(58 * pv))); vw = vd.textlength('VS', font=fo)
+                    vd.text((cx - vw / 2, cy - 40 * pv), 'VS', font=fo, fill=INK)
+                    if gone > 0:
+                        vs.putalpha(vs.getchannel('A').point(lambda v, q=1 - gone: int(v * q)))
+                    frame.alpha_composite(vs)
+                pill(frame, name.upper(), cy0 + ch + 70, size=48, alpha=min(1, (t - T_SPLIT) / 0.4) * (1 - gone))
+        bottom_prompt(frame, 'Which would you rather catch?', 'Comment UNDERWORLD or AURORAL!', (t - T_ASK) / 0.5, t, max(0, (t - T_END) / 0.35))
+        if t > T_END:
+            end_card(frame, ease_out((t - T_END - 0.2) / 0.5), yesterday=False)
+        writer(frame)
+    return {'pops': [0.05, T_SPLIT + 0.2, T_SPLIT + 0.45], 'reveal': T_SPLIT + 0.8, 'total': total}
+
+def render_lore(name, writer, art_path=None, display=None, lines=None, heading=('DID YOU', 'KNOW?'), tag=None, ask=None):
+    """Elder Harry's lore: a Pritter wiggles in the middle while Harry tells one true thing about it."""
+    bg = background()
+    art = fit_art(load_clean(art_path or name), 440)
+    halo = glow(680, (255, 245, 210), 120)
+    display = display or name
+    lines = lines or []
+    starts, t_cur = [], 1.0
+    for ln in lines:  # reading time: about 15 characters a second, at least 3.2 s per line
+        starts.append(t_cur); t_cur += max(3.2, len(ln) / 15 + 1.2)
+    T_END = t_cur + 0.4
+    total = T_END + 3.6
+    cy = 720
+    for f in range(int(total * FPS)):
+        t = f / FPS
+        frame = bg.copy()
+        e = ease_out((t - T_END) / 0.5) if t > T_END else 0
+        if e < 1:
+            title(frame, list(heading), 1 - e)
+        if e > 0:
+            title(frame, CTA, e)
+        gone = ease_out((t - T_END) / 0.4) if t > T_END else 0
+        if gone < 1:
+            k = ease_back(t / 0.5)
+            if k > 0.05:
+                frame.alpha_composite(halo, ((W - halo.width) // 2, cy - halo.height // 2))
+                img = wiggle(art, t)
+                img = img.resize((max(1, round(img.width * k)), max(1, round(img.height * k))), Image.BICUBIC)
+                if gone > 0:
+                    img.putalpha(img.getchannel('A').point(lambda v, q=1 - gone: int(v * q)))
+                frame.alpha_composite(img, ((W - img.width) // 2, round(cy - img.height / 2 + math.sin(t * 2.6) * 12)))
+            pill(frame, display.upper(), 975, size=54, alpha=min(1, t / 0.4) * (1 - gone))
+            if tag:
+                pill(frame, tag, 1060, size=36, fill=(255, 214, 120), alpha=min(1, max(0, (t - 0.3) / 0.4)) * (1 - gone))
+        # Harry + bubble
+        cur = None
+        for i, st in enumerate(starts):
+            if t >= st:
+                cur = i
+        out = ease_out((t - T_END) / 0.4) if t > T_END else 0
+        if cur is not None and out < 1:
+            pose = 'point' if cur == 0 else ('cheer' if cur == len(lines) - 1 and len(lines) > 1 else 'laugh')
+            hi = harry(pose, 300)
+            layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            layer.alpha_composite(hi, (30 - round(out * 400), round(SAFE_BOTTOM + 10 - hi.height + math.sin(t * 2.2) * 4)))
+            speech(layer, lines[cur], (t - starts[cur]) / 0.3, x0=270)
+            if out > 0:
+                layer.putalpha(layer.getchannel('A').point(lambda v, q=1 - out: int(v * q)))
+            frame.alpha_composite(layer)
+        if t > T_END:
+            end_card(frame, ease_out((t - T_END - 0.2) / 0.5), yesterday=False)
+        writer(frame)
+    return {'pops': [0.05] + starts, 'total': total}
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['which', 'tiles', 'tier'])
+    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore'])
     ap.add_argument('--pritter', default='')
     ap.add_argument('--topic', help='tier: what the list ranks, e.g. "by cuteness"')
     ap.add_argument('--ranks', help='tier: "S:Peartle,Mistwisp;A:Thuddie;B:Gupgulp;C:Squecho"')
     ap.add_argument('--no-names', action='store_true')
     ap.add_argument('--yesterday-label', help="end-card label, default \"Yesterday's Pritter was\"")
     ap.add_argument('--choices', default='')
+    ap.add_argument('--art', help="lore: art path under assets/pritters, e.g. Events/Launch/sareva")
+    ap.add_argument('--display', help='lore: name on the label')
+    ap.add_argument('--line', action='append', help="lore: one of Harry's lines (repeat for more)")
+    ap.add_argument('--heading', help='lore: two title lines split by |, default "DID YOU|KNOW?"')
+    ap.add_argument('--tag', help='lore: small gold tag under the name, e.g. "LAUNCH PARTY: UNTIL JAN 1"')
     ap.add_argument('--out', required=True)
     ap.add_argument('--order', help='tiles: flip order as digits, e.g. 51764 3 = face last; tiles left out flip first as near-empty')
     ap.add_argument('--grid', help='tiles: save a numbered preview of the 9 tiles to this PNG and stop')
@@ -589,6 +761,11 @@ def main():
         for part in a.ranks.split(';'):
             r, ns = part.split(':'); ranks[r.strip()] = [n.strip() for n in ns.split(',') if n.strip()]
         info = render_tier(a.topic, ranks, writer, show_names=not a.no_names)
+    elif a.mode == 'versus':
+        info = render_versus(a.pritter, writer)
+    elif a.mode == 'lore':
+        info = render_lore(a.pritter, writer, art_path=a.art, display=a.display, lines=a.line or [],
+                           heading=tuple(a.heading.split('|')) if a.heading else ('DID YOU', 'KNOW?'), tag=a.tag)
     elif a.mode == 'which':
         info = render_which(a.pritter, names, writer)
     else:

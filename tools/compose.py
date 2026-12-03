@@ -43,7 +43,7 @@ def intro_overlay(path, lines):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('mode', choices=['which', 'tiles', 'tier'])
+    ap.add_argument('mode', choices=['which', 'tiles', 'tier', 'versus', 'lore'])
     ap.add_argument('--pritter', default='')
     ap.add_argument('--topic')
     ap.add_argument('--ranks')
@@ -52,6 +52,8 @@ def main():
     ap.add_argument('--order')
     ap.add_argument('--intro')
     ap.add_argument('--yesterday')
+    ap.add_argument('--art'); ap.add_argument('--display'); ap.add_argument('--heading'); ap.add_argument('--tag')
+    ap.add_argument('--line', action='append')
     ap.add_argument('--out', required=True)
     a = ap.parse_args()
     tmp = tempfile.mkdtemp(prefix='short_')
@@ -65,6 +67,11 @@ def main():
         cmd += ['--yesterday-label', a.yesterday_label]
     if a.mode == 'tier':
         cmd += ['--topic', a.topic, '--ranks', a.ranks]
+    for k in ('art', 'display', 'heading', 'tag'):
+        if getattr(a, k):
+            cmd += ['--' + k, getattr(a, k)]
+    for ln in a.line or []:
+        cmd += ['--line', ln]
     run(cmd)
     info = json.load(open(seg + '.json'))
     sfx = []  # (time, file, volume)
@@ -101,6 +108,11 @@ def main():
         sfx += [(off + t, 'stop_hit.wav', 0.7) for t in info['drops']]
         sfx += [(off + t, 'tap.wav', 0.5) for t in info.get('calls', [])]
         sfx.append((off + info['done'], 'celebrate.wav', 0.8))
+    elif a.mode == 'versus':
+        sfx += [(off + t, 'tap.wav', 0.8) for t in info['pops']]
+        sfx.append((off + info['reveal'], 'catch_rare.wav', 0.9))
+    elif a.mode == 'lore':
+        sfx += [(off + t, 'tap.wav', 0.7) for t in info['pops']]
     else:
         sfx += [(off + t, 'flip.wav', 0.8) for t in info['flips']]
         sfx.append((off + info['reveal'], 'catch_rare.wav', 1.0))

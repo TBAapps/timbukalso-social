@@ -6,7 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 BASE=PRITTERS_DIR+'/assets/pritters/Base/'
 def load_clean(name):
     """Pritter art with the flat ground shadow removed (it would turn the silhouette's feet into a blob)."""
-    im=Image.open(BASE+name+'.png').convert('RGBA')
+    # 'Peartle' = base form; a path like 'underworld/UW_Peartle' or 'Events/Launch/sareva' = any other art
+    path = (PRITTERS_DIR+'/assets/pritters/'+name+'.png') if '/' in name else (BASE+name+'.png')
+    im=Image.open(path).convert('RGBA')
     w,h=im.size; px=im.load(); bb=im.getbbox()
     bottom=bb[3]-1
     top=int(bb[1]+(bb[3]-bb[1])*0.75)
