@@ -76,4 +76,8 @@ Each day's races are named Race 1, Race 2, Race 3, Race 4 (Nick, Dec 3): --label
 in the title and caption ("Race 1", no #). --race is a hidden running ID that picks the field and winner; it counts up
 forever and is never reused (Dec 3 = 1-4, Dec 4 = 5-8, Dec 5 = 9-12, Dec 6 starts at 13). File name dos-race-<id>-r<label>.mp4.
 Posting times (Central): 11:00 AM, 2:00 PM, 5:00 PM, 8:00 PM, DOS Horse Racing YouTube channel only.
+JOCKEY FALL (Nick, Dec 3): exactly ONE race each day gets --fall (a random one of the four, so viewers can't predict it).
+It works like the game's rare DNF: a non-winner's jockey falls partway down the track ("OH NO! #3 JACKKNIFE HAS FALLEN!",
+the game's riderless sprite with the jockey on the ground, a red DNF), and the results show "#3 JACKKNIFE: DNF".
+The fall never changes the winner. Captions may tease it lightly ("Watch out for a fall!") but never name the faller.
 Never imply real-money gambling or winnings. App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297

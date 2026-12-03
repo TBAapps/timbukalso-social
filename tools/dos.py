@@ -1,6 +1,6 @@
 """DOS Horse Racing vertical short: "Pick your horse!" (draft, Dec 3 2026).
 
-    python3 dos.py --race 13 --label 1 --out race.mp4 [--seed 12]
+    python3 dos.py --race 13 --label 1 [--fall] --out race.mp4 [--seed 12]
 (--race is the running ID that picks the field and winner, never reused; --label is the race number shown that day, 1-4)
 
 Built from the game's own pieces (TBAapps/dos-horses): the 6 horse sprite palettes (2 run frames), lane tag colors,
@@ -68,9 +68,13 @@ def resolve(rnd, field):
     return order
 
 
-def race_ticks(rnd, field, order, dur=7.0, fps=12):
+def race_ticks(rnd, field, order, dur=7.0, fps=12, fallen=None):
+    """fallen: {horse id: fall progress 0-1} (the game: pace as if finishing at 85%, then frozen at the fall point)."""
+    fallen = fallen or {}
     total = round(dur * fps)
     fin = {hid: total * (0.72 + i * 0.045) + rnd.random() * total * 0.02 for i, hid in enumerate(order)}
+    for hid, fp in fallen.items():
+        fin[hid] = total * 0.85
     lo, hi = min(h['odds'] for h in field), max(h['odds'] for h in field)
     rng_ = max(hi - lo, 0.01)
     ph = {h['id']: (rnd.random() * 6.283, rnd.random() * 6.283, 0.025 + rnd.random() * 0.02, 0.06 + rnd.random() * 0.03) for h in field}
@@ -78,12 +82,13 @@ def race_ticks(rnd, field, order, dur=7.0, fps=12):
     for f in range(total + 1):
         pos = {}
         for h in field:
-            base = f / fin[h['id']]
+            ff = min(f, fallen[h['id']] * total) if h['id'] in fallen else f
+            base = ff / fin[h['id']]
             amp = 0.035 + (h['odds'] - lo) / rng_ * 0.11
             taper = min(min(1, base / 0.1), 1 if base < 0.85 else max(0, (1 - base) / 0.15))
             p1, p2, f1, f2 = ph[h['id']]
-            var = (math.sin(f * f1 + p1) * 0.65 + math.sin(f * f2 + p2) * 0.35) * amp * taper
-            pos[h['id']] = 1.0 if f >= fin[h['id']] else max(0, min(0.995, base + var))
+            var = (math.sin(ff * f1 + p1) * 0.65 + math.sin(ff * f2 + p2) * 0.35) * amp * taper
+            pos[h['id']] = 1.0 if (h['id'] not in fallen and f >= fin[h['id']]) else max(0, min(0.995, base + var))
         ticks.append(pos)
     return ticks, fps
 
@@ -128,11 +133,18 @@ def crt():
     return _CRT
 
 
-def render(label, seed, writer):
+def render(label, seed, writer, fall=False):
     rnd = random.Random(seed)
     field = make_field(rnd)
     order = resolve(rnd, field)
-    ticks, tfps = race_ticks(rnd, field, order)
+    fallen = {}
+    if fall:  # Nick, Dec 3: one race a day has a jockey fall (never the winner; the game's DNF)
+        frnd = random.Random(seed * 31 + 7)
+        fid = frnd.choice(order[1:])
+        fallen[fid] = 0.3 + frnd.random() * 0.3
+        order = [o for o in order if o != fid]
+    ticks, tfps = race_ticks(rnd, field, order, fallen=fallen)
+    fall_t = {hid: 6.0 + fp * (len(ticks) - 1) / tfps for hid, fp in fallen.items()}
     win = field[order[0]]
     T_PICK, T_RACE = 0.0, 6.0
     RACE_LEN = len(ticks) / tfps
@@ -144,7 +156,7 @@ def render(label, seed, writer):
     lanes_y0, lane_h = 470, 140
     tx0, tx1 = 150, 880  # track x (finish line at tx1)
     spr_w = 170
-    cues = dict(beeps=[1.0 + i for i in range(5)], gate=T_RACE, finish=T_RACE + RACE_LEN * 0.76, win=T_RES)
+    cues = dict(beeps=[1.0 + i for i in range(5)], gate=T_RACE, finish=T_RACE + RACE_LEN * 0.76, win=T_RES, falls=list(fall_t.values()))
     for f in range(int(total * FPS)):
         t = f / FPS
         fr = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(fr)
@@ -185,6 +197,14 @@ def render(label, seed, writer):
                 tag(d, SAFE_LEFT + 14, y + lane_h / 2 - 34, 68, i + 1, LANE_TAGS[i])
                 p = pos[h['id']]
                 x = tx0 + p * (tx1 - tx0 - spr_w)
+                down = h['id'] in fall_t and t >= fall_t[h['id']]
+                if down:
+                    sp = sprite(i, 2, spr_w)  # the game's riderless "fallen" pose
+                    fr.alpha_composite(sp, (round(x), round(y + lane_h / 2 - sp.height / 2)))
+                    fo = font(56); bx = max(tx0, x - 110); by = y + lane_h / 2 - 32
+                    d.rectangle((bx - 6, by + 2, bx + d.textlength('DNF', font=fo) + 6, by + 58), fill=(0, 0, 0), outline=RED, width=3)
+                    d.text((bx, by), 'DNF', font=fo, fill=RED)
+                    continue
                 if 0.25 <= p < 0.97:
                     nm = h['name'].upper(); fo = font(44)
                     nw = d.textlength(nm, font=fo)
@@ -197,10 +217,14 @@ def render(label, seed, writer):
                     fo = font(56); s_ = str(pl + 1); w_ = d.textlength(s_, font=fo)
                     d.text((cx - w_ / 2, cy - 33), s_, font=fo, fill=(0, 0, 0))
             d.rectangle((tx1, lanes_y0 - 5, tx1 + 8, lanes_y0 + 6 * lane_h + 5), fill=WHITE)
-            lead = max(field, key=lambda h: (pos[h['id']], -order.index(h['id'])))
+            runners = [h for h in field if h['id'] in order]
+            lead = max(runners, key=lambda h: (pos[h['id']], -order.index(h['id'])))
             li = lead['id']
             msg = f"#{li + 1} {lead['name'].upper()} LEADS!" if not crossed else f"#{crossed[0] + 1} {field[crossed[0]]['name'].upper()} WINS IT!"
-            center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1340, msg, fit(msg, 780, 72), WHITE)
+            for fid_, ft in fall_t.items():
+                if ft <= t < ft + 2.2 and not crossed:
+                    msg = f"OH NO! #{fid_ + 1} {field[fid_]['name'].upper()} HAS FALLEN!"
+            center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1340, msg, fit(msg, 780, 72), RED if msg.startswith('OH NO') else WHITE)
         elif t < T_END:  # ---- results
             rt = t - T_RES
             center(d, W / 2, SAFE_TOP, f"#{win['id'] + 1} WINS!", 150, YELLOW)
@@ -219,9 +243,12 @@ def render(label, seed, writer):
                 tag(d, SAFE_LEFT + 110, y + 8, 56, h['id'] + 1, LANE_TAGS[h['id']])
                 s_ = h['name'].upper()
                 d.text((SAFE_LEFT + 190, y + 4), s_, font=font(fit(s_, 560, 64)), fill=WHITE)
+            for fid_ in fall_t:
+                s_ = f"#{fid_ + 1} {field[fid_]['name'].upper()}: DNF"
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1192, s_, fit(s_, 780, 52), RED, shadow=False)
             if rt > 0.8:
-                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1230, 'DID YOU PICK RIGHT?', 84, YELLOW)
-                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1330, 'NEW RACE EVERY DAY!', 64, WHITE)
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1250 if fall_t else 1230, 'DID YOU PICK RIGHT?', 84, YELLOW)
+                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1345 if fall_t else 1330, 'NEW RACE EVERY DAY!', 64, WHITE)
         else:  # ---- ending
             e = min(1, (t - T_END) / 0.4)
             center(d, W / 2, SAFE_TOP, 'SUBSCRIBE FOR A', 100, YELLOW)
@@ -234,7 +261,8 @@ def render(label, seed, writer):
         fr.alpha_composite(crt())
         writer(fr)
     return dict(total=total, cues=cues, winner=win['name'], winner_no=win['id'] + 1, odds=win['odds'],
-                field=[(h['id'] + 1, h['name'], h['odds']) for h in field], order=[o + 1 for o in order])
+                field=[(h['id'] + 1, h['name'], h['odds']) for h in field], order=[o + 1 for o in order],
+                fallen=[(fid_ + 1, field[fid_]['name']) for fid_ in fall_t])
 
 
 # ---- 8-bit audio ----
@@ -268,6 +296,10 @@ def audio(info, path):
     while g < info['cues']['win'] - 0.4:  # hoofbeats
         put(g, sq(110, 0.05, 0.12, 0.5, 40)); put(g + 0.11, sq(98, 0.05, 0.1, 0.5, 40))
         g += 0.26
+    for ft in info['cues'].get('falls', []):
+        put(ft, sq(70, 0.25, 0.3, 0.5, 10)); put(ft + 0.05, sq(55, 0.3, 0.25, 0.5, 8))
+        for j, m in enumerate([67, 63, 60, 55]):
+            put(ft + 0.15 + j * 0.13, sq(440 * 2 ** ((m - 69) / 12), 0.12, 0.16, 0.5, 6))
     w0 = info['cues']['win']
     for j, m in enumerate([72, 76, 79, 84, 79, 84]):
         put(w0 + j * 0.12, sq(440 * 2 ** ((m - 69) / 12), 0.25 if j < 5 else 0.6, 0.2, 0.5, 4))
@@ -282,6 +314,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--race', type=int, default=1)
     ap.add_argument('--seed', type=int)
+    ap.add_argument('--fall', action='store_true', help="a jockey falls (one race a day; Nick, Dec 3)")
     ap.add_argument('--label', type=int, help='race number shown on screen that day (1-4); defaults to --race')
     ap.add_argument('--out', required=True)
     ap.add_argument('--still', type=float, nargs='*')
@@ -294,11 +327,11 @@ def main():
             if c[0] in want:
                 fr.convert('RGB').save(f'{a.out}_{want[c[0]]:.1f}.png')
             c[0] += 1
-        print(render(label, seed, writer)); return
+        print(render(label, seed, writer, a.fall)); return
     vid = a.out + '.video.mp4'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', vid], stdin=subprocess.PIPE)
-    info = render(label, seed, lambda fr: ff.stdin.write(fr.convert('RGB').tobytes()))
+    info = render(label, seed, lambda fr: ff.stdin.write(fr.convert('RGB').tobytes()), a.fall)
     ff.stdin.close(); ff.wait()
     wav = a.out + '.wav'
     audio(info, wav)
