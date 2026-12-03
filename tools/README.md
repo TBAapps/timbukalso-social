@@ -53,6 +53,7 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
   name; the caption says to come back tomorrow for it. Tier lists and color-ins don't take part.
 
 ## Rules Nick set
+- Backgrounds show the WHOLE pond scene, never zoomed in (Nick, Dec 3). Titles at the smaller size render.py uses.
 - **Safe area (Dec 2, both TikTok and YouTube Shorts):** the apps cover the top ~220 px (search bar), the right ~180 px
   from y 860 down (like/comment/share) and everything below y ~1480 (caption, buttons). render.py keeps every title, prompt,
   timer, board, Harry and end card inside y 230-1470 and x 60-900 (`SAFE_*` constants). Never move anything outside it.

@@ -37,9 +37,11 @@ def ease_back(t):
 
 def background():
     bg = Image.open(ROOT + 'environment/PondBackground.jpg').convert('RGB')
-    k = 2.03  # water sits around y 1000-1500 on screen
+    # Nick, Dec 3: show the whole scene, not zoomed in. The art is 768x1344, almost exactly 9:16, so scale it just
+    # enough to cover the frame. The water then sits around y 1250-1620.
+    k = max(W / bg.width, H / bg.height)
     bg = bg.resize((round(bg.width * k), round(bg.height * k)), Image.LANCZOS)
-    left = (bg.width - W) // 2; top = bg.height - H
+    left = (bg.width - W) // 2; top = (bg.height - H) // 2
     bg = bg.crop((left, top, left + W, top + H))
     bg = ImageEnhance.Brightness(bg).enhance(0.72)
     return bg.convert('RGBA')
@@ -55,7 +57,7 @@ def fit_size(s, max_w, size, f=FONT):
         size -= 4
     return size
 
-def title(frame, lines, alpha=1.0, y=SAFE_TOP, max_size=108, f=FONT, sw=10, gap=14):
+def title(frame, lines, alpha=1.0, y=SAFE_TOP, max_size=92, f=FONT, sw=9, gap=12):  # Nick, Dec 3: a little smaller
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     size = min(fit_size(l, 940, max_size, f) for l in lines)
     for i, l in enumerate(lines):
@@ -103,23 +105,23 @@ def choices(frame, names, t_in, answer=None, reveal=0.0, out=0.0):
             layer.putalpha(layer.getchannel('A').point(lambda a, k=keep: int(a * k)))
         frame.alpha_composite(layer)
 
-def guess_prompt(frame, t_in, t, out=0.0):
+def guess_prompt(frame, t_in, t, out=0.0, top=None):
     """Cream pill: 'Guess its name in the comments!' with a bouncing arrow (Nick, Dec 2: no answer choices, no name)."""
     if out >= 1 or t_in <= 0:
         return
     p = ease_back(min(1, t_in))
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     h = 200
-    y0 = SAFE_BOTTOM - h + (1 - p) * 260
-    x0, x1 = SAFE_LEFT, 830
+    y0 = SAFE_BOTTOM - h + (1 - p) * 260 if top is None else top - (1 - p) * 60
+    x0, x1 = (SAFE_LEFT, 830) if top is None else (SAFE_LEFT + 40, W - SAFE_LEFT - 40)
     d.rounded_rectangle((x0 + 5, y0 + 10, x1 + 5, y0 + h + 10), 60, fill=(0, 0, 0, 90))
     d.rounded_rectangle((x0, y0, x1, y0 + h), 60, fill=CREAM, outline=INK, width=7)
     cx = (x0 + x1) / 2
     text_center(d, cx, y0 + 26, 'Know its name? Comment it!', fit_size('Know its name? Comment it!', x1 - x0 - 70, 62), fill=INK, stroke=CREAM, sw=0)
     text_center(d, cx, y0 + 108, 'Or what would YOU name it?', fit_size('Or what would YOU name it?', x1 - x0 - 70, 62), fill=(230, 110, 40), stroke=CREAM, sw=0)
-    # arrow points right at the comment button
-    bx = x1 + 12 + 10 * abs(math.sin(t * 5)); my = y0 + h / 2 - 20
-    d.polygon([(bx, my - 34), (bx, my + 34), (bx + 40, my)], fill=GOLD, outline=INK, width=5)
+    if top is None:  # arrow points right at the comment button
+        bx = x1 + 12 + 10 * abs(math.sin(t * 5)); my = y0 + h / 2 - 20
+        d.polygon([(bx, my - 34), (bx, my + 34), (bx + 40, my)], fill=GOLD, outline=INK, width=5)
     keep = p * (1 - out)
     if keep < 1:
         layer.putalpha(layer.getchannel('A').point(lambda a, k=keep: int(a * max(0, min(1, k)))))
@@ -127,7 +129,7 @@ def guess_prompt(frame, t_in, t, out=0.0):
 
 def countdown(frame, n, frac):
     """Gold timer bubble on the right of the picture; frac is 0..1 through this second."""
-    cx, cy, r = 165, 640, 74
+    cx, cy, r = 150, 790, 70
     layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
     pop = 1 + 0.25 * (1 - ease_out(frac * 4))
     rr = r * pop
@@ -188,13 +190,13 @@ def end_card(frame, a, box=(560, SAFE_BOTTOM), yesterday=True):
 def render_which(name, names, writer, ask=5):
     """Silhouette in the pond: 0.6s rise, `ask` s countdown, reveal ~3.4s."""
     bg = background()
-    art = fit_art(load_clean(name), 540)
+    art = fit_art(load_clean(name), 480)
     sil = silhouette_of(art)
     halo = glow(900, (190, 235, 255), 120)
     T_RISE, T_ASK = 0.6, ask
     T_REVEAL = T_RISE + T_ASK
     total = T_REVEAL + 8.0  # 2 s more on the reveal and 2 s more on the ending (Nick, Dec 2)
-    feet = 1050
+    feet = 1330  # on the water
     for f in range(int(total * FPS)):
         t = f / FPS
         frame = bg.copy()
@@ -247,7 +249,7 @@ def render_which(name, names, writer, ask=5):
             n = T_ASK - int(t - T_RISE) if t >= T_RISE else T_ASK
             frac = (t - T_RISE) % 1 if t >= T_RISE else 0
             countdown(frame, max(1, n), frac)
-        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 3.6) / 0.35))
+        guess_prompt(frame, (t - 0.2) / 0.5, t, max(0, (t - T_REVEAL - 3.6) / 0.35), top=470)
         if t > T_REVEAL + 3.6:
             end_card(frame, ease_out((t - T_REVEAL - 3.6) / 0.5))
         if 0 <= t - T_REVEAL < 0.18:
