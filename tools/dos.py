@@ -150,7 +150,7 @@ def render(label, seed, writer, fall=False):
     T_PICK, T_RACE = 0.0, 8.0  # Nick, Dec 3: 2 more seconds to read the names
     RACE_LEN = len(ticks) / tfps
     T_RES = T_RACE + RACE_LEN + 0.6
-    T_END = T_RES + 4.2
+    T_END = T_RES + 5.2  # Nick, Dec 3: one more second on the winners circle
     total = T_END + 3.2
     icon = Image.open(DOS_DIR + '/assets/icon.png').convert('RGBA').resize((300, 300), Image.LANCZOS)
     m = Image.new('L', icon.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 299, 299), 66, fill=255); icon.putalpha(m)
