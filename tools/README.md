@@ -65,7 +65,9 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 - End: "FOLLOW + SUBSCRIBE FOR DAILY PRITTERS!" + logo + "Play free on the App Store". Captions: "Follow for a new Pritter every day!" on TikTok, "Subscribe for a new Pritter every day!" on YouTube.
 - Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
 
-## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only, 4 a day)
+## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only)
+DOS DAILY LINEUP from Sun Dec 6 (Nick, Dec 3): 3 races + 2 rankings a day, Central time:
+11:00 AM Race 1 · 1:00 PM ranking · 3:00 PM Race 2 · 6:00 PM ranking · 8:00 PM Race 3.
 ```
 python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
 ```
@@ -76,8 +78,8 @@ then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store" + "
 Each day's races are named Race 1, Race 2, Race 3, Race 4 (Nick, Dec 3): --label is that number, shown on screen and used
 in the title and caption ("Race 1", no #). --race is a hidden running ID that picks the field and winner; it counts up
 forever and is never reused (Dec 3 = 1-4, Dec 4 = 5-8, Dec 5 = 9-12, Dec 6 starts at 13). File name dos-race-<id>-r<label>.mp4.
-Posting times (Central): 11:00 AM, 2:00 PM, 5:00 PM, 8:00 PM, DOS Horse Racing YouTube channel only.
-JOCKEY FALL (Nick, Dec 3): exactly ONE race each day gets --fall (a random one of the four, so viewers can't predict it).
+Races are named Race 1, Race 2, Race 3 each day (through Sat Dec 5 there were 4 a day).
+JOCKEY FALL (Nick, Dec 3): exactly ONE race each day gets --fall (a random one of the day's races, so viewers can't predict it).
 It works like the game's rare DNF: a non-winner's jockey falls partway down the track ("OH NO! #3 JACKKNIFE HAS FALLEN!",
 the game's riderless sprite with the jockey on the ground, a red DNF), and the results show "#3 JACKKNIFE: DNF".
 The fall never changes the winner. Captions may tease it lightly ("Watch out for a fall!") but never name the faller.
@@ -93,6 +95,14 @@ away a guessing answer:
 - tier: video length minus 4000 (the finished tier board)
 Check the frame before scheduling (ffmpeg -ss <s> -i clip.mp4 -frames:v 1 cover.png). YouTube ignores this field.
 
-## DOS "Rank these horse names!" (dosrank.py) — DRAFT, not in the lineup until Nick approves it
-python3 dosrank.py --names "1st,2nd,3rd,4th,5th" --seed N --out clips/<date>/dos-rank-<slug>.mp4
-Five names from the game; the ORDER COMES FROM NICK (send him the 5 names, he sends back the ranking).
+## DOS "Rank these horse names!" (dosrank.py; Nick approved Dec 3; 2 a day, 1:00 PM and 6:00 PM)
+python3 dosrank.py --names "<Nick's ranking, best first>" --seed <list id> --out clips/<date>/dos-rank-<list id>.mp4
+About 30 s: hook, 10 s to read the 5 names, they drop to a tray, the board pops up, #5/#4/#3 fly up one at a time,
+#1 and #2 fly up together, then the header turns into a flashing cyan "WHERE DID WE GO WRONG?" with a boxed
+"ARE THERE ANY OTHER GOOD RACE HORSE NAMES WE SHOULD ADD TO THE GAME?", then the ending.
+THE ORDER ALWAYS COMES FROM NICK. The lists live in tools/dos-rankings.json: only lists with a "ranking" can be made;
+set "used" to the post date when you schedule one. If there aren't enough ranked lists for a slot, post an extra race
+in that slot instead (never invent a ranking), and add new unranked lists (5 game names each, family friendly, never
+used before) to the file and to Needs Nick so he can rank them; keep at least 8 unranked lists waiting.
+Title: "Rank These Horse Names! DOS Horse Racing". Caption line 1: "Ranking 5 horse names from DOS Horse Racing. Where did
+we go wrong? Are there any other good race horse names we should add to the game?" (vary a little).
