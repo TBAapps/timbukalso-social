@@ -82,3 +82,17 @@ It works like the game's rare DNF: a non-winner's jockey falls partway down the 
 the game's riderless sprite with the jockey on the ground, a red DNF), and the results show "#3 JACKKNIFE: DNF".
 The fall never changes the winner. Captions may tease it lightly ("Watch out for a fall!") but never name the faller.
 Never imply real-money gambling or winnings. App Store: https://apps.apple.com/us/app/dos-horse-racing/id6797715297
+
+## TikTok covers (Nick, Dec 3)
+TikTok uses the first frame as the profile-grid cover unless told otherwise, and our first frames are blank or bare.
+Every TikTok post sets assets[].video.metadata.thumbnailOffset (ms) to a frame that shows the format and never gives
+away a guessing answer:
+- which: 5500 (full silhouette on the pond, title, prompt, countdown)
+- name: 8000 (the whole silhouette built from tiles, before the color pops)
+- color: 17000 (the Pritter colored in under "Relax And Color With Pritters")
+- tier: video length minus 4000 (the finished tier board)
+Check the frame before scheduling (ffmpeg -ss <s> -i clip.mp4 -frames:v 1 cover.png). YouTube ignores this field.
+
+## DOS "Rank these horse names!" (dosrank.py) — DRAFT, not in the lineup until Nick approves it
+python3 dosrank.py --names "1st,2nd,3rd,4th,5th" --seed N --out clips/<date>/dos-rank-<slug>.mp4
+Five names from the game; the ORDER COMES FROM NICK (send him the 5 names, he sends back the ranking).
