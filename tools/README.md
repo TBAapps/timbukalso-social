@@ -10,8 +10,9 @@ Used by the Social Media Manager (and Claude) to make the Pritters shorts. Forma
 ## Formats
 **"Which Pritter is that?"** (cast + silhouette): record a cast once per run, then:
 ```
-cd tools && NODE_PATH=$(npm root -g) node realrec.js <scratch>/rec      # retries until the 3 STOPs land; ~1 min
-python3 compose.py which --pritter Shrimpington --intro <scratch>/rec [--yesterday Thuddie] --out out.mp4
+python3 compose.py which --pritter Shrimpington [--yesterday Thuddie] --out out.mp4
+# the cast intro is drawn by castanim.py (a port of the game's rod) on the full pond scene: no recording,
+# no web build and no --intro needed (Nick, Dec 3: no zoomed screen recording, no cast button or marker)
 ```
 **"Can you name this Pritter?"** (tiles flip to a silhouette, color pops 1 s later):
 ```

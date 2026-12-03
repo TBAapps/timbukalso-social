@@ -103,6 +103,20 @@ def main():
         parts.append(intro)
         sfx += [(pull + 0.05, 'cast.wav', 1.0)]
         off = pull + (b1 - a1 - hold)
+    if a.mode == 'which' and not a.intro:
+        # Nick, Dec 3: the cast drawn on the full pond scene (castanim.py, a port of the game's rod), no screen recording
+        import castanim
+        bg = render.background()
+        frames, ci = castanim.cast_frames(bg, overlay=lambda fr, t: render.title(fr, ['WHICH PRITTER', 'IS THAT?']))
+        intro = f'{tmp}/intro.mp4'
+        ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', '30', '-i', '-',
+                               '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', intro], stdin=subprocess.PIPE)
+        for fr in frames:
+            ff.stdin.write(fr.convert('RGB').tobytes())
+        ff.stdin.close(); ff.wait()
+        parts.append(intro)
+        sfx += [(ci['whip'], 'cast.wav', 1.0)]
+        off = ci['total']
     parts.append(seg)
     if a.mode == 'which':
         sfx.append((off + 0.05, 'catch_common.wav', 0.8))
