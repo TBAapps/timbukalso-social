@@ -170,7 +170,6 @@ def render(label, seed, writer, fall=False):
             center(d, CXS, 760, 'DOS HORSE RACING', fit('DOS HORSE RACING', 820, 110), WHITE)
             center(d, CXS, 890, 'GAMEPLAY', 150, YELLOW)
             center(d, CXS, 1080, 'A retro horse racing game for iPhone', fit('A retro horse racing game for iPhone', 800, 52), GREEN, shadow=False)
-            center(d, CXS, 1150, 'Simulated races. Not real horses or bets.', fit('Simulated races. Not real horses or bets.', 800, 44), DIM, shadow=False)
             fr.alpha_composite(crt())
             writer(fr)
             continue
@@ -273,7 +272,6 @@ def render(label, seed, writer, fall=False):
             fr.alpha_composite(ic, (480 - ic.width // 2, 560 + (300 - ic.height) // 2))
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 920, 'DOS HORSE RACING', 92, WHITE)
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1030, 'Play free on the App Store', 64, GREEN)
-            center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1110, 'Simulated money. Just for fun.', 48, DIM, shadow=False)
         if t < T_END:  # a gameplay tag on every frame until the ending card
             center(d, CXS, 1428, 'DOS HORSE RACING GAMEPLAY', 40, DIM, shadow=False)
         fr.alpha_composite(crt())

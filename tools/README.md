@@ -74,7 +74,7 @@ python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clon
 About 24 s (Nick, Dec 3: 8 s on the race card, 5 s on the winners circle, horses at 80% size, names stay beside their horses after the finish,
 results ask "DID YOU PICK THE WINNER TODAY?"): race card with names (no odds shown; a small green FAVORITE under the race favorite, Nick Dec 3) + "GATE OPENS IN 5" + "COMMENT YOUR HORSE #!", the race (the game's own
 sprites, colors, VT323 font, CRT scanlines, and a port of its race engine), results top 3 + "DID YOU PICK THE WINNER TODAY?",
-then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store" + "Simulated money. Just for fun."
+then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store"
 Each day's races are named Race 1, Race 2, Race 3, Race 4 (Nick, Dec 3): --label is that number, shown on screen and used
 in the title and caption ("Race 1", no #). --race is a hidden running ID that picks the field and winner; it counts up
 forever and is never reused (Dec 3 = 1-4, Dec 4 = 5-8, Dec 5 = 9-12, Dec 6 starts at 13). File name dos-race-<id>-r<label>.mp4.
@@ -109,6 +109,6 @@ we go wrong? Are there any other good race horse names we should add to the game
 
 ## DOS gameplay label (Nick, Dec 3, after TikTok flagged a race as "misinformation")
 dos.py now opens every race with a 1.5 s card: the DOS icon, "DOS HORSE RACING", a big "GAMEPLAY", "A retro horse racing
-game for iPhone" and "Simulated races. Not real horses or bets.", and shows a small "DOS HORSE RACING GAMEPLAY" tag at
+game for iPhone" and "", and shows a small "DOS HORSE RACING GAMEPLAY" tag at
 the bottom of the safe area until the ending card. Race videos are now about 26 s; the TikTok cover for a race is 5500 ms
 (the race card). Race captions on both DOS channels open with "Gameplay from DOS Horse Racing, our retro iPhone game."
