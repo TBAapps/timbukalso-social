@@ -5,7 +5,7 @@
 
 Built from the game's own pieces (TBAapps/dos-horses): the 6 horse sprite palettes (2 run frames), lane tag colors,
 CRT palette, VT323 font, scanlines + vignette, and a port of src/engine (odds 2-20 to 1, odds-weighted finish order,
-the same surge/taper race ticks). Phases: pick your horse (odds board + countdown) -> the race -> results -> ending.
+the same surge/taper race ticks). Phases: pick your horse (field + FAVORITE tag, no odds shown, + countdown) -> the race -> results -> ending.
 Everything important stays in the Shorts/TikTok safe area (x 60-900, y 230-1470). Audio is synthesized 8-bit.
 """
 import argparse, math, os, random, subprocess, wave
@@ -147,6 +147,7 @@ def render(label, seed, writer, fall=False):
     ticks, tfps = race_ticks(rnd, field, order, fallen=fallen)
     fall_t = {hid: 8.0 + fp * (len(ticks) - 1) / tfps for hid, fp in fallen.items()}
     win = field[order[0]]
+    fav_id = min(field, key=lambda h: (h['odds'], h['id']))['id']  # the race favorite (lowest odds), shown only as a FAVORITE tag
     T_PICK, T_RACE = 0.0, 8.0  # Nick, Dec 3: 2 more seconds to read the names
     RACE_LEN = len(ticks) / tfps
     T_RES = T_RACE + RACE_LEN + 0.6
@@ -188,10 +189,11 @@ def render(label, seed, writer, fall=False):
                 sp = sprite(i, int(t * 6) % 2, 150)
                 fr.alpha_composite(sp, (SAFE_LEFT + 124, y + 64 - sp.height // 2))
                 nm = h['name'].upper()
-                o = f"{h['odds']}-1"
-                ow = d.textlength(o, font=font(72))
-                d.text((SAFE_LEFT + 290, y + 14), nm, font=font(fit(nm, SAFE_RIGHT - 24 - ow - 24 - (SAFE_LEFT + 290), 64)), fill=WHITE)
-                d.text((SAFE_RIGHT - 24 - ow, y + 12), o, font=font(72), fill=GREEN)
+                # no betting odds on screen (Nick, Dec 3); a small FAVORITE tag marks the race favorite
+                fav = h['id'] == fav_id
+                d.text((SAFE_LEFT + 290, y + (4 if fav else 14)), nm, font=font(fit(nm, SAFE_RIGHT - 24 - (SAFE_LEFT + 290), 64)), fill=WHITE)
+                if fav:
+                    d.text((SAFE_LEFT + 292, y + 70), 'FAVORITE', font=font(40), fill=GREEN)
             n = max(1, 5 - int(max(0, t - (T_RACE - 5.0)))) if t >= T_RACE - 5.0 else 5
             msg = f'GATE OPENS IN {n}'
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1255, msg, 88, YELLOW if blink else WHITE)
@@ -247,8 +249,7 @@ def render(label, seed, writer, fall=False):
             center(d, CXS, SAFE_TOP + 150, nm, fit(nm, 820, 96), WHITE)
             sp = sprite(win['id'], int(t * 6) % 2, 420)
             bob = math.sin(t * 6) * 8
-            fr.alpha_composite(sp, (W // 2 - sp.width // 2 - 60, round(560 + bob)))
-            d.text((W // 2 + 170, 620), f"{win['odds']}-1", font=font(96), fill=GREEN)
+            fr.alpha_composite(sp, (round(CXS - sp.width / 2), round(560 + bob)))
             d.rectangle((SAFE_LEFT, 900, SAFE_RIGHT, 1180), fill=(0, 0, 0), outline=WHITE, width=5)
             for j in range(3):
                 h = field[order[j]]

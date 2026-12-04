@@ -72,7 +72,7 @@ DOS DAILY LINEUP from Sun Dec 6 (Nick, Dec 3): 3 races + 2 rankings a day, Centr
 python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
 ```
 About 24 s (Nick, Dec 3: 8 s on the race card, 5 s on the winners circle, horses at 80% size, names stay beside their horses after the finish,
-results ask "DID YOU PICK THE WINNER TODAY?"): race card with names and odds + "GATE OPENS IN 5" + "COMMENT YOUR HORSE #!", the race (the game's own
+results ask "DID YOU PICK THE WINNER TODAY?"): race card with names (no odds shown; a small green FAVORITE under the race favorite, Nick Dec 3) + "GATE OPENS IN 5" + "COMMENT YOUR HORSE #!", the race (the game's own
 sprites, colors, VT323 font, CRT scanlines, and a port of its race engine), results top 3 + "DID YOU PICK THE WINNER TODAY?",
 then "SUBSCRIBE FOR A RACE EVERY DAY!" + icon + "Play free on the App Store" + "Simulated money. Just for fun."
 Each day's races are named Race 1, Race 2, Race 3, Race 4 (Nick, Dec 3): --label is that number, shown on screen and used
