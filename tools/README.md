@@ -109,6 +109,6 @@ we go wrong? Are there any other good race horse names we should add to the game
 
 ## DOS gameplay label (Nick, Dec 3, after TikTok flagged a race as "misinformation")
 dos.py now opens every race with a 1.5 s card: the DOS icon, "DOS HORSE RACING", a big "GAMEPLAY", "A retro horse racing
-game for iPhone" and "", and shows a small "DOS HORSE RACING GAMEPLAY" tag at
+game for iPhone" (no disclaimer lines, Nick Dec 3), and shows a small "DOS HORSE RACING GAMEPLAY" tag at
 the bottom of the safe area until the ending card. Race videos are now about 26 s; the TikTok cover for a race is 5500 ms
 (the race card). Race captions on both DOS channels open with "Gameplay from DOS Horse Racing, our retro iPhone game."
