@@ -106,3 +106,9 @@ in that slot instead (never invent a ranking), and add new unranked lists (5 gam
 used before) to the file and to Needs Nick so he can rank them; keep at least 8 unranked lists waiting.
 Title: "Rank These Horse Names! DOS Horse Racing". Caption line 1: "Ranking 5 horse names from DOS Horse Racing. Where did
 we go wrong? Are there any other good race horse names we should add to the game?" (vary a little).
+
+## DOS gameplay label (Nick, Dec 3, after TikTok flagged a race as "misinformation")
+dos.py now opens every race with a 1.5 s card: the DOS icon, "DOS HORSE RACING", a big "GAMEPLAY", "A retro horse racing
+game for iPhone" and "Simulated races. Not real horses or bets.", and shows a small "DOS HORSE RACING GAMEPLAY" tag at
+the bottom of the safe area until the ending card. Race videos are now about 26 s; the TikTok cover for a race is 5500 ms
+(the race card). Race captions on both DOS channels open with "Gameplay from DOS Horse Racing, our retro iPhone game."

@@ -158,9 +158,22 @@ def render(label, seed, writer, fall=False):
     tx0, tx1 = 150, 880  # track x (finish line at tx1)
     spr_w = 136  # Nick, Dec 3: horses at 80% so the race feels longer (track unchanged)
     cues = dict(beeps=[T_RACE - 5.0 + i for i in range(5)], gate=T_RACE, finish=T_RACE + RACE_LEN * 0.76, win=T_RES, falls=list(fall_t.values()))
-    for f in range(int(total * FPS)):
+    INTRO = 1.5  # Nick, Dec 3 (after a TikTok "misinformation" flag): open on a clear "this is a video game" card
+    for f in range(int((total + INTRO) * FPS)):
         t = f / FPS
         fr = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(fr)
+        if t < INTRO:  # ---- intro card: DOS HORSE RACING / GAMEPLAY
+            s_ = min(1, t / 0.25)
+            ic = icon.resize((max(1, round(300 * (0.7 + 0.3 * s_))),) * 2, Image.LANCZOS)
+            fr.alpha_composite(ic, (round(CXS) - ic.width // 2, 400 + (300 - ic.height) // 2))
+            center(d, CXS, 760, 'DOS HORSE RACING', fit('DOS HORSE RACING', 820, 110), WHITE)
+            center(d, CXS, 890, 'GAMEPLAY', 150, YELLOW)
+            center(d, CXS, 1080, 'A retro horse racing game for iPhone', fit('A retro horse racing game for iPhone', 800, 52), GREEN, shadow=False)
+            center(d, CXS, 1150, 'Simulated races. Not real horses or bets.', fit('Simulated races. Not real horses or bets.', 800, 44), DIM, shadow=False)
+            fr.alpha_composite(crt())
+            writer(fr)
+            continue
+        t -= INTRO
         if t < T_RACE:  # ---- pick your horse
             blink = (int(t * 2) % 2 == 0)
             center(d, CXS, SAFE_TOP, 'PICK YOUR HORSE!', fit('PICK YOUR HORSE!', 820, 128), YELLOW)
@@ -251,7 +264,6 @@ def render(label, seed, writer, fall=False):
             if rt > 0.8:
                 center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1262, 'DID YOU PICK', 84, YELLOW)
                 center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1340, 'THE WINNER TODAY?', 84, YELLOW)
-                center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1424, 'NEW RACE EVERY DAY!', 44, WHITE, shadow=False)
         else:  # ---- ending
             e = min(1, (t - T_END) / 0.4)
             center(d, CXS, SAFE_TOP, 'SUBSCRIBE FOR A', 100, YELLOW)
@@ -261,9 +273,12 @@ def render(label, seed, writer, fall=False):
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 920, 'DOS HORSE RACING', 92, WHITE)
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1030, 'Play free on the App Store', 64, GREEN)
             center(d, (SAFE_LEFT + SAFE_RIGHT) / 2, 1110, 'Simulated money. Just for fun.', 48, DIM, shadow=False)
+        if t < T_END:  # a gameplay tag on every frame until the ending card
+            center(d, CXS, 1428, 'DOS HORSE RACING GAMEPLAY', 40, DIM, shadow=False)
         fr.alpha_composite(crt())
         writer(fr)
-    return dict(total=total, cues=cues, winner=win['name'], winner_no=win['id'] + 1, odds=win['odds'],
+    cues = {k: ([x + INTRO for x in v] if isinstance(v, list) else v + INTRO) for k, v in cues.items()}
+    return dict(total=total + INTRO, cues=cues, winner=win['name'], winner_no=win['id'] + 1, odds=win['odds'],
                 field=[(h['id'] + 1, h['name'], h['odds']) for h in field], order=[o + 1 for o in order],
                 fallen=[(fid_ + 1, field[fid_]['name']) for fid_ in fall_t])
 
