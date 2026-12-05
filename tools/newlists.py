@@ -48,11 +48,14 @@ def main():
     next_id = max(l['id'] for l in lists) + 1
     added = []
     for _ in range(a.count):
+        # Each list gets ONE of the least-shown names, mixed with four names from the rest of the pool (Nick, Dec 5:
+        # don't group the same kind of names together), so every name gets its turn without lists of look-alikes.
+        low = min(shown.values())
+        fresh = [n for n in pool if shown[n] == low]
+        others = [n for n in pool if shown[n] != low] or pool
         for _try in range(2000):
-            # favor names shown the fewest times, so every name gets its turn before any repeats a lot
-            order = sorted(pool, key=lambda n: (shown[n], rnd.random()))
-            pick = []
-            for n in order:
+            pick = [rnd.choice(fresh)]
+            for n in rnd.sample(others, len(others)):
                 if n in pick or any(frozenset((n, m)) in seen for m in pick):
                     continue
                 pick.append(n)
