@@ -22,7 +22,7 @@ LANE_TAGS = [(51, 85, 221), (255, 214, 51), (204, 122, 51), (221, 102, 34), (255
 PLACE = [(255, 215, 0), (192, 192, 192), (205, 127, 50)]
 PALETTES = ['BrownRedOrange', 'BrownGreenOrange', 'WhitePinkOrange', 'GrayPurple', 'BlackBlue', 'WhiteBlueRed']
 CXS = (SAFE_LEFT + SAFE_RIGHT) / 2  # center of the safe area
-SKIP_NAMES = {'Hoof Arted', 'French Kiss', 'American Gangster', 'Miss Corona'}  # keep the shorts family friendly
+SKIP_NAMES = {'Ornery Gypsy'}  # Nick, Dec 5: every other game name is fine for the shorts
 
 
 def font(sz):

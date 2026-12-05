@@ -1,17 +1,7 @@
 {
-  "_how": "DOS 'Rank these horse names!' lists. Nick ranks every list (best first). Only lists with a 'ranking' may be made into videos; 'used' is the post date once scheduled. Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race. Make new lists with: python3 newlists.py --count 20 --last-race <highest race ID made>. Names in skip_names are not family friendly for the shorts and are never used. New lists go to Nick to rank in Needs Nick.",
+  "_how": "DOS 'Rank these horse names!' lists. Nick ranks every list (best first). Only lists with a 'ranking' may be made into videos; 'used' is the post date once scheduled. Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race. Make new lists with: python3 newlists.py --count 20 --last-race <highest race ID made>. Names in skip_names are never used in rankings or races (Nick, Dec 5: only Ornery Gypsy). New lists go to Nick to rank in Needs Nick. race_fields records the six names shown in each race already made (the names drawn for races 1-22 used an older skip list, so they are recorded rather than recomputed).",
   "skip_names": [
-    "Al Capony",
-    "Hollow Point",
-    "Hourglass Figure",
-    "Jack on the Rocks",
-    "Laser Tag Massacre",
-    "Poppin Bottles",
-    "Trippin' Timmy",
-    "Whiskey Ember",
-    "Ornery Gypsy",
-    "Lucky Strike",
-    "Twenty Grand"
+    "Ornery Gypsy"
   ],
   "lists": [
     {
@@ -1436,5 +1426,183 @@
       "ranking": null,
       "used": null
     }
-  ]
+  ],
+  "race_fields": {
+    "1": [
+      "Cornelius",
+      "Neon Ghost",
+      "Old Timer",
+      "Ramble Man",
+      "Silent Thunder",
+      "Pattern Analysis"
+    ],
+    "2": [
+      "Gallant Fox",
+      "Rowdy Rocket",
+      "Fly Over",
+      "Star Racer",
+      "Windswept Cascade",
+      "Under Oath"
+    ],
+    "3": [
+      "Lucky Strike",
+      "Jackknife",
+      "Misstep",
+      "Face The Music",
+      "Nothing But The Truth",
+      "Pure Innocence"
+    ],
+    "4": [
+      "Coconut Delight",
+      "County Fair",
+      "Sly Fox",
+      "Rusty Bike",
+      "National Defense",
+      "Liars Poker"
+    ],
+    "5": [
+      "Dizzy Underdog",
+      "Maxine Manor",
+      "Talk The Talk",
+      "Speed Walker",
+      "Cats Meow",
+      "Extremespeed"
+    ],
+    "6": [
+      "Under Oath",
+      "Slick Speaker",
+      "Molten Odyssey",
+      "Desert Moon",
+      "Sunburnt Marauder",
+      "Rainy Sunday"
+    ],
+    "7": [
+      "Tiger Eye",
+      "Tutti Frutti",
+      "Perfect Attendance",
+      "Jack Flash",
+      "Silent Thunder",
+      "Twenty Grand"
+    ],
+    "8": [
+      "Roadrunner",
+      "Up All Night",
+      "Audacity",
+      "Nimble Vagabond",
+      "Lonesome Pride",
+      "Grease Lightning"
+    ],
+    "9": [
+      "Split Personality",
+      "Speed Walker",
+      "Cool Runnings",
+      "Night Crawler",
+      "Southern Hospitality",
+      "Tater Tot"
+    ],
+    "10": [
+      "Flying Squirrel",
+      "Midnight Rambler",
+      "Speak Now",
+      "County Fair",
+      "Trade Secrets",
+      "Grandpa's Acres"
+    ],
+    "11": [
+      "Leap Of Faith",
+      "Bearded Dragon",
+      "No Regret",
+      "American Tango",
+      "Hocus Pocus",
+      "The Dropout"
+    ],
+    "12": [
+      "Jackknife",
+      "Old Rosebud",
+      "Liars Poker",
+      "Hugo's Revenge",
+      "Broken Call",
+      "Bingo Bango"
+    ],
+    "13": [
+      "Tube Socks",
+      "Full Throttle",
+      "Jackknife",
+      "Iron Sam",
+      "Jack on the Rocks",
+      "Access Denied"
+    ],
+    "14": [
+      "Battle Born",
+      "Neon Ghost",
+      "Black Friday",
+      "Printing Press",
+      "Prairie Sabertooth",
+      "Hugo's Revenge"
+    ],
+    "15": [
+      "Black Friday",
+      "Face The Music",
+      "Rough House",
+      "Stromboli",
+      "Pure Innocence",
+      "Carousel Horse"
+    ],
+    "16": [
+      "Precious Pearl",
+      "Backfire Louie",
+      "Tater Tot",
+      "Seaside",
+      "Broken Mold",
+      "Tutti Frutti"
+    ],
+    "17": [
+      "Hummingbird",
+      "Thundering Highball",
+      "Time Stopper",
+      "Taco Tuesday",
+      "Trade Secrets",
+      "Pumpkin Seed"
+    ],
+    "18": [
+      "Hazy Renegade",
+      "Open Trail",
+      "Message Received",
+      "Pronto Pacer",
+      "Porcelain Girl",
+      "Fickle Hustler"
+    ],
+    "19": [
+      "Perfect Attendance",
+      "Professor Dan",
+      "Shadow Matter",
+      "Counterfactual",
+      "Silly Goose",
+      "Don't Tell Mom"
+    ],
+    "20": [
+      "Backhanded Compliment",
+      "Windswept Cascade",
+      "Silent Thunder",
+      "Northbound Storm",
+      "Split Personality",
+      "Good Night Dandy"
+    ],
+    "21": [
+      "Jackknife",
+      "Neon Ghost",
+      "Ragged Mirage",
+      "No Regret",
+      "Premonition",
+      "Let It Be"
+    ],
+    "22": [
+      "Hourless",
+      "Perfect Attendance",
+      "Page Turner",
+      "Shark Week",
+      "Stable Way",
+      "Pattern Analysis"
+    ]
+  }
 }

@@ -105,7 +105,7 @@ set "used" to the post date when you schedule one. If there aren't enough ranked
 in that slot instead (never invent a ranking). Keep at least 20 unranked lists waiting: make them with
 python3 newlists.py --count <n> --last-race <highest race ID made> and list them in Needs Nick so he can rank them.
 Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race;
-newlists.py checks that and skips the names in "skip_names" (not family friendly). Add a name there if it isn't.
+newlists.py checks that (past races are recorded in "race_fields") and skips the names in "skip_names" (only Ornery Gypsy, Nick Dec 5; only Nick adds names there).
 Title: "Rank These Horse Names! DOS Horse Racing". Caption line 1: "Ranking 5 horse names from DOS Horse Racing. Where did
 we go wrong? Are there any other good race horse names we should add to the game?" (vary a little).
 

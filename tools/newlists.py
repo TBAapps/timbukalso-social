@@ -2,7 +2,7 @@
 
 Names can be reused (Nick, Dec 5), but never next to a name they have already been shown with: no two names in a
 new list may have appeared together before in any ranking list or any race field (races 1 to --last-race).
-Names in "skip_names" (not family friendly for the shorts) are never used.
+Names in "skip_names" are never used (Nick, Dec 5: only Ornery Gypsy).
 
   python3 newlists.py --count 20 --last-race 22          # adds 20 lists and saves the file
   python3 newlists.py --count 20 --last-race 22 --dry    # prints them without saving
@@ -32,7 +32,11 @@ def main():
     skip = set(data.get('skip_names', []))
     pool = [n for n in dos.names_pool() if n not in skip]
 
-    groups = [l['names'] for l in lists] + [race_field(r) for r in range(1, a.last_race + 1)]
+    # races already made keep the field they were shown with (recorded in race_fields); later ones are drawn now
+    fields = data.setdefault('race_fields', {})
+    for r in range(1, a.last_race + 1):
+        fields.setdefault(str(r), race_field(r))
+    groups = [l['names'] for l in lists] + [fields[str(r)] for r in range(1, a.last_race + 1)]
     seen = {frozenset(p) for g in groups for p in itertools.combinations(g, 2)}
     shown = {n: 0 for n in pool}
     for l in lists:
