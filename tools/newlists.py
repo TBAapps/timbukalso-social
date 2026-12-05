@@ -1,0 +1,80 @@
+"""Add new unranked "Rank these horse names!" lists to dos-rankings.json.
+
+Names can be reused (Nick, Dec 5), but never next to a name they have already been shown with: no two names in a
+new list may have appeared together before in any ranking list or any race field (races 1 to --last-race).
+Names in "skip_names" (not family friendly for the shorts) are never used.
+
+  python3 newlists.py --count 20 --last-race 22          # adds 20 lists and saves the file
+  python3 newlists.py --count 20 --last-race 22 --dry    # prints them without saving
+"""
+import argparse, itertools, json, os, random
+
+import dos
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PATH = os.path.join(HERE, 'dos-rankings.json')
+
+
+def race_field(race_id):
+    # the same field dos.py draws for --race <id> (seed = id * 7919)
+    return [h['name'] for h in dos.make_field(random.Random(race_id * 7919))]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--count', type=int, default=20)
+    ap.add_argument('--last-race', type=int, required=True, help='highest DOS race ID made so far')
+    ap.add_argument('--dry', action='store_true')
+    a = ap.parse_args()
+
+    data = json.load(open(PATH))
+    lists = data['lists']
+    skip = set(data.get('skip_names', []))
+    pool = [n for n in dos.names_pool() if n not in skip]
+
+    groups = [l['names'] for l in lists] + [race_field(r) for r in range(1, a.last_race + 1)]
+    seen = {frozenset(p) for g in groups for p in itertools.combinations(g, 2)}
+    shown = {n: 0 for n in pool}
+    for l in lists:
+        for n in l['names']:
+            if n in shown:
+                shown[n] += 1
+
+    rnd = random.Random(len(lists) * 101 + a.last_race)
+    next_id = max(l['id'] for l in lists) + 1
+    added = []
+    for _ in range(a.count):
+        for _try in range(2000):
+            # favor names shown the fewest times, so every name gets its turn before any repeats a lot
+            order = sorted(pool, key=lambda n: (shown[n], rnd.random()))
+            pick = []
+            for n in order:
+                if n in pick or any(frozenset((n, m)) in seen for m in pick):
+                    continue
+                pick.append(n)
+                if len(pick) == 5:
+                    break
+            if len(pick) == 5:
+                break
+        else:
+            raise SystemExit('could not build a list with no repeated pairs')
+        rnd.shuffle(pick)
+        seen |= {frozenset(p) for p in itertools.combinations(pick, 2)}
+        for n in pick:
+            shown[n] += 1
+        entry = {'id': next_id, 'names': pick, 'ranking': None, 'used': None}
+        lists.append(entry)
+        added.append(entry)
+        next_id += 1
+
+    for e in added:
+        print(e['id'], ', '.join(e['names']))
+    if not a.dry:
+        with open(PATH, 'w') as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+            f.write('\n')
+        print(f'saved {len(added)} new lists to dos-rankings.json')
+
+
+if __name__ == '__main__':
+    main()

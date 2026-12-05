@@ -1,5 +1,20 @@
 {
-  "_how": "DOS 'Rank these horse names!' lists. Nick ranks every list (best first). Only lists with a 'ranking' may be made into videos; 'used' is the post date once scheduled. Never reuse a name across lists. The Social Media Manager adds new unranked lists (game names, family friendly, not used before) and asks Nick to rank them in Needs Nick.",
+  "_how": "DOS 'Rank these horse names!' lists. Nick ranks every list (best first). Only lists with a 'ranking' may be made into videos; 'used' is the post date once scheduled. Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race. Make new lists with: python3 newlists.py --count 20 --last-race <highest race ID made>. Names in skip_names are not family friendly for the shorts and are never used. New lists go to Nick to rank in Needs Nick.",
+  "skip_names": [
+    "Al Capony",
+    "Hollow Point",
+    "Hourglass Figure",
+    "Jack on the Rocks",
+    "Laser Tag Massacre",
+    "Poppin Bottles",
+    "Trippin' Timmy",
+    "Whiskey Ember",
+    "Ornery Gypsy",
+    "Lucky Strike",
+    "Twenty Grand",
+    "Backfire Louie",
+    "Jackknife"
+  ],
   "lists": [
     {
       "id": 1,

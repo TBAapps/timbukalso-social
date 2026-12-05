@@ -102,8 +102,10 @@ About 30 s: hook, 10 s to read the 5 names, they drop to a tray, the board pops 
 "ARE THERE ANY OTHER GOOD RACE HORSE NAMES WE SHOULD ADD TO THE GAME?", then the ending.
 THE ORDER ALWAYS COMES FROM NICK. The lists live in tools/dos-rankings.json: only lists with a "ranking" can be made;
 set "used" to the post date when you schedule one. If there aren't enough ranked lists for a slot, post an extra race
-in that slot instead (never invent a ranking), and add new unranked lists (5 game names each, family friendly, never
-used before) to the file and to Needs Nick so he can rank them; keep at least 8 unranked lists waiting.
+in that slot instead (never invent a ranking). Keep at least 20 unranked lists waiting: make them with
+python3 newlists.py --count <n> --last-race <highest race ID made> and list them in Needs Nick so he can rank them.
+Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race;
+newlists.py checks that and skips the names in "skip_names" (not family friendly). Add a name there if it isn't.
 Title: "Rank These Horse Names! DOS Horse Racing". Caption line 1: "Ranking 5 horse names from DOS Horse Racing. Where did
 we go wrong? Are there any other good race horse names we should add to the game?" (vary a little).
 
