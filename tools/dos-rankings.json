@@ -1242,6 +1242,186 @@
         "Money Right"
       ],
       "used": null
+    },
+    {
+      "id": 70,
+      "names": [
+        "Pattern Analysis",
+        "Daily Habits",
+        "Paper Weight",
+        "Win That Game",
+        "Drum Drum Drum"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 71,
+      "names": [
+        "Modern Music",
+        "Metropolis Man",
+        "Stuck In A Pickle",
+        "Round About Way",
+        "Honing In"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 72,
+      "names": [
+        "Crouching Tiger",
+        "Molten Odyssey",
+        "Pesto Pasta",
+        "Frozen Fury",
+        "Bottle Cap Boy"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 73,
+      "names": [
+        "Ultimate Judgement",
+        "Hay Bail Boy",
+        "Syrup Station",
+        "Easy Street",
+        "Southern Hospitality"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 74,
+      "names": [
+        "Extremespeed",
+        "Lonesome Pride",
+        "Blue Ocean",
+        "Scarlet Echo",
+        "Platinum Record"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 75,
+      "names": [
+        "Hasty Road",
+        "Last Tiger",
+        "Cunning Wildcard",
+        "Case Closed",
+        "Weathered Bandit"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 76,
+      "names": [
+        "Sidewinder",
+        "Johnny Skedaddle",
+        "Star Racer",
+        "Electric Maverick",
+        "Maxine Manor"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 77,
+      "names": [
+        "Eyes Wide Open",
+        "Shark Attack",
+        "Touchdown",
+        "Rose Crystal",
+        "Morning Coffee"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 78,
+      "names": [
+        "Validated",
+        "Techno Bug",
+        "Food Coma",
+        "Pronto Pacer",
+        "Sly Fox"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 79,
+      "names": [
+        "Split Time",
+        "Bounding Home",
+        "Restless Comet",
+        "Boxed Out",
+        "Runaway Train"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 80,
+      "names": [
+        "Nothing But The Truth",
+        "Funny Business",
+        "Shadow Matter",
+        "Tap It In",
+        "Cats Meow"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 81,
+      "names": [
+        "Shining Moment",
+        "Heavy Handed",
+        "Up All Night",
+        "Golden Goose",
+        "Karaoke Nights"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 82,
+      "names": [
+        "Iron Sam",
+        "Whammy",
+        "Debonair Blanc",
+        "Cotton Eye'd Joe",
+        "First Fiddle"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 83,
+      "names": [
+        "Gone Fishing",
+        "Slow Mow",
+        "Old Bones",
+        "Counterfactual",
+        "Fresh Bread"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 84,
+      "names": [
+        "Carrot Cake",
+        "Plot Twist",
+        "Pirate Treasure",
+        "Warranted Success",
+        "Dirty Detective"
+      ],
+      "ranking": null,
+      "used": null
     }
   ]
 }
