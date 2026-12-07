@@ -88,6 +88,19 @@ Nick on v2: "much better", but:
   Capybarga side and 3/4 back all match. The model/<rival>-model-sheet.png files and rivals/<name>-v*.png are retired.
 - Rule added to PRODUCTION.md: game art is the model; side-by-side check before use.
 
+## Cut v4 (Dec 7, waiting on Nick): tests/test4-cut-v4.mp4, 9.4 s, built by cut_v4.py
+Nick: "they look much better redone. Make sure you do not stop doing things until they look completely right please."
+- Every drawing is now drawn from game art and checked side by side:
+  - rivals/fidelity/: croaket-side, thuddie-back34, capybarga-back34, snaipple-front, mossquack-side (+ unused views).
+  - plotter2/: hook close-ups (h1-ready, h0-dip, h2s-smear, h3o-over, h3-salute master, h4-notice, l1-squash, h5-lick1,
+    l2-stretch, h6-lick2), back view on plate (b1-back-plate master, b2-stretch, b3-squash, b4-lick1, b5-lick2),
+    seated (k0-stare master, k1-surprise, k2/k3-lick, k4-drool), belly rumble (r1-left, r2-right).
+  - Old drawings in shots/s01..s04, keys/, model/*rival sheets and rivals/*-v*.png are retired (kept for history).
+- Fixes found in checking: Plotter hovered over the plate in the reverse shots (the drawn game-art shadow) -> shadow
+  dropped, body seated, contact shadow added; salute hand sat under the Shorts buttons -> character moved left;
+  title and captions centered on the safe area; Mossquack pulled in from the frame edge.
+- Snaipple only has her front view so far (no close-ups needed yet).
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.

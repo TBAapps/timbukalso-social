@@ -49,7 +49,10 @@ Read PLAYBOOK.md first (rule 0: viewer-first; promise, deliver in 1 to 3 s, exce
 - Voices: Harry is locked (tools/characters/README.md). Pritter voices: fal google/gemini-3.8-flash-tts,
   isAiGenerated true. Never fake Nick's voice.
 - Sound effects: fal elevenlabs/sound-effects/v3 (note: "slurp/lick" prompts got blocked once; reword).
-- Compositing: PIL frames piped to ffmpeg, 1080x1920, 30 fps, safe area y 230 to 1470, x 60 to 900.
+- Compositing: PIL frames piped to ffmpeg, 1080x1920, 24 fps for cartoon shows, safe area y 230 to 1470, x 60 to 900.
+  Center text on the safe area (x = 480), not the frame, and keep gestures that matter left of x 900 (Shorts buttons).
+- Game-art style draws a soft shadow under characters: drop it and add a contact shadow where they touch the ground,
+  or they look like they hover.
 - Watching reference videos: extract frames with ffmpeg (e.g. 4 fps contact sheets) and view them, and transcribe
   the audio with fal-ai/elevenlabs/speech-to-text/scribe-v2.
 
