@@ -30,6 +30,7 @@ scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
 Topics used so far: by cuteness (Sat Dec 5), as a pet (Sun Dec 6, an extra one Nick asked for).
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
 
+**STOPPED (Nick, Dec 7: people don't like them). Do not make or post color-ins.** The notes below are kept only for reference.
 **"Relax And Color With Pritters"** (color-in, Nick Dec 3: the cozy, hyper-satisfying one, about 34 s):
 a big wiggling "RELAX AND COLOR" for the first second (stops the scroll), then a white page with a black-and-white Pritter under the fun title "Relax And Color With Pritters"; a brush colors it in with diagonal strokes, one area at a
 time, inside the lines (25 s). At 12 s a "Pritter lore" card (card lore from pritters.json, the Pritter's own name hidden
@@ -46,8 +47,8 @@ Optional voiceover from Nick: `--voice file.m4a [--voice-at 0.6] [--seconds N]` 
 Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Auroral?") and `lore` ("Did you know?").
 
 ## Daily lineup (Nick, Dec 3)
-- 12:00 PM Relax And Color · 6:00 PM "Which Pritter is that?" · 8:00 PM "Can you name this Pritter?"
-- Saturday adds the tier list at 11:00 AM, and the color-in moves to 3:00 PM.
+- 12:00 PM (open slot: no color-in, Nick Dec 7) · 6:00 PM "Which Pritter is that?" · 8:00 PM "Can you name this Pritter?"
+- Saturday adds the tier list at 11:00 AM.
 - Guessing videos: two a day, never the same Pritter twice. Pond base forms first, then the other areas' base forms
   (secret forms mostly share their base's outline, so they're a poor guess; use them in the color-in instead).
 - Each guessing type answers YESTERDAY's video of the SAME type (Nick, Dec 3): the "which" end screen shows yesterday's
