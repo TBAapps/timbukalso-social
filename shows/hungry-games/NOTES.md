@@ -81,6 +81,13 @@ Nick on v2: "much better", but:
 - To fix: Snaipple's expression row came out as a pink bunny (redo before any Snaipple close-up). Rivals are
   held drawings for now (they need idle and charge drawings next). Reverse shot uses set/bg-c2-reverse.png (no plates).
 
+## Nick on cut v3 (Dec 7): "tbh none of the characters match their actual pritter art"
+- Cause: the model sheets were made by restyling each Pritter to Plotter's show sheet in one shared sitting pose, so
+  they all became the same chubby template. Plotter's shot 1 close-ups also stretched him into a tall otter.
+- Fix tested: views drawn straight from the game art alone (rivals/fidelity/, compare.png): Croaket, Thuddie,
+  Capybarga side and 3/4 back all match. The model/<rival>-model-sheet.png files and rivals/<name>-v*.png are retired.
+- Rule added to PRODUCTION.md: game art is the model; side-by-side check before use.
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.

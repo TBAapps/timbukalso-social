@@ -13,6 +13,14 @@ Read PLAYBOOK.md first (rule 0: viewer-first; promise, deliver in 1 to 3 s, exce
   not the camera), and the set must sell the premise at a glance.
 - 30 to 60 s for a full episode. Quality over speed.
 
+## Characters must match their game art (Nick, Dec 7: "none of the characters match their actual pritter art")
+- The game art (pritters repo, branch v2, assets/pritters/Base/<Name>.png) IS the model. Draw every new view or pose
+  by editing the game art itself, with only that one image as input: "redraw THIS EXACT character ... only the angle
+  / pose changes", naming the proportions that make it recognizable (Croaket's long cricket legs, Thuddie's giant tail,
+  Capybarga's long low body and deck). Never restyle to another character's sheet; never force a shared pose.
+- Before a drawing goes into a shot, put it side by side with the game art (contact sheet) and check silhouette,
+  proportions, colors, line weight and texture. If it drifts, redraw it.
+
 ## How things move: the 90s TV-cartoon standard (Nick, Dec 7: "excellent hand drawn animation not the usual AI video")
 - 24 fps, every drawing held at least 2 frames (on 2s). Uneven timing: fast moves (2 to 4 frames), long holds.
 - Big moves go anticipation -> smear -> overshoot -> settle. Draw each of those as its own drawing.
