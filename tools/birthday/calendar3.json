@@ -1,0 +1,3662 @@
+[
+{
+"m": 1,
+"dd": 1,
+"date": "Jan 1",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Fluttercan",
+"why": "carries water to thirsty flowers",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 2,
+"date": "Jan 2",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Strideon",
+"why": "so careful it never leaves a ripple",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 3,
+"date": "Jan 3",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Kiemeleon",
+"why": "adapts perfectly to wherever it is",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 4,
+"date": "Jan 4",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Lodgel",
+"why": "builds its lodge until it pokes through the lake",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 5,
+"date": "Jan 5",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Owhalis",
+"why": "works both underwater and under the sand",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 6,
+"date": "Jan 6",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Killiwink",
+"why": "waits years, ready the moment rain comes",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 7,
+"date": "Jan 7",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Chelomel",
+"why": "walks the long way between oases without complaint",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 8,
+"date": "Jan 8",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Skimeow",
+"why": "walks over water and sand without a fuss",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 9,
+"date": "Jan 9",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Uromite",
+"why": "sluggish at night, sunny by day",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 10,
+"date": "Jan 10",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Plecorkle",
+"why": "keeps it simple: surface, breathe, repeat",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 11,
+"date": "Jan 11",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Sprinxy",
+"why": "rests like a royal statue",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 12,
+"date": "Jan 12",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Paleogeon",
+"why": "older than the village, and wiser too",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 13,
+"date": "Jan 13",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Mummussel",
+"why": "some are thousands of years old",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 14,
+"date": "Jan 14",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Geneel",
+"why": "lives in its lamp and likes it there",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 15,
+"date": "Jan 15",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Welapid",
+"why": "lets the breeze carry it, no rush",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 16,
+"date": "Jan 16",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Silarage",
+"why": "shapeshifts to protect the oasis",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 17,
+"date": "Jan 17",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Scorpiray",
+"why": "watch your step around this one",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 18,
+"date": "Jan 18",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Belboggan",
+"why": "belly-slides into the pond during storms",
+"kind": "personal"
+},
+{
+"m": 1,
+"dd": 19,
+"date": "Jan 19",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Nibnile",
+"why": "looks cute, has a temper",
+"kind": "home sign"
+},
+{
+"m": 1,
+"dd": 20,
+"date": "Jan 20",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Crawbabble",
+"why": "its bubbles literally babble",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 21,
+"date": "Jan 21",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Thuddie",
+"why": "talks to friends five miles away",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 22,
+"date": "Jan 22",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Splirt",
+"why": "spits little bursts all day long",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 23,
+"date": "Jan 23",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Squecho",
+"why": "the friendliest Pritter there is",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 24,
+"date": "Jan 24",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Croaket",
+"why": "sings in a whole chorus every night",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 25,
+"date": "Jan 25",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Flipple",
+"why": "does flips just to make a splash",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 26,
+"date": "Jan 26",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Driplet",
+"why": "never goes anywhere without its crew",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 27,
+"date": "Jan 27",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Stildy",
+"why": "stilt legs, springs onto anything",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 28,
+"date": "Jan 28",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Skeetiny",
+"why": "can't resist checking out every lantern",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 29,
+"date": "Jan 29",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Gupgulp",
+"why": "big mouth, tries everything that floats by",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 30,
+"date": "Jan 30",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Mermatee",
+"why": "gentle, and sailors tell stories about it",
+"kind": ""
+},
+{
+"m": 1,
+"dd": 31,
+"date": "Jan 31",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Shrimpington",
+"why": "dressed in a tuxedo, always",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 1,
+"date": "Feb 1",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Peartle",
+"why": "its shells get made into jewelry",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 2,
+"date": "Feb 2",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Mistwisp",
+"why": "nearly invisible, does its own thing",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 3,
+"date": "Feb 3",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Gillzard",
+"why": "basks in the sun, then vanishes",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 4,
+"date": "Feb 4",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Deweaver",
+"why": "builds dew-drop webs to keep its babies safe",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 5,
+"date": "Feb 5",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Plotter",
+"why": "steals lunchboxes and gets away with it",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 6,
+"date": "Feb 6",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Mossquack",
+"why": "you never see it coming until it quacks",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 7,
+"date": "Feb 7",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Frostong",
+"why": "plays the Snow Songs with its legs",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 8,
+"date": "Feb 8",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Balllooon",
+"why": "dunk it and it pops right back up",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 9,
+"date": "Feb 9",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Flyflake",
+"why": "no two ever look the same",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 10,
+"date": "Feb 10",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Leviatitan",
+"why": "no one knows if it's even real",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 11,
+"date": "Feb 11",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Xolmander",
+"why": "its slime might heal you",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 12,
+"date": "Feb 12",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Kelpromancer",
+"why": "wears a kelp robe and does magic",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 13,
+"date": "Feb 13",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Snapsand",
+"why": "gets mischievous the moment it's bored",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 14,
+"date": "Feb 14",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Haibyss",
+"why": "scary face, totally harmless",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 15,
+"date": "Feb 15",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Blizzbulb",
+"why": "carries a snow globe on its tail",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 16,
+"date": "Feb 16",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Platypal",
+"why": "treats every angler like a best friend",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 17,
+"date": "Feb 17",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Currentail",
+"why": "brings good fortune to anyone who sees it",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 18,
+"date": "Feb 18",
+"sign": "Aquarius",
+"element": "Air",
+"pritter": "Shoral",
+"why": "slow, steady and untouchable",
+"kind": "home sign"
+},
+{
+"m": 2,
+"dd": 19,
+"date": "Feb 19",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Gloocadd",
+"why": "carries its little igloo home everywhere",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 20,
+"date": "Feb 20",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Sapphish",
+"why": "everyone's first pet, sweet and loyal",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 21,
+"date": "Feb 21",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Snaipple",
+"why": "tucks its eggs safely above the waterline",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 22,
+"date": "Feb 22",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Ptarmitten",
+"why": "always keeps itself warm and cozy",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 23,
+"date": "Feb 23",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Tuleconda",
+"why": "looks just like a branch, nobody knows it's there",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 24,
+"date": "Feb 24",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Slippreed",
+"why": "hides by swaying in the reeds",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 25,
+"date": "Feb 25",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Lunaflage",
+"why": "only comes out under a bright moon",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 26,
+"date": "Feb 26",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Desirbis",
+"why": "fluffy tail, blends into the snow",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 27,
+"date": "Feb 27",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Glacemy",
+"why": "shrinks in summer, grows all winter",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 28,
+"date": "Feb 28",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Pupine",
+"why": "makes golden sap to stay warm inside",
+"kind": ""
+},
+{
+"m": 2,
+"dd": 29,
+"date": "Feb 29",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Sareva",
+"why": "the rarest birthday gets the rarest Pritter: Elder Harry's old racehorse",
+"kind": "special"
+},
+{
+"m": 3,
+"dd": 1,
+"date": "Mar 1",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Grimmator",
+"why": "hooded and silent; best not be the one it's looking for",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 2,
+"date": "Mar 2",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Estryx",
+"why": "sees everything; nothing gets past it",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 3,
+"date": "Mar 3",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Gargrin",
+"why": "always grinning, and you never know why",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 4,
+"date": "Mar 4",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Murkelpie",
+"why": "those who ride it never agree on what they saw",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 5,
+"date": "Mar 5",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Wampurros",
+"why": "everyone's heard it, no one's seen it",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 6,
+"date": "Mar 6",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Trisnog",
+"why": "no one understands what it truly is",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 7,
+"date": "Mar 7",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Crunchal",
+"why": "snaps at anything that gets too close",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 8,
+"date": "Mar 8",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Quillcicle",
+"why": "covered in spikes that never melt",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 9,
+"date": "Mar 9",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Pikeaxe",
+"why": "breaks through ice like it's nothing",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 10,
+"date": "Mar 10",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Snowiggle",
+"why": "drills right through whatever's in the way",
+"kind": ""
+},
+{
+"m": 3,
+"dd": 11,
+"date": "Mar 11",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Sloopire",
+"why": "swoops over the swamp at dusk",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 12,
+"date": "Mar 12",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Verterridle",
+"why": "may never grow old",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 13,
+"date": "Mar 13",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Slithice",
+"why": "slips through the cracks like it's made of ice",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 14,
+"date": "Mar 14",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Mucklog",
+"why": "appears for travelers who are lost",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 15,
+"date": "Mar 15",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Aroughcun",
+"why": "careful, clever fingers for everything",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 16,
+"date": "Mar 16",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Brrbot",
+"why": "stays in its calm cold corner, never bothered",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 17,
+"date": "Mar 17",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Zoggy",
+"why": "takes little hops, carrying a lot",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 18,
+"date": "Mar 18",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Baikalusud",
+"why": "rules the deepest, darkest waters",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 19,
+"date": "Mar 19",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Bubow",
+"why": "drills right through the ice to get what it wants",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 20,
+"date": "Mar 20",
+"sign": "Pisces",
+"element": "Water",
+"pritter": "Lemunk",
+"why": "a presence you will never forget",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 21,
+"date": "Mar 21",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Eruptile",
+"why": "rides geyser blasts into the sky just to see what happens",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 22,
+"date": "Mar 22",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Plunderch",
+"why": "scrappy, raids first and asks questions never",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 23,
+"date": "Mar 23",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Skippud",
+"why": "hops into everything with a huge grin",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 24,
+"date": "Mar 24",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Parvoso",
+"why": "tiny body, huge attitude when crossed",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 25,
+"date": "Mar 25",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Thermango",
+"why": "flame feathers and barely feels the heat",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 26,
+"date": "Mar 26",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Cichlidoscope",
+"why": "every color of the rainbow, all at once",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 27,
+"date": "Mar 27",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Flittargon",
+"why": "small, spiky and shoots flames when pushed",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 28,
+"date": "Mar 28",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Crouger",
+"why": "lives on the steepest slopes, uneven legs and all",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 29,
+"date": "Mar 29",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Sintonata",
+"why": "so loud it sounds like an eruption",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 30,
+"date": "Mar 30",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Steamarm",
+"why": "whistles the warning before anyone else will say it",
+"kind": "home sign"
+},
+{
+"m": 3,
+"dd": 31,
+"date": "Mar 31",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Prismoth",
+"why": "the pools got their colors from its wing dust",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 1,
+"date": "Apr 1",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Helioral",
+"why": "soaks up the sun all day and glows all night",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 2,
+"date": "Apr 2",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Newmber",
+"why": "glows brighter the hotter things get",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 3,
+"date": "Apr 3",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Fernobelly",
+"why": "gives away its warmest rocks",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 4,
+"date": "Apr 4",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Sprish",
+"why": "glittering, and a little dramatic in a breeze",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 5,
+"date": "Apr 5",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Flot",
+"why": "swat at it and it just floats higher",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 6,
+"date": "Apr 6",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Ketteel",
+"why": "whistles louder and louder so everyone hears",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 7,
+"date": "Apr 7",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Dracorno",
+"why": "guards the sacred pools from anyone",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 8,
+"date": "Apr 8",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Smichar",
+"why": "its ancestors started the whole population",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 9,
+"date": "Apr 9",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Wasbar",
+"why": "most comfortable where it's harshest",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 10,
+"date": "Apr 10",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Dytiscald",
+"why": "an exceptional swimmer, always on the move",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 11,
+"date": "Apr 11",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Fuegorber",
+"why": "its webs sparkle like fire in the sun",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 12,
+"date": "Apr 12",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Crotaley",
+"why": "you can hear it coming from across the pond",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 13,
+"date": "Apr 13",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Calderon",
+"why": "only rises to stir up giant storms",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 14,
+"date": "Apr 14",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Fizzleech",
+"why": "constantly fizzing, can't sit still",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 15,
+"date": "Apr 15",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Sulfins",
+"why": "smells like rotten eggs and does not care",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 16,
+"date": "Apr 16",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Pyrobiid",
+"why": "red-hot, and no two look alike",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 17,
+"date": "Apr 17",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Orcanine",
+"why": "a giant hunter in the water, a howling beast on land",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 18,
+"date": "Apr 18",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Pipesc",
+"why": "keeps the pools clean for everyone",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 19,
+"date": "Apr 19",
+"sign": "Aries",
+"element": "Fire",
+"pritter": "Geodillo",
+"why": "looks like a plain rock until you see its sparkly belly",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 20,
+"date": "Apr 20",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Fluttercan",
+"why": "carries water to thirsty flowers",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 21,
+"date": "Apr 21",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Strideon",
+"why": "so careful it never leaves a ripple",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 22,
+"date": "Apr 22",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Kiemeleon",
+"why": "adapts perfectly to wherever it is",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 23,
+"date": "Apr 23",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Lodgel",
+"why": "builds its lodge until it pokes through the lake",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 24,
+"date": "Apr 24",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Owhalis",
+"why": "works both underwater and under the sand",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 25,
+"date": "Apr 25",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Killiwink",
+"why": "waits years, ready the moment rain comes",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 26,
+"date": "Apr 26",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Chelomel",
+"why": "walks the long way between oases without complaint",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 27,
+"date": "Apr 27",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Skimeow",
+"why": "walks over water and sand without a fuss",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 28,
+"date": "Apr 28",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Uromite",
+"why": "sluggish at night, sunny by day",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 29,
+"date": "Apr 29",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Plecorkle",
+"why": "keeps it simple: surface, breathe, repeat",
+"kind": ""
+},
+{
+"m": 4,
+"dd": 30,
+"date": "Apr 30",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Fountauro",
+"why": "makes a watering hole anywhere it wants",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 1,
+"date": "May 1",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Sprinxy",
+"why": "rests like a royal statue",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 2,
+"date": "May 2",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Paleogeon",
+"why": "older than the village, and wiser too",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 3,
+"date": "May 3",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Mummussel",
+"why": "some are thousands of years old",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 4,
+"date": "May 4",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Geneel",
+"why": "lives in its lamp and likes it there",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 5,
+"date": "May 5",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Auroral Sapphish",
+"why": "a secret-form birthday: only one day a year",
+"kind": "secret form"
+},
+{
+"m": 5,
+"dd": 6,
+"date": "May 6",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Welapid",
+"why": "lets the breeze carry it, no rush",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 7,
+"date": "May 7",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Silarage",
+"why": "shapeshifts to protect the oasis",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 8,
+"date": "May 8",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Scorpiray",
+"why": "watch your step around this one",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 9,
+"date": "May 9",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Snapsand",
+"why": "gets mischievous the moment it's bored",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 10,
+"date": "May 10",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Nibnile",
+"why": "looks cute, has a temper",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 11,
+"date": "May 11",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Capybarga",
+"why": "so calm everyone rides on its back",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 12,
+"date": "May 12",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Padapoto",
+"why": "floats around doing nothing, happily",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 13,
+"date": "May 13",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Canteeflo",
+"why": "keeps a full belly for later, always",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 14,
+"date": "May 14",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Rowepede",
+"why": "rows in perfect rhythm, every time",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 15,
+"date": "May 15",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Scarabubble",
+"why": "hides snacks in sand balls for later",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 16,
+"date": "May 16",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Shnozer",
+"why": "finds water where nobody else can",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 17,
+"date": "May 17",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Ibiscus",
+"why": "fans out its flower crest to show off",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 18,
+"date": "May 18",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Wooskel",
+"why": "anglers try to catch it by hand; it usually wins",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 19,
+"date": "May 19",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Gravelion",
+"why": "waits months perfectly still to get its way",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 20,
+"date": "May 20",
+"sign": "Taurus",
+"element": "Earth",
+"pritter": "Woolchot",
+"why": "the curlier the horns, the better, and it knows it",
+"kind": "home sign"
+},
+{
+"m": 5,
+"dd": 21,
+"date": "May 21",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Mermatee",
+"why": "gentle, and sailors tell stories about it",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 22,
+"date": "May 22",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Shrimpington",
+"why": "dressed in a tuxedo, always",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 23,
+"date": "May 23",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Peartle",
+"why": "its shells get made into jewelry",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 24,
+"date": "May 24",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Mistwisp",
+"why": "nearly invisible, does its own thing",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 25,
+"date": "May 25",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Gillzard",
+"why": "basks in the sun, then vanishes",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 26,
+"date": "May 26",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Deweaver",
+"why": "builds dew-drop webs to keep its babies safe",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 27,
+"date": "May 27",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Plotter",
+"why": "steals lunchboxes and gets away with it",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 28,
+"date": "May 28",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Mossquack",
+"why": "you never see it coming until it quacks",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 29,
+"date": "May 29",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Frostong",
+"why": "plays the Snow Songs with its legs",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 30,
+"date": "May 30",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Balllooon",
+"why": "dunk it and it pops right back up",
+"kind": ""
+},
+{
+"m": 5,
+"dd": 31,
+"date": "May 31",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Flyflake",
+"why": "no two ever look the same",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 1,
+"date": "Jun 1",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Leviatitan",
+"why": "no one knows if it's even real",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 2,
+"date": "Jun 2",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Xolmander",
+"why": "its slime might heal you",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 3,
+"date": "Jun 3",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Kelpromancer",
+"why": "wears a kelp robe and does magic",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 4,
+"date": "Jun 4",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Belboggan",
+"why": "belly-slides into the pond during storms",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 5,
+"date": "Jun 5",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Underworld Eruptile",
+"why": "a secret-form birthday: only one day a year",
+"kind": "secret form"
+},
+{
+"m": 6,
+"dd": 6,
+"date": "Jun 6",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Haibyss",
+"why": "scary face, totally harmless",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 7,
+"date": "Jun 7",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Blizzbulb",
+"why": "carries a snow globe on its tail",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 8,
+"date": "Jun 8",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Platypal",
+"why": "treats every angler like a best friend",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 9,
+"date": "Jun 9",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Currentail",
+"why": "brings good fortune to anyone who sees it",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 10,
+"date": "Jun 10",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Shoral",
+"why": "slow, steady and untouchable",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 11,
+"date": "Jun 11",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Crawbabble",
+"why": "its bubbles literally babble",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 12,
+"date": "Jun 12",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Thuddie",
+"why": "talks to friends five miles away",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 13,
+"date": "Jun 13",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Splirt",
+"why": "spits little bursts all day long",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 14,
+"date": "Jun 14",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Squecho",
+"why": "the friendliest Pritter there is",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 15,
+"date": "Jun 15",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Croaket",
+"why": "sings in a whole chorus every night",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 16,
+"date": "Jun 16",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Flipple",
+"why": "does flips just to make a splash",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 17,
+"date": "Jun 17",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Driplet",
+"why": "never goes anywhere without its crew",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 18,
+"date": "Jun 18",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Stildy",
+"why": "stilt legs, springs onto anything",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 19,
+"date": "Jun 19",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Skeetiny",
+"why": "can't resist checking out every lantern",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 20,
+"date": "Jun 20",
+"sign": "Gemini",
+"element": "Air",
+"pritter": "Gupgulp",
+"why": "big mouth, tries everything that floats by",
+"kind": "home sign"
+},
+{
+"m": 6,
+"dd": 21,
+"date": "Jun 21",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Phylux",
+"why": "born on the longest day: the Guardian of light",
+"kind": "special"
+},
+{
+"m": 6,
+"dd": 22,
+"date": "Jun 22",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Grimmator",
+"why": "hooded and silent; best not be the one it's looking for",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 23,
+"date": "Jun 23",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Estryx",
+"why": "sees everything; nothing gets past it",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 24,
+"date": "Jun 24",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Gargrin",
+"why": "always grinning, and you never know why",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 25,
+"date": "Jun 25",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Murkelpie",
+"why": "those who ride it never agree on what they saw",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 26,
+"date": "Jun 26",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Wampurros",
+"why": "everyone's heard it, no one's seen it",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 27,
+"date": "Jun 27",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Trisnog",
+"why": "no one understands what it truly is",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 28,
+"date": "Jun 28",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Crunchal",
+"why": "snaps at anything that gets too close",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 29,
+"date": "Jun 29",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Quillcicle",
+"why": "covered in spikes that never melt",
+"kind": ""
+},
+{
+"m": 6,
+"dd": 30,
+"date": "Jun 30",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Pikeaxe",
+"why": "breaks through ice like it's nothing",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 1,
+"date": "Jul 1",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Snowiggle",
+"why": "drills right through whatever's in the way",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 2,
+"date": "Jul 2",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Sloopire",
+"why": "swoops over the swamp at dusk",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 3,
+"date": "Jul 3",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Verterridle",
+"why": "may never grow old",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 4,
+"date": "Jul 4",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Slithice",
+"why": "slips through the cracks like it's made of ice",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 5,
+"date": "Jul 5",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Mucklog",
+"why": "appears for travelers who are lost",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 6,
+"date": "Jul 6",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Aroughcun",
+"why": "careful, clever fingers for everything",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 7,
+"date": "Jul 7",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Auroral Capybarga",
+"why": "a secret-form birthday: only one day a year",
+"kind": "secret form"
+},
+{
+"m": 7,
+"dd": 8,
+"date": "Jul 8",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Brrbot",
+"why": "stays in its calm cold corner, never bothered",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 9,
+"date": "Jul 9",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Zoggy",
+"why": "takes little hops, carrying a lot",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 10,
+"date": "Jul 10",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Baikalusud",
+"why": "rules the deepest, darkest waters",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 11,
+"date": "Jul 11",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Bubow",
+"why": "drills right through the ice to get what it wants",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 12,
+"date": "Jul 12",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Lemunk",
+"why": "a presence you will never forget",
+"kind": ""
+},
+{
+"m": 7,
+"dd": 13,
+"date": "Jul 13",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Gloocadd",
+"why": "carries its little igloo home everywhere",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 14,
+"date": "Jul 14",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Sapphish",
+"why": "everyone's first pet, sweet and loyal",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 15,
+"date": "Jul 15",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Snaipple",
+"why": "tucks its eggs safely above the waterline",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 16,
+"date": "Jul 16",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Ptarmitten",
+"why": "always keeps itself warm and cozy",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 17,
+"date": "Jul 17",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Tuleconda",
+"why": "looks just like a branch, nobody knows it's there",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 18,
+"date": "Jul 18",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Slippreed",
+"why": "hides by swaying in the reeds",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 19,
+"date": "Jul 19",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Lunaflage",
+"why": "only comes out under a bright moon",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 20,
+"date": "Jul 20",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Desirbis",
+"why": "fluffy tail, blends into the snow",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 21,
+"date": "Jul 21",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Glacemy",
+"why": "shrinks in summer, grows all winter",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 22,
+"date": "Jul 22",
+"sign": "Cancer",
+"element": "Water",
+"pritter": "Pupine",
+"why": "makes golden sap to stay warm inside",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 23,
+"date": "Jul 23",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Prismoth",
+"why": "the pools got their colors from its wing dust",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 24,
+"date": "Jul 24",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Helioral",
+"why": "soaks up the sun all day and glows all night",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 25,
+"date": "Jul 25",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Newmber",
+"why": "glows brighter the hotter things get",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 26,
+"date": "Jul 26",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Fernobelly",
+"why": "gives away its warmest rocks",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 27,
+"date": "Jul 27",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Sprish",
+"why": "glittering, and a little dramatic in a breeze",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 28,
+"date": "Jul 28",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Flot",
+"why": "swat at it and it just floats higher",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 29,
+"date": "Jul 29",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Ketteel",
+"why": "whistles louder and louder so everyone hears",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 30,
+"date": "Jul 30",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Dracorno",
+"why": "guards the sacred pools from anyone",
+"kind": "home sign"
+},
+{
+"m": 7,
+"dd": 31,
+"date": "Jul 31",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Smichar",
+"why": "its ancestors started the whole population",
+"kind": "home sign"
+},
+{
+"m": 8,
+"dd": 1,
+"date": "Aug 1",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Wasbar",
+"why": "most comfortable where it's harshest",
+"kind": "home sign"
+},
+{
+"m": 8,
+"dd": 2,
+"date": "Aug 2",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Dytiscald",
+"why": "an exceptional swimmer, always on the move",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 3,
+"date": "Aug 3",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Fuegorber",
+"why": "its webs sparkle like fire in the sun",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 4,
+"date": "Aug 4",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Crotaley",
+"why": "you can hear it coming from across the pond",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 5,
+"date": "Aug 5",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Calderon",
+"why": "only rises to stir up giant storms",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 6,
+"date": "Aug 6",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Fizzleech",
+"why": "constantly fizzing, can't sit still",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 7,
+"date": "Aug 7",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Plecorkle",
+"why": "keeps it simple: surface, breathe, repeat",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 8,
+"date": "Aug 8",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Sulfins",
+"why": "smells like rotten eggs and does not care",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 9,
+"date": "Aug 9",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Pyrobiid",
+"why": "red-hot, and no two look alike",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 10,
+"date": "Aug 10",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Orcanine",
+"why": "a giant hunter in the water, a howling beast on land",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 11,
+"date": "Aug 11",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Pipesc",
+"why": "keeps the pools clean for everyone",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 12,
+"date": "Aug 12",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Geodillo",
+"why": "looks like a plain rock until you see its sparkly belly",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 13,
+"date": "Aug 13",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Eruptile",
+"why": "rides geyser blasts into the sky just to see what happens",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 14,
+"date": "Aug 14",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Plunderch",
+"why": "scrappy, raids first and asks questions never",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 15,
+"date": "Aug 15",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Skippud",
+"why": "hops into everything with a huge grin",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 16,
+"date": "Aug 16",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Parvoso",
+"why": "tiny body, huge attitude when crossed",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 17,
+"date": "Aug 17",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Thermango",
+"why": "flame feathers and barely feels the heat",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 18,
+"date": "Aug 18",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Cichlidoscope",
+"why": "every color of the rainbow, all at once",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 19,
+"date": "Aug 19",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Flittargon",
+"why": "small, spiky and shoots flames when pushed",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 20,
+"date": "Aug 20",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Crouger",
+"why": "lives on the steepest slopes, uneven legs and all",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 21,
+"date": "Aug 21",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Sintonata",
+"why": "so loud it sounds like an eruption",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 22,
+"date": "Aug 22",
+"sign": "Leo",
+"element": "Fire",
+"pritter": "Steamarm",
+"why": "whistles the warning before anyone else will say it",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 23,
+"date": "Aug 23",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Fountauro",
+"why": "makes a watering hole anywhere it wants",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 24,
+"date": "Aug 24",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Sprinxy",
+"why": "rests like a royal statue",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 25,
+"date": "Aug 25",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Paleogeon",
+"why": "older than the village, and wiser too",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 26,
+"date": "Aug 26",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Mummussel",
+"why": "some are thousands of years old",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 27,
+"date": "Aug 27",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Geneel",
+"why": "lives in its lamp and likes it there",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 28,
+"date": "Aug 28",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Welapid",
+"why": "lets the breeze carry it, no rush",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 29,
+"date": "Aug 29",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Silarage",
+"why": "shapeshifts to protect the oasis",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 30,
+"date": "Aug 30",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Scorpiray",
+"why": "watch your step around this one",
+"kind": ""
+},
+{
+"m": 8,
+"dd": 31,
+"date": "Aug 31",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Snapsand",
+"why": "gets mischievous the moment it's bored",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 1,
+"date": "Sep 1",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Nibnile",
+"why": "looks cute, has a temper",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 2,
+"date": "Sep 2",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Capybarga",
+"why": "so calm everyone rides on its back",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 3,
+"date": "Sep 3",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Padapoto",
+"why": "floats around doing nothing, happily",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 4,
+"date": "Sep 4",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Canteeflo",
+"why": "keeps a full belly for later, always",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 5,
+"date": "Sep 5",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Rowepede",
+"why": "rows in perfect rhythm, every time",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 6,
+"date": "Sep 6",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Scarabubble",
+"why": "hides snacks in sand balls for later",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 7,
+"date": "Sep 7",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Strideon",
+"why": "so careful it never leaves a ripple",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 8,
+"date": "Sep 8",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Shnozer",
+"why": "finds water where nobody else can",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 9,
+"date": "Sep 9",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Ibiscus",
+"why": "fans out its flower crest to show off",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 10,
+"date": "Sep 10",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Wooskel",
+"why": "anglers try to catch it by hand; it usually wins",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 11,
+"date": "Sep 11",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Gravelion",
+"why": "waits months perfectly still to get its way",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 12,
+"date": "Sep 12",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Woolchot",
+"why": "the curlier the horns, the better, and it knows it",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 13,
+"date": "Sep 13",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Fluttercan",
+"why": "carries water to thirsty flowers",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 14,
+"date": "Sep 14",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Auroral Parvoso",
+"why": "a personal pick: the Auroral form of Parvoso",
+"kind": "personal"
+},
+{
+"m": 9,
+"dd": 15,
+"date": "Sep 15",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Kiemeleon",
+"why": "adapts perfectly to wherever it is",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 16,
+"date": "Sep 16",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Lodgel",
+"why": "builds its lodge until it pokes through the lake",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 17,
+"date": "Sep 17",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Owhalis",
+"why": "works both underwater and under the sand",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 18,
+"date": "Sep 18",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Killiwink",
+"why": "waits years, ready the moment rain comes",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 19,
+"date": "Sep 19",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Chelomel",
+"why": "walks the long way between oases without complaint",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 20,
+"date": "Sep 20",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Skimeow",
+"why": "walks over water and sand without a fuss",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 21,
+"date": "Sep 21",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Uromite",
+"why": "sluggish at night, sunny by day",
+"kind": "home sign"
+},
+{
+"m": 9,
+"dd": 22,
+"date": "Sep 22",
+"sign": "Virgo",
+"element": "Earth",
+"pritter": "Sareva",
+"why": "Elder Harry's old racehorse, inspired by Nick's dad's and grandpa's racehorse",
+"kind": "personal"
+},
+{
+"m": 9,
+"dd": 23,
+"date": "Sep 23",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Flyflake",
+"why": "no two ever look the same",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 24,
+"date": "Sep 24",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Leviatitan",
+"why": "no one knows if it's even real",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 25,
+"date": "Sep 25",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Xolmander",
+"why": "its slime might heal you",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 26,
+"date": "Sep 26",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Kelpromancer",
+"why": "wears a kelp robe and does magic",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 27,
+"date": "Sep 27",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Belboggan",
+"why": "belly-slides into the pond during storms",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 28,
+"date": "Sep 28",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Haibyss",
+"why": "scary face, totally harmless",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 29,
+"date": "Sep 29",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Blizzbulb",
+"why": "carries a snow globe on its tail",
+"kind": ""
+},
+{
+"m": 9,
+"dd": 30,
+"date": "Sep 30",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Platypal",
+"why": "treats every angler like a best friend",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 1,
+"date": "Oct 1",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Mucklog",
+"why": "appears for travelers who are lost",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 2,
+"date": "Oct 2",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Shoral",
+"why": "slow, steady and untouchable",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 3,
+"date": "Oct 3",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Crawbabble",
+"why": "its bubbles literally babble",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 4,
+"date": "Oct 4",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Thuddie",
+"why": "talks to friends five miles away",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 5,
+"date": "Oct 5",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Splirt",
+"why": "spits little bursts all day long",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 6,
+"date": "Oct 6",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Squecho",
+"why": "the friendliest Pritter there is",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 7,
+"date": "Oct 7",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Croaket",
+"why": "sings in a whole chorus every night",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 8,
+"date": "Oct 8",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Flipple",
+"why": "does flips just to make a splash",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 9,
+"date": "Oct 9",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Driplet",
+"why": "never goes anywhere without its crew",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 10,
+"date": "Oct 10",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Stildy",
+"why": "stilt legs, springs onto anything",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 11,
+"date": "Oct 11",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Skeetiny",
+"why": "can't resist checking out every lantern",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 12,
+"date": "Oct 12",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Gupgulp",
+"why": "big mouth, tries everything that floats by",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 13,
+"date": "Oct 13",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Mermatee",
+"why": "gentle, and sailors tell stories about it",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 14,
+"date": "Oct 14",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Shrimpington",
+"why": "dressed in a tuxedo, always",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 15,
+"date": "Oct 15",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Peartle",
+"why": "its shells get made into jewelry",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 16,
+"date": "Oct 16",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Mistwisp",
+"why": "nearly invisible, does its own thing",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 17,
+"date": "Oct 17",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Gillzard",
+"why": "basks in the sun, then vanishes",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 18,
+"date": "Oct 18",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Deweaver",
+"why": "builds dew-drop webs to keep its babies safe",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 19,
+"date": "Oct 19",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Plotter",
+"why": "steals lunchboxes and gets away with it",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 20,
+"date": "Oct 20",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Mossquack",
+"why": "you never see it coming until it quacks",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 21,
+"date": "Oct 21",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Frostong",
+"why": "plays the Snow Songs with its legs",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 22,
+"date": "Oct 22",
+"sign": "Libra",
+"element": "Air",
+"pritter": "Balllooon",
+"why": "dunk it and it pops right back up",
+"kind": "home sign"
+},
+{
+"m": 10,
+"dd": 23,
+"date": "Oct 23",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Sloopire",
+"why": "swoops over the swamp at dusk",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 24,
+"date": "Oct 24",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Verterridle",
+"why": "may never grow old",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 25,
+"date": "Oct 25",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Slithice",
+"why": "slips through the cracks like it's made of ice",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 26,
+"date": "Oct 26",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Currentail",
+"why": "brings good fortune to anyone who sees it",
+"kind": "personal"
+},
+{
+"m": 10,
+"dd": 27,
+"date": "Oct 27",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Aroughcun",
+"why": "careful, clever fingers for everything",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 28,
+"date": "Oct 28",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Brrbot",
+"why": "stays in its calm cold corner, never bothered",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 29,
+"date": "Oct 29",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Zoggy",
+"why": "takes little hops, carrying a lot",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 30,
+"date": "Oct 30",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Baikalusud",
+"why": "rules the deepest, darkest waters",
+"kind": ""
+},
+{
+"m": 10,
+"dd": 31,
+"date": "Oct 31",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Bubow",
+"why": "drills right through the ice to get what it wants",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 1,
+"date": "Nov 1",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Lemunk",
+"why": "a presence you will never forget",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 2,
+"date": "Nov 2",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Gloocadd",
+"why": "carries its little igloo home everywhere",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 3,
+"date": "Nov 3",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Sapphish",
+"why": "everyone's first pet, sweet and loyal",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 4,
+"date": "Nov 4",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Snaipple",
+"why": "tucks its eggs safely above the waterline",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 5,
+"date": "Nov 5",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Ptarmitten",
+"why": "always keeps itself warm and cozy",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 6,
+"date": "Nov 6",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Tuleconda",
+"why": "looks just like a branch, nobody knows it's there",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 7,
+"date": "Nov 7",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Slippreed",
+"why": "hides by swaying in the reeds",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 8,
+"date": "Nov 8",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Lunaflage",
+"why": "only comes out under a bright moon",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 9,
+"date": "Nov 9",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Desirbis",
+"why": "fluffy tail, blends into the snow",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 10,
+"date": "Nov 10",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Glacemy",
+"why": "shrinks in summer, grows all winter",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 11,
+"date": "Nov 11",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Pupine",
+"why": "makes golden sap to stay warm inside",
+"kind": ""
+},
+{
+"m": 11,
+"dd": 12,
+"date": "Nov 12",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Grimmator",
+"why": "hooded and silent; best not be the one it's looking for",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 13,
+"date": "Nov 13",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Estryx",
+"why": "sees everything; nothing gets past it",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 14,
+"date": "Nov 14",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Gargrin",
+"why": "always grinning, and you never know why",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 15,
+"date": "Nov 15",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Murkelpie",
+"why": "those who ride it never agree on what they saw",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 16,
+"date": "Nov 16",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Wampurros",
+"why": "everyone's heard it, no one's seen it",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 17,
+"date": "Nov 17",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Trisnog",
+"why": "no one understands what it truly is",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 18,
+"date": "Nov 18",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Crunchal",
+"why": "snaps at anything that gets too close",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 19,
+"date": "Nov 19",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Quillcicle",
+"why": "covered in spikes that never melt",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 20,
+"date": "Nov 20",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Pikeaxe",
+"why": "breaks through ice like it's nothing",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 21,
+"date": "Nov 21",
+"sign": "Scorpio",
+"element": "Water",
+"pritter": "Snowiggle",
+"why": "drills right through whatever's in the way",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 22,
+"date": "Nov 22",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Dytiscald",
+"why": "an exceptional swimmer, always on the move",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 23,
+"date": "Nov 23",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Fuegorber",
+"why": "its webs sparkle like fire in the sun",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 24,
+"date": "Nov 24",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Crotaley",
+"why": "you can hear it coming from across the pond",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 25,
+"date": "Nov 25",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Fizzleech",
+"why": "constantly fizzing, can't sit still",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 26,
+"date": "Nov 26",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Sulfins",
+"why": "smells like rotten eggs and does not care",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 27,
+"date": "Nov 27",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Pyrobiid",
+"why": "red-hot, and no two look alike",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 28,
+"date": "Nov 28",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Orcanine",
+"why": "a giant hunter in the water, a howling beast on land",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 29,
+"date": "Nov 29",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Pipesc",
+"why": "keeps the pools clean for everyone",
+"kind": "home sign"
+},
+{
+"m": 11,
+"dd": 30,
+"date": "Nov 30",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Geodillo",
+"why": "looks like a plain rock until you see its sparkly belly",
+"kind": "home sign"
+},
+{
+"m": 12,
+"dd": 1,
+"date": "Dec 1",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Eruptile",
+"why": "rides geyser blasts into the sky just to see what happens",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 2,
+"date": "Dec 2",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Plunderch",
+"why": "scrappy, raids first and asks questions never",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 3,
+"date": "Dec 3",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Skippud",
+"why": "hops into everything with a huge grin",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 4,
+"date": "Dec 4",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Parvoso",
+"why": "tiny body, huge attitude when crossed",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 5,
+"date": "Dec 5",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Thermango",
+"why": "flame feathers and barely feels the heat",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 6,
+"date": "Dec 6",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Cichlidoscope",
+"why": "every color of the rainbow, all at once",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 7,
+"date": "Dec 7",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Flittargon",
+"why": "small, spiky and shoots flames when pushed",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 8,
+"date": "Dec 8",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Crouger",
+"why": "lives on the steepest slopes, uneven legs and all",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 9,
+"date": "Dec 9",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Sintonata",
+"why": "so loud it sounds like an eruption",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 10,
+"date": "Dec 10",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Steamarm",
+"why": "whistles the warning before anyone else will say it",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 11,
+"date": "Dec 11",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Prismoth",
+"why": "the pools got their colors from its wing dust",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 12,
+"date": "Dec 12",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Helioral",
+"why": "soaks up the sun all day and glows all night",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 13,
+"date": "Dec 13",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Newmber",
+"why": "glows brighter the hotter things get",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 14,
+"date": "Dec 14",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Fernobelly",
+"why": "gives away its warmest rocks",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 15,
+"date": "Dec 15",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Sprish",
+"why": "glittering, and a little dramatic in a breeze",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 16,
+"date": "Dec 16",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Flot",
+"why": "swat at it and it just floats higher",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 17,
+"date": "Dec 17",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Ketteel",
+"why": "whistles louder and louder so everyone hears",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 18,
+"date": "Dec 18",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Dracorno",
+"why": "guards the sacred pools from anyone",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 19,
+"date": "Dec 19",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Smichar",
+"why": "its ancestors started the whole population",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 20,
+"date": "Dec 20",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Wasbar",
+"why": "most comfortable where it's harshest",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 21,
+"date": "Dec 21",
+"sign": "Sagittarius",
+"element": "Fire",
+"pritter": "Phynox",
+"why": "born on the longest night: the Guardian of the dark",
+"kind": "special"
+},
+{
+"m": 12,
+"dd": 22,
+"date": "Dec 22",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Capybarga",
+"why": "so calm everyone rides on its back",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 23,
+"date": "Dec 23",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Padapoto",
+"why": "floats around doing nothing, happily",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 24,
+"date": "Dec 24",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Canteeflo",
+"why": "keeps a full belly for later, always",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 25,
+"date": "Dec 25",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Rowepede",
+"why": "rows in perfect rhythm, every time",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 26,
+"date": "Dec 26",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Scarabubble",
+"why": "hides snacks in sand balls for later",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 27,
+"date": "Dec 27",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Shnozer",
+"why": "finds water where nobody else can",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 28,
+"date": "Dec 28",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Ibiscus",
+"why": "fans out its flower crest to show off",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 29,
+"date": "Dec 29",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Wooskel",
+"why": "anglers try to catch it by hand; it usually wins",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 30,
+"date": "Dec 30",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Gravelion",
+"why": "waits months perfectly still to get its way",
+"kind": ""
+},
+{
+"m": 12,
+"dd": 31,
+"date": "Dec 31",
+"sign": "Capricorn",
+"element": "Earth",
+"pritter": "Woolchot",
+"why": "the curlier the horns, the better, and it knows it",
+"kind": ""
+}
+]
