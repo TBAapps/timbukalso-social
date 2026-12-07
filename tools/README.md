@@ -35,7 +35,7 @@ a big wiggling "RELAX AND COLOR" for the first second (stops the scroll), then a
 time, inside the lines (25 s). At 12 s a "Pritter lore" card (card lore from pritters.json, the Pritter's own name hidden
 as ???) appears under it. When done, the pond scene pops in behind, the name pops ("FLIPPLE!"), then "Who should we
 color next? Comment a Pritter!", then the follow + logo ending. Pond scene music with the squeaky highs filtered out,
-no game sound effects. Pick colorful Pritters (pale ones like Mistwisp look flat). Secret forms work great here.
+no game sound effects. Pick colorful Pritters (pale ones like Mistwisp look flat). Never dark ones (Nick, Dec 6: Sloopire and Lemunk came out as black blobs): render.py now refuses any Pritter that is more than 35% solid dark (Sloopire 95%, Lemunk 54%, Snaipple 39%; Flipple, Gupgulp, Sareva and Eruptile were 17-30% and looked great). Secret forms work great here.
 ```
 python3 compose.py color --pritter Flipple --out out.mp4
 python3 compose.py color --pritter Sareva --art Events/Launch/sareva --display Sareva --line "<her lore>" --out out.mp4

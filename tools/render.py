@@ -753,6 +753,10 @@ def render_color(name, writer, art_path=None, display=None, seconds=25.0, headin
     alpha = A[..., 3] > 128
     lum = (A[..., 0] * 299 + A[..., 1] * 587 + A[..., 2] * 114) // 1000
     lines = alpha & (lum < 85)
+    solid_dark = ndimage.binary_opening(lines, iterations=3).sum() / max(alpha.sum(), 1)
+    if solid_dark > 0.35 and not os.environ.get('COLOR_DARK_OK'):  # Nick, Dec 6: Sloopire came out a black blob
+        raise SystemExit(f'{display or name} is {solid_dark:.0%} solid dark: the line art turns it into a black blob. '
+                         'Pick a brighter Pritter (under 35%; good past ones are 12-30%).')
     edge = alpha & ~ndimage.binary_erosion(alpha, iterations=2)
     lines = ndimage.binary_dilation(lines | edge, iterations=1)
     fillable = alpha & ~lines
