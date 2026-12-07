@@ -31,6 +31,25 @@ Snackucopia (a cornucopia of snacks). Ending line, said by Plotter with his mout
   at Plotter's face (that's how we see his face while he faces the horn), and D runs along the ring to show rivals in profile.
 - Script was never locked, so a beat outline went to Nick with the set (see the chat of Dec 7; not yet approved).
 
+## Script (LOCKED by Nick, Dec 7)
+Hook text: "Pritters: The Hungry Games". Hook visual (Nick's idea): extreme close-up, Plotter slowly raises the
+three-finger salute, dead serious; the fingers are orange with cheese-puff dust; he licks them in bliss (music cut by a
+record scratch). Smash cut to his dinner plate rising in the arena. Then: stomach growl sounds like the gong, the rivals
+charge early, the horn is already empty (Plotter inside it, board slams to 10,000 snacks), he bites the gold horn
+(10,001), turns to the rivals and they flee (last one standing wins), "May the snacks be ever in your flavor" with his mouth
+full, burp, his stomach growls again, he looks at the camera and licks his lips: loop to frame 1. About 35 to 40 s.
+- Nick: hook should parody the Hunger Games; "quality is better than length", but he likes longer Shorts when the story holds.
+- Nick: "I need excellent hand drawn animation not the usual AI video creation."
+- Rule for the series: parody the situations, never copy the films' artwork, logo or pin.
+
+## Shot 1 test (Dec 7, waiting on Nick)
+shots/s01-salute/: h1..h7 drawings (h3 is the master; the others are edits of it, so they register), s01_salute.py,
+s01-salute-test.mp4 (4.3 s). Timing: h1 12f, h2 4f, h3 hold 32f with a slow push-in, h4 eye take 16f, scratch, lick
+cycle h5/h6 on 8s, h7 grin 34f with a 2-frame take. Background painted in code: dark spotlight, snaps to a cheese-orange
+sunburst at the scratch. Sound: s_salute_swell (whistle + strings), s_scratch, s_pop on each lick.
+- The lip-smack sound prompt got blocked again by the SFX filter: pops stand in for now.
+- Keys first came out with two paws in the lick (salute still up while the other paw got licked); redrawn as one paw.
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
