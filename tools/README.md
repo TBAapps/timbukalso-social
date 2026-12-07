@@ -27,6 +27,7 @@ python3 compose.py tier --topic "by cuteness" --ranks "S:Peartle,Squecho;A:Mistw
 ```
 Elder Harry narrates: each Pritter wiggles about 2 s while he thinks, then he calls the tier (his lines are picked automatically). Reveal order jumps around and changes every week: never opens with S, never the same tier twice in a row, an S last. 6 to 8 Pritters (about 30 to 35 s). Names always show. Nick (Dec 2): a Pritter named in a tier list can still be the subject of a later guessing video. Topic ideas: by cuteness, as a pet, who'd win in a fight, coolest design, best name,
 scariest, best swimmer, best friend. Never repeat a topic within 8 weeks.
+Topics used so far: by cuteness (Sat Dec 5), as a pet (Sun Dec 6, an extra one Nick asked for).
 The guessing video the day after a tier list uses `--yesterday-label "Last time's Pritter was"` with the last guessed Pritter.
 
 **"Relax And Color With Pritters"** (color-in, Nick Dec 3: the cozy, hyper-satisfying one, about 34 s):
