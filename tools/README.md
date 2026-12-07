@@ -1,3 +1,5 @@
+**Read ../PLAYBOOK.md first (Nick, Dec 7): every video must promise something crazy in the first frame, deliver it in 1-3 seconds, then exceed it. Characters and voices: characters/README.md.**
+
 # Pritters clip tools
 
 Used by the Social Media Manager (and Claude) to make the Pritters shorts. Formats approved by Nick on Dec 2, 2026.
