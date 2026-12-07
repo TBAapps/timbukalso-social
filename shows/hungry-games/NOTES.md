@@ -65,6 +65,22 @@ Nick on test 1 of shot 1: liked it, agreed it moved like a motion comic, not a 9
 - Rivals are painted into bg-a for now; they need their own drawings before the charge beat.
 - Audio: s_plate_rise, s_big_rumble, s_arena_amb added.
 
+## Cut v3 (Dec 7, waiting on Nick): tests/test3-cut-v3.mp4, 9.4 s, built by cut_v3.py
+Nick on v2: "much better", but:
+- "I don't like the overexaggerated scary face he makes when he notices his fingers have cheetoh dust, its too much"
+  -> the extreme take (h4x-take) is cut; he just glances at the dust (h4-notice) and the scratch hits.
+- "we spend too much time on Plotter after licking them... it should immediately cut to the game view while hes
+  licking his fingers" -> shot 1 ends mid-lick (no grin); shot 2 opens on his plate rising while he keeps licking
+  (new back-view lick drawings b4-lick1 / b5-lick2).
+- "the rivals... arent even real pritters, they are too close to the snackacopia and plotter looks like hes up a hill
+  far away from them" -> rivals are now Croaket, Thuddie, Mossquack, Snaipple, Capybarga (Nick's pick). New flat arena
+  set/bg-a2-wide.png with the 5 plates on a ring; Plotter's plate is the 6th spot on the same ring (front). Each rival
+  uses the right turnaround view so it faces the horn.
+- Model sheets: model/<name>-model-sheet.png for the 5 rivals; views cut into rivals/<name>-v0..v4.png
+  (v0 front, v1 3/4 front, v2 side, v3 3/4 back, v4 back; all face left, flip for right).
+- To fix: Snaipple's expression row came out as a pink bunny (redo before any Snaipple close-up). Rivals are
+  held drawings for now (they need idle and charge drawings next). Reverse shot uses set/bg-c2-reverse.png (no plates).
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
