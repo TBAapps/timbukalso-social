@@ -13,6 +13,16 @@ Read PLAYBOOK.md first (rule 0: viewer-first; promise, deliver in 1 to 3 s, exce
   not the camera), and the set must sell the premise at a glance.
 - 30 to 60 s for a full episode. Quality over speed.
 
+## How things move: the 90s TV-cartoon standard (Nick, Dec 7: "excellent hand drawn animation not the usual AI video")
+- 24 fps, every drawing held at least 2 frames (on 2s). Uneven timing: fast moves (2 to 4 frames), long holds.
+- Big moves go anticipation -> smear -> overshoot -> settle. Draw each of those as its own drawing.
+- Squash and stretch on every action (licks, landings, laughs). Reactions are extreme takes (eyes bulge, hair up) for
+  2 to 8 frames, then snap back.
+- Impact frames on hits and sound stings (a 1-2 frame flash or silhouette) and 2-4 frame camera shakes.
+- Holds are never dead: line boil (3 slight redraw wobbles cycling every 2 frames, see cut_v2.py boil()).
+- No smooth digital zooms or pans. Cut to a new framing, or step the camera on 2s.
+- A pose that ends above the page bottom (squash) gets sat back down (cutout anchor_bottom) so it never floats.
+
 ## Pipeline (Nick approves each gate before the next stage)
 1. Premise and hook: one line, plus what the first 1 to 3 seconds show.
 2. Script: beats, dialogue, gags. GATE.

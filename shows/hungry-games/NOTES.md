@@ -50,6 +50,21 @@ sunburst at the scratch. Sound: s_salute_swell (whistle + strings), s_scratch, s
 - The lip-smack sound prompt got blocked again by the SFX filter: pops stand in for now.
 - Keys first came out with two paws in the lick (salute still up while the other paw got licked); redrawn as one paw.
 
+## Cut v2 (Dec 7, waiting on Nick): tests/test2-cut-v2.mp4, 11.3 s, built by cut_v2.py
+Nick on test 1 of shot 1: liked it, agreed it moved like a motion comic, not a 90s cartoon. Asked to fix the motion
+"to meet the goal we have set out for" and do the next 5 to 10 seconds.
+- Shot 1 redone: dip, smear, overshoot, extreme take with shake, impact frame on the scratch, lick on uneven squash /
+  stretch drawings, grin stretch-squash-settle, line boil, all on 2s at 24 fps. New drawings: h0-dip, h2s-smear,
+  h3o-over, h4x-take, l1-squash, l2-stretch, g1-stretch, g2-squash.
+- Shot 2 (shots/s02-rise): set/bg-a-wide.png (wide from behind Plotter, rivals on plates, board, gong). Plate shoots up:
+  b2-stretch x2, overshoot, b3-squash landing + shake, settle. Harry "Welcome to the Hungry Games!" with caption.
+  Board digits repainted in code (10 -> 9).
+- Shot 3: set/bg-c-reverse.png (from inside the horn, snacks in the foreground), keys k0-k4 reused: stare, eye take,
+  lick lick, drooling grin. Countdown beeps.
+- Shot 4 (shots/s04-growl): r1-left / r2-right belly rumbles alternating on 2s with shakes, giant rumble sound.
+- Rivals are painted into bg-a for now; they need their own drawings before the charge beat.
+- Audio: s_plate_rise, s_big_rumble, s_arena_amb added.
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
