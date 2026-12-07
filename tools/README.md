@@ -4,6 +4,10 @@
 
 Used by the Social Media Manager (and Claude) to make the Pritters shorts. Formats approved by Nick on Dec 2, 2026.
 
+**Cartoon shorts belong to the Video Producer (Nick, Dec 7).** The Social Media Manager does not make them. They
+live in `../shows/<show>/` (rules: `../shows/PRODUCTION.md`). Schedule one only when its NOTES.md says Nick approved
+the final cut, using the video and caption named there.
+
 ## Setup (cloud session)
 1. Clone `TBAapps/Pritters` branch `v2` to `/home/claude/pritters-v2` (or set `PRITTERS_DIR`). `npm ci` (npm needs the proxy: `npm_config_noproxy=localhost NO_PROXY=localhost no_proxy=localhost npm ci`).
 2. Web dev build: `npm_config_noproxy='*' NO_PROXY='*' no_proxy='*' CI=1 EXPO_NO_TELEMETRY=1 ./node_modules/.bin/expo export --platform web --dev --output-dir <scratch>/web`

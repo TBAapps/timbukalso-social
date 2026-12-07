@@ -37,3 +37,7 @@ Read PLAYBOOK.md first (rule 0: viewer-first; promise, deliver in 1 to 3 s, exce
 
 ## Shows
 - shows/hungry-games/: The Hungry Games (Plotter is starving). See its NOTES.md.
+
+## Hand-off
+When Nick approves a final cut, put it at `shows/<show>/final/<name>.mp4`, write the caption and "APPROVED by Nick
+<date>" in NOTES.md, commit and push. The Social Media Manager schedules it from there. The producer never posts.
