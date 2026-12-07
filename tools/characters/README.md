@@ -21,3 +21,9 @@ nick-avatar.png: flannel shirt, gray tee, backwards cap, thumbs up, Pritters art
    The mouth follows the audio, he blinks, laughs (eyes shut, bouncing) on [laughs], bobs gently, and big captions
    highlight each word in gold. The rig frames (closed/half/wide/blink/laugh.png) are built from src_*.png with
    python3 rig.py build characters/harry (mouth and eye boxes in rig.json).
+
+## Nick's notes on the first test (Dec 7)
+- The mouth and blinks felt too fast and unnatural: talk.py now smooths the audio, holds each mouth shape at least
+  4 frames and blinks every 4 to 6.5 seconds. Check every new video for this before using it.
+- A talking character on its own is NOT content. Every real video needs a hook in the first second, a reason to keep
+  watching (a question, a setup, a mystery) and a payoff. The Dec 7 test is only a rig example; never post it.

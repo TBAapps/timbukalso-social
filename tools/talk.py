@@ -28,6 +28,7 @@ def mouth_track(audio, sr, n_frames, words):
     hop = sr // FPS
     rms = np.array([np.sqrt(np.mean(audio[i * hop:(i + 1) * hop] ** 2)) if i * hop < len(audio) else 0
                     for i in range(n_frames)])
+    rms = np.convolve(rms, np.ones(3) / 3, mode='same')  # Nick, Dec 7: smoother, less flappy mouth
     ref = np.percentile(rms[rms > 0], 95) if (rms > 0).any() else 1
     lvl = rms / ref
     speaking = np.zeros(n_frames, bool)
@@ -44,11 +45,11 @@ def mouth_track(audio, sr, n_frames, words):
         if laughing[i]:
             want = 'laugh'
         elif speaking[i]:
-            want = 'closed' if lvl[i] < 0.12 else ('half' if lvl[i] < 0.45 else 'wide')
+            want = 'closed' if lvl[i] < 0.15 else ('half' if lvl[i] < 0.62 else 'wide')
         else:
             want = 'closed'
-        if want != last and held < 2 and last != 'laugh' and want != 'laugh':
-            want = last  # hold each mouth at least 2 frames so it doesn't flicker
+        if want != last and held < 4 and last != 'laugh' and want != 'laugh':
+            want = last  # Nick, Dec 7: hold each mouth at least 4 frames (about 0.13 s) so it reads as natural speech
         held = held + 1 if want == last else 1
         last = want
         track.append(want)
@@ -104,9 +105,9 @@ def render_talk(rig, audio_path, words_path, out, tail=0.6, seed=7):
     rnd = random.Random(seed)
     blinks, t_b = set(), 1.2
     while t_b < dur:
-        for k in range(4):
+        for k in range(5):
             blinks.add(int(t_b * FPS) + k)
-        t_b += rnd.uniform(2.4, 4.2)
+        t_b += rnd.uniform(3.8, 6.5)  # Nick, Dec 7: blinks were too frequent
     bg = render.background()
     scale = 1150 / frames['closed'].width
     sized = {k: v.resize((1150, round(v.height * scale)), Image.LANCZOS) for k, v in frames.items()}
