@@ -22,6 +22,15 @@ Snackucopia (a cornucopia of snacks). Ending line, said by Plotter with his mout
   - The Pritters wouldn't face the camera; they'd face the cornucopia.
   - The idea is right; it needs a better-designed execution.
 
+## Set design proposal (Dec 7, waiting on Nick)
+- set/layout-map.png (code: set/layout_map.py): round meadow clearing walled in by forest. The Snackucopia, a gold horn
+  on a red checkered picnic blanket, sits in the center with its mouth opening south, toward Plotter. Six contestants
+  stand on giant white dinner plates (the launch pads) in a ring, every one of them facing the horn. Plotter has the
+  south plate, nearest the camera. A countdown board stands behind the horn and a dinner gong is in the northeast.
+- Cameras: A is the wide high shot from the south, B is over Plotter's shoulder, C looks from the horn's mouth back
+  at Plotter's face (that's how we see his face while he faces the horn), and D runs along the ring to show rivals in profile.
+- Script was never locked, so a beat outline went to Nick with the set (see the chat of Dec 7; not yet approved).
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
