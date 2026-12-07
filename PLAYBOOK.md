@@ -1,5 +1,9 @@
 # Short-form content playbook (Nick, Dec 7 2026). Every Pritters and DOS video follows this.
 
+0. START FROM THE VIEWER, NOT FROM WHAT WE CAN MAKE (Nick, Dec 7). Every idea must answer: what does the viewer
+   already want to see and love to see, and how does this feed that hunger? If the viewer gets nothing (no surprise,
+   no discovery, nothing about themselves, nothing to share or argue about), don't make it.
+
 From MrBeast's production rules, adapted to Shorts and TikTok:
 
 1. PROMISE SOMETHING CRAZY. The first frame and its on-screen text are the thumbnail: one bold, specific, extreme claim.
