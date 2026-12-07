@@ -13,3 +13,11 @@ Make every Harry line with the fal connector, exactly these settings. Never chan
 
 ## Nick's avatar (LOCKED, Nick picked it Dec 7)
 nick-avatar.png: flannel shirt, gray tee, backwards cap, thumbs up, Pritters art style. Nick narrates the explainer series in his own recorded voice; never fake Nick's voice.
+
+## Talking videos (talk.py)
+1. Make the line with Harry's locked voice (above) and save the wav.
+2. Get word timings: fal-ai/elevenlabs/speech-to-text/scribe-v2 on the wav (language_code en, diarize false, tag_audio_events true); save the result's "words" list as words.json.
+3. python3 talk.py --rig characters/harry --audio line.wav --words words.json --out out.mp4
+   The mouth follows the audio, he blinks, laughs (eyes shut, bouncing) on [laughs], bobs gently, and big captions
+   highlight each word in gold. The rig frames (closed/half/wide/blink/laugh.png) are built from src_*.png with
+   python3 rig.py build characters/harry (mouth and eye boxes in rig.json).
