@@ -446,8 +446,12 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     bx0, bx1, by0 = SAFE_LEFT - 10, SAFE_RIGHT, 485
     RH, GAPR, LAB = (132, 8, 120) if len(rows) <= 5 else (110, 6, 110)
     SLOT = RH - 18
-    art = {n: fit_art(load_clean(n), 380) for _, n in items}
-    small = {n: fit_art(load_clean(n), SLOT - 16) for _, n in items}
+    def art_path(n):  # "Auroral Platypal" / "Underworld Skimeow" use that form's art (Nick, Dec 6)
+        if n.startswith('Auroral '): return 'auroral/A_' + n[8:]
+        if n.startswith('Underworld '): return 'underworld/UW_' + n[11:]
+        return n
+    art = {n: fit_art(load_clean(art_path(n)), 380) for _, n in items}
+    small = {n: fit_art(load_clean(art_path(n)), SLOT - 16) for _, n in items}
     label = lambda n: n if show_names else 'this one'
     pools = {}
     def pick(key, opts):  # no repeated line until every option has been used
