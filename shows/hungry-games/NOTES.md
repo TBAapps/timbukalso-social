@@ -153,6 +153,21 @@ literally as high quality of what i'm asking for as possible. Make it look like 
 - Arena camera pulled back (ZOOM 1.2) so all five rivals are fully in frame; two stray painted leaves in the bottom
   grass replaced.
 
+## Direction change: simple flat limited animation (Dec 7 late)
+Nick on the proof segment: "ok yeah that was not good. I think i need to just give up on it." Then shared a reference:
+Weird Pumpkins Studios, "When the Hot Dog Cart Has an Insane Secret Menu - Make Some Noise Animated" (YouTube
+4vOlIpyo034): "I'd love to make it as simple as this even. We can redraw it in this art style even because its not
+about the art style, its about the characters being consistent and recognizable".
+- What the reference does: limited animation. Held poses; faces, arm poses and mouth flaps swap; thick even
+  outlines, flat muted colors, one shadow tone, plain backgrounds; cutting between shots carries the action;
+  audio carries the comedy.
+- Our approach: each character drawn ONCE in the flat style from its game art (master), then every expression,
+  mouth and pose made as an edit of that master. Measured: face-only edits leave the body 100% unchanged
+  (pixel diff 0 below the face), so swapping them can never go off-model.
+- flat/: plotter-a.png = Plotter master (flat redraw of the game art; plotter-b drifted to standing, rejected),
+  harry-b.png = Harry master (closed smile). p-* Plotter faces/poses/views, h-* Harry mouths/poses.
+  model-sheet-v1.png sent to Nick for approval.
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
