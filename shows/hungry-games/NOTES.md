@@ -124,6 +124,14 @@ animator". Target look (my pick, Nick didn't name one): clean modern TV 2D like 
   there, with a bit of tongue. Rule for all rigs: find the character's real mouth on the game art before placing
   mouth shapes.
 
+## Shots 1+2 on the new pipeline (Dec 7, waiting on Nick): tests/test6-rig-shots1-2.mp4, 6.7 s
+Nick on the fixed shot 1: "ok thats good, on to the next 3-5 seconds".
+- Shot 2 (rig/s02_rig.py): arena background flattened (inkpaint.flatten_bg_soft: mean-shift, keeps every color);
+  rivals and Plotter back views ink-and-painted with their own k-means palettes (inkpaint.flatten_auto).
+  Plotter's plate shoots up from the hole (stretch drawing), lands (squash + shake), then one lick pose bobs on 3s
+  with crumbs. Rivals breathe (phase-offset) and do a startled hop when the plate clunks. Harry line + caption, board.
+- Cached flat assets in rig/cache/ (rebuild by deleting them).
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
