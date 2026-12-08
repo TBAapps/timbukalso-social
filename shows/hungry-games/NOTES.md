@@ -119,6 +119,10 @@ animator". Target look (my pick, Nick didn't name one): clean modern TV 2D like 
 - Nick on the rig test: "ok good but I don't want the drool and I liked him being suprised just not weird face suprised"
   -> drool removed; new surprise beat: pupils slide to the dust, then eyes pop wide, brows up, small 'o' mouth,
   quick stretch, held ~0.5 s before the scratch (shot is 3.6 s).
+- Nick: "why did his chin look like it has a hole in it when he is suprised?" -> the 'o' was drawn on the chin dash.
+  His real mouth is where the muzzle lines meet under the nose (rig MUZZLE = 774, 997); open mouths now drop from
+  there, with a bit of tongue. Rule for all rigs: find the character's real mouth on the game art before placing
+  mouth shapes.
 
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the

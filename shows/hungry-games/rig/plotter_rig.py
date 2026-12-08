@@ -24,7 +24,8 @@ SS = 2                                        # supersample for the face layer
 # measured on the page
 EYES = [(562, 752), (985, 752)]               # eye centres
 ER = 92                                       # eye radius (inside of the outline)
-MOUTH = (774, 1079)
+MOUTH = (774, 1079)                          # the little chin/lip dash
+MUZZLE = (774, 997)                          # where the muzzle lines meet: the real mouth
 ARM_PIVOT = (1500, 1880)                      # shoulder, where the arm leaves the body
 TIP = (1290, 1040)                            # middle fingertip in the salute pose
 
@@ -154,8 +155,15 @@ def face_layer(size, pose):
         d.line([(_s(mx - 34), _s(my + 2)), (_s(mx + 34), _s(my - 2))], fill=INK, width=_s(LW + 2))
     elif m == 'smirk':
         d.arc([_s(mx - 48), _s(my - 30), _s(mx + 48), _s(my + 14)], 20, 160, fill=INK, width=_s(LW))
-    elif m in ('open', 'lick', 'o'):
-        ow, oh = {'open': (40, 34), 'lick': (46, 40), 'o': (24, 26)}[m]
+    elif m == 'o':
+        # surprised: the mouth drops open from where the muzzle lines meet, small tongue at the bottom
+        jx, jy = MUZZLE
+        box = [_s(jx - 30), _s(jy - 6), _s(jx + 30), _s(jy + 64)]
+        d.ellipse(box, fill=(96, 34, 38, 255))
+        d.chord([_s(jx - 24), _s(jy + 30), _s(jx + 24), _s(jy + 62)], 180, 360, fill=PALETTE['pink'] + (255,))
+        d.ellipse(box, outline=INK, width=_s(LW))
+    elif m in ('open', 'lick'):
+        ow, oh = {'open': (40, 34), 'lick': (46, 40)}[m]
         d.ellipse([_s(mx - ow), _s(my - oh * 0.6), _s(mx + ow), _s(my + oh)], fill=(90, 30, 34, 255), outline=INK, width=_s(LW))
     # drool
     dr = pose.get('drool', 0)
