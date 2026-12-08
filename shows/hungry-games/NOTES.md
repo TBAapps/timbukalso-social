@@ -167,6 +167,13 @@ about the art style, its about the characters being consistent and recognizable"
 - flat/: plotter-a.png = Plotter master (flat redraw of the game art; plotter-b drifted to standing, rejected),
   harry-b.png = Harry master (closed smile). p-* Plotter faces/poses/views, h-* Harry mouths/poses.
   model-sheet-v1.png sent to Nick for approval.
+- Nick: "yes except does pritter need to be holding a snack in some or not?" -> only in the payoff inside the horn.
+  Nick: "yeah probably should be empty hands". plotter-master.png = empty paws on belly (only the paws changed,
+  head identical above y 760); m-* faces = the face edits moved onto it in code (no new generations, so they match
+  exactly). plotter-a (with snack) kept for the payoff.
+- Rival masters from game art: snaipple, thuddie, capybarga first try; croaket redone to keep its bright greens;
+  mossquack redone because the first flat version lost the moss (plain green duck).
+- model-sheet-v2.png sent to Nick.
 
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
