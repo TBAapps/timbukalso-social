@@ -174,6 +174,13 @@ about the art style, its about the characters being consistent and recognizable"
 - Rival masters from game art: snaipple, thuddie, capybarga first try; croaket redone to keep its bright greens;
   mossquack redone because the first flat version lost the moss (plain green duck).
 - model-sheet-v2.png sent to Nick.
+- Nick: "ok looks good" (model sheet v2). Flat backgrounds made from bg-a2 (flat/bg-arena.png, same layout incl. the
+  hatch Plotter pops out of) and a new announcer podium (flat/bg-booth.png; podium + mic traced as a foreground layer).
+- tests/test8-flat-opening.mp4 (11.1 s, flat/flat_test.py): close-up neutral + title > salute pops in > he sees the
+  dust (surprised face moved onto the salute drawing in code) > record scratch, paw lick on the orange burst >
+  arena wide, hatch opens, he pops up on his plate, rivals hop > Harry at the podium, mouth swaps (neutral/half/wide)
+  driven by the locked voice line's loudness, each held at least 3 frames > back to the wide.
+  Characters are never warped: only drawing swaps, cuts, small pops and holds, like the reference.
 
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
