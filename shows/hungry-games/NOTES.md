@@ -101,6 +101,22 @@ Nick: "they look much better redone. Make sure you do not stop doing things unti
   title and captions centered on the safe area; Mossquack pulled in from the frame edge.
 - Snaipple only has her front view so far (no close-ups needed yet).
 
+## Nick on cut v4 (Dec 7): "it just look sooooo much like low quality AI video and not like high quality cartoon production"
+Diagnosis: every frame was a separately generated picture (lines, whiskers, shading shift frame to frame), AI-style
+rendering (gradients, gloss), generic AI backgrounds, nothing alive between drawing swaps.
+Nick chose Option 1 (build it like a real rigged TV production); "if we run into a big wall, then I'll look for a human
+animator". Target look (my pick, Nick didn't name one): clean modern TV 2D like Bluey / new Looney Tunes.
+
+## Rig test, shot 1 (Dec 7, waiting on Nick): tests/test5-rig-shot1.mp4, 3.4 s, built by rig/s01_rig.py
+- rig/inkpaint.py: ink-and-paint in code: flat palette fills (one shadow tone), colors under lines inpainted first,
+  even ink lines. Deterministic, so parts from one page stay identical.
+- rig/plotter_rig.py: Plotter drawn once (plotter2/h1-ready flattened, face cleared) + the salute arm cut from h3
+  (same page) + eyes / lids / pupils / brows / mouths / drool / blush drawn live in code in the same ink and colors.
+  The lick is one special pose drawing (h5-lick1, flattened) bobbed with squash/stretch + crumbs.
+- Acting: breathing, a blink, squash anticipation, the arm rises from below with speed copies and overshoots,
+  solemn lid drop and chin lift, pupils slide to the dust, brow lifts, drool grows, impact frames, lick bob.
+- No line boil in this style (clean TV look).
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.
