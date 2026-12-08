@@ -116,6 +116,9 @@ animator". Target look (my pick, Nick didn't name one): clean modern TV 2D like 
 - Acting: breathing, a blink, squash anticipation, the arm rises from below with speed copies and overshoots,
   solemn lid drop and chin lift, pupils slide to the dust, brow lifts, drool grows, impact frames, lick bob.
 - No line boil in this style (clean TV look).
+- Nick on the rig test: "ok good but I don't want the drool and I liked him being suprised just not weird face suprised"
+  -> drool removed; new surprise beat: pupils slide to the dust, then eyes pop wide, brows up, small 'o' mouth,
+  quick stretch, held ~0.5 s before the scratch (shot is 3.6 s).
 
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the

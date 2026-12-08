@@ -5,9 +5,10 @@
 18-21  the salute arm swings up from off-screen with smear copies, body stretches, overshoot
 22-27  settle with a small bounce
 28-49  hold the salute: breathing, lids drop solemnly, chin lifts
-50-61  he notices the cheese dust: pupils slide to the fingers, brow lifts, drool grows
-62-63  impact frames on the record scratch
-64-81  the lick: special pose drawing, squash/stretch bob, crumbs flying, slurps
+50-54  he notices the cheese dust: pupils slide to the fingers
+55-65  a cute surprise: eyes pop wide, brows up, little 'o' mouth, quick stretch (Nick: no drool, no weird face)
+66-67  impact frames on the record scratch
+68-85  the lick: special pose drawing, squash/stretch bob, crumbs flying, slurps
 """
 import math, os, subprocess, sys
 import numpy as np
@@ -51,7 +52,7 @@ def main():
     solemn, cheesy = cv.bg_solemn(), cv.bg_cheesy()
     frames, events = [], []
     events.append(('s_salute_swell.mp3', 0, 1.0))
-    N = 82
+    N = 86
     for f in range(N):
         pose = dict(lid=0.45, mouth='flat'); sx = sy = 1.0; tilt = 0.0; bg = solemn
         if f < 12:
@@ -81,21 +82,24 @@ def main():
             t = ease((f - 28) / 21)
             pose.update(arm=(0, 0, 0), lid=lerp(0.5, 0.64, t), mouth='flat')
             sy = breath(f); tilt = 1.6 * t
-        elif f < 62:
-            t = ease((f - 50) / 3); t2 = ease((f - 52) / 3); t3 = ease((f - 54) / 7)
-            pose.update(arm=(0, 0, 0), lid=lerp(0.64, 0.42, t), gaze=(26 * t, 4 * t), brow_lift_r=11 * t2,
-                        drool=t3, mouth='flat')
+        elif f < 55:                                   # he notices: pupils slide to the dusty fingers
+            t = ease((f - 50) / 3)
+            pose.update(arm=(0, 0, 0), lid=lerp(0.64, 0.42, t), gaze=(26 * t, 4 * t), mouth='flat')
             sy = breath(f); tilt = lerp(1.6, 0, t)
-            if f == 52: events.append(('s_pop.mp3', f, 0.35))
-        elif f < 64:
-            if f == 62:
+        elif f < 66:                                   # cute surprise: eyes pop open, brows up, little 'o', quick stretch
+            k = f - 55
+            pose.update(arm=(0, 0, 0), lid=0.06, gaze=(22, -2), brow_y=-26, mouth='o')
+            sy, sx = {0: (1.035, 0.98), 1: (1.02, 0.99), 2: (0.995, 1.005)}.get(k, (breath(f), 1.0))
+            if k == 0: events.append(('s_pop.mp3', f, 0.8))
+        elif f < 68:
+            if f == 66:
                 events.append(('s_scratch.mp3', f - 1, 1.0)); events.append(('CUT_SWELL', f, 0))
                 frames.append(Image.new('RGB', (W, H), (255, 252, 235))); continue
             fr = Image.new('RGB', (W, H), (255, 196, 70))
             sil = to_frame(deform(lick, 1.04, 0.95), Image.new('RGB', (W, H), (0, 0, 0))).split()[3]
             fr.paste((120, 60, 10), mask=sil); frames.append(fr); continue
         else:
-            k = f - 64
+            k = f - 68
             cyc = [(1.04, 0.95, -1.5), (1.02, 0.98, -0.5), (0.98, 1.03, 1.5), (0.99, 1.02, 1.0), (1.0, 1.0, 0.0), (1.03, 0.96, -1.0)]
             sx, sy, tilt = cyc[(k // 2) % len(cyc)]
             page = deform(lick, sx, sy, tilt)

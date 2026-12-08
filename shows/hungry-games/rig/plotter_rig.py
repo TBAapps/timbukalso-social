@@ -154,8 +154,8 @@ def face_layer(size, pose):
         d.line([(_s(mx - 34), _s(my + 2)), (_s(mx + 34), _s(my - 2))], fill=INK, width=_s(LW + 2))
     elif m == 'smirk':
         d.arc([_s(mx - 48), _s(my - 30), _s(mx + 48), _s(my + 14)], 20, 160, fill=INK, width=_s(LW))
-    elif m in ('open', 'lick'):
-        ow, oh = (40, 34) if m == 'open' else (46, 40)
+    elif m in ('open', 'lick', 'o'):
+        ow, oh = {'open': (40, 34), 'lick': (46, 40), 'o': (24, 26)}[m]
         d.ellipse([_s(mx - ow), _s(my - oh * 0.6), _s(mx + ow), _s(my + oh)], fill=(90, 30, 34, 255), outline=INK, width=_s(LW))
     # drool
     dr = pose.get('drool', 0)
