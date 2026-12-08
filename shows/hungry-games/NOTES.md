@@ -132,6 +132,27 @@ Nick on the fixed shot 1: "ok thats good, on to the next 3-5 seconds".
   with crumbs. Rivals breathe (phase-offset) and do a startled hop when the plate clunks. Harry line + caption, board.
 - Cached flat assets in rig/cache/ (rebuild by deleting them).
 
+## Studio-quality proof segment (Dec 7, waiting on Nick): tests/test7-proof-segment.mp4, 13.0 s
+Nick: "hmm it still feels not smooth. It feels like things aren't meshing quite right. The knock on AI is that videos
+and images don't look right, they always have some sort of issue with all aspects meshing together in a cohesive way.
+How do we get past that?" then "can you prove it on a video segment of like 10-15 seconds? Make sure to make it
+literally as high quality of what i'm asking for as possible. Make it look like its truly animation studio quality"
+- Answer = one finishing system every frame goes through (rig/finish.py, the style bible is its docstring):
+  re-ink after scaling so every character in a shot has the same line weight (close-up 7-8 px, wide 3.5 px);
+  one locked palette per character (rig/build_cels.py: rivals painted in colors taken from their game art,
+  Plotter always inkpaint.PALETTE); one sun upper left with contact + cast shadows; flattened, hazed, softer
+  backgrounds so characters sit on top; one grade (warm + vignette); motion on 2s.
+- Rivals redrawn at the arena camera angle, idle + ready-to-sprint (rivals/cam/), each from its game art and
+  checked side by side. Capybarga needed a second try (first came out side-on).
+- Seated Plotter rig (rig/seated_rig.py): k0-stare with face cleared (drool and open mouth painted out), live eyes,
+  brows, mouth and a lip-lick tongue in code. Drawn grey ground shadow removed; contact shadow added.
+- Segment: S1 hook (rig, re-inked/graded) > S2 arena wide, plate pops up, Harry welcome, board 10>9 >
+  S3 reverse from inside the horn: he spots the snacks, eyes pop, licks his lips > S4 medium: stomach growls,
+  rumble lines, shake > S5 arena wide: the growl rings out (gong sound), every rival drops into a sprint crouch
+  with a '!' pop and dust, slow push in. Script: rig/proof.py (stills: python3 proof.py s3 4 20 30).
+- Arena camera pulled back (ZOOM 1.2) so all five rivals are fully in frame; two stray painted leaves in the bottom
+  grass replaced.
+
 ## Next
 Start at pipeline step 3 (set design): design an arena built for this premise, with a layout map of where the
 Snackucopia and the contestants are and which way everyone faces. Then the storyboard. Get Nick's OK at each gate.

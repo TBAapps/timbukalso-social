@@ -40,14 +40,17 @@ def breath(f):
     return 1 + 0.007 * math.sin(2 * math.pi * f / 40)
 
 
+SCALER = None          # finishing system hook: page -> screen-size cel (re-inked); default plain resize
+
+
 def to_frame(page, bg):
-    c = page.resize((round(page.width * K), round(page.height * K)), Image.LANCZOS)
+    c = SCALER(page, K) if SCALER else page.resize((round(page.width * K), round(page.height * K)), Image.LANCZOS)
     fr = bg.copy().convert('RGBA')
     fr.alpha_composite(c, (round(W / 2 + XOFF - c.width / 2), DY))
     return fr
 
 
-def main():
+def render():
     base, arm = build(); lick = lick_drawing()
     solemn, cheesy = cv.bg_solemn(), cv.bg_cheesy()
     frames, events = [], []
@@ -114,7 +117,11 @@ def main():
         tl = cv.title_layer(1.25 if f == 0 else 1.1 if f == 1 else 1.0)
         fr.alpha_composite(tl, ((W - tl.width) // 2, 236 - (tl.height - 300) // 2))
         frames.append(fr.convert('RGB'))
+    return frames, events
 
+
+def main():
+    frames, events = render()
     tmp = HERE + '_v.mp4'
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                            '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17',
