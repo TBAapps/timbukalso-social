@@ -62,3 +62,15 @@ Narration uses an AI voice. Illustrations are pencil-style drawings made for thi
 - Title: The Moon smells like gunpowder #shorts
 - Post it after the long video is live, then in YouTube Studio set the long video as the Short's "related video".
 - This is the one piece Buffer can schedule; the long video has to go up through YouTube Studio.
+
+## Spanish (added Dec 9): subtitles file captions-es.srt
+Upload in Studio: Subtitles > Add language > Spanish > Subtitles: Add > Upload file > With timing.
+Translation is Claude's, neutral Latin American Spanish, not checked by a native speaker.
+
+Title (Spanish):
+La Luna huele a pólvora. Nadie sabe por qué.
+
+Description (Spanish):
+En diciembre de 1972, el geólogo Jack Schmitt volvió a subir a su módulo lunar, se quitó el casco y dijo que la Luna olía a pólvora. Todas las tripulaciones anteriores habían dicho lo mismo. Pero el polvo lunar no contiene nada de lo que hay en la pólvora, y de vuelta en la Tierra no huele a nada. Entonces, ¿qué estaban oliendo?
+
+La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos para este video, no fotografías.
