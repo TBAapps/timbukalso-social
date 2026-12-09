@@ -1,0 +1,57 @@
+# Posting sheet: Small Histories 001 (file: "Moon smell full v3.mp4")
+
+## Title (recommended)
+The Moon Smells Like Gunpowder. Nobody Knows Why.
+
+Alternatives:
+- Every Astronaut Who Walked on the Moon Smelled the Same Thing
+- The Moon Has a Smell. It Gave One Astronaut Hay Fever.
+
+## Thumbnail
+- thumb-B-dark.png (recommended): "THEY ALL SMELLED IT". Dark, so it stands out in a feed of bright thumbnails, and it
+  adds to the title instead of repeating it.
+- thumb-A-paper.png: "THE MOON HAS A SMELL", in the video's own paper look.
+- thumb-C-moon.png: "SMELLS LIKE GUNPOWDER, nobody knows why". Clearest, but repeats the title.
+
+## Description
+In December 1972, geologist Jack Schmitt climbed back into his lunar lander, took off his helmet, and said the Moon smelled like gunpowder. Every crew before him had said the same. But Moon dust contains nothing that is in gunpowder, and back on Earth it has no smell at all. So what were they smelling?
+
+Chapters
+0:00 The smell
+1:20 "Just like the boys said"
+2:48 It is nothing like gunpowder
+4:01 Three guesses
+5:38 Where the smell went
+6:27 What it did to them
+7:43 The sealed tube
+
+Sources
+- Apollo 17 Lunar Surface Journal, post-EVA-1 transcript (NASA)
+- "The Mysterious Smell of Moondust", NASA Science, 2006
+- "The Moon Smells: Apollo Astronauts Describe Lunar Aroma", Space.com, 2014
+- "The Moon Smells Like Gunpowder", Nautilus, 2023
+- Caston et al., lunar soil simulant toxicity study, GeoHealth, 2018 (Stony Brook University)
+- "Lunar dust toxicity" review, npj Microgravity, 2022
+- NASA and ESA releases on opening Apollo 17 sample 73001, 2022
+
+Narration uses an AI voice. Illustrations are pencil-style drawings made for this video, not photographs.
+
+## Settings to check in YouTube Studio
+- Mid-roll ad slot (once monetized): 3:48
+- End screen: last 12 seconds (from 8:38); put the "watch next" video in the hand-drawn frame on the right and the
+  subscribe button over the left.
+- Altered or synthetic content question: answer it honestly for an AI voice and illustrated visuals; read YouTube's
+  own wording when you upload, since I have not checked the current rule.
+- Captions: upload narration text (script-full.md) or let YouTube auto-caption and correct names (Schmitt, Cernan,
+  Taurus-Littrow, Aldrin).
+
+## Fact checks closed today
+- Main quote and its timing: confirmed from the NASA-hosted transcript text returned in search (124:19:47, "Smells
+  like gunpowder, just like the boys said.").
+- "Several of the boxes leaked": NASA's lunar curator records one of the two sample boxes on Apollo 12, 14, 15 and 16
+  leaking (4 of 12).
+
+## Still soft (your call before posting)
+- "A NASA flight surgeon, who handled the dusty gear after the missions": sources say he came into contact with the
+  dust after the capsule returned; "handled the dusty gear" is my wording.
+- "The plan was to open the hatch and throw it out": Aldrin's own account, given decades later.

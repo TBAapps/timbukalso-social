@@ -1,11 +1,12 @@
 # Small Histories 002: This Color Was Worth More Than Gold. It Was Made From Rotting Snails.
 
-SCRIPT, DRAFT 1, for Nick's approval. Not voiced or drawn yet. Same format as the Moon video: voice C, sketch style,
-voiced call to action after the biggest open question, silent end card.
+SCRIPT, DRAFT 2, for Nick's approval. Not voiced or drawn yet. Voice C, sketch style, voiced call to action after the
+biggest open question, silent end card. Changes from draft 1: every flagged claim fixed or cut, about 250 words of
+checked material added so it clears 8 minutes.
 
 Other title options:
 - The Color Only an Emperor Could Wear
-- The World Lost a Color for 500 Years. One Man Found It on a Beach.
+- The World Forgot How to Make a Color. One Man Found It on a Beach.
 
 ---
 
@@ -13,15 +14,15 @@ Other title options:
 
 August, 2007. A beach in Tunisia.
 
-A man named Mohamed Ghassen Nouira is out for a walk when he sees a dead sea snail at the edge of the water. Spiny shell. About the size of his thumb.
+A man named Mohamed Ghassen Nouira is out for a walk when he sees a dead sea snail at the edge of the water. A spiny shell, about the size of his thumb.
 
 And it is leaking something. A dark, reddish purple.
 
-He stops. Because he has seen that color before. Not on a beach. In a history lesson, when he was a boy.
+He stops. Because he knows that color. Not from a beach. From a history lesson, when he was a boy.
 
-For three thousand years, that stain was the most expensive color on Earth. Emperors killed to keep it for themselves. A pound of it cost three pounds of gold.
+For three thousand years, that stain was the most expensive color on Earth. A pound of it cost three pounds of gold. In the end, only one man in the whole Roman world was allowed to wear it.
 
-And then the recipe was lost. For five hundred years, nobody alive knew how to make it.
+And then the craft died. The people who knew how to make it were gone, and they had left no instructions.
 
 Nouira runs a consulting firm. He is not a chemist. He is not a dyer.
 
@@ -29,51 +30,53 @@ He picks up the snail, and takes it home.
 
 ## 2. The snail
 
-The snail is called a murex, and the story starts with a dog.
+The snail is called a murex, and the old story starts with a dog.
 
-The legend, in the city of Tyre, was that a god's dog bit into one on the beach and came back with a purple mouth. That is probably not what happened. But somebody, around thirty-five hundred years ago, on the coast of what is now Lebanon, noticed the same thing Nouira did.
+In the city of Tyre, on the coast of what is now Lebanon, they said a god's dog bit into one on the beach and came back with a purple mouth. That is a legend. But somebody, well over three thousand years ago, noticed the same thing Nouira did. The people of that coast grew so rich on it that their very name, Phoenicians, may come from the Greek word for the color.
 
-Inside each snail is one small gland. And inside that gland is a few drops of clear fluid. Leave it in the sun, and it turns: yellow, then green, then blue, and at last a deep purple that will not wash out.
+Inside each snail is one small gland, holding a few drops of fluid. Let air and sunlight reach it, and it changes. It becomes a purple that will not wash out.
 
-That was the miracle. Other dyes faded. This one got brighter the longer it sat in the light.
+That was the miracle. Other dyes faded in the sun. This one grew deeper. The shade buyers prized most was not bright at all. It was dark, the color of clotted blood.
 
-There was just one problem. It took about ten thousand snails to make a single gram.
+There was just one problem. It took around ten thousand snails to make a single gram.
 
 ## 3. The smell
 
-So think about what that means. To dye one robe, you needed snails by the hundreds of thousands. Caught in baited traps. Cracked open one at a time. And then left in vats, in the sun, to rot.
+Think about what that means. To dye one robe, you needed snails by the hundreds of thousands. Caught in baited traps. Cracked open one at a time for a gland the size of a pea.
 
-The smell was famous. At the city of Sidon, the dye works stood nine miles out of town. The heap of empty shells they left behind was a hundred and thirty feet high.
+Then came the vats. A Roman writer named Pliny left the only real description we have. Salt the glands for three days. Then simmer them, slowly, in a lead pot, for about ten more. Dip a clean fleece to test the color. Not right? Keep going.
+
+Ten days of boiling shellfish. The smell was famous. At the city of Sidon, the dye works stood nine miles out of town. The heap of empty shells they left behind was a hundred and thirty feet high.
 
 And the smell did not stay at the factory. It stayed in the cloth. One Roman poet made jokes about rich people who stank of purple.
 
-Nobody cared. Because of what it said about you.
+Nobody minded. Because of what it said about you.
 
 ## 4. The price
 
-By the time of Rome, purple was not a color. It was a rank.
+Even before Rome, a Greek historian recorded that purple dye was selling for its weight in silver. By the time of Rome, it had gone well past that. Purple was not a color anymore. It was a rank.
 
-A senator was allowed one purple stripe. A general, on the day of his triumph, could wear a robe of solid purple. One day.
+A senior official was allowed a purple edge on his toga. A general, on the day of his triumph, could wear a robe of solid purple. For one day.
 
-Then the emperors took it for themselves. By the fourth century, wearing the true purple without permission was treated as treason. One emperor's price list has survived. A pound of purple dye: one hundred and fifty thousand denarii. About three pounds of gold.
+Then the emperors took it for themselves. By the fourth century, the true purple belonged to the emperor alone.
 
-In Constantinople, the emperor's children were delivered in a room lined with purple stone. For the rest of their lives they carried a title that meant exactly that: born in the purple.
+One emperor's price list has survived, from the year 301. A pound of purple dye: one hundred and fifty thousand denarii. About three pounds of gold.
 
-And the workshops that made it belonged to the emperor. The method was never written down. It did not need to be. The men who knew it taught their sons.
+In Constantinople, the emperor's children came into the world in a chamber lined with purple stone. For the rest of their lives they carried a title that meant exactly that: born in the purple.
 
-Which worked. For a very long time.
+And the workshops belonged to the crown. Nobody published the method. The people who knew it were the method.
+
+That worked. For a very long time.
 
 ## 5. The loss
 
-In 1453, Constantinople fell.
+In 1204, Constantinople was sacked, and the imperial dye works went quiet. In 1453 the city fell for good, and the last of the trade went with it.
 
-The empire that owned the purple was gone. The imperial dye works closed. The men who knew the method scattered, and died.
+The empire that owned the purple was gone. And the method had lived in people, not on paper.
 
-And nobody had written it down.
+Within a few generations, the most valuable color in history was something you read about. People knew it came from a snail. They had Pliny's three days, and his ten days, and his lead pot.
 
-Within a lifetime, the most valuable color in history was a thing people read about. They knew it came from a snail. They knew it took three days, and salt, and a vat. One Roman writer had left that much.
-
-But try it, and you got brown. Or grey. Or nothing.
+What they did not have was anyone who had ever done it.
 
 So how do you lose a color?
 
@@ -85,35 +88,39 @@ But before we get to that answer: if you like little-known history like this, hi
 
 The answer is that the world stopped needing it.
 
-London, 1856. Easter vacation. An eighteen-year-old chemistry student named William Perkin is at home, in a laboratory he has built on the top floor of his parents' house.
+London, 1856. Easter vacation. An eighteen-year-old chemistry student named William Perkin is at home, in a laboratory he has set up on the top floor of his parents' house.
 
 He is trying to make medicine. Quinine, for malaria, out of coal tar, the black waste the gasworks threw away.
 
-It does not work. He gets a dark sludge at the bottom of a flask. He goes to clean it out with alcohol.
+It does not work. He is left with a dark sludge at the bottom of a flask. He goes to clean it out with alcohol.
 
 And the alcohol turns purple.
 
 He dips a piece of silk in it. The color holds. It survives washing. It survives sunlight.
 
-Perkin has just made the first factory dye in history, by mistake, out of garbage. And he knows exactly what to call it. His first name for it is Tyrian purple.
+Perkin has just made the first factory-made dye in history, by mistake, out of garbage. And he knows exactly what he has. His first name for it is Tyrian purple.
 
-Within a few years, purple was the most fashionable color in London and Paris, and anybody could afford it. The color of emperors now cost pennies.
+Within a few years, purple was the most fashionable color in London and Paris, and ordinary people were wearing it.
 
-So nobody went looking for the snails.
+So nobody needed the snails.
+
+Half a century later, in 1908, a German chemist finally worked out what the old dye actually was. To get enough to test, he went through twelve thousand snails. He ended up with less than a gram and a half.
+
+He could name the molecule. That is not the same as knowing how to dye a robe with it.
 
 ## 7. The garden
 
-Except one man, a hundred and fifty years later, with a shell in his hand.
+Which brings us back to a man with a shell in his hand.
 
-Nouira went to the experts. Dyers. Archaeologists. Historians. Chemists. They were kind. They encouraged him. And not one of them could tell him how it was done.
+Nouira went to the experts. Dyers. Archaeologists. Historians. Chemists. They were kind. They encouraged him. And not one of them could show him how it was done.
 
-So he bought snails from the fishermen and started guessing. In a hut, in his garden. His family complained about the smell.
+So he bought snails from the fishermen and started guessing, in a hut in his garden. People complained about the smell.
 
 He crushed whole shells, and got nothing. He tried again. He tried for years.
 
-It took him until about 2014 to get it right. Seven years, to recover what was once the best-kept secret in the world.
+By his own account, it took him until about 2014 to master it. Seven years.
 
-Today he is one of a handful of people on Earth who can make it. To get one gram, he cracks open more than two hundred pounds of snails, by hand, with a hammer. It takes him two weekends.
+Today he is one of a handful of people on Earth who make it. To get one gram, he cracks open more than two hundred pounds of snails, by hand, with a hammer. It takes him two weekends.
 
 And that gram sells for about twenty-five hundred dollars.
 
@@ -121,34 +128,25 @@ Three thousand years later, it is still worth more than gold.
 
 ---
 
-## What is checked, and against what
-- Nouira: found the shell on a Tunisian beach in August 2007, remembered it from history class, runs a consulting firm,
-  experts could not tell him the method, "years of trial and error", mastered it 2013-2014, 100 kilos of murex for one
-  gram, two weekends, works in a hut in his garden, people complained: AFP (2020) and Reuters (2022) reports.
-- Price about $2,500 a gram: Reuters 2022; AFP 2020 gives $2,800 to $4,000 from European traders.
-- About 10,000 shellfish per gram; Diocletian's price edict of 301 (150,000 denarii a pound, about three pounds of
-  gold); Sidon's works 14 km from the city; shell heap 40 metres high; baited traps; the dog legend; Pliny's three days
-  and salt: World History Encyclopedia, "Tyrian Purple".
-- Colour brightens with sunlight instead of fading; senators' stripe and the triumph robe; only the emperor by the
-  fourth century; "born in the purple"; production ended with the fall of Constantinople in 1453: Wikipedia, "Tyrian
-  purple", and its cited sources.
-- Martial's jokes about the smell of purple cloth: Hyperallergic, citing Martial.
-- Perkin: 18, Easter vacation 1856, home laboratory on the top floor, trying to make quinine from coal tar, dark
-  residue, purple in alcohol, silk test, first called it Tyrian purple, the mauve craze in London and Paris: Science
-  History Institute, Royal Society of Chemistry, Nature (2006), JSTOR Daily.
+## Sources
+- Nouira (beach in August 2007, history class, consulting firm, experts could not tell him, hut in the garden,
+  complaints, mastered 2013-2014, 100 kilos for a gram, two weekends, about $2,500 a gram): AFP 2020; Reuters 2022.
+- About 10,000 shellfish per gram; price edict of 301; Sidon's works 14 km out; 40-metre shell heap; baited traps;
+  the dog legend: World History Encyclopedia, "Tyrian Purple".
+- Pliny's three days in salt and about ten days of heating in tin or lead vessels, fleece test; colour deepens rather
+  than fades; purple toga edge and the triumph robe; emperor only by the 4th century; "born in the purple"; court
+  production ended with the sack of 1204, the trade by 1453; Friedlander 1908, 12,000 snails for 1.4 grams:
+  Wikipedia, "Tyrian purple", and its cited sources.
+- Name "Phoenicia" possibly from the Greek for the colour (some historians, not all); most prized shade like clotted
+  blood; Theopompus on purple fetching its weight in silver: World History Encyclopedia and Wikipedia.
+- Martial's jokes about the smell: Hyperallergic, citing Martial.
+- Perkin: Science History Institute; Royal Society of Chemistry; Nature (2006); JSTOR Daily.
 
-## Things I am NOT sure of yet (to settle before voicing)
-1. "Emperors killed to keep it for themselves" and "treated as treason": the common story is that Nero made wearing it
-   punishable by death. My only source for that so far is a popular article. Needs a better source or softer wording.
-2. "For five hundred years nobody alive knew how to make it" is too strong. Chemists worked out what the dye is in
-   1909, and a few people re-created it in the 20th century. Safer: "the working method was lost for centuries".
-3. The clear fluid turning "yellow, then green, then blue, then purple" is from memory, not from today's sources.
-4. "About thirty-five hundred years ago": sources range from about 1570 BC to the 14th century BC.
-5. "The method was never written down" and "taught their sons": the source says no document clearly details the
-   method; fathers teaching sons is my wording.
-6. "Try it, and you got brown, or grey": my illustration of failed attempts, not a sourced fact.
-7. "Still worth more than gold": true by a wide margin at $2,500 a gram, but I have not looked up today's gold price.
-8. "The color of emperors now cost pennies": Perkin's dye was cheap, but I have no price for it.
-9. "Seven years": 2007 to about 2014, by his own account.
-10. Nouira is a living private person. Everything about him is from published interviews; nothing is invented, and the
-    drawings will show him only from behind or as hands.
+## Still to settle
+1. "Still worth more than gold": true by a wide margin at $2,500 a gram, but I have not looked up today's gold price.
+2. "A gland the size of a pea" is my description, not from a source.
+3. "Well over three thousand years ago": sources give anything from about 1570 BC to the 14th century BC.
+4. Other people also re-created the dye before Nouira (a dyeing process was worked out in 1998). The script says he
+   is "one of a handful", and does not claim he was first.
+5. Nouira is a living private person. Everything about him is from published interviews; drawings will show him only
+   from behind or as hands.
