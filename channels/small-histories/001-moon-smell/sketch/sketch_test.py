@@ -27,9 +27,15 @@ class Sketch:
         g = Image.open(HERE + name + '.png').convert('L')
         h = round(g.height * w / g.width)
         g = np.array(g.resize((w, h), Image.LANCZOS)).astype(np.float32)
-        ink = np.clip((255 - g) / 255 * 1.9, 0, 1) ** 0.8
-        ink[ink < 0.06] = 0
-        self.ink, self.x, self.y, self.w, self.h, self.t0, self.t1, self.col = ink, x, y, w, h, t0, t1, col
+        g = np.clip(g / np.percentile(g, 80) * 255, 0, 255)          # paper of the scan becomes pure white
+        ink = np.clip((255 - g) / 255 * 1.9 - 0.05, 0, 1) ** 0.8
+        ink[ink < 0.08] = 0
+        e = 40; fx = np.clip(np.minimum(np.arange(w), w - 1 - np.arange(w)) / e, 0, 1); fy = np.clip(np.minimum(np.arange(h), h - 1 - np.arange(h)) / e, 0, 1)
+        ink *= fy[:, None] * fx[None, :]
+        self.ink, self.x, self.y, self.w, self.h, self.col = ink, x, y, w, h, col
+        self.t0 = t0 - 0.4; self.t1 = self.t0 + 0.9                 # finished by the time the narrator says the word
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); self.ramp = xx / w * 0.75 + yy / h * 0.25
+        return
         mask = ink > 0.1
         blobs, n = ndimage.label(cv2.dilate(mask.astype(np.uint8), np.ones((21, 21), np.uint8)))
         yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
@@ -53,18 +59,14 @@ class Sketch:
             self.tips.append((xs.mean(), ys.mean()) if len(xs) else None)
 
     def alpha(self, t):
+        # the whole drawing is there at once as a faint first pass, then the pencil "goes over it" in under a second
         p = (t - self.t0) / (self.t1 - self.t0)
         if p <= 0: return None
-        if p >= 1.08: return self.ink
-        return np.clip((p * 1.06 - self.T) / 0.035, 0, 1) * self.ink
+        if p >= 1.2: return self.ink
+        ghost = 0.32 * ease(p * 3.5)
+        return self.ink * (ghost + (1 - ghost) * np.clip((p * 1.2 - self.ramp) / 0.2, 0, 1))
 
-    def tip(self, t):
-        p = (t - self.t0) / (self.t1 - self.t0)
-        if not 0 < p < 0.82 / 1.06: return None
-        i = min(79, int(p * 1.06 / 0.82 * 79))
-        for j in range(i, -1, -1):
-            if self.tips[j] is not None: return (self.x + self.tips[j][0], self.y + self.tips[j][1])
-        return None
+    def tip(self, t): return None
 
 
 class Text:
@@ -75,7 +77,7 @@ class Text:
         im = Image.new('L', (w, h), 0); ImageDraw.Draw(im).text((8, size * 0.15), s, font=f, fill=255)
         self.ink = np.array(im).astype(np.float32) / 255 * 0.92
         self.x, self.y, self.w, self.h, self.t0, self.col = x, y, w, h, t0, col
-        self.t1 = t0 + (dur or max(0.5, len(s) * 0.055))
+        self.t1 = t0 + min(0.6, dur or max(0.4, len(s) * 0.04))
         self.ramp = np.linspace(0, 1, w, dtype=np.float32)[None, :]
 
     def alpha(self, t):
@@ -156,7 +158,7 @@ def build():
         Stroke(wavy(Cx + 800, 350, 150, 10, 3), T['air'] + 0.6, 0.35, seed=10),
         Text('air', Cx + 965, 255, 70, T['air'] + 0.5, 0.4, RUST),
 
-        Sketch('helmet', D + 420, 120, 1120, T['helmet'] - 0.25, T['helmet'] + 1.9),
+        Sketch('helmet-a', D + 400, 60, 1180, T['helmet'] - 0.25, T['helmet'] + 1.9),
     ]
     cuts = [(3.3, 3.95, A, B), (T['cabin'] - 0.75, T['cabin'] - 0.15, B, Cx), (T['helmet'] - 0.85, T['helmet'] - 0.3, Cx, D)]
     return E, cuts
@@ -185,6 +187,8 @@ def render(times=None):
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
     vig = (1 - 0.10 * np.clip(np.hypot((xx - W / 2) / (W / 2), (yy - H / 2) / (H / 2)) - 0.6, 0, 1) ** 1.5)[..., None]
 
+    stations = [(0, cuts[0][0]), (cuts[0][1], cuts[1][0]), (cuts[1][1], cuts[2][0]), (cuts[2][1], END)]
+
     def cam(t):
         x = 0
         for a, b, x0, x1 in cuts:
@@ -204,7 +208,12 @@ def render(times=None):
             tp = e.tip(t)
             if tp: tip = ((tp[0] - cx, tp[1]), e.col)
         im = Image.fromarray(np.clip(f * vig, 0, 255).astype(np.uint8))
-        if tip: pencil(im, tip[0], tip[1], t)
+        z = 1.0
+        for a, b in stations:
+            if a <= t < b: z = 1 + 0.045 * (t - a) / (b - a)     # slow push-in while we look at each drawing
+        if z > 1.001:
+            w2, h2 = W / z, H / z
+            im = im.resize((W, H), Image.BICUBIC, box=((W - w2) / 2, (H - h2) / 2, (W + w2) / 2, (H + h2) / 2))
         return im
     if times:
         sheet = Image.new('RGB', (480 * 4, 270 * math.ceil(len(times) / 4)))
@@ -219,20 +228,13 @@ def render(times=None):
         if i > n - 18: a *= (n - i) / 18
         p.stdin.write(a.astype(np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    # pencil scratch: soft filtered noise while anything is being drawn
-    sr = 44100; tt = np.arange(int(END * sr)) / sr; env = np.zeros_like(tt)
-    for e in E:
-        m = (tt > e.t0) & (tt < e.t1); env[m] = np.maximum(env[m], 0.5 + 0.5 * np.abs(np.sin(tt[m] * (23 if isinstance(e, Sketch) else 31))))
-    noise = np.random.default_rng(1).normal(0, 1, len(tt)); noise = np.convolve(noise, np.ones(6) / 6, 'same') - np.convolve(noise, np.ones(60) / 60, 'same')
-    scr = (noise * ndimage.uniform_filter1d(env, 800) * 0.05 * 32767).astype(np.int16)
-    with wave.open(HERE + '_scratch.wav', 'wb') as wv: wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(sr); wv.writeframes(scr.tobytes())
-    out = HERE + 'Moon sketch test.mp4'
+    out = HERE + 'Moon sketch test v2.mp4'
     vo_end = tw('And within') - 0.1
     filt = (f"[1:a]atrim=0:{vo_end:.2f},afade=t=out:st={vo_end - 0.08:.2f}:d=0.08,adelay=0|0[vo];[2:a]volume=0.14,afade=t=in:d=1.5,afade=t=out:st={END - 2.5:.2f}:d=2.5[m];"
-            f"[3:a]volume=1.0[s];[vo][m][s]amix=inputs=3:normalize=0:duration=longest,alimiter=limit=0.95[a]")
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', HERE + '../audio/vo.mp3', '-i', HERE + '../audio/music.mp3', '-i', HERE + '_scratch.wav', '-filter_complex', filt,
+            f"[vo][m]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]")
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', HERE + '../audio/vo.mp3', '-i', HERE + '../audio/music.mp3', '-filter_complex', filt,
                     '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{END:.2f}', out], check=True)
-    os.remove(tmp); os.remove(HERE + '_scratch.wav'); print('wrote', out)
+    os.remove(tmp); print('wrote', out)
 
 
 if __name__ == '__main__':

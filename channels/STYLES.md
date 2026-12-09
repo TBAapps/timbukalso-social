@@ -36,3 +36,4 @@ Nick preferred a sketch/whiteboard-explainer look over the atlas style, with "ou
 - Drawings draw themselves on (outlines first, shading just behind) with a small code-drawn pencil, no stock hand. Handwritten labels in Architects Daughter.
 - One long sheet; the camera slides between stations. Soft pencil-scratch sound while drawing.
 - Test: channels/small-histories/001-moon-smell/sketch/sketch_test.py -> "Moon sketch test.mp4" (first 25 s, voice C).
+- v2 after Nick's notes: NO sound effects; no tracing pencil. Each drawing appears whole as a faint first pass and is "gone over" in under a second, finishing as the narrator says the word; then a slow push-in while we look. Rust marks still draw on. Helmet scene redrawn from behind (head in comm cap, no face). Scans normalised so no box shows on the paper. File: "Moon sketch test v2.mp4".

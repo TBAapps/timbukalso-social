@@ -66,7 +66,10 @@ S11. Never bend the facts to make the story better. Withholding the order of fac
 
 ## 5. Sound
 19. Narration is the spine: clear, human, unhurried, with opinions. Music sits under it and changes with the story.
-    Sound effects mark the things on screen.
+    NO sound effects (Nick, Dec 8 2026: "No sound effects please, they take away from the voice").
+19a. Pictures land with the voice, never behind it: a drawing is complete by the time the narrator says the word.
+    Any reveal takes under a second. Nothing on screen may look unfinished or broken while it is being shown (no
+    headless figures, no half-built objects held on screen).
 20. Captions are accurate and on by default.
 
 ## 6. Tools
