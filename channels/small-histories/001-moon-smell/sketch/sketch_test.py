@@ -28,6 +28,9 @@ class Sketch:
         h = round(g.height * w / g.width)
         g = np.array(g.resize((w, h), Image.LANCZOS)).astype(np.float32)
         g = np.clip(g / np.percentile(g, 80) * 255, 0, 255)          # paper of the scan becomes pure white
+        if name in ('thumb', 'bell', 'pebbles'):                      # these scans have a grey cast/shadow band: flatten it
+            bg = cv2.GaussianBlur(cv2.dilate(g, np.ones((91, 91), np.uint8)), (0, 0), 40)
+            g = np.clip(g / np.maximum(bg, 1) * 255, 0, 255)
         ink = np.clip((255 - g) / 255 * 1.9 - 0.05, 0, 1) ** 0.8
         ink[ink < 0.08] = 0
         e = 40; fx = np.clip(np.minimum(np.arange(w), w - 1 - np.arange(w)) / e, 0, 1); fy = np.clip(np.minimum(np.arange(h), h - 1 - np.arange(h)) / e, 0, 1)

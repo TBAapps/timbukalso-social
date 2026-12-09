@@ -60,6 +60,13 @@ S11. Never bend the facts to make the story better. Withholding the order of fac
     diagrams, maps and numbers built by us. Every image's source and licence is recorded.
 16. Each scene has movement with a purpose: a map route drawing, a number counting, a part being pointed at, a slow
     push toward the thing being talked about. Never movement for its own sake.
+16a. No empty screens (Nick, Dec 9 2026: "it looks like something is wrong"). When the picture moves to a new page,
+    art is already on it. Never arrive at text alone and bring the drawing in later; if the drawing belongs to a
+    later line, put a different drawing there first and switch when the line comes.
+16b. No overstaying (Nick: "keep attention with well timed transitions"). A page holds about 15 seconds at most
+    before the picture changes. Check every page's length and first-art time before rendering.
+16c. Accent marks (the rust squiggles) are for the one or two places they explain something; never as a stand-in for
+    a drawing. Highlight circles sit centred on what they mark.
 17. No likenesses of real people from the image model; use real photos/portraits with clear rights, or show them
     without a face.
 18. Each channel keeps its own look (STYLES.md) so one frame is recognisable as ours.
@@ -71,6 +78,14 @@ S11. Never bend the facts to make the story better. Withholding the order of fac
     Any reveal takes under a second. Nothing on screen may look unfinished or broken while it is being shown (no
     headless figures, no half-built objects held on screen).
 20. Captions are accurate and on by default.
+
+## 5b. Calls to action (Nick, Dec 9 2026, after MrBallen's pattern)
+20a. One voiced call to action mid-video, placed right after the biggest open question and before its answer:
+    "But before we get to that answer: if you like little-known history like this, hit that like button, and
+    subscribe, so you never miss one of our videos. Now, back to the story." The mid-roll ad slot goes at the same
+    break, just before the call to action.
+20b. The end card is silent (music only), about 12 seconds, with Like / Subscribe on the left and the right half
+    left clear for YouTube's end-screen video tiles.
 
 ## 6. Tools
 21. Pick the best source for each element, not the most convenient: real archives for real things, the image model

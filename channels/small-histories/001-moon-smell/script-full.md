@@ -1,6 +1,6 @@
 # Small Histories 001: The Moon Smells Like Gunpowder. Nobody Knows Why.
 
-FULL SCRIPT, DRAFT 2, as voiced (voice C). 1240 words, 8 min 27 s with pauses. The text of record is narration.py.
+FULL SCRIPT, DRAFT 3, as voiced (voice C). 1276 words, 8 min 50 s including a 12 s silent end card. The text of record is narration.py.
 
 ---
 
@@ -17,7 +17,7 @@ And the smell hits him.
 A smell nobody ever mistakes.
 "Smells like gunpowder, just like the boys said."
 Gunpowder.
-In a place with no air, no fire, where nothing has ever burned.
+In a place where there are no guns, no fireworks, and nothing has ever been burned.
 A few minutes later, his nose swells up, and his voice goes thick.
 Down in Houston, Mission Control hears it, and starts teasing him.
 Jack Schmitt, the only geologist ever to walk on the Moon, has hay fever.
@@ -76,6 +76,11 @@ Hold a match to it, and nothing happens.
 It does not burn.
 It is crushed rock and broken glass.
 So why would broken glass smell like a gunshot?
+
+## CALL TO ACTION (mid-video; ad slot goes just before this)
+
+But before we get to that answer: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos.
+Now, back to the story.
 
 ## 4. Three guesses
 
@@ -151,6 +156,8 @@ As for the smell, nobody has smelled it since Jack Schmitt took his helmet off.
 The next landing is planned for 2028.
 Somebody is going to climb back inside, seal the hatch, and lift off a helmet.
 We already know the first thing they'll say.
+
+## END CARD (silent, 12 s): Like / Subscribe on the left, right half clear for YouTube end-screen tiles.
 
 ---
 
