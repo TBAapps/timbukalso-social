@@ -272,7 +272,7 @@
         "Full Schedule",
         "Southern Ridge"
       ],
-      "used": null
+      "used": "2026-12-10"
     },
     {
       "id": 16,
@@ -290,7 +290,7 @@
         "True Intentions",
         "Nimble Vagabond"
       ],
-      "used": null
+      "used": "2026-12-10"
     },
     {
       "id": 17,
@@ -308,7 +308,7 @@
         "Tea Time",
         "Rusty Nail"
       ],
-      "used": null
+      "used": "2026-12-11"
     },
     {
       "id": 18,
@@ -326,7 +326,7 @@
         "Grease Lightning",
         "Dapper Vortex"
       ],
-      "used": null
+      "used": "2026-12-11"
     },
     {
       "id": 19,
@@ -344,7 +344,7 @@
         "Punk Rocker",
         "Iceman"
       ],
-      "used": null
+      "used": "2026-12-12"
     },
     {
       "id": 20,
@@ -362,7 +362,7 @@
         "Let It Be",
         "Old Coin"
       ],
-      "used": null
+      "used": "2026-12-12"
     },
     {
       "id": 21,
@@ -1425,6 +1425,66 @@
       ],
       "ranking": null,
       "used": null
+    },
+    {
+      "id": 85,
+      "names": [
+        "Iron Sam",
+        "Running Commentary",
+        "Feisty Firebrand",
+        "Bold Talisman",
+        "Trippin' Timmy"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 86,
+      "names": [
+        "Plot Twist",
+        "Nocturnal Zephyr",
+        "Miss Corona",
+        "Fly Over",
+        "Laughing Out Loud"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 87,
+      "names": [
+        "First Landing",
+        "War Horse",
+        "American Gangster",
+        "Heavy Handed",
+        "Court TV"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 88,
+      "names": [
+        "Poppin Bottles",
+        "Lightning Speed",
+        "Windswept Cascade",
+        "Razzle Dazzle",
+        "Daily Habits"
+      ],
+      "ranking": null,
+      "used": null
+    },
+    {
+      "id": 89,
+      "names": [
+        "Zamboni Ride",
+        "Laser Tag Massacre",
+        "Dapper Vortex",
+        "Major Error",
+        "Rowdy Rocket"
+      ],
+      "ranking": null,
+      "used": null
     }
   ],
   "race_fields": {
@@ -1603,6 +1663,78 @@
       "Shark Week",
       "Stable Way",
       "Pattern Analysis"
+    ],
+    "23": [
+      "Boxed Out",
+      "High Idea",
+      "Taco Tuesday",
+      "Second Chance",
+      "Sunburnt Marauder",
+      "Steel Betty"
+    ],
+    "24": [
+      "Last Hope",
+      "Touchdown",
+      "Question Answered",
+      "Hot Rod Mama",
+      "Hummingbird",
+      "Slow Mow"
+    ],
+    "25": [
+      "Touchdown",
+      "Thundering Highball",
+      "Golden Race",
+      "Fiddle Sticks",
+      "Food Fighter",
+      "Lead The Way"
+    ],
+    "26": [
+      "Full Schedule",
+      "Compound Interest",
+      "Adorable Daughter",
+      "Barn Burner",
+      "Prairie Sabertooth",
+      "Stromboli"
+    ],
+    "27": [
+      "Glow Worm",
+      "Velvet Compass",
+      "Cornelius",
+      "Sly Fox",
+      "Audacity",
+      "One Count"
+    ],
+    "28": [
+      "First Fiddle",
+      "Cornelius",
+      "Native Son",
+      "Last Hope",
+      "Printing Press",
+      "Coconut Delight"
+    ],
+    "29": [
+      "Bingo Bango",
+      "Al Capony",
+      "Roman Brother",
+      "Stromboli",
+      "Barn Burner",
+      "First Landing"
+    ],
+    "30": [
+      "Tater Tot",
+      "Access Denied",
+      "Pool Party",
+      "Pocket Watch",
+      "Thundering Highball",
+      "Shooting Star"
+    ],
+    "31": [
+      "Lickity-Split",
+      "Double Trouble",
+      "Techno Bug",
+      "Swept Away",
+      "Counterfactual",
+      "Validated"
     ]
   }
 }
