@@ -103,3 +103,12 @@ S11. Never bend the facts to make the story better. Withholding the order of fac
 26. Read the retention graph, find where people left, and fix that in the next script. The audience's behaviour
     outranks our opinions.
 27. Volume never outranks quality. We raise output only when the last videos held their viewers.
+
+## Titles and thumbnails (added Dec 9 2026)
+- One promise, one question. The title says what the video delivers; the video delivers it early and overdelivers.
+- Specific beats vague: a number, a name or a thing ("10,000 snails", "gunpowder") over "you'll never guess".
+- Title about 50-60 characters, strongest words first. True, always.
+- The thumbnail adds to the title, it does not repeat it. Four words or fewer, readable at phone size.
+- One subject, high contrast. Channel look: dark background, cream hand lettering, one accent colour, one inverted
+  pencil drawing on the right.
+- Make two or three thumbnails per video so they can be tested.

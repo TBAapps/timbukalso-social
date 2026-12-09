@@ -44,3 +44,11 @@ Nick preferred a sketch/whiteboard-explainer look over the atlas style, with "ou
 - Dec 9: channel name chosen by Nick: "Small Histories". Added to the end card; output "Moon smell full v3.mp4". Buffer cannot schedule long-form YouTube (Shorts only), so long videos are scheduled in YouTube Studio by Nick. Next: Nick picks 5 topics, then scripts for approval.
 - Dec 9 (night): scripts drafted for 002 purple, 003 Roman concrete, 004 Box Brown, 005 Great Stink, 006 buried ships (each folder has script.md with sources and a "still to settle" list). Moon posting sheet (youtube-post.md) and three thumbnails in 001-moon-smell/thumbnails. YouTube ad threshold rises to 8,000 watch hours on Feb 1 2027. Plan: 3 videos/week, launch with 3.
 - Dec 9: channel renamed to History Smalls (Nick; handle available). Moon video v4 has the new name on the end card. Brand files in channels/small-histories/brand (banner-history-smalls-2560x1440.png, logo-*-named.png).
+
+## 002 purple (Dec 9 2026)
+- Built with the 001 engine (002-purple/video.py imports 001's sketch_test). One extra pencil: PURPLE (112,24,84),
+  used only for the dye itself (stain drawing, words about the colour). Rust stays the emphasis colour.
+- New drawings are flat-fielded once after download (grey scan backgrounds left faint rectangles otherwise).
+- tools/captions.py builds captions-en.srt from the narration timestamps for any video folder.
+- s5 timestamps are interpolated between phrase anchors (the per-character data came back inline, not as a file).
+- Nick has not yet heard this narration: check how the voice says Nouira, Melqart and Porphyrogenitus.
