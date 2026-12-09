@@ -75,3 +75,9 @@ La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos p
 - "Purple short 3 perkin.mp4" (59 s): the 18-year-old who made purple by accident in 1856.
   Title: A teenager invented purple dye by mistake #shorts
 - Each ends on a silent hook card and the channel name. Set the long video as each Short's related video.
+
+## Scheduled in Buffer (Dec 9, at Nick's request), all Thu Dec 10 2026, Central time
+- 7:00 am  Short 1 (beach), post 6b19d79498a36609c6c78de3, "This color was worth more than gold #shorts"
+- 9:00 am  Short 2 (smell), post 6b19d98e98a36609c6c7f0f1, "Roman purple dye smelled so bad nobody wanted to live near it #shorts"
+- 11:00 am Short 3 (Perkin), post 6b19d98fd456f1c6e6286a0a, "A teenager invented purple dye by mistake #shorts"
+- Long video: scheduled by Nick in YouTube Studio for 7:00 am. Title: The Lost Color That Was Worth More Than Gold.
