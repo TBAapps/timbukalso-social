@@ -1,9 +1,10 @@
 # Posting sheet: History Smalls 002 (file: "Purple full v2.mp4")
 
 ## Title (recommended)
-This Color Was Worth More Than Gold. It Was Made From Rotting Snails.
+The Lost Color That Was Worth More Than Gold
 
 Alternatives:
+- This Color Was Worth More Than Gold. It Was Made From Rotting Snails. (earlier title)
 - The Color Only an Emperor Could Wear
 - The World Forgot How to Make a Color. One Man Found It on a Beach.
 
@@ -61,9 +62,16 @@ Translation is Claude's, neutral Latin American Spanish, not checked by a native
 (14 km, 40 m, 100 kilos), as the sources give them.
 
 Title (Spanish):
-Este color valía más que el oro. Se hacía con caracoles podridos.
+El color perdido que valía más que el oro
 
 Description (Spanish):
 Durante tres mil años, un tinte púrpura fue el color más caro de la Tierra. Hacían falta unos diez mil caracoles marinos para un solo gramo, los talleres apestaban a kilómetros, y al final solo el emperador romano podía vestirlo. Luego desaparecieron quienes sabían hacerlo. En 2007, un hombre que caminaba por una playa de Túnez recogió un caracol muerto y decidió descubrirlo por su cuenta.
 
 La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos para este video, no fotografías.
+
+## Shorts 2 and 3 (Dec 9). Post one per day after the long video, not all at once.
+- "Purple short 2 smell.mp4" (54 s): how the dye was made and how bad it smelled, ending on Strabo and Tyre.
+  Title: Roman purple dye smelled so bad it ruined a city #shorts
+- "Purple short 3 perkin.mp4" (59 s): the 18-year-old who made purple by accident in 1856.
+  Title: A teenager invented purple dye by mistake #shorts
+- Each ends on a silent hook card and the channel name. Set the long video as each Short's related video.
