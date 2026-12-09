@@ -52,3 +52,10 @@ Nick preferred a sketch/whiteboard-explainer look over the atlas style, with "ou
 - tools/captions.py builds captions-en.srt from the narration timestamps for any video folder.
 - s5 timestamps are interpolated between phrase anchors (the per-character data came back inline, not as a file).
 - Nick has not yet heard this narration: check how the voice says Nouira, Melqart and Porphyrogenitus.
+- v2 (Nick's notes, Dec 9): in the purple video only, purple replaces rust for all accents; other videos keep rust.
+  Drawings get purple colouring where the script talks about it: nano-banana-2.1/edit colours the part, the
+  saturated area becomes a "<name>-pu.png" layer, and pages.skw() washes it in under the pencil lines at a cue.
+- Do not show a picture before the narrator reaches it (fish appeared while he was still on snails).
+- Avoid lines that promise harm the video does not deliver ("what that is about to cost him" became "the journey he
+  is about to take").
+- Thumbnails must be readable by someone who knows nothing: ordinary-looking snails, not an accurate murex shell.

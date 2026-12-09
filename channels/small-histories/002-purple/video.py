@@ -11,7 +11,9 @@ import sketch_test as K
 from sketch_test import Sketch, Text, Stroke, circle, wavy, ease, W, H, FPS, GRAPH, RUST
 from narration import SECTIONS
 K.HERE = HERE + 'sketch/'                 # this video's drawings
-PURPLE = np.array([112, 24, 84], np.float32)   # the dye: used only for the purple itself
+PURPLE = np.array([112, 24, 84], np.float32)   # the dye. Nick, Dec 9: in this video purple replaces rust everywhere
+WASH = np.array([132, 44, 122], np.float32)    # purple colouring laid under the pencil lines
+RUST = PURPLE
 GAP = 1.5
 
 # ---- narration timing: clip offsets on the global clock
@@ -161,7 +163,7 @@ def render(n=2):
     for p in ps: p.wait()
     open(HERE + '_list.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
     audio(HERE + '_a.m4a')
-    out = HERE + 'Purple full v1.mp4'
+    out = HERE + 'Purple full v2.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', HERE + '_list.txt', '-i', HERE + '_a.m4a', '-c', 'copy', '-movflags', '+faststart', out], check=True)
     for p in parts + [HERE + '_list.txt', HERE + '_a.m4a']: os.remove(p)
     print('wrote', out, round(END, 1), 's')

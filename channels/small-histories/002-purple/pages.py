@@ -1,10 +1,15 @@
 """Every page of the purple video. Rules: art is on the page as it arrives; no page overstays (aim under ~15 s);
-no squiggles; rust for emphasis, the purple pencil only for the dye itself. Nouira (a living private person) is
+no squiggles; in this video purple replaces rust for every accent (Nick, Dec 9), and drawings get purple colouring where the script talks about it. Nouira (a living private person) is
 shown only from behind or as hands."""
 
 
 def build(V):
-    Page, q, R, Gp, PU = V.Page, V.q, V.RUST, V.GRAPH, V.PURPLE
+    Page, q, R, Gp, PU = V.Page, V.q, V.PURPLE, V.GRAPH, V.PURPLE
+
+    def skw(p, name, x, w, wt, **k):
+        """a drawing plus its purple colouring, which washes in at time wt, under the pencil lines"""
+        s = p.sk(name, x, w, **k)
+        e = V.Sketch(name + '-pu', s.x, s.y, w, wt, 0, V.WASH); p.E.insert(p.E.index(s), e); return s
     P = lambda sec, phrase, dt=0.0: Page(q(sec, phrase) + dt)
 
     # ================= 1. THE BEACH =================
@@ -33,7 +38,7 @@ def build(V):
     p.tx('when he was a boy', q(1, 'when he was'), 1180, 520, 58)
 
     p = P(1, 'For three thousand')
-    p.sk('scales', 60, 1020, dy=-40)
+    skw(p, 'scales', 60, 1020, q(1, 'A pound of it'), dy=-40)
     p.tx('3,000 years', q(1, 'For three thousand') + 0.1, 1150, 140, 110)
     p.tx('the most expensive', q(1, 'the most expensive'), 1150, 330, 60, PU)
     p.tx('color on Earth', q(1, 'color on Earth'), 1150, 420, 60, PU)
@@ -41,7 +46,7 @@ def build(V):
     p.tx('3 pounds of gold', q(1, 'three pounds'), 650, 900, 60, R)
 
     p = P(1, 'In the end, only')
-    p.sk('emperor', 140, 800)
+    skw(p, 'emperor', 140, 800, q(1, 'was allowed'))
     p.tx('only one man', q(1, 'only one man'), 1000, 280, 110)
     p.tx('in the whole Roman world', q(1, 'in the whole'), 1010, 470, 58)
     p.tx('was allowed to wear it', q(1, 'was allowed'), 1010, 580, 62, PU)
@@ -65,14 +70,15 @@ def build(V):
     p = P(1, 'He picks up')
     p.sk('beach', 40, 1100)
     p.tx('He takes it home.', q(1, 'and takes it home'), 1160, 280, 76)
-    p.tx('He has no idea', q(1, 'He has no idea what'), 1160, 520, 64, R)
-    p.tx('what it will cost him.', q(1, 'what that is about'), 1160, 620, 64, R)
+    p.tx('He has no idea', q(1, 'He has no idea the'), 1160, 520, 64, R)
+    p.tx('the journey he is', q(1, 'the journey'), 1160, 620, 64, R)
+    p.tx('about to take.', q(1, 'about to take'), 1160, 720, 64, R)
 
     # ================= 2. THE SNAIL =================
     p = P(2, 'The snail is called')
     p.sk('murex', 40, 980, dy=-80)
     p.tx('murex', q(2, 'a murex'), 1150, 180, 150)
-    p.sk('dog', 1060, 760, t=q(2, 'starts with a dog'), y=440)
+    skw(p, 'dog', 1060, 760, q(2, 'starts with a dog') + 0.9, t=q(2, 'starts with a dog'), y=440)
 
     p = P(2, 'In the city of Tyre')
     p.sk('tyre', 40, 1120)
@@ -97,7 +103,7 @@ def build(V):
     p.tx('for the color', q(2, 'for the color'), 1150, 700, 64, PU)
 
     p = P(2, 'Inside each snail')
-    p.sk('gland', 60, 1040)
+    skw(p, 'gland', 60, 1040, q(2, 'It becomes a purple'))
     p.tx('one small gland', q(2, 'one small gland'), 1170, 160, 72)
     p.tx('a few drops', q(2, 'a few drops'), 1170, 290, 64)
     p.tx('air + sunlight', q(2, 'Let air and sunlight'), 1170, 480, 76, R)
@@ -105,7 +111,7 @@ def build(V):
     p.tx('not wash out', q(2, 'will not wash'), 1170, 740, 56, PU)
 
     p = P(2, 'That was the miracle')
-    p.sk('cloth', 60, 1040)
+    skw(p, 'cloth', 60, 1040, q(2, 'This one grew'))
     p.tx('the miracle', q(2, 'That was the miracle') + 0.1, 1170, 200, 84, R)
     p.tx('other dyes faded', q(2, 'Other dyes'), 1170, 420, 62)
     p.tx('this one grew deeper', q(2, 'This one grew'), 1170, 540, 62, PU)
@@ -153,17 +159,21 @@ def build(V):
     p.tx('about 10 more days', q(3, 'for about ten'), 1250, 510, 60, R)
 
     p = P(3, 'Dip a clean fleece')
-    p.sk('fleece', 80, 980)
+    skw(p, 'fleece', 80, 980, q(3, 'to test the color'))
     p.tx('test the color', q(3, 'to test the color'), 1140, 220, 80, PU)
     p.tx('Not right?', q(3, 'Not right?'), 1140, 440, 84)
     p.tx('Keep going.', q(3, 'Keep going'), 1140, 580, 84, R)
 
     p = P(3, 'Ten days of simmering')
+    p.sk('vat', 40, 1080)
+    p.tx('10 days simmering', q(3, 'Ten days of simmering') + 0.1, 1190, 240, 64)
+    p.tx('after 3 days sitting', q(3, 'that had already'), 1190, 380, 60, R)
+
+    p = P(3, 'If you have ever')
     p.sk('fish', 60, 1020)
-    p.tx('10 days simmering', q(3, 'Ten days of simmering') + 0.1, 1150, 140, 62)
-    p.tx('after 3 days sitting', q(3, 'that had already'), 1150, 240, 56)
-    p.tx('fish left out in the sun', q(3, 'fish left out'), 1150, 460, 58, R)
-    p.tx('is only the beginning of it', q(3, 'you have the beginning'), 1150, 560, 50)
+    p.tx('fish left out in the sun?', q(3, 'fish left out'), 1150, 300, 58)
+    p.tx('that is only', q(3, 'you have the beginning') - 0.2, 1150, 460, 60, R)
+    p.tx('the beginning of it', q(3, 'you have the beginning') + 0.3, 1150, 550, 60, R)
 
     p = P(3, 'The smell was famous')
     p.sk('strabo', 80, 960)
@@ -185,7 +195,7 @@ def build(V):
     p.tx('130 feet high', q(3, 'a hundred and thirty'), 1170, 380, 100, R)
 
     p = P(3, 'And the smell did not')
-    p.sk('banquet', 40, 1120)
+    skw(p, 'banquet', 40, 1120, q(3, 'stank of purple'))
     p.tx('it stayed in the cloth', q(3, 'It stayed in the cloth'), 1220, 130, 56, PU)
     p.tx('a Roman poet joked about', q(3, 'One Roman poet'), 1220, 300, 46)
     p.tx('the rich who', q(3, 'rich people'), 1220, 380, 56)
@@ -202,20 +212,20 @@ def build(V):
     p.tx('by Rome: well past that', q(4, 'By the time of Rome'), 1150, 520, 54, R)
 
     p = P(4, 'Purple was not')
-    p.sk('toga', 180, 780)
+    skw(p, 'toga', 180, 780, q(4, 'a purple edge'))
     p.tx('not a color anymore', q(4, 'Purple was not') + 0.2, 1010, 130, 62)
     p.tx('a rank', q(4, 'It was a rank'), 1010, 250, 150, PU)
     p.tx('a senior official:', q(4, 'A senior official'), 1010, 560, 54)
     p.tx('a purple edge on his toga', q(4, 'a purple edge'), 1010, 650, 56, PU)
 
     p = P(4, 'A general')
-    p.sk('triumph', 40, 1120)
+    skw(p, 'triumph', 40, 1120, q(4, 'a robe of solid'))
     p.tx('a general, at his triumph:', q(4, 'A general') + 0.1, 1220, 160, 46)
     p.tx('a robe of solid purple', q(4, 'a robe of solid'), 1220, 300, 56, PU)
     p.tx('for one day', q(4, 'For one day'), 1220, 500, 100, R)
 
     p = P(4, 'Then the emperors')
-    p.sk('throne', 40, 1120)
+    skw(p, 'throne', 40, 1120, q(4, 'the emperor alone'))
     p.tx('then the emperors', q(4, 'Then the emperors') + 0.1, 1220, 140, 56)
     p.tx('took it for themselves', q(4, 'took it for'), 1220, 220, 56)
     p.tx('4th century', q(4, 'By the fourth'), 1220, 420, 90)
@@ -229,13 +239,13 @@ def build(V):
     p.tx('about 3 pounds of gold', q(4, 'About three pounds'), 1130, 640, 62, R)
 
     p = P(4, 'It was not only cloth')
-    p.sk('codex', 60, 1020)
+    skw(p, 'codex', 60, 1020, q(4, 'pages dyed purple'))
     p.tx('not only cloth', q(4, 'It was not only cloth') + 0.1, 1150, 200, 70)
     p.tx('the most precious books:', q(4, 'The most precious'), 1150, 400, 52)
     p.tx('pages dyed purple', q(4, 'pages dyed purple'), 1150, 500, 76, PU)
 
     p = P(4, 'In Constantinople')
-    p.sk('chamber', 40, 1100)
+    skw(p, 'chamber', 40, 1100, q(4, 'with purple stone'))
     p.tx('Constantinople', q(4, 'In Constantinople') + 0.1, 1200, 110, 70)
     p.tx('a chamber lined', q(4, 'in a chamber'), 1200, 270, 54)
     p.tx('with purple stone', q(4, 'with purple stone'), 1200, 350, 60, PU)
@@ -318,7 +328,7 @@ def build(V):
     p.tx('the gasworks', q(6, 'the gasworks'), 1200, 680, 54)
 
     p = P(6, 'It does not work')
-    p.sk('flask', 140, 800)
+    skw(p, 'flask', 140, 800, q(6, 'turns purple') - 0.4)
     p.tx('It does not work.', q(6, 'It does not work') + 0.1, 1020, 130, 70)
     p.tx('a dark sludge', q(6, 'a dark sludge'), 1020, 290, 64)
     p.tx('he cleans it out', q(6, 'He goes to clean'), 1020, 430, 54)
@@ -326,7 +336,7 @@ def build(V):
     p.tx('it turns purple', q(6, 'turns purple') - 0.4, 1010, 690, 110, PU)
 
     p = P(6, 'He dips a piece')
-    p.sk('silk', 80, 980)
+    skw(p, 'silk', 80, 980, q(6, 'The color holds'))
     p.tx('a piece of silk', q(6, 'a piece of silk'), 1140, 150, 64)
     p.tx('the color holds', q(6, 'The color holds'), 1140, 320, 84, PU)
     p.tx('survives washing', q(6, 'It survives washing'), 1140, 520, 62)
@@ -341,7 +351,7 @@ def build(V):
     p.tx('Tyrian purple', q(6, 'Tyrian purple'), 890, 720, 110, PU)
 
     p = P(6, 'Within a few years')
-    p.sk('fashion', 40, 1120)
+    skw(p, 'fashion', 40, 1120, q(6, 'the most fashionable'))
     p.tx('London and Paris', q(6, 'London and Paris'), 1220, 160, 64)
     p.tx('the most fashionable color', q(6, 'the most fashionable'), 1220, 290, 44, PU)
     p.tx('ordinary people wore it', q(6, 'ordinary people'), 1220, 440, 50)
@@ -412,7 +422,7 @@ def build(V):
     p.tx('two weekends', q(7, 'two weekends'), 1220, 700, 76, R)
 
     p = P(7, 'And that gram')
-    p.sk('scales', 60, 1020, dy=-40)
+    skw(p, 'scales', 60, 1020, q(7, 'And that gram') - 0.5, dy=-40)
     p.tx('1 gram of dye', q(7, 'And that gram') + 0.1, 150, 880, 60, PU)
     p.tx('$2,500 a gram', q(7, 'twenty-five hundred'), 1140, 180, 104, PU)
     p.tx('3,000 years later', q(7, 'Three thousand years later'), 1150, 440, 66)

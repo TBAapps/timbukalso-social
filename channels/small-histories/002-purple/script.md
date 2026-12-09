@@ -30,7 +30,7 @@ He is just a man on a beach, holding the animal that color came from, with no id
 
 He picks up the snail, and takes it home.
 
-He has no idea what that is about to cost him.
+He has no idea the journey he is about to take.
 
 ## 2. The snail
 
