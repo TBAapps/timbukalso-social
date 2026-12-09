@@ -49,3 +49,21 @@ Narration uses an AI voice. Illustrations are pencil-style drawings made for thi
 - "Fish left out in the sun" is our comparison, not a sourced description.
 - v2 (Dec 9): purple replaces rust in this video only; drawings get purple colouring where the script talks about it.
 - Thumbnail snails are drawn as ordinary snails so they read at a glance; the real animal is a spiny sea snail.
+
+## The Short (file: "Purple short v1.mp4", 47 s, vertical)
+- Title: This color was worth more than gold #shorts
+- Description: For 3,000 years this purple was the most expensive color on Earth, and only the emperor could wear it. Then the world forgot how to make it. Full story on the channel. Narration uses an AI voice; illustrations are drawings.
+- After both are live, set the long video as the Short's "related video" in YouTube Studio.
+
+## Spanish: subtitles file captions-es.srt (built by captions_es.py)
+Upload: Subtitles > Add language > Spanish > Subtitles: Add > Upload file > With timing.
+Translation is Claude's, neutral Latin American Spanish, not checked by a native speaker. Distances are in metric
+(14 km, 40 m, 100 kilos), as the sources give them.
+
+Title (Spanish):
+Este color valía más que el oro. Se hacía con caracoles podridos.
+
+Description (Spanish):
+Durante tres mil años, un tinte púrpura fue el color más caro de la Tierra. Hacían falta unos diez mil caracoles marinos para un solo gramo, los talleres apestaban a kilómetros, y al final solo el emperador romano podía vestirlo. Luego desaparecieron quienes sabían hacerlo. En 2007, un hombre que caminaba por una playa de Túnez recogió un caracol muerto y decidió descubrirlo por su cuenta.
+
+La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos para este video, no fotografías.
