@@ -62,6 +62,8 @@ Then the emperors took it for themselves. By the fourth century, the true purple
 
 One emperor's price list has survived, from the year 301. A pound of purple dye: one hundred and fifty thousand denarii. About three pounds of gold.
 
+It was not only cloth. The most precious books of the age were written on pages dyed purple.
+
 In Constantinople, the emperor's children came into the world in a chamber lined with purple stone. For the rest of their lives they carried a title that meant exactly that: born in the purple.
 
 And the workshops belonged to the crown. Nobody published the method. The people who knew it were the method.
@@ -116,7 +118,7 @@ Nouira went to the experts. Dyers. Archaeologists. Historians. Chemists. They we
 
 So he bought snails from the fishermen and started guessing, in a hut in his garden. People complained about the smell.
 
-He crushed whole shells, and got nothing. He tried again. He tried for years.
+At the beginning, he said later, he did not even know where to start. He crushed whole shells, trying to understand how such a small animal could give up such a color, and got nothing. He tried again. He tried for years.
 
 By his own account, it took him until about 2014 to master it. Seven years.
 
@@ -139,6 +141,8 @@ Three thousand years later, it is still worth more than gold.
   Wikipedia, "Tyrian purple", and its cited sources.
 - Name "Phoenicia" possibly from the Greek for the colour (some historians, not all); most prized shade like clotted
   blood; Theopompus on purple fetching its weight in silver: World History Encyclopedia and Wikipedia.
+- Purple-dyed parchment (for example the Rossano Gospels): World History Encyclopedia. Nouira "didn't know where to
+  start" and crushing whole shells: AFP 2020.
 - Martial's jokes about the smell: Hyperallergic, citing Martial.
 - Perkin: Science History Institute; Royal Society of Chemistry; Nature (2006); JSTOR Daily.
 

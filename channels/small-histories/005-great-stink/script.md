@@ -34,6 +34,8 @@ The city ran on cesspits. Brick-lined holes under the houses, about two hundred 
 
 And the street drains ran into the river.
 
+Then the city tried to fix it, and made it worse. A law in 1844 said every new building had to be connected to a sewer, not a cesspit. The old cesspits were hooked up to the sewers too. It got the filth out from under the houses. It sent all of it straight to the Thames.
+
 So did the slaughterhouses. So did the factories. Every bit of it ended up in the Thames, and the Thames is tidal. Twice a day the sea pushed it all back up through the middle of the city.
 
 And here is the part that matters most. Water companies were pumping their drinking water out of the same river.
@@ -63,6 +65,8 @@ And the doctors knew exactly what caused it. Bad air. They called it miasma. Dis
 One doctor disagreed.
 
 His name was John Snow. In 1854 he traced one outbreak to a single water pump on Broad Street. He had the handle taken off, so nobody could use it. The deaths fell away.
+
+He found a second clue. People who bought their water from two particular companies, which drew it from the dirtiest stretch of the river, were dying at a far higher rate.
 
 It was in the water, he said. Not the air. The water.
 
@@ -146,6 +150,8 @@ Bazalgette's sewers are still down there. They were built for a city of three mi
 
 - Local sewers about 3 feet across feeding main outflows 11 feet high; threepenny levy over 40 years; completed 1875;
   final cost about 6.5 million pounds; used by up to eight million people a day: Wikipedia, "Great Stink".
+- Building Act 1844 and the connecting of cesspools to sewers; Snow's finding on the Lambeth and Southwark &
+  Vauxhall water companies: Wikipedia, "Great Stink".
 - Snow's death on 16 June 1858; the 1866 outbreak hitting the parts of east London not yet connected to the new
   sewers, as the final proof of Snow's theory: London Museum. East End section "not quite complete": Wikipedia,
   "1863-1875 cholera pandemic". Temporary pumps at Abbey Mills within weeks: account of William Farr's report as

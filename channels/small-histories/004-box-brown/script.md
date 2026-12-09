@@ -41,7 +41,7 @@ Nancy and the children belonged to a different man. So Brown made a bargain with
 
 Brown paid. He also paid the rent on a house, so his family could live together.
 
-In August of 1848, the man sold them anyway. Nancy was pregnant with their fourth child.
+In August of 1848, the man sold them anyway, to a minister in North Carolina. Nancy was pregnant with their fourth child.
 
 Brown found out after it was done. He stood at the side of a street in Richmond and watched his wife and children led out of the city with a group of others, heading south, to North Carolina.
 
@@ -95,7 +95,7 @@ But before we get to what happened next: if you like little-known history like t
 
 ## 5. "How do you do, gentlemen?"
 
-In an office in Philadelphia, a small group of men stood around a crate and looked at it.
+In the office of the Pennsylvania Anti-Slavery Society, in Philadelphia, a small group of men stood around a crate and looked at it. One of them was William Still, who would go on to help hundreds of people escape, and who wrote down what happened next.
 
 They had been expecting it. Now that it was here, they were afraid of what they would find. By then he had been nailed inside for more than a day.
 
@@ -125,7 +125,7 @@ He toured Britain with a huge painted scroll that told the story of slavery, unr
 
 And he kept the box. Years later, in front of paying crowds, he was still climbing into it.
 
-He came back to America in 1875, ten years after slavery ended, and kept performing into his seventies. He died in Toronto in 1897.
+In England he married again, and raised a family. He came back to America in 1875, ten years after slavery ended, and kept performing into his seventies. His last known show was in a small town in Ontario, in 1889. He died in Toronto in 1897.
 
 For twenty-seven hours, that box was the smallest place a man could be.
 

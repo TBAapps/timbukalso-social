@@ -54,6 +54,8 @@ His name is Admir Masic, and he is an engineer at MIT. And the specks bothered h
 
 And we are supposed to believe they could not mix?
 
+Masic has said it always bothered him. If the Romans put that much care into everything else, why would they be careless about the one step that mattered most?
+
 ## 4. The sea
 
 There was already one clue that the Romans were doing something we did not understand.
@@ -76,7 +78,7 @@ But before we get to that answer: if you like little-known history like this, hi
 
 ## 5. Hot
 
-Masic's team put the white specks under their instruments. And the specks turned out to be the wrong kind of lime.
+Masic pulled together a team from MIT, Harvard, and laboratories in Italy and Switzerland. They took samples from a two-thousand-year-old city wall at a place called Privernum, south of Rome, and put the white specks under their instruments. And the specks turned out to be the wrong kind of lime.
 
 There are two ways to use lime. The safe way is to soak it in water first, let it calm down into a paste, and then mix it in. That is what Vitruvius describes.
 
@@ -114,7 +116,7 @@ They had their tools out. They had a wall under way. And they had their material
 
 Then Vesuvius buried the city, and the building site with it. The tools. The wall. The piles.
 
-Archaeologists dug that site out a few years ago. And Masic's team went in to look at the piles.
+Archaeologists dug that site out a few years ago. And Masic's team went in. They took samples from the dry piles, and from the wall the builders had been working on, and from walls nearby that were already finished.
 
 It was dry volcanic ash, already mixed with raw lime. No water. No paste. Exactly the mix you would make if you meant to do it hot.
 
@@ -136,6 +138,9 @@ We had the recipe all along. We just never had anyone to show us.
 - Pompeii construction site with piles of pre-mixed dry material and tools; conflict with Vitruvius; hot mixing
   confirmed; Nature Communications, December 2025: MIT News, December 2025.
 
+- Team from MIT, Harvard and labs in Italy and Switzerland; samples from Privernum; Masic's remark that the
+  "poor quality control" explanation always bothered him: MIT News, 2023. Samples from the piles, the wall in
+  progress and finished walls: MIT News, 2025.
 - Pantheon upper dome of light tuff and pumice, heavier travertine in the foundation; concrete in wide use from
   about 150 BC: Wikipedia, "Roman concrete". Masic's "time capsule" remark and his company (DMAT): MIT News, 2025.
 

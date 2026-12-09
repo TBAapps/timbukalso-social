@@ -20,7 +20,7 @@ Not a beam. Not a crate. A large section of a wooden sailing ship, with her ster
 
 She is blocks from the water.
 
-And it is not the only one. Under the streets of downtown San Francisco, there are somewhere between forty and sixty more.
+And it is not the only one. Under the streets of downtown San Francisco, there are somewhere between forty and sixty more. One researcher puts it as high as seventy. Nobody knows for sure.
 
 Nobody carried them there. They did not wash up. Every one of those ships is lying exactly where it stopped.
 
@@ -40,7 +40,7 @@ The captain, Henry Cleaveland, tore out his whaling gear and built bunks. He too
 
 On the fifth of July, 1849, the Niantic sailed into San Francisco Bay and dropped anchor.
 
-That was the last voyage she ever made.
+That was the last voyage she ever made. We know the details because the captain's logbook survived. His family kept it for a hundred and thirty years, and then gave it to a museum. Inside is a drawing of the ship by the first mate, who was the captain's own son.
 
 ## 3. The crew
 
@@ -114,7 +114,7 @@ The ships stayed where they were.
 
 They turn up whenever someone digs deep enough. The Niantic was found in 1872. Again in 1907. And again in 1978, when her stern and rudder were lifted out and taken to a museum. Part of her is still down there.
 
-A ship called the Apollo lies under the Federal Reserve Bank.
+A ship called the Apollo arrived in September of 1849, lost her crew, and burned in the same fire. She lies under the Federal Reserve Bank. She was last seen in 1925, and has never been fully dug out.
 
 The General Harrison was built in New England in 1840. She reached San Francisco, lost her crew like all the others, and spent a year as a warehouse before the fire. She was uncovered in 2001. Today the outline of her hull is marked in the sidewalk, so you can stand on a street corner and see how big she was.
 
@@ -145,6 +145,9 @@ Every day, thousands of people ride a train under downtown San Francisco. For a 
   Francisco Chronicle.
 - 164 storeships listed by name in the Alta California, 31 July 1852: Click Americana, quoting a 1970s survey of the
   buried ships. General Harrison built 1840, warehouse from 1850: National Park Service.
+- Up to about 70 by Ron Filion's estimate: National Parks Traveler, 2024. Cleaveland's logbook given to the park in
+  1980, with a drawing by his son, the first mate; Apollo arrived September 1849, last uncovered 1925: National Park
+  Service.
 - Part of the Niantic still buried: Atlas Obscura.
 
 ## Still to settle
