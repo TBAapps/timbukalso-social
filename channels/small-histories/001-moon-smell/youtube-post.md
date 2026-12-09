@@ -1,4 +1,4 @@
-# Posting sheet: Small Histories 001 (file: "Moon smell full v4.mp4")
+# Posting sheet: History Smalls 001 (file: "Moon smell full v4.mp4")
 
 ## Title (recommended)
 The Moon Smells Like Gunpowder. Nobody Knows Why.
@@ -57,3 +57,8 @@ Narration uses an AI voice. Illustrations are pencil-style drawings made for thi
 - "A NASA flight surgeon, who handled the dusty gear after the missions": sources say he came into contact with the
   dust after the capsule returned; "handled the dusty gear" is my wording.
 - "The plan was to open the hatch and throw it out": Aldrin's own account, given decades later.
+
+## The Short (file: "Moon short v1.mp4", 43 s, vertical)
+- Title: The Moon smells like gunpowder #shorts
+- Post it after the long video is live, then in YouTube Studio set the long video as the Short's "related video".
+- This is the one piece Buffer can schedule; the long video has to go up through YouTube Studio.
