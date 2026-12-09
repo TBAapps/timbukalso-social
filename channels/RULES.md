@@ -12,8 +12,11 @@ writing rules there (9-15) carry over. Visual styles live in STYLES.md.
    we wouldn't click it ourselves, we don't make it.
 2. Title and thumbnail are decided BEFORE the script. If we can't make a title and thumbnail someone would click,
    the idea is dead, however good the story is.
-3. The video delivers exactly what the title promises, early enough that nobody feels tricked, and then gives more
-   than was promised.
+3. The title and hook must be exciting, extreme or impossible to ignore (Nick: "the Title/hook is something
+   exciting/extreme/attention grabbing, then the video must overdeliver on that"). Find the most extreme TRUE thing
+   in the story and lead with it. If the story has nothing extreme in it, pick another story.
+3a. The video delivers exactly what the title promises, early enough that nobody feels tricked, and then
+   overdelivers: at least one thing bigger, stranger or more useful than the title led them to expect.
 4. No padding. A video is as long as the story holds; 8 minutes that hold beat 14 that sag.
 
 ## 2. Story (this is where quality comes from)
@@ -26,6 +29,23 @@ writing rules there (9-15) carry over. Visual styles live in STYLES.md.
    can follow beats any summary.
 9. Written for the ear: short sentences, plain words, one idea per sentence. Read it aloud before it's locked.
 10. End on the payoff and a thought worth keeping. Then stop.
+
+## 2b. Storytelling craft (from MrBallen's own interviews and retention-focused YouTube storytellers, Dec 8 2026)
+S1. Choose stories for their ending. A story needs a straight-line plot and a great ending before we commit to it.
+    Know the ending first and build everything toward it.
+S2. Ground it in the first lines: the date, the place, the person. Plain facts make the listener believe the rest.
+S3. Tell it in order, through one person's eyes, as it was lived. The viewer learns things when that person did.
+S4. Withhold. Never give away the ending or hint at it early ("telegraphing"). The title can promise the mystery;
+    only the ending explains it.
+S5. Plant small true details early that pay off at the reveal. The ordinary opening has to feel real for the turn
+    to land.
+S6. Make the person real before the trouble starts: what they wanted, what they were like. People stay for people.
+S7. Don't over-explain. Say what happened and let the viewer feel it. Cut any sentence that tells them how to feel.
+S8. Always know what the viewer is predicting right now, then confirm it late or break it. Every section closes
+    one open question and opens the next.
+S9. The title and thumbnail start the story; the first line continues it rather than restarting.
+S10. Commit to the telling: the narration is delivered as if this is the most interesting thing the narrator knows.
+S11. Never bend the facts to make the story better. Withholding the order of facts is craft; changing them is not.
 
 ## 3. Truth
 11. Every fact is checked against a source before it is scripted. Sources are kept with the script and listed in
