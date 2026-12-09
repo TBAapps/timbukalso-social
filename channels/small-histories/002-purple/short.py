@@ -11,8 +11,8 @@ PU = np.array([112, 24, 84], np.float32); WASH = np.array([132, 44, 122], np.flo
 W, H, FPS = 1080, 1920, 30
 S = json.load(open(HERE + 'audio/full/s1.json'))
 q = lambda ph: S['starts'][S['text'].index(ph)]
-VO_END = q('And then the craft died') - 0.3
-END = VO_END + 4.6
+VO_END = q('Nouira runs') - 0.3
+END = VO_END + 4.0
 PAGES = []
 
 
@@ -52,10 +52,14 @@ def build():
     p = Page(q('In the end, only')); p.skw('emperor', 140, 110, 800, q('was allowed'))
     p.tx('only one man', q('only one man'), 110, 960, 124)
     p.tx('in the whole Roman world', q('in the whole'), 110, 1140, 62); p.tx('was allowed to wear it', q('was allowed'), 110, 1250, 70, R)
-    p = Page(VO_END + 0.3); p.sk('stain', 290, 200, 500, col=PU)
-    p.tx('Then the world', VO_END + 0.5, 110, 760, 110); p.tx('forgot how', VO_END + 0.9, 110, 910, 110, R); p.tx('to make it.', VO_END + 1.2, 110, 1060, 110, R)
-    p.tx('the full story is on our channel', VO_END + 1.9, 110, 1280, 54)
-    e = p.tx('History Smalls', VO_END + 2.4, 110, 1390, 120); p.under(e, VO_END + 3.1)
+    p = Page(q('And then the craft')); p.sk('workshop', 30, 200, 1020)
+    p.tx('the craft died', q('And then the craft') + 0.2, 110, 1040, 120, R)
+    p.tx('the people who knew', q('The people who knew'), 110, 1240, 66); p.tx('were gone', q('were gone'), 110, 1340, 66)
+    p.tx('no instructions', q('they had left no'), 110, 1500, 96, R)
+    p = Page(VO_END + 0.3); p.sk('stain', 290, 260, 500, col=PU)
+    p.tx('So how do you', VO_END + 0.5, 110, 840, 110); p.tx('get it back?', VO_END + 0.9, 110, 990, 110, R)
+    p.tx('the full story is on our channel', VO_END + 1.5, 110, 1220, 54)
+    e = p.tx('History Smalls', VO_END + 1.9, 110, 1330, 120); p.under(e, VO_END + 2.6)
 
 
 def render(times=None):
@@ -92,7 +96,7 @@ def render(times=None):
         if k > N - 12: a = (a * ((N - k) / 12)).astype(np.uint8)
         pr.stdin.write(a.tobytes())
     pr.stdin.close(); pr.wait()
-    out = HERE + 'Purple short v1.mp4'
+    out = HERE + 'Purple short v2.mp4'
     filt = (f'[1:a]atrim=0:{VO_END:.2f},afade=t=out:st={VO_END - 0.1:.2f}:d=0.1[v];[2:a]atrim=0:{END:.2f},volume=0.13,afade=t=in:d=1,afade=t=out:st={END - 1.5:.2f}:d=1.5[m];'
             '[v][m]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', HERE + 'audio/full/s1.mp3', '-i', HERE + 'audio/full/music.mp3', '-filter_complex', filt, '-map', '0:v', '-map', '[a]',

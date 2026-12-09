@@ -50,7 +50,7 @@ Narration uses an AI voice. Illustrations are pencil-style drawings made for thi
 - v2 (Dec 9): purple replaces rust in this video only; drawings get purple colouring where the script talks about it.
 - Thumbnail snails are drawn as ordinary snails so they read at a glance; the real animal is a spiny sea snail.
 
-## The Short (file: "Purple short v1.mp4", 47 s, vertical)
+## The Short (file: "Purple short v2.mp4", 55 s, vertical)
 - Title: This color was worth more than gold #shorts
 - Description: For 3,000 years this purple was the most expensive color on Earth, and only the emperor could wear it. Then the world forgot how to make it. Full story on the channel. Narration uses an AI voice; illustrations are drawings.
 - After both are live, set the long video as the Short's "related video" in YouTube Studio.
