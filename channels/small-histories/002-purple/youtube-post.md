@@ -8,8 +8,10 @@ Alternatives:
 - The World Forgot How to Make a Color. One Man Found It on a Beach.
 
 ## Thumbnail
-- thumbnails/thumb-B-no-words.png: no words. Heap of stinking snails, arrow, emperor in a purple robe.
-- thumbnails/thumb-C-stinky.png: "10,000 STINKY SNAILS GET YOU WHAT?" (Nick's line) with the snail heap oozing purple.
+- thumbnails/thumb-K-2500-a-gram.png (Nick's pick, Dec 9): dark, "$2,500 A GRAM", a hand squeezing one purple drop
+  from a snail into a vial beside gold bars.
+- thumbnails/thumb-F-10000-snails.png: saved by Nick as a possible A/B test ("10,000 SNAILS", smug emperor).
+- Other options made: D purple > gold, E he stank, G no words, H all for one robe, I royal stink, J snail to cape.
 
 ## Description
 For three thousand years, one purple dye was the most expensive color on Earth. It took around ten thousand sea snails to make a single gram, the workshops stank for miles, and in the end only the Roman emperor was allowed to wear it. Then the people who knew how to make it were gone. In 2007, a man walking on a beach in Tunisia picked up a dead snail and decided to work it out for himself.
