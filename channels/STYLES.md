@@ -29,3 +29,10 @@ reproduced by prompting.
   receipt tape motif.
 
 Fonts are OFL from google/fonts (channels/fonts).
+
+## Sketch direction (2026-12-08, test sent, awaiting Nick)
+Nick preferred a sketch/whiteboard-explainer look over the atlas style, with "our own spin": yellowish-greyish off-white paper, grey art.
+- Paper RGB about (231,225,205) with fibre noise; graphite grey (62,62,66) pencil drawings; ONE rust pencil (168,74,40) for circles, arrows, underlines, key words.
+- Drawings draw themselves on (outlines first, shading just behind) with a small code-drawn pencil, no stock hand. Handwritten labels in Architects Daughter.
+- One long sheet; the camera slides between stations. Soft pencil-scratch sound while drawing.
+- Test: channels/small-histories/001-moon-smell/sketch/sketch_test.py -> "Moon sketch test.mp4" (first 25 s, voice C).
