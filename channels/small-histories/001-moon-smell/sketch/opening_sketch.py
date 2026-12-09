@@ -140,8 +140,8 @@ def build():
         Text('Apollo 17', A + 1010, 590, 60, 2.7, 0.5, RUST),
 
         Sketch('valley', B + 40, 150, 1260, T['valley'] - 0.2, T['littrow'] + 0.4),
-        Stroke(circle(B + 40 + 0.537 * 1260, 150 + 0.615 * 703, 74), T['littrow'], 0.55, seed=2),
-        Stroke([(B + 560, 920), (B + 640, 860), (B + 700, 660)], T['littrow'] + 0.5, 0.4, seed=3, arrow=True),
+        Stroke(circle(B + 40 + 0.507 * 1260, 150 + 0.589 * 703, 92), T['littrow'], 0.55, seed=2),
+        Stroke([(B + 560, 920), (B + 630, 860), (B + 676, 672)], T['littrow'] + 0.5, 0.4, seed=3, arrow=True),
         Text('Taurus-Littrow valley', B + 130, 900, 72, T['littrow'] + 0.3),
         Sketch('geologist', B + 1370, 250, 470, T['schmitt'] - 0.1, T['geo'] + 0.9),
         Text('Jack Schmitt', B + 1340, 130, 84, T['schmitt'] + 0.6, 0.8),
@@ -176,18 +176,15 @@ def build():
         Sketch('houston', Eh + 90, 190, 1000, q['hou'], 0),
         Text('Houston', Eh + 1160, 170, 84, q['hou'] + 0.3, 0.5),
         Text('Mission Control', Eh + 1160, 285, 58, q['hou'] + 0.8, 0.6),
-        Stroke(wavy(Eh + 620, 150, 170, 10, 3), q['hears'], 0.3, seed=12), Stroke(wavy(Eh + 620, 110, 170, 10, 3), q['hears'] + 0.25, 0.3, seed=13),
         Text('hay fever', Eh + 1150, 470, 124, q['hay'] + 0.9, 0.6),
         Text('on the Moon', Eh + 1160, 660, 92, q['onmoon'], 0.6, RUST),
         Stroke([(Eh + 1165, 800), (Eh + 1760, 790)], q['onmoon'] + 0.6, 0.35, seed=14),
 
         Sketch('boots', F + 60, 190, 940, q['suit'], 0),
         Text('carried in on his suit', F + 190, 915, 60, q['suit'] + 0.5, 0.6),
-        Sketch('powder', F + 1040, 250, 800, q['powder'], 0),
-        Text('a fine grey powder', F + 1130, 760, 66, q['powder'] + 0.3, 0.6),
-        Stroke(vwavy(F + 1370, 440, 170), q['smell'], 0.35, seed=15), Stroke(vwavy(F + 1450, 430, 190), q['smell'] + 0.2, 0.35, seed=16),
-        Stroke(vwavy(F + 1530, 440, 170), q['smell'] + 0.4, 0.35, seed=17),
-        Text('it has a smell', F + 1220, 150, 72, q['smell'] + 0.5, 0.5, RUST),
+        Sketch('powder', F + 1040, 300, 800, q['powder'], 0),
+        Text('a fine grey powder', F + 1130, 800, 66, q['powder'] + 0.3, 0.6),
+        Text('it has a smell', F + 1210, 250, 76, q['smell'] + 0.5, 0.5, RUST),
 
         Sketch('crews', G + 100, 160, 1020, q['first'], 0),
         Text('the crews before him', G + 1160, 300, 62, q['crews'], 0.6),
@@ -290,7 +287,7 @@ def render(times=None):
         if i > n - 18: a *= (n - i) / 18
         p.stdin.write(a.astype(np.uint8).tobytes())
     p.stdin.close(); p.wait()
-    out = HERE + 'Moon opening sketch v1.mp4'
+    out = HERE + 'Moon opening sketch v2.mp4'
     filt = (f"[1:a]anull[vo];[2:a]volume=0.14,afade=t=in:d=1.5,afade=t=out:st={END - 2.5:.2f}:d=2.5[m];"
             f"[vo][m]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]")
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', HERE + '../audio/vo.mp3', '-i', HERE + '../audio/music.mp3', '-filter_complex', filt,
