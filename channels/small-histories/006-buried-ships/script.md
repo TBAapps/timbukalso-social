@@ -165,3 +165,6 @@ Every day, thousands of people ride a train under downtown San Francisco. For a 
 9. The Rome: source confirms she was scuttled in 1850 and that the Muni tunnel runs through her forward hull. "In the
    1990s" for the tunnel dig is from memory.
 10. "A three-masted ship": from memory.
+10. Added tonight: the logbook was given to the park in 1980 by Dionis Coffin Riggs. That she was the captain's
+    family is from memory, and "a hundred and thirty years" is 1849 to 1980. Confirm the relationship or say "it was
+    given to a museum in 1980".

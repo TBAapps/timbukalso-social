@@ -125,7 +125,7 @@ He toured Britain with a huge painted scroll that told the story of slavery, unr
 
 And he kept the box. Years later, in front of paying crowds, he was still climbing into it.
 
-In England he married again, and raised a family. He came back to America in 1875, ten years after slavery ended, and kept performing into his seventies. His last known show was in a small town in Ontario, in 1889. He died in Toronto in 1897.
+In England he married again, and raised a family. He came back to America in 1875, ten years after slavery ended, and kept performing into his seventies. His last known show was in a town in Ontario, in 1889. He died in Toronto in 1897.
 
 For twenty-seven hours, that box was the smallest place a man could be.
 
@@ -164,3 +164,6 @@ He spent the rest of his life stepping out of it, in front of a crowd.
 8. "Everyone knew his face": he was a well-known speaker by 1850; the phrase is mine.
 9. Encyclopedia Virginia records different first words ("I had risen as it were from the dead") from the usual
    "How do you do, gentlemen?" (William Still's account). The script uses Still's.
+10. Added tonight, not yet sourced: William Still "would go on to help hundreds of people escape" (from memory);
+    "raised a family" in England (he married Jane Floyd there in 1855; children are from memory); the last known
+    show was in Brantford, Ontario, which is a city, so "small town" should become "a town in Ontario".

@@ -169,3 +169,4 @@ Bazalgette's sewers are still down there. They were built for a city of three mi
 8. Final cost was about 6.5 million pounds, more than the 3 million first borrowed. The script only mentions the 3
    million.
 9. The Bazalgette temporary-pumps line rests on a weak source (see above).
+10. Added tonight: "the dirtiest stretch of the river" is my wording for where the two water companies drew from.
