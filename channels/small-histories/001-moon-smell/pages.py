@@ -438,6 +438,7 @@ def build(V):
     p = Page(V.ENDPAGE)
     p.sk('thumb', 110, 330, y=250)
     p.sk('bell', 520, 330, y=250)
+    e = p.tx('Small Histories', V.ENDPAGE + 0.2, 120, 70, 100); p.under(e, V.ENDPAGE + 0.9, pad=8)
     p.tx('Like', V.ENDPAGE + 0.6, 200, 600, 84, R, dur=0.4)
     p.tx('Subscribe', V.ENDPAGE + 1.0, 520, 600, 84, R, dur=0.5)
     p.tx('for more little-known history', V.ENDPAGE + 1.8, 130, 760, 54)
