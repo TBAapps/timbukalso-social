@@ -8,6 +8,8 @@ Alternatives:
 - The Moon Has a Smell. It Gave One Astronaut Hay Fever.
 
 ## Thumbnail
+- thumb-D-houston.png (Nick's pick, Dec 9): "HOUSTON... IT SMELLS LIKE GUNPOWDER". No quote marks, because it is a
+  trimmed version of Charlie Duke's real line, not a quotation.
 - thumb-B-dark.png (recommended): "THEY ALL SMELLED IT". Dark, so it stands out in a feed of bright thumbnails, and it
   adds to the title instead of repeating it.
 - thumb-A-paper.png: "THE MOON HAS A SMELL", in the video's own paper look.
