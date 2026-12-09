@@ -1,6 +1,6 @@
 # Small Histories 001: The Moon Smells Like Gunpowder. Nobody Knows Why.
 
-FULL SCRIPT, DRAFT 1, for Nick's approval. About 1,300 words, roughly 9 minutes in voice C.
+FULL SCRIPT, DRAFT 1, for Nick's approval. About 1,160 words, a little over 8 minutes in voice C.
 Nothing is voiced or drawn past the opening until this is approved.
 
 Changes to the opening since the version you watched:
