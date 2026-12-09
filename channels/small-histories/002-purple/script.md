@@ -1,6 +1,6 @@
-# Small Histories 002: This Color Was Worth More Than Gold. It Was Made From Rotting Snails.
+# History Smalls 002: This Color Was Worth More Than Gold. It Was Made From Rotting Snails.
 
-SCRIPT, DRAFT 2, for Nick's approval. Not voiced or drawn yet. Voice C, sketch style, voiced call to action after the
+SCRIPT, DRAFT 3, approved by Nick Dec 9 2026 with the notes below applied. Voice C, sketch style, voiced call to action after the
 biggest open question, silent end card. Changes from draft 1: every flagged claim fixed or cut, about 250 words of
 checked material added so it clears 8 minutes.
 
@@ -26,19 +26,23 @@ And then the craft died. The people who knew how to make it were gone, and they 
 
 Nouira runs a consulting firm. He is not a chemist. He is not a dyer.
 
+He is just a man on a beach, holding the animal that color came from, with no idea how anyone ever got it out.
+
 He picks up the snail, and takes it home.
+
+He has no idea what that is about to cost him.
 
 ## 2. The snail
 
 The snail is called a murex, and the old story starts with a dog.
 
-In the city of Tyre, on the coast of what is now Lebanon, they said a god's dog bit into one on the beach and came back with a purple mouth. That is a legend. But somebody, well over three thousand years ago, noticed the same thing Nouira did. The people of that coast grew so rich on it that their very name, Phoenicians, may come from the Greek word for the color.
+In the city of Tyre, on the coast of what is now Lebanon, they said it happened to Melqart, the god who protected the city. His dog bit into one on the beach and came back with a purple mouth. That is a legend. But somebody, well over three thousand years ago, noticed the same thing Nouira did. The people of that coast grew so rich on it that their very name, Phoenicians, may come from the Greek word for the color.
 
 Inside each snail is one small gland, holding a few drops of fluid. Let air and sunlight reach it, and it changes. It becomes a purple that will not wash out.
 
-That was the miracle. Other dyes faded in the sun. This one grew deeper. The shade buyers prized most was not bright at all. It was dark, the color of clotted blood.
+That was the miracle. Other dyes faded in the sun. This one grew deeper. The shade of purple that buyers prized most was not bright at all. It was dark, the color of clotted blood.
 
-There was just one problem. It took around ten thousand snails to make a single gram.
+There was just one problem. It took around ten thousand snails to make a single gram of dye.
 
 ## 3. The smell
 
@@ -46,11 +50,13 @@ Think about what that means. To dye one robe, you needed snails by the hundreds 
 
 Then came the vats. A Roman writer named Pliny left the only real description we have. Salt the glands for three days. Then simmer them, slowly, in a lead pot, for about ten more. Dip a clean fleece to test the color. Not right? Keep going.
 
-Ten days of boiling shellfish. The smell was famous. At the city of Sidon, the dye works stood nine miles out of town. The heap of empty shells they left behind was a hundred and thirty feet high.
+Ten days of simmering shellfish that had already sat for three. If you have ever smelled fish left out in the sun, you have the beginning of it.
+
+The smell was famous. A Greek geographer named Strabo wrote that the dye works made Tyre an unpleasant place to live. At the city of Sidon, the dye works stood nine miles out of town. The heap of empty shells they left behind was a hundred and thirty feet high.
 
 And the smell did not stay at the factory. It stayed in the cloth. One Roman poet made jokes about rich people who stank of purple.
 
-Nobody minded. Because of what it said about you.
+Nobody minded. If you smelled like that, everyone knew what you could afford.
 
 ## 4. The price
 
@@ -64,7 +70,7 @@ One emperor's price list has survived, from the year 301. A pound of purple dye:
 
 It was not only cloth. The most precious books of the age were written on pages dyed purple.
 
-In Constantinople, the emperor's children came into the world in a chamber lined with purple stone. For the rest of their lives they carried a title that meant exactly that: born in the purple.
+In Constantinople, the emperor's children came into the world in a chamber lined with purple stone. For the rest of their lives they carried a title for it: Porphyrogenitus. Born in the purple.
 
 And the workshops belonged to the crown. Nobody published the method. The people who knew it were the method.
 
@@ -114,7 +120,7 @@ He could name the molecule. That is not the same as knowing how to dye a robe wi
 
 Which brings us back to a man with a shell in his hand.
 
-Nouira went to the experts. Dyers. Archaeologists. Historians. Chemists. They were kind. They encouraged him. And not one of them could show him how it was done.
+Nouira went to the experts. Dyers. Archaeologists. Historians. Chemists. They were kind. They encouraged him. But not one of them could show him how it was done.
 
 So he bought snails from the fishermen and started guessing, in a hut in his garden. People complained about the smell.
 
@@ -144,10 +150,15 @@ Three thousand years later, it is still worth more than gold.
 - Purple-dyed parchment (for example the Rossano Gospels): World History Encyclopedia. Nouira "didn't know where to
   start" and crushing whole shells: AFP 2020.
 - Martial's jokes about the smell: Hyperallergic, citing Martial.
+- Melqart's dog (in some tellings the dog belongs to his companion Tyros; the story comes from later Greek and Roman
+  writers): National Geographic History, "Purple Reign"; World History Encyclopedia.
+- Strabo on Tyre being unpleasant to live in because of the dye works: Aramco World, "Tyrian Purple", citing Strabo.
 - Perkin: Science History Institute; Royal Society of Chemistry; Nature (2006); JSTOR Daily.
 
 ## Still to settle
-1. "Still worth more than gold": true by a wide margin at $2,500 a gram, but I have not looked up today's gold price.
+1. CLOSED Dec 9 2026: gold is about $121 a gram (spot about $3,780 an ounce), so $2,500 a gram is roughly twenty
+   times gold. The $2,500 figure is from 2020-2022 interviews.
+   Items 2-5 accepted by Nick as written. "Fish left out in the sun" is a comparison of mine, not a sourced description.
 2. "A gland the size of a pea" is my description, not from a source.
 3. "Well over three thousand years ago": sources give anything from about 1570 BC to the 14th century BC.
 4. Other people also re-created the dye before Nouira (a dyeing process was worked out in 1998). The script says he
