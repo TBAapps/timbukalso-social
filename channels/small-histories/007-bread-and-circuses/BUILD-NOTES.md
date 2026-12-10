@@ -17,3 +17,12 @@
 - Dec 10 11:00 CT: Nick review of v1: previews ran together (fixed: opening cut into open1-4 with 1.4 s pauses, "Story 1/2/3" labels), wants title cards between stories (added, TITLE=2.6 s). Otherwise approved. v2 render started with the 14 extra drawings.
 
 - Dec 10 12:45 CT: v2 rendered (22:59) with busts redrawn, preview pauses, title cards. Spanish captions (es_text.py, captions_es.py), thumbnails A/B/C made. Nick titles: "The Hunger Games Really Happened In More Ways Than One" / "What If I Told You The Hunger Games Were Real?". Still to do: Shorts, after he posts.
+
+## Dec 10, 12:50 pm: Shorts rebuilt (v2)
+Nick rejected the first three Shorts: no Hunger Games recognition in second 1. short.py rewritten: each Short = a new spoken hook
+(audio/full/hook_<name>.mp3, Bill, same settings) + one or more stretches of the long video's narration + end card.
+- reaping (68 s): hook "Suzanne Collins did not invent the reaping in The Hunger Games. She took it from a Greek myth she read when she was eight." -> myth -> ends "She called it the reaping."
+- vines (57 s): hook "Katniss Everdeen from The Hunger Games is based on a real person. His name was Spartacus." -> Vesuvius vines -> Collins on Katniss's arc.
+- panem (65 s): hook "Panem et circenses. If you know The Hunger Games, you already know the first word. Here is where it comes from." -> Juvenal -> ends "...the name of her country. Panem."
+Buffer posts kept, video assets swapped to the v2 files (clips/2026-12-10/*-v2.mp4): 1:00, 3:00, 5:00 pm CT. Titles and descriptions unchanged.
+Checked: durations, stills at 2 s and 40 s. Not checked: the audio joins between stretches (cannot listen).

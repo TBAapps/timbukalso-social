@@ -51,3 +51,7 @@ La narración y los dibujos de este video se hicieron con herramientas de IA. La
 - 3:00 pm CT: "The real rebel behind Katniss escaped a mountain on vines #shorts" (short 2 vines, 48 s), Buffer post 6b1af173852692b83dfe3e5b
 - 5:00 pm CT: "Panem is a real Latin word, and a Roman poet meant it as an insult #shorts" (short 3 panem, 56 s), Buffer post 6b1af194200229e2e5b25953
 Nick: after each publishes, set the long video as its related video in YouTube Studio.
+
+
+## Shorts, final (Dec 10)
+All three rebuilt with a spoken Hunger Games hook (see BUILD-NOTES). Scheduled in Buffer for 1:00, 3:00 and 5:00 pm CT with the v2 files. Any earlier Shorts record above is superseded.
