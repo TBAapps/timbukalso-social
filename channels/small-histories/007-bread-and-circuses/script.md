@@ -1,9 +1,9 @@
 # History Smalls 007: three true stories behind The Hunger Games
 
-SCRIPT, DRAFT 4 (three-story format, fact-checked Dec 9-10 2026), for Nick's notes. Not voiced or drawn yet.
+SCRIPT, DRAFT 4, APPROVED by Nick Dec 10 2026 (three-story format, fact-checked Dec 9-10).
 Timely: the new film is number one in theaters until Dec 18. No film images or quotes from the books.
 Earlier drafts kept: script-draft1-short.md, script-draft2-12min.md, script-draft3-18min.md.
-Ad slots: one after story 2 (just before the call to action), one after story 3.
+Ad slots: one between stories 1 and 2, one between stories 2 and 3.
 
 ## How this draft is told (from the MrBallen research)
 1. Each story opens on a place, a date, a named person, and an ordinary moment.
@@ -33,6 +33,10 @@ Three stories. The newest of them is almost two thousand years old.
 And each one became a piece of The Hunger Games. Suzanne Collins confirmed it herself.
 
 I am going to tell you each story the way it was first told.
+
+## CALL TO ACTION (voiced, right after the previews)
+
+But before we start: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, the first story.
 
 ## STORY 1. THE BLACK SAIL
 
@@ -114,7 +118,7 @@ About two hundred of them plan an escape.
 
 But before anything can happen, somebody lets the plan slip. The escape is betrayed.
 
-So the ones who find out in time do not wait. Seventy-eight of them break into the kitchen, grab the cooks' choppers and roasting spits, and fight their way out of the gate.
+So the ones who find out in time do not wait. Seventy-eight of them break into the kitchen, grab the cooks' meat cleavers and roasting spits, and fight their way out of the gate.
 
 On the road, they run into a line of wagons. The wagons are carrying gladiator weapons to another city. Now they are armed.
 
@@ -140,7 +144,7 @@ So he does get them all to the north.
 
 But his army will not leave. They have had so much success. They have beaten every Roman who has been sent against them. And they know Italy is rich. So they turn around, to see how much more of it they can take.
 
-So the Senate hands the war to the richest man in Rome. A general named Crassus.
+The Senate hands the war to the richest man in Rome. A general named Crassus.
 
 Crassus wants his army to understand what kind of general he is. So the first men he kills are his own.
 
@@ -150,7 +154,7 @@ Crassus takes five hundred of those soldiers and splits them into groups of ten.
 
 After that, his soldiers are more afraid of Crassus than of Spartacus.
 
-Spartacus leads his army south, all the way down to the toe of Italy. That is the very tip of the country, with the sea on three sides.
+Spartacus leads his army south, all the way down to the toe of Italy.
 
 He has a reason for going there. From the toe, he can see the island of Sicily, just across a narrow strip of water. If he can get his army onto that island, Rome will have to cross the sea to reach him.
 
@@ -158,13 +162,13 @@ But he has no ships. So he finds pirates who do, and he pays them to carry his a
 
 The pirates take the payment. And they sail away without him.
 
-So Spartacus never leaves Italy. He is stuck at the very tip of it, with the sea at his back. And Crassus sees his chance.
+So Spartacus and his army are stuck at a dead end in the south of Italy. And Crassus sees his chance.
 
-Crassus has his soldiers dig a ditch straight across the land, from one coast to the other. It is fifteen feet wide and fifteen feet deep, with a wall on top. Now Spartacus has water on three sides and a wall on the fourth. All Crassus has to do is wait for him to starve.
+Crassus has his soldiers dig a ditch straight across the land, from one coast to the other. It is fifteen feet wide and fifteen feet deep, with a wall on top. Now Spartacus has the sea on three sides and a wall on the fourth. All Crassus has to do is wait for him to starve.
 
 Spartacus waits too. He waits for the worst night of the winter, with snow falling and a storm blowing. In the dark, his people fill in one stretch of the ditch with dirt and branches. They get across, and break out into open country.
 
-But it only buys him time. Two more Roman armies are on their way, coming home from wars abroad. Soon there will be three of them closing in. So in 71 BC, Spartacus stops running. He turns his army around, and marches straight at Crassus.
+But it only buys him a little time. Two more Roman armies are on their way, coming home from wars abroad. Soon there will be three of them closing in. So in 71 BC, Spartacus stops running. He turns his army around, and marches straight at Crassus.
 
 Before the battle, Spartacus has his horse brought to him.
 
@@ -182,19 +186,17 @@ That was Rome's answer.
 
 Now. When Suzanne Collins was a girl, her father was an Air Force officer. He had been to war, and he believed his children should understand what war was. So he would take down his copy of Plutarch, and read her the part about Spartacus.
 
-She has said exactly what she did with it. Katniss follows the same arc. In her words: "from slave to gladiator to rebel to face of a war."
+And Collins has said that Katniss follows the same arc. In her words: "from slave to gladiator to rebel to face of a war."
 
 A fighter who is forced into the arena. Who breaks out of it. Who becomes the one thing a whole uprising gathers around.
 
 And look at what comes next. Rome answered Spartacus with six thousand crosses on a single road. In the books, the Capitol answers Katniss by wiping her entire district off the map.
 
-There is even a Plutarch in her story. He is the one who helps get her out of the arena.
-
-## CALL TO ACTION (voiced; mid-roll slot just before it)
-
-The last story explains the strangest word in the whole series. But before we get to it: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, the third story.
+And even Plutarch's name made it into her story!
 
 ## STORY 3. THE LETTER
+
+The last story explains the strangest word in the whole series.
 
 Rome. The eighteenth of October, in the year 31.
 
