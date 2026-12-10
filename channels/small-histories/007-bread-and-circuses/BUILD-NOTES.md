@@ -31,3 +31,5 @@ Checked: durations, stills at 2 s and 40 s. Not checked: the audio joins between
 Nick: Short 1 works; Short 2 must not name Spartacus at the start. New recording audio/full/vines_new.mp3 (his wording, lightly tidied; vines_new.json
 timestamps are rebuilt from phrase anchors, not the raw fal file), then b5 from "When Suzanne Collins was a girl" to "...a whole uprising gathers around"
 so the name lands as the reveal (Nick asked for the part from 0:44, "A fighter who is forced..."; the lead-in was added for the name). Buffer 3:00 pm post asset swapped to -v3.
+
+Final Shorts schedule (Nick, Dec 10 1:06 pm): Short 1 live 1:00 pm Dec 10 (youtube.com/shorts/kTasfeFklXs); Short 2 v3 at 5:00 pm Dec 10; Short 3 at 7:00 am Dec 11. Nick approved Short 1 and Short 2 v3.

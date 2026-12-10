@@ -55,3 +55,5 @@ Nick: after each publishes, set the long video as its related video in YouTube S
 
 ## Shorts, final (Dec 10)
 All three rebuilt with a spoken Hunger Games hook (see BUILD-NOTES). Scheduled in Buffer for 1:00, 3:00 and 5:00 pm CT with the v2 files. Any earlier Shorts record above is superseded.
+
+Final Shorts schedule (Nick, Dec 10 1:06 pm): Short 1 live 1:00 pm Dec 10 (youtube.com/shorts/kTasfeFklXs); Short 2 v3 at 5:00 pm Dec 10; Short 3 at 7:00 am Dec 11. Nick approved Short 1 and Short 2 v3.
