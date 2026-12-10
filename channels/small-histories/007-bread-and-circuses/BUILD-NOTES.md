@@ -15,3 +15,5 @@
 - Dec 10 10:25 CT: Nick wants the 14 cut drawings back. Generated and restored in shots.py (96 drawings). NOT re-rendered yet: waiting for his review notes so one render covers everything.
 
 - Dec 10 11:00 CT: Nick review of v1: previews ran together (fixed: opening cut into open1-4 with 1.4 s pauses, "Story 1/2/3" labels), wants title cards between stories (added, TITLE=2.6 s). Otherwise approved. v2 render started with the 14 extra drawings.
+
+- Dec 10 12:45 CT: v2 rendered (22:59) with busts redrawn, preview pauses, title cards. Spanish captions (es_text.py, captions_es.py), thumbnails A/B/C made. Nick titles: "The Hunger Games Really Happened In More Ways Than One" / "What If I Told You The Hunger Games Were Real?". Still to do: Shorts, after he posts.
