@@ -11,3 +11,5 @@
 - Voice service content filter refused some wording; script was reworded with Nick's OK (see git log).
 
 - Dec 10 ~04:15 CT: v1 rendered (22:49, 395 MB), captions-en.srt and youtube-post.md written. Waiting on Nick to review voice and imagery. Not done yet: thumbnails, Shorts, Spanish captions.
+
+- Dec 10 10:25 CT: Nick wants the 14 cut drawings back. Generated and restored in shots.py (96 drawings). NOT re-rendered yet: waiting for his review notes so one render covers everything.
