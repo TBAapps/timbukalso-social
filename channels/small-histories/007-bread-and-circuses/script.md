@@ -76,6 +76,10 @@ Rome had volunteers.
 
 And the best of them were stars. On the walls of Pompeii you can still read what the fans scratched there. One fighter, a man named Celadus, is called the heartthrob of the girls.
 
+And every show had a sponsor. The Romans called him the editor. He was the man who paid for the games, and he sat where the whole crowd could see him. In the stands, people placed bets on who would win.
+
+When a fighter was beaten, he raised one finger to surrender. The crowd roared for what it wanted, mercy or death. But the decision belonged to the sponsor. It was his show. The crowd's love was what he was buying.
+
 Here is what the movies get wrong. Most fights did not end in a death. A trained gladiator was expensive, and nobody wastes an investment. From the results painted on Pompeii's walls, about one fight in five ended with the loser dead.
 
 Which sounds almost merciful. Until you count the fights.
@@ -126,7 +130,7 @@ She has said the idea came to her late one night, flipping channels. On one, you
 
 In her story, the arena is the horror. But the arena only exists because the Capitol is watching.
 
-The Romans watched for more than six hundred years.
+The Romans watched for more than six hundred years. They watched slaves and volunteers, prisoners and champions. They knew the fighters' names. They had favorites.
 
 Juvenal's warning was never about the people in the arena.
 
@@ -150,6 +154,8 @@ It was about the people in the seats.
 - About one fight in five ending in a death, from results painted at Pompeii: Alfonso Manas, quoted in Live Science;
   National Geographic gives the same picture as nine in ten fighters surviving a bout.
 - Trajan, AD 107: 123 days, 10,000 gladiators (Cassius Dio 68.15): Royal Armouries; History Hit.
+- A beaten gladiator raising a finger to surrender (Pompeii fresco); sponsors preferring to spare fighters: National
+  Geographic. Spectators betting: Mills.
 - Grain: Clodius's law of 58 BC made the ration free; about 200,000 recipients under Augustus: MIT OpenCourseWare
   21H.132 and 21H.331 slides; "Cura annonae".
 
@@ -162,4 +168,5 @@ It was about the people in the seats.
 4. Sejanus fell in AD 31: from memory; check.
 5. "Fifty years later ... twenty-two pairs": 264 to 216 BC is 48 years. Fine as "about fifty", or say the year.
 6. "If you know the books, you have met him": the net-and-trident fighter is Finnick. We do not name him or show him.
-7. Pronunciations for the voice: Juvenal, Sejanus (seh-JAY-nus), Clodius, munus, Celadus, panem et circenses.
+7. The sponsor (editor) having the final say on a beaten fighter: standard account, from memory; needs a source.
+8. Pronunciations for the voice: Juvenal, Sejanus (seh-JAY-nus), Clodius, munus, Celadus, panem et circenses.
