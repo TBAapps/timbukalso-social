@@ -2,10 +2,9 @@
 
 Video file: "Hunger Games full v2.mp4" (22:59). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
 
-## Title (pick one)
-- 3 True Stories That Became The Hunger Games
-- The Hunger Games Is Three True Stories. Here They Are.
-- The Hunger Games Were Real. They Lasted 600 Years.
+## Title (Nick's picks, Dec 10; A/B test the two)
+- The Hunger Games Really Happened In More Ways Than One
+- What If I Told You The Hunger Games Were Real?
 
 ## Description
 Suzanne Collins did not invent The Hunger Games from nothing. The reaping, Katniss, and the name Panem each came from a story that is around two thousand years old, and she has said so herself. Here are all three, told the way they were first told.
@@ -42,8 +41,7 @@ Aviso: hay un pequeño spoiler de Amanecer en la cosecha. El video avisa cuándo
 
 La narración y los dibujos de este video se hicieron con herramientas de IA. La investigación y el guion fueron escritos y verificados para History Smalls.
 
-## Thumbnail ideas (not drawn yet; Nick to pick)
-1. THE REAL KATNISS: Spartacus from the waist up, calm stare, sword in hand, on a dark background, with a small rust arrow pointing at him.
-2. THE FIRST REAPING: the black-sailed ship with a line of small teenage figures boarding, the Minotaur's horned head large and faint behind it.
-3. PANEM WAS REAL: a Roman emperor's face large on one side, a cheering amphitheater crowd behind, the word PANEM in rust.
-4. 600 YEARS: a gladiator with net and trident in front of the Colosseum, no other words.
+## Thumbnails (in thumbnails/)
+- thumb-A-real-reaping.png: THE REAL REAPING (Nick's wording)
+- thumb-B-rebel-and-games.png: THE REBEL AND THE GAMES (Nick's wording)
+- thumb-C-real-katniss.png: THE REAL KATNISS (alternate on the same drawing)
