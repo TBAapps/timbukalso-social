@@ -1,20 +1,22 @@
-"""Shot list for 007. One line per page: (voice chunk, cue phrase that starts the page, drawing or None, labels).
+"""Shot list for 007. A ('title', next chunk, None, [line1, line2]) entry is a title card shown in the pause before that chunk.
+One line per page: (voice chunk, cue phrase that starts the page, drawing or None, labels).
 A label is 'text@cue phrase'; 'r:' in front makes it the rust accent. No cue = appears as the page arrives.
 Cues are searched in order inside the chunk, so each must come after the one before it."""
 SHOTS = [
 # ---------------- OPENING ----------------
-('open', 'A ship with', 'ship_black', ['a black sail', '14 teenagers@On board', 'r:nobody ever came home@Nobody it carried']),
-('open', 'A slave is being', 'arena_train', ['trained to fight', 'r:to the death@to the death']),
-('open', 'One night he breaks', 'kitchen_break', ['he breaks out', 'with kitchen knives@armed with', 'r:the face of a rebellion@Within a year']),
-('open', 'And the state he', 'roman_eagle', ['the state he humiliated', 'r:nobody ever dares again@nobody ever dares']),
-('open', 'And a poet stands', 'poet_crowd', ['a poet', 'free food@free food', 'endless entertainment@endless']),
-('open', 'He watches them cheer', 'crowd_cheer', ['cheered in the morning', 'r:turned on by evening@turn on him']),
-('open', 'And he sums up', 'two_words', ['two words@two words', 'r:one is at the center of The Hunger Games@One of those']),
-('open', 'Three stories', None, ['3 stories', 'almost 2,000 years old@The newest', 'r:each one became a piece of The Hunger Games@And each one', 'Suzanne Collins confirmed it@Suzanne']),
+('open1', 'A ship with', 'ship_black', ['r:Story 1', 'a black sail', '14 teenagers@On board', 'r:nobody ever came home@Nobody it carried']),
+('open2', 'A slave is being', 'arena_train', ['r:Story 2', 'trained to fight', 'r:to the death@to the death']),
+('open2', 'One night he breaks', 'kitchen_break', ['he breaks out', 'with kitchen knives@armed with', 'r:the face of a rebellion@Within a year']),
+('open2', 'And the state he', 'roman_eagle', ['the state he humiliated', 'r:nobody ever dares again@nobody ever dares']),
+('open3', 'And a poet stands', 'poet_crowd', ['r:Story 3', 'a poet', 'free food@free food', 'endless entertainment@endless']),
+('open3', 'He watches them cheer', 'crowd_cheer', ['cheered in the morning', 'r:turned on by evening@turn on him']),
+('open3', 'And he sums up', 'two_words', ['two words@two words', 'r:one is at the center of The Hunger Games@One of those']),
+('open4', 'Three stories', None, ['3 stories', 'almost 2,000 years old@The newest', 'r:each one became a piece of The Hunger Games@And each one', 'Suzanne Collins confirmed it@Suzanne']),
 # ---------------- CALL TO ACTION ----------------
 ('cta', 'But before we start', 'thumb', ['Like@like button', 'Subscribe@subscribe', 'r:stay to the end@And stay']),
 # ---------------- STORY 1 ----------------
-('a1', 'Athens. Long', 'athens_hill', ['r:Story 1: The Black Sail', 'Athens@Athens', 'long before the philosophers@Long before']),
+('title', 'a1', None, ['Story 1', 'r:The Black Sail']),
+('a1', 'Athens. Long', 'athens_hill', ['Athens@Athens', 'long before the philosophers@Long before']),
 ('a1', 'A young man named', 'androgeos', ['Androgeos@Androgeos', 'son of Minos, king of Crete@He is the son']),
 ('a1', 'And while he is a guest', 'androgeos', ['he dies in Athens@Androgeos dies', 'r:everyone agrees whose fault it was@They all agree']),
 ('a1', 'His father comes', 'fleet', ['Athens loses the war@Athens loses', 'r:Minos names his price@And Minos']),
@@ -43,7 +45,8 @@ SHOTS = [
 ('a3', 'And she kept the other', 'volunteer', ['someone who was never picked@somebody steps', 'a 16-year-old girl@sixteen-year-old', "in her little sister's place@taking her"]),
 ('a3', 'Collins has said', 'theseus_step', ['Katniss Everdeen@Katniss', 'r:is Theseus@is Theseus']),
 # ---------------- STORY 2 ----------------
-('b1', 'Capua, in', 'capua_school', ['r:Story 2: The Kitchen', 'Capua, 73 BC@The year is', 'a school@owns a school']),
+('title', 'b1', None, ['Story 2', 'r:The Kitchen']),
+('b1', 'Capua, in', 'capua_school', ['Capua, 73 BC@The year is', 'a school@owns a school']),
 ('b1', 'But nobody enrolled', 'chained_men', ['brought against their will@brought here', 'prisoners of war@prisoners of war', 'from Gaul and Thrace@from Gaul']),
 ('b1', 'they are being trained', 'arena_train', ['one job@for one job', 'r:to fight each other to the death@To fight each']),
 ('b1', 'The Greek writer', 'plutarch_writing', ['Plutarch@Plutarch', 'r:they had done nothing wrong@They had done']),
@@ -88,7 +91,8 @@ SHOTS = [
 ('b5', 'And look at what comes', 'burned_town', ['Rome: 6,000 crosses@six thousand crosses', 'r:the Capitol: District 12 wiped off the map@wiping her entire']),
 ("b5", "And even Plutarch's", 'plutarch_writing', ['Plutarch', 'r:made it into her story@made it']),
 # ---------------- STORY 3 ----------------
-('c1', 'The last story explains', 'two_words', ['r:Story 3: The Letter', 'the strangest word in the series@the strangest']),
+('title', 'c1', None, ['Story 3', 'r:The Letter']),
+('c1', 'The last story explains', 'two_words', ['the strangest word in the series@the strangest']),
 ('c1', 'Rome. The eighteenth', 'rome_dawn', ['Rome', 'October 18, AD 31@The eighteenth']),
 ('c1', 'A man named Sejanus', 'sejanus', ['Sejanus@Sejanus', 'second most powerful man in the world@second most']),
 ('c1', "He commands the emperor's", 'capri', ['Emperor Tiberius@Tiberius', 'lives on the island of Capri@the island of Capri', 'r:everything goes through Sejanus@goes through']),
@@ -124,6 +128,7 @@ SHOTS = [
 ('c4', 'There were coins', 'coin_scratched', ['coins with his name', 'scratched off, one at a time@scratched it off', 'r:you can still see the scar@You can see']),
 ('c4', 'The crowd melted', 'frying_pans', ['the crowd melted the statues', 'the state erased the name@The state erased', 'r:back to the bread and the games@went back']),
 # ---------------- WRAP-UP ----------------
+('title', 'w1', None, ['Everything else', 'r:Rome gave Panem']),
 ('w1', 'Those are the three', 'ship_black', ['the lottery: Athens@The lottery', 'the rebel: Capua@The rebel', 'the name: a Roman poet@And the name']),
 ('w1', 'But once you know', 'rome_dawn', ['r:Rome is all over Panem@Rome is all']),
 ('w1', 'The names', 'busts', ['Coriolanus@Coriolanus', 'Cinna@Cinna', 'Seneca@Seneca', 'Plutarch@Plutarch']),

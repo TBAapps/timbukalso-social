@@ -9,8 +9,9 @@ for sec in re.split(r'^## ',body,flags=re.M)[1:]:
     key=[v for k,v in names.items() if h.startswith(k)][0]
     paras=[p.strip().replace('\n',' ') for p in b.strip().split('\n\n') if p.strip()]
     chunks=[];cur=''
+    if key=='open': paras=[paras[0],paras[1],paras[2],' '.join(paras[3:])]
     for p_ in paras:
-        if cur and len(cur)+len(p_)>1300: chunks.append(cur);cur=p_
+        if cur and (key=='open' or len(cur)+len(p_)>1300): chunks.append(cur);cur=p_
         else: cur=(cur+' '+p_).strip()
     if cur: chunks.append(cur)
     for i,c in enumerate(chunks,1):

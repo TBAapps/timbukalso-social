@@ -13,3 +13,5 @@
 - Dec 10 ~04:15 CT: v1 rendered (22:49, 395 MB), captions-en.srt and youtube-post.md written. Waiting on Nick to review voice and imagery. Not done yet: thumbnails, Shorts, Spanish captions.
 
 - Dec 10 10:25 CT: Nick wants the 14 cut drawings back. Generated and restored in shots.py (96 drawings). NOT re-rendered yet: waiting for his review notes so one render covers everything.
+
+- Dec 10 11:00 CT: Nick review of v1: previews ran together (fixed: opening cut into open1-4 with 1.4 s pauses, "Story 1/2/3" labels), wants title cards between stories (added, TITLE=2.6 s). Otherwise approved. v2 render started with the 14 extra drawings.

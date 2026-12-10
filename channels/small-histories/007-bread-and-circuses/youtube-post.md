@@ -1,6 +1,6 @@
 # 007 posting sheet: three true stories behind The Hunger Games
 
-Video file: "Hunger Games full v1.mp4" (22:48). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
+Video file: "Hunger Games full v2.mp4" (22:59). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
 
 ## Title (pick one)
 - 3 True Stories That Became The Hunger Games
@@ -10,13 +10,13 @@ Video file: "Hunger Games full v1.mp4" (22:48). Captions: captions-en.srt. Categ
 ## Description
 Suzanne Collins did not invent The Hunger Games from nothing. The reaping, Katniss, and the name Panem each came from a story that is around two thousand years old, and she has said so herself. Here are all three, told the way they were first told.
 
-Small spoiler warning: there is one short spoiler for Sunrise on the Reaping at 18:48. The video tells you when to skip.
+Small spoiler warning: there is one short spoiler for Sunrise on the Reaping at 18:57. The video tells you when to skip.
 
 0:00 Three true stories
-1:36 Story 1: The Black Sail
-6:22 Story 2: The Kitchen
-13:43 Story 3: The Letter
-19:42 Everything else Rome gave Panem
+1:39 Story 1: The Black Sail
+6:26 Story 2: The Kitchen
+13:49 Story 3: The Letter
+19:50 Everything else Rome gave Panem
 
 Sources: Plutarch (Lives of Theseus and Crassus), Appian (Civil Wars), Juvenal (Satire 10), Tacitus (Annals), Cassius Dio, Seneca, and Suzanne Collins's own interviews with Scholastic, School Library Journal, TIME and The New York Times.
 
@@ -26,8 +26,8 @@ The narration and drawings in this video were made with AI tools. The research a
 hunger games, sunrise on the reaping, hunger games history, panem, spartacus, theseus and the minotaur, bread and circuses, suzanne collins, roman gladiators, katniss everdeen
 
 ## Mid-roll ad slots
-- 6:21 (between stories 1 and 2)
-- 13:42 (between stories 2 and 3)
+- 6:26 (on the Story 2 title card)
+- 13:49 (on the Story 3 title card)
 
 ## End card
-Starts 22:36; the right half is left clear for the watch-next tile.
+Starts 22:47; the right half is left clear for the watch-next tile.

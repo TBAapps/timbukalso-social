@@ -14,6 +14,8 @@ from narration import SECTIONS
 from shots import SHOTS
 K.HERE = HERE + 'sketch/'
 GAP = 0.7
+TITLE = 2.6          # how long a story's title card is on screen, in the pause before the story
+PAUSE = {'open1': 1.4, 'open2': 1.4, 'open3': 1.4, 'open4': 1.4, 'cta': 3.2, 'a3': 3.2, 'b5': 3.2, 'c4': 3.2}   # pause after these chunks (Nick, Dec 10: previews ran together)
 
 # ---- narration timing: clip offsets on the global clock
 CLIPS = [k for k, _ in SECTIONS]
@@ -24,7 +26,7 @@ SEC = {k: _load(k) for k in CLIPS}
 DUR = {k: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', HERE + f'audio/full/{k}.mp3'])) for k in CLIPS}
 OFF = {}; _t = 0.0
 for k in CLIPS:
-    OFF[k] = _t; _t += DUR[k] + (1.6 if k in ('open', 'cta', 'a3', 'b5', 'c4') else GAP)
+    OFF[k] = _t; _t += DUR[k] + PAUSE.get(k, GAP)
 VOEND = OFF[CLIPS[-1]] + DUR[CLIPS[-1]]
 ENDPAGE = VOEND + 3.0                    # silent end card (room for YouTube end-screen tiles on the right)
 END = ENDPAGE + 12.0
@@ -81,6 +83,12 @@ def wrap(s, n):
 def build(load=True):
     """one page per shot: drawing on one side (sides alternate), handwritten labels on the other, each label timed to its cue"""
     for n, (k, cue, img, labels) in enumerate(SHOTS):
+        if k == 'title':                                   # title card: two big centred lines
+            p = Page(OFF[cue] - TITLE); p.k, p.cue, p.img = 'title', cue, None
+            for j, lab in enumerate(labels):
+                rust = lab.startswith('r:'); e = p.fit(lab[2:] if rust else lab, p.t + 0.3 + 0.25 * j, 0, 330 + 190 * j, 150 if j == 0 else 110, RUST if rust else GRAPH, 1600, dur=0.4)
+                e.x = p.x0 + (W - e.w) // 2
+            continue
         t = 0.0 if n == 0 else q(k, cue) - 0.25
         p = Page(t); p.k, p.cue, p.img = k, cue, img
         left = n % 2 == 0
@@ -113,7 +121,7 @@ def build(load=True):
 def check():
     build(load=False)
     for a, b in zip(PAGES, PAGES[1:]):
-        d = b.t - a.t; flag = 'LONG' if d > 15.5 else 'SHORT' if d < 3.0 else ''
+        d = b.t - a.t; flag = 'LONG' if d > 15.5 else 'SHORT' if d < 3.0 and a.k != 'title' else ''
         if flag: print(f'{flag:5s} {d:5.1f}s  {a.k}  {a.cue}')
     for p in PAGES:
         for e in p.E:
@@ -213,7 +221,7 @@ def render(n=2):
     for p in ps: p.wait()
     open(HERE + '_list.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
     audio(HERE + '_a.m4a')
-    out = HERE + 'Hunger Games full v1.mp4'
+    out = HERE + 'Hunger Games full v2.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', HERE + '_list.txt', '-i', HERE + '_a.m4a', '-c', 'copy', '-movflags', '+faststart', out], check=True)
     for p in parts + [HERE + '_list.txt', HERE + '_a.m4a']: os.remove(p)
     print('wrote', out, round(END, 1), 's')
