@@ -1,266 +1,282 @@
-# History Smalls 007: the real history behind The Hunger Games
+# History Smalls 007: three true stories behind The Hunger Games
 
-SCRIPT, DRAFT 3 (long cut, 2,598 words, about 18 minutes, fact-checked Dec 9 2026), for Nick's notes. Not voiced or drawn yet.
-Timely: the new film is number one in theaters until Dec 18. No film images, characters or quotes from the books.
-Earlier drafts kept: script-draft1-short.md (8.5 min), script-draft2-12min.md (12 min).
-Ad slots at this length: one after section 6 (about 11 minutes in), one just before the call to action.
+SCRIPT, DRAFT 4 (three-story format, fact-checked Dec 9-10 2026), for Nick's notes. Not voiced or drawn yet.
+Timely: the new film is number one in theaters until Dec 18. No film images or quotes from the books.
+Earlier drafts kept: script-draft1-short.md, script-draft2-12min.md, script-draft3-18min.md.
+Ad slots: one after story 2 (just before the call to action), one after story 3.
+
+## How this draft is told (from the MrBallen research)
+1. Each story opens on a place, a date, a named person, and an ordinary moment.
+2. Every concrete detail is given: names, numbers, what people saw and said. Only one thing is held back, which is
+   what the story turned into. That is the line between vague and spoiled: specific about what happened, silent
+   about what it means.
+3. The story slows down at the turn (the draw, the horse, the letter).
+4. Each story ends on its reveal, and then stops.
 
 ## Title options
+- 3 True Stories That Became The Hunger Games
+- The Hunger Games Is Three True Stories. Here They Are.
 - The Hunger Games Were Real. They Lasted 600 Years.
-- Panem Is a Real Word. A Roman Poet Wrote It in Anger.
-- The Real History Behind The Hunger Games
 
 ---
 
-## 1. THE NAME
+## OPENING
 
-Rome. A little after the year 100.
+A ship with a black sail is leaving a harbor. On board are fourteen teenagers. Their parents are standing on the dock, and every one of them knows that this ship has made the trip twice before. Nobody it carried has ever come home.
 
-A poet named Juvenal is watching his neighbors, and he is disgusted.
+In a kitchen in southern Italy, seventy-eight men are grabbing every meat chopper and roasting spit they can find. Two years from now, the most powerful state on earth will have lost army after army to them.
 
-These are the people of Rome. Their ancestors chose who commanded the armies. They handed out the highest offices in the known world.
+And a man walks into a meeting, smiling. He has been told that today he will be named heir to the Roman Empire. By sunset, his statues are being melted into frying pans.
 
-And now? Juvenal writes that they have stopped caring about any of it. Now, he says, they long for just two things.
+Three stories. The newest of them is almost two thousand years old.
 
-In Latin, the two things are: panem et circenses.
+And each one became a piece of The Hunger Games. That is not a guess. Suzanne Collins has said so herself.
 
-Bread. And games.
+I am going to tell you each story the way it was first told. See if you can spot the piece before I get to it.
 
-Nineteen hundred years later, a novelist needed a name for a country. A country where the capital is fed and entertained, and the entertainment is children fighting to the death.
+## STORY 1. THE BLACK SAIL
 
-She called it Panem.
+Athens. Long before the philosophers, and long before the marble temples.
 
-The Hunger Games is fiction. But almost every piece of it was taken from somewhere real. The lottery. The arena. The sponsors. The volunteers. Even the rebellion.
+A young man named Androgeos has come to visit. He is the son of Minos, the king of Crete, the island that rules the sea. And while he is a guest in Athens, Androgeos dies.
 
-And the real version ran for more than six hundred years.
+The old writers disagree about how. They all agree about whose fault it was.
 
-## 2. THE TRIBUTE
+His father comes with a fleet. Athens loses the war. And Minos names his price.
 
-Start with the lottery.
+He does not want gold. He does not want land.
 
-The author, Suzanne Collins, has said exactly where it came from. A Greek myth she read when she was eight years old.
+Every nine years, Athens will send him seven boys and seven girls.
 
-In the story, the city of Athens is beaten by the island of Crete. And Crete sets a price. Seven boys and seven girls, sent across the sea, again and again, to be shut inside a maze with a monster. The Minotaur. Half man, half bull.
+Under the palace on Crete there is a maze, built so cleverly that nobody who walks in can find the way back out. It is called the Labyrinth. And something lives in the middle of it. It has the body of a man and the head of a bull. The Minotaur.
 
-Their parents can do nothing. It only ends when a prince named Theseus volunteers to go.
+It eats what it is sent.
 
-That is a myth. There was no Minotaur. But the Greeks told that story for centuries, because they understood what it was really about. It was about what a winner can make a loser do.
+The first time, Athens pays. Nine years later, Athens pays again. The ship that carries them has a black sail, because nobody expects it to bring anyone back.
 
-Collins took the tribute from Athens. For the arena, she went to Rome.
+Then the third time comes around.
 
-## 3. THE FUNERAL
+Every father in Athens who has a son the right age has to bring him forward. The names go into a draw. And as the lots are pulled, the crowd turns on its own king, a man named Aegeus. This is your fault, they say. And your son is not even in the draw.
 
-The Roman games did not begin as entertainment. They began as a funeral.
+The king's son is standing right there. His name is Theseus.
 
-In 264 BC, a Roman aristocrat named Brutus Pera died. To honor him, his sons did something the city had not seen before. In the cattle market, they had three pairs of men fight to the death.
+He does not wait for a lot. He steps forward, and says he will go.
 
-Six men. One afternoon.
+His father begs him not to. And when that fails, the old king walks down to the ship and hands the pilot a second sail. A white one. If my son is alive, he says, raise this on the way home. Then I will know before you reach the harbor.
 
-It was a gift to the dead. The Romans had a word for it: munus. A duty.
+There are two rules. Nobody on that ship may carry a weapon. And if the Minotaur is ever killed, the tribute ends for good.
 
-But a crowd had gathered to watch. And the men who wanted that crowd's votes were paying attention.
+On Crete, the king has a daughter. Her name is Ariadne. She sees Theseus come off the ship, and she falls in love with him.
 
-In 216 BC, a great man's funeral had twenty-two pairs. Then came a young politician named Julius Caesar, deep in debt and running for office. He put on three hundred and twenty pairs, in silver armor.
+She cannot give him an army. She gives him a ball of thread.
 
-By then, nobody was pretending it was about a funeral.
+Tie one end to the door, she says. Unwind it as you walk. Then follow it back.
 
-## 4. THE ARENA
+He goes in. Somewhere in the dark, he finds it. And he kills it.
 
-Under the emperors, it became an industry.
+Then he follows the thread back to the door, and brings the others out. Before they leave, he smashes holes in the bottoms of the Cretan ships, so that nobody can chase them. And they sail for home.
 
-There were schools, with trainers and doctors. There were types of fighter, each with his own weapons, matched against each other on purpose. One type fought with a net and a trident. If you know the books, you have met him.
+And here is the part people forget.
 
-Most of the fighters were slaves, prisoners of war, and condemned men. They did not choose it.
+All the way back, nobody remembers the sail.
 
-But some did. Free men signed up. They took a payment, and they swore an oath that gave their trainer the right to have them burned, beaten, or killed.
+King Aegeus has been watching the sea every day. He sees the ship come over the horizon. He sees that the sail is black.
 
-Rome had volunteers.
+And he throws himself from the rock he is standing on. Some say into the water below, which is why that sea is still called the Aegean.
 
-And the best of them were stars. On the walls of Pompeii you can still read what the fans scratched there. One fighter, a man named Celadus, is called the one the girls sigh for.
+Theseus sails into the harbor having ended the tribute forever. And he finds out what it cost.
 
-And every show had a sponsor. The Romans called him the editor. He was the man who paid for the games, and he sat where the whole crowd could see him. In the stands, people placed bets on who would win.
+That is a myth. There was no Minotaur. But the Athenians told it for centuries, and they kept what they said was his ship in their harbor for hundreds of years.
 
-When a fighter was beaten, he put down his shield and raised one finger. The crowd roared for what it wanted. Mercy, or death. But the decision belonged to the sponsor, or to the emperor if he was there. And a wise sponsor listened. The crowd's love was the thing he was buying.
+Now jump forward to the 1900s. An eight-year-old girl in America opens a book of Greek myths and reads that story.
 
-Here is what the movies get wrong. Most fights did not end in a death. A trained gladiator was expensive, and nobody wastes an investment. From the results painted on Pompeii's walls, about one fight in five ended with the loser dead.
+The monster is not what stays with her. The price is. Years later, she described what Crete was really telling Athens. Cross us, and we will do something worse than kill you. We will kill your children.
 
-Which sounds almost merciful. Until you count the fights.
+Her name is Suzanne Collins.
 
-## 5. THE REBEL
+When she built a country of her own, she kept the price. She only changed the count. Not seven and seven. One boy and one girl, from each of twelve districts. Drawn by lot, in public, in front of their parents.
 
-There is one more piece of the story that Rome supplied. The part where the fighters turn around.
+She called it the reaping.
 
-In 73 BC, in the city of Capua, there was a gladiator school owned by a man named Batiatus. About two hundred of the men inside it planned an escape.
+And she kept the other thing. In the myth, it only ends when somebody steps forward who was never picked. In her story, it is a sixteen-year-old girl, taking her little sister's place.
 
-Somebody talked. The plan was betrayed.
+Collins has said it plainly. Katniss Everdeen is Theseus.
 
-So the ones who found out in time did not wait. Around seventy of them broke into the kitchen, grabbed the cooks' choppers and roasting spits, and fought their way out of the gate.
+## STORY 2. THE KITCHEN
 
-On the road, they ran into a line of wagons. The wagons were carrying gladiator weapons to another city. Now they were armed.
+Capua, in southern Italy. The year is 73 BC.
 
-They climbed a mountain nearby and made camp. The mountain was Vesuvius. And among the leaders they chose was a fighter from Thrace.
+A man named Batiatus owns a school here. But nobody enrolled. The men inside were bought. Most of them are prisoners of war, from Gaul and from Thrace, and they are being trained for one job. To fight each other, to the death, in front of a crowd.
 
-His name was Spartacus.
+The Greek writer Plutarch, who tells this story, makes a point of saying something about them. They had done nothing wrong. They were locked up because of the man who owned them.
 
-Rome was not worried. To the Senate, this was not a war. It was a robbery. They sent an officer named Glaber, with about three thousand men, to clean it up.
+About two hundred of them plan an escape.
 
-Glaber did the sensible thing. There was only one path down the mountain. He blocked it, and he waited for the gladiators to starve.
+Somebody talks. The plan is betrayed.
 
-But the top of Vesuvius was covered in wild vines.
+So the ones who find out in time do not wait. Seventy-eight of them break into the kitchen, grab the cooks' choppers and roasting spits, and fight their way out of the gate.
 
-The gladiators cut them. They twisted them into ladders, long enough to reach the bottom of the cliffs on the far side. They climbed down where nobody was watching. They walked around the mountain. And they hit the Roman camp from behind.
+On the road, they run into a line of wagons. The wagons are carrying gladiator weapons to another city. Now they are armed.
 
-They took the camp. And everything in it.
+They climb a mountain nearby and make camp. The mountain is Vesuvius. And among the leaders they choose is a Thracian. Plutarch says he was strong, and that he was smarter and gentler than a man in his position had any reason to be.
 
-Now it was a war.
+His name is Spartacus.
 
-Slaves ran from the farms to join them. Herdsmen came down from the hills. Spartacus split whatever they captured into equal shares, and the news of that traveled fast. Rome sent a second commander. He was beaten so badly that Spartacus ended the day with the Roman's own horse.
+Rome is not worried. To the Senate, this is not a war. It is a robbery. They send an officer named Glaber, with about three thousand men, to clean it up.
 
-By one ancient count, seventy thousand people were following him.
+Glaber does the sensible thing. There is only one path down the mountain. He blocks it, and he waits for the gladiators to starve.
 
-And here is the part that gets left out. According to the Greek writer Plutarch, Spartacus never believed he could beat Rome. His plan was to march north, all the way to the Alps, cross the mountains, and send everyone home. Some to Thrace. Some to Gaul.
+But the top of Vesuvius is covered in wild vines.
 
-He got them to the north.
+The gladiators cut them. They twist them into ladders, long enough to reach the bottom of the cliffs on the far side. They climb down where nobody is watching. They walk around the mountain. And they hit the Roman camp from behind.
 
-And his army would not leave. They had beaten every Roman sent against them. Italy was rich. They turned around, and marched back south.
+Now it is a war.
 
-## 6. THE ROAD
+Slaves run from the farms to join them. Herdsmen come down from the hills. Spartacus splits whatever they capture into equal shares, and word of that travels fast. By one ancient count, seventy thousand people are following him.
 
-The Senate had run out of patience. It handed the war to the richest man in Rome. A general named Crassus.
+And Spartacus has a plan for them. He does not think he can beat Rome. He wants to march north to the Alps, cross the mountains, and send everyone home. Some to Thrace. Some to Gaul.
 
-The first men Crassus killed were his own.
+He gets them to the north.
 
-One of his units had met Spartacus, dropped its weapons, and run. Crassus took five hundred of those soldiers and divided them into groups of ten. In each group, the men drew lots. And the one who lost was put to death, in front of the whole army.
+And his army will not leave. They have beaten every Roman sent against them. Italy is rich. They turn around.
 
-It was a punishment so old that Rome had almost forgotten it. It has left us a word. Decimation.
+So the Senate hands the war to the richest man in Rome. A general named Crassus.
 
-After that, his soldiers were more afraid of Crassus than of Spartacus.
+The first men Crassus kills are his own. One of his units has run from a fight. He takes five hundred of those soldiers and splits them into groups of ten. In each group, they draw lots. The man who loses is put to death, in front of the whole army.
 
-Spartacus fell back to the south, to the very toe of Italy. Across a narrow strip of water, he could see Sicily. An island full of slaves, which had risen up against Rome before.
+After that, his soldiers are more afraid of Crassus than of Spartacus.
 
-There were pirate ships in the strait. He made a deal with them to carry his army across. He paid them.
+Spartacus falls back to the toe of Italy. Across a narrow strip of water, he can see Sicily. He finds pirates with ships, and pays them to carry his army across.
 
-The pirates took the payment. And sailed away.
+The pirates take the payment. And sail away.
 
-Behind him, Crassus was digging. A ditch fifteen feet wide and fifteen feet deep, with a wall above it, cutting off the toe of Italy. Plutarch says it ran from sea to sea.
+Behind him, Crassus digs. A ditch fifteen feet wide and fifteen feet deep, with a wall above it, cutting off the toe of Italy. Spartacus waits for a night of snow and storm, fills a stretch of the ditch with earth and branches, and breaks out.
 
-Spartacus was shut in, with winter coming and the food running out.
+But there is nowhere left to go. More Roman armies are landing. In 71 BC, he turns around to face Crassus.
 
-He waited for the worst night he could get. Snow, and a storm. In the dark, his people filled a stretch of the ditch with earth and branches. And they went over.
+Before the battle, his horse is brought to him.
 
-But the way out led nowhere. More Roman armies were landing in Italy, home from wars abroad. In the spring of 71 BC, Spartacus stopped running, and turned to face Crassus.
+He draws his sword, and kills it.
 
-Before the battle, his horse was brought to him.
+If we win today, he says, I will have my pick of the enemy's horses. And if we lose, I will not need one.
 
-He drew his sword, and killed it.
-
-If we win today, he said, I will have my pick of the enemy's horses. And if we lose, I will not need one.
-
-Then he went for Crassus himself. On foot, through the middle of the fight. He never reached him. Two Roman officers came at him, and he cut down both. A spear caught him in the thigh. He went down on one knee, put his shield in front of him, and kept fighting until they closed in around him.
+Then he goes for Crassus himself. On foot, through the middle of the fight. He never reaches him. Two Roman officers come at him, and he cuts down both. A spear catches him in the thigh. He goes down on one knee, puts his shield in front of him, and keeps fighting until they close in around him.
 
 His body was never found.
 
-Six thousand of his followers were captured alive.
+Six thousand of his followers are captured alive. Crassus has them crucified, one after another, along the main road from Capua to Rome. More than a hundred miles of crosses.
 
-Crassus had them crucified. One after another, along the main road, all the way from Capua to Rome. More than a hundred miles of crosses.
+That was Rome's answer.
 
-That was the message.
+Now. When Suzanne Collins was a girl, her father was an Air Force officer. He had been to war, and he believed his children should understand what war was. So he would take down his copy of Plutarch, and read her the part about Spartacus.
 
-If you know the books, you know that story too. The fighter from the arena who becomes the face of a revolt.
+She has said exactly what she did with it. Katniss follows the same arc. In her words: "from slave to gladiator to rebel to face of a war."
 
-And then Rome went back to the games. It did not end them. It built them a bigger home.
+A fighter who is forced into the arena. Who breaks out of it. Who becomes the one thing a whole uprising gathers around.
 
-In the year 80, the emperor Titus opened a new arena in the middle of the city. Fifty thousand seats. The opening games lasted one hundred days.
+And look at what comes next. Rome answered Spartacus with six thousand crosses on a single road. In the books, the Capitol answers Katniss by wiping her entire district off the map.
 
-We call it the Colosseum.
-
-And twenty-seven years after that, the emperor Trajan came home from a war and gave the city a celebration. It lasted a hundred and twenty-three days. Ten thousand gladiators fought in it.
-
-## 7. THE BREAD
-
-That was the circus. The bread was just as real.
-
-In 58 BC, a politician named Clodius made the city's grain ration free. By the time of the first emperor, Augustus, about two hundred thousand men in Rome were collecting it. Every month.
-
-To collect, you needed a token. The Romans called the token a tessera.
-
-That word is in the books too. In Panem, a starving child can sign up for a tessera: a year of grain, in exchange for one more slip with their name on it in the lottery.
-
-Collins did not hide any of this. Look at the names she gave the people of her capital. Coriolanus. Cinna. Plutarch. Seneca. Every one of them is a famous Roman, or a Greek who wrote about Romans. The real Plutarch is the man who saved the story of Spartacus. And the real Seneca, we will come back to.
-
-So. Free food. Free shows. And up in the best seat, where everyone could see him, the man who paid for both.
-
-That is what Juvenal was looking at. And it leaves one question.
-
-Everyone remembers his two words. Almost nobody remembers what he was actually angry about.
-
-It was not the games.
+There is even a Plutarch in her story. He is the one who helps get her out of the arena.
 
 ## CALL TO ACTION (voiced; mid-roll slot just before it)
 
-But before we get to that answer: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, back to the story.
+The last story explains the strangest word in the whole series. But before we get to it: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, the third story.
 
-## 8. THE VOTE
+## STORY 3. THE LETTER
 
-Juvenal's line comes in the middle of a story about a man named Sejanus.
+Rome. The eighteenth of October, in the year 31.
 
-Sejanus was the second most powerful man in Rome, the right hand of the emperor Tiberius. The emperor had left the city to live on an island, and Sejanus ran things for him. His statues stood all over Rome.
+A man named Sejanus wakes up as the second most powerful person in the world.
 
-On the eighteenth of October, in the year 31, Sejanus walked into a meeting of the Senate expecting the best day of his life.
+He commands the emperor's guard. And the emperor, an old man named Tiberius, left Rome years ago to live on the island of Capri. He has not been back. Anything that reaches him goes through Sejanus first.
 
-A letter had come from the emperor. Sejanus had been told what was in it. A new power, the kind that marked a man as the next emperor. The senators cheered him as he took his seat.
+There are statues of Sejanus all over the city. His birthday is a public celebration. This year, he shares the highest office in Rome with the emperor himself.
 
-The letter was read aloud. It was long, and it wandered. And at the very end, it ordered that Sejanus be placed under guard.
+And this morning, he gets the news he has been waiting for.
 
-He was led out of the room. By that evening, he was dead.
+An officer named Macro has arrived from Capri in the night. He meets Sejanus outside the temple where the Senate is about to sit. There is a letter from the emperor, Macro tells him. It gives you the powers of a tribune.
 
-And the crowd that had cheered him that morning pulled his statues down. Juvenal says the bronze was melted into pots and pans.
+Every man in Rome knows what that means. It is what an emperor gives to the man who will come after him.
 
-So what did the people of Rome do about all this? Nothing, Juvenal says. They cheered whoever won. If Sejanus had come out on top, he writes, the same crowd would have been hailing him as emperor that very hour.
+Sejanus walks in delighted. The senators crowd around to congratulate him. They cheer as he takes his seat.
 
-Then comes the line. This is the people that once handed out commands, high office, legions, everything. Now it keeps to itself, and longs for just two things.
+And the letter is read aloud.
+
+It is long. It wanders. A little about this, a little about that. A mild complaint about Sejanus, and then on to something else.
+
+And at the very end, it orders that Sejanus be placed under guard.
+
+The room turns. The same men who cheered him a few minutes ago are shouting him down. He is led out. By evening, he has been strangled, and his body has been thrown onto a flight of steps in the middle of the city, for the crowd.
+
+And the crowd goes to work on his statues. They are dragged down with ropes and fed to the furnaces. The face that Rome bowed to that morning is melted down and turned into jugs, and basins, and frying pans.
+
+Now here is the turn.
+
+Decades later, a Roman poet named Juvenal sat down and wrote that day as a scene. He was not interested in Sejanus. He was interested in the crowd.
+
+He gives us two men in the street, watching the body dragged past.
+
+What a face he had, says one. I never could stand him. But what was the charge? Who gave evidence?
+
+Nothing like that, says the other. A long, wordy letter came from Capri.
+
+Ah, says the first. Then I will not ask.
+
+And a third voice says: quick, let us run down and kick the body while it is still on the bank. And make sure our slaves see us do it.
+
+Juvenal is disgusted. These people, he says, follow whoever wins. If it had gone the other way this morning, the same crowd would be hailing Sejanus as emperor this very hour.
+
+And then he writes the line.
+
+This is the people that once handed out commands, and high office, and legions, and everything else. Now it keeps to itself, and anxiously longs for just two things.
 
 The word that matters is "once."
 
-Because it was true. For centuries, Roman citizens had voted. They elected the men who ran the state. And in the year 14, under that same emperor Tiberius, the elections were taken away from the people and given to the Senate.
+A few generations earlier, a Roman citizen could walk into a voting pen and help choose the generals, the judges, and the men who ran the known world. Then, in the year 14, under that same emperor Tiberius, the elections were taken from the people and handed to the Senate.
 
-A Roman historian named Tacitus recorded the reaction. The people, he wrote, did not complain about losing that right. Except in idle talk.
+A historian named Tacitus wrote down how the people took it. They did not complain, he says. Except in idle talk.
 
-That is what Juvenal could not forgive. Not that the emperors offered bread and games. That the people took the trade.
+Because by then they had the two things. Every month, about two hundred thousand men in Rome collected free grain from the emperor. And there were the games.
 
-## 9. THE AUDIENCE
+In Juvenal's Latin, the two things are: panem et circenses.
 
-And that is the part Suzanne Collins kept.
+Bread, and circuses.
 
-She has said the idea came to her late one night, flipping channels. On one, young people competing on a reality show. On the next, footage of a real war. And the two began to blur together.
+Suzanne Collins took the first word, and made it the name of her country.
 
-In her story, the arena is the horror. But the arena only exists because the Capitol is watching.
+Panem.
 
-One Roman wrote down what it was like to sit in those seats. You already know his name. Seneca.
+It was never the name of a place. It is the name of a trade. Your say in how you are ruled, in exchange for a full stomach and a good show.
 
-In the books, Seneca is the man who runs the Games. The real Seneca was a philosopher, and one day he went to see one.
+## WRAP-UP. EVERYTHING ELSE
 
-He went at midday, when the trained fighters were resting. He expected something light. A little comedy between the main events.
+Those are the three big ones. The lottery came from Athens. The rebel came from Capua. And the name came from a Roman who was sick of his neighbors.
 
-What he got was the executions. Condemned men, sent out with no armor at all, to kill each other. Whoever won was kept out on the sand for the next one, and the next, until he lost.
+But once you know to look, Rome is all over Panem.
 
-But the thing Seneca could not get over was the noise from the seats. Kill him, the crowd shouted. Whip him. Burn him. Why is that one so slow to die?
+The names. Coriolanus. Cinna. Seneca. Plutarch. Every one is a famous Roman, or a Greek who wrote about them.
 
-And in his letter, he turns to the man sitting beside him. Fine, he says. That man down there is a murderer. He earned this. But what did you do, that you should have to watch it?
+The tesserae. In the books, a starving child can sign up for a tessera: a year of grain, for one more slip with their name on it in the draw. In Rome, a tessera was the token you showed to collect your free grain.
 
-His advice to his friend was two words long. Stay away.
+The sponsors. Every Roman show had one. He was the man who paid for it, and he sat where the whole crowd could see him.
 
-Almost nobody took it.
+The volunteers. Most gladiators were slaves and prisoners. But free men signed up too, and swore an oath that let their trainer have them burned, beaten, or killed.
 
-The Romans watched for more than six hundred years. They watched slaves and volunteers, prisoners and champions. They knew the fighters' names. They had favorites.
+The stars. On a wall in Pompeii, fans scratched a line about a fighter named Celadus. They called him the one the girls sigh for.
 
-And the way it ended is its own small story.
+Even the weapons. One kind of Roman gladiator fought with a net and a trident. That is exactly how Finnick fights.
 
-An emperor had banned the games as early as the year 325. Nothing changed. The crowds still came.
+Here is the one place where the story leaves history behind. In the Hunger Games, only one tribute walks out. In Rome, most fighters did. A trained gladiator was expensive. From the results painted on Pompeii's walls, about one fight in five ended with the loser dead.
+
+And there is one last piece. Collins has said where the whole idea started. She was flipping channels late one night. On one, young people competing on a reality show. On the next, footage of a real war. And the two began to blur together.
+
+So the heart of her story is not the arena. It is the people watching it.
+
+The Romans watched for more than six hundred years. An emperor banned the games in the year 325. The crowds kept coming anyway.
 
 Then, according to a church historian writing a few decades later, a monk named Telemachus traveled to Rome. He went to the arena. And in the middle of a fight, he climbed down out of the seats, walked onto the sand, and tried to pull the fighters apart.
 
-The crowd was furious. They stoned him to death.
+The crowd stoned him to death.
 
 But the emperor heard about it. And the last gladiator fight we know of in Rome took place on the first of January, in the year 404.
 
@@ -273,74 +289,65 @@ It took six hundred years for one of them to stand up.
 ---
 
 ## Sources
-- Juvenal, Satire 10, lines 56-81 (Sejanus's statues melted into household ware; the crowd would hail Sejanus as
-  Augustus; the people "that once bestowed commands, consulships, legions"; "bread and games"). Public-domain
-  translations: Lewis Evans 1889, G. G. Ramsay 1918. Our wording is a paraphrase. Book 4 has no datable reference;
-  early 2nd century.
-- Suzanne Collins on Theseus and the Minotaur (read at eight; seven boys and seven girls): School Library Journal
-  2008; Scholastic Q&A. "Panem" from panem et circenses: Scholastic Q&A. Channel-surfing between reality TV and
-  Iraq war coverage: Britannica.
-- 264 BC, Brutus Pera, three pairs, Forum Boarium (Livy); 216 BC, 22 pairs for M. Aemilius Lepidus; Caesar 65 BC,
-  320 pairs in silvered armor (Pliny NH 33.53; Plutarch, Caesar 5): Encyclopaedia Romana (U. Chicago); Britannica.
-- Volunteers (auctorati) and the oath (Petronius, Satyricon 117; Seneca, Ep. 37); surrender by laying down the
-  shield and raising a finger; the emperor, or in his absence the editor, deciding, and heeding the crowd; Colosseum
-  50,000, opened by Titus AD 80 with 100 days of games; Constantine's ban of 325, schools closed 399, end in 404
-  after Telemachus: all Encyclopaedia Romana, "Gladiators".
-- Net and trident (retiarius) and the parallel in the books; spectators betting: M. Mills, New Voices in Classical
-  Reception Studies 10.
-- Celadus, "suspirium puellarum" (Pompeii graffito, CIL IV 4342/4397): World History Encyclopedia, "Pompeii:
-  Graffiti, Signs & Electoral Notices" ("the girls' idol"). Our "the one the girls sigh for" is a literal rendering.
-- About one fight in five ending in a death, from results painted at Pompeii: Alfonso Manas, in Live Science.
-- Spartacus, the escape: 73 BC, school of Lentulus Batiatus at Capua, about 200 plotted, about 70 (Plutarch: 78)
-  escaped with choppers and spits, seized wagons of gladiator arms, Vesuvius: Plutarch, Crassus 8-9 (Livius.org,
-  Perseus). Three leaders chosen, Spartacus, Crixus, Oenomaus (Appian), so the script says "among the leaders".
-- Spartacus, Vesuvius: Glaber, about 3,000 men, blocked the only way down; ladders twisted from wild vines, descent
-  on the far side, camp taken from behind (Plutarch, Crassus 9); Rome treated it as a raid or robbery, not a war
-  (Appian, Civil Wars 1.116); spoils divided equally (Appian); the praetor Varinius's own horse captured (Appian
-  1.116; Plutarch 9); 70,000 (Appian); plan to cross the Alps and send men home to Thrace and Gaul, refused by the
-  army (Plutarch 9).
-- Crassus: richest man in Rome; the unit under Mummius ran; 500 men divided into tens, one in ten killed by lot, an
-  old punishment revived (Plutarch 10); "more frightened of him than Spartacus" is Barry Strauss's summary
-  (History.com). Cilician pirates took his gifts and sailed away; ditch sea to sea, 300 furlongs, fifteen feet wide
-  and deep, with a wall; breakout on a snowy, stormy night by filling the ditch with earth and boughs (Plutarch 10).
-  Britannica gives the works as about 40 miles; some historians think the real line was much shorter, so the script
-  credits the "sea to sea" claim to Plutarch.
-- Last battle, 71 BC: killed his horse and the "plenty of horses" line, pushed toward Crassus, killed two centurions
-  (Plutarch 11); wounded in the thigh by a spear, fought on one knee behind his shield until surrounded, body never
-  found, 6,000 crucified along the road from Capua to Rome (Appian 1.120). Armies of Pompey and Lucullus arriving.
-- Appian Way, Rome to Capua: 132 Roman miles, about 195 km or 121 modern miles (Britannica gives 132 miles).
-- Trajan, AD 107: 123 days, 10,000 gladiators (Cassius Dio 68.15): Royal Armouries; History Hit.
-- Grain: Clodius 58 BC; about 200,000 recipients under Augustus: MIT OpenCourseWare 21H.132. Tesserae as grain
-  tokens and the tesserae of the books; Roman names in the Capitol: Mental Floss, "The Meaning Behind Panem's Name"
-  and "10 Words and Names in the Hunger Games Franchise".
-- Sejanus, 18 October AD 31: told the letter from Capri would give him tribunician power, senators cheered, the
-  long letter ended by ordering him kept under guard, led out, executed that evening: NEH Humanities, "My Sejanus"
-  (Sept/Oct 2010); World History Encyclopedia, "Sejanus"; PBS, The Roman Empire timeline. Cassius Dio 58.
-- Elections moved to the Senate, AD 14: Tacitus, Annals 1.15 (Church and Brodribb): "Nor did the people complain of
-  having the right taken from them, except in mere idle talk."
-- Seneca, Letters to Lucilius 7 ("On Crowds"): went to the midday show expecting wit and relaxation; condemned men
-  with no armor; the winner kept for the next; the crowd's cries; "what have you done to deserve watching this";
-  stay away from the crowd. Public-domain translations: W. S. Davis 1913, R. M. Gummere 1917. Our wording is a
-  paraphrase. The midday show was executions staged as combat, not the trained gladiators, and the script says so.
-- Telemachus: Theodoret, Ecclesiastical History 5.26 (written in the 440s). Last known fight in Rome 1 January 404.
+- MrBallen's method: he picks stories with "a linear plot and a great ending", holds back the twist while adding
+  small details that build toward it, and keeps the telling simple (Chris Williamson interviews, 2024; Storytelling
+  Lab ep. 172). Stories open on a date, a place and a named person. He looks for stories that "turn on a dime"
+  (Boston Globe, July 2023). Videos are one long story or three shorter ones joined by a theme (TV Tropes).
+- Theseus: death of Androgeos and Minos's war (all versions blame Athens; Britannica, World History Encyclopedia);
+  seven youths and seven maidens every nine years; the third tribute, fathers presenting sons for the lot, the
+  anger at Aegeus; Theseus offering himself "independently of the lot"; black sail and the white one given to the
+  pilot; no weapons aboard, and the penalty to end if the Minotaur was killed (Plutarch, Theseus 15-17, Perrin);
+  Ariadne's thread, the killing, sailing off with the youths, staving in the Cretan ships (Plutarch 19); the
+  forgotten sail and Aegeus's death (Apollodorus, Epitome 1.10; Plutarch 22); the Aegean named for him (World
+  History Encyclopedia). Other versions: tribute every year; Minos picking the victims himself. Minos ruling the
+  sea: Herodotus.
+- Collins on Theseus (read at eight; Crete's message; Katniss as a futuristic Theseus): School Library Journal,
+  "A Killer Story", 2008; Scholastic Q&A. Our wording of Crete's message is a paraphrase.
+- Spartacus, the escape and the war: as in draft 3 (Plutarch, Crassus 8-11; Appian, Civil Wars 1.116-120;
+  Livius.org; Britannica). New in this draft: most of the gladiators Gauls and Thracians, confined "through no
+  misconduct of theirs" but the injustice of their owner; Spartacus more intelligent and gentle than his fortune
+  (Plutarch 8). Plutarch gives 78 escapers.
+- Collins on Spartacus: her father read her the Spartacus passage from Plutarch's Lives (TIME, Nov 2013, "I Was
+  Destined to Write a Gladiator Game"); "Katniss follows the same arc from slave to gladiator to rebel to face of a
+  war" (New York Times Magazine, 2011, Susan Dominus); father's Vietnam service and teaching his children about
+  war (NPR; Scholastic). Rebels breaking the tributes out of the arena as the parallel: GradeSaver.
+- Appian Way, Rome to Capua: 132 Roman miles, about 121 modern miles.
+- Sejanus, 18 October AD 31: Macro arriving in the night, meeting Sejanus outside the temple of Apollo, the promise
+  of tribunician power, the long ambiguous letter, the order to keep him under guard, senators turning on him,
+  strangled that evening, body thrown on the Gemonian steps: World History Encyclopedia "Sejanus"; NEH Humanities,
+  "My Sejanus" (2010); PBS; U. Nottingham; Cassius Dio 58.9-11. Birthday publicly celebrated, consul with Tiberius
+  in 31: World History Encyclopedia; Wikipedia.
+- Juvenal, Satire 10, lines 56-89: statues pulled down with ropes and melted into jugs, basins, frying pans; the
+  street dialogue ("what was the charge", "a long wordy letter came from Capri"); the crowd would hail Sejanus as
+  Augustus; "let us kick Caesar's enemy" where the slaves can see; the people "that once bestowed commands,
+  consulships, legions"; bread and games. Public-domain translations: Evans 1889, Ramsay 1918. Paraphrased.
+- Elections moved to the Senate, AD 14: Tacitus, Annals 1.15. Grain: about 200,000 recipients under Augustus (MIT
+  OpenCourseWare 21H.132). "Panem" from panem et circenses, and the trade of political power for food and
+  entertainment: Scholastic Q&A with Collins.
+- Wrap-up items (names, tesserae, sponsor, volunteers' oath, Celadus, net and trident, one fight in five, channel
+  flipping, 325 ban, Telemachus, 1 January 404): sourced as in draft 3.
 
-## Fact-check results (Dec 9)
-- CONFIRMED: 600+ years (264 BC to AD 404 is 667); Celadus graffito; AD 14 elections and the Tacitus line; Sejanus
-  AD 31; who decided a beaten fighter's fate; "more than a hundred miles of crosses" (the road is about 121 miles);
-  every added Spartacus beat, each traced to Plutarch or Appian above; the Sejanus Senate scene; Seneca's letter.
-- CHANGED: "fifty years later" became "In 216 BC"; "they chose a leader" became "among the leaders they chose".
+## Fact-check notes
+- CONFIRMED tonight: Collins named Spartacus as the model for Katniss, in three separate interviews.
+- "Circenses" literally means the circus games (chariot races above all). "Bread and circuses" is the standard
+  English; the script uses it at the reveal and "games" before it.
 
 ## Still soft, worth knowing
-1. "In the spring of 71 BC": the year is firm, the season is the usual modern reading, not stated in the sources I
-   read tonight. Safe to cut "in the spring of".
-2. "In the books, Seneca is the man who runs the Games": a detail from inside the books (Seneca Crane, Head
-   Gamemaker), from memory. Along with the net and trident, the tesserae, and "the fighter who becomes the face of a
-   revolt", these are the only points that lean on the books themselves.
-3. Sicily "had risen up against Rome before": the two earlier slave wars there (2nd century BC) are standard
-   history; tonight's sourcing is secondary.
-4. Spartacus's words about the horse are Plutarch's report, written about 170 years later. Same for the Alps plan.
-5. Tessera as the grain token: sources agree tokens called tesserae were used; scholars debate which surviving
-   objects are the grain ones.
-6. Telemachus is one church historian's account, written decades later. The script says so.
-7. Pronunciations for the voice: Juvenal, Sejanus (seh-JAY-nus), Clodius, munus, Celadus, Batiatus, Glaber
-   (GLAY-ber), Crassus, Tacitus, Tiberius, Telemachus (teh-LEM-a-kus), tessera, panem et circenses.
+1. Details from inside the books, from memory (you know them better): 24 tributes, one boy and one girl from each
+   of twelve districts; Katniss is sixteen and takes her sister's place; District 12 destroyed after she is taken
+   out of the arena; Plutarch (Heavensbee) helps get her out; Finnick fights with a trident and net; the tessera
+   deal.
+2. "Katniss Everdeen is Theseus": Collins called her a futuristic Theseus in the 2008 School Library Journal
+   interview. I did not reopen that page tonight; the wording is from memory.
+3. "Kick the body ... make sure our slaves see us" (Juvenal 10.85-88) and the list "jugs, basins, frying pans" are
+   from my memory of the poem, not re-read tonight. The melting and the "wordy letter from Capri" are firm.
+4. "Left Rome years ago": Tiberius moved to Capri in AD 26, from memory.
+5. Aegeus's leap: some versions say from the Acropolis, some into the sea. The script says "from the rock" and
+   credits the sea version to "some say".
+6. The ship of Theseus kept "for hundreds of years": Plutarch, Theseus 23, from memory, supported by one secondary
+   source tonight.
+7. The horse speech and the Alps plan are Plutarch's report, written about 170 years after the events.
+8. Telemachus is one church historian's account, written decades later. The script says so.
+9. Pronunciations for the voice: Androgeos (an-DROH-jee-os), Minos (MY-nos), Aegeus (EE-jee-us), Theseus,
+   Ariadne (ar-ee-AD-nee), Batiatus, Glaber (GLAY-ber), Crassus, Sejanus (seh-JAY-nus), Tiberius, Capri, Macro,
+   Juvenal, Tacitus, Celadus, tessera, Telemachus (teh-LEM-a-kus), panem et circenses.
