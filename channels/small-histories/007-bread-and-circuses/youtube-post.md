@@ -49,5 +49,5 @@ La narración y los dibujos de este video se hicieron con herramientas de IA. La
 ## Shorts (scheduled in Buffer for Dec 10, Entertainment, public)
 - 1:00 pm CT: "The Hunger Games reaping comes from an ancient Greek myth #shorts" (Hunger Games short 1 reaping.mp4, 66 s), Buffer post 6b1af172b77b51842b12af44
 - 3:00 pm CT: "The real rebel behind Katniss escaped a mountain on vines #shorts" (short 2 vines, 48 s), Buffer post 6b1af173852692b83dfe3e5b
-- 5:00 pm CT: "Panem is a real Latin word, and a Roman poet meant it as an insult #shorts" (short 3 panem, 56 s)
+- 5:00 pm CT: "Panem is a real Latin word, and a Roman poet meant it as an insult #shorts" (short 3 panem, 56 s), Buffer post 6b1af194200229e2e5b25953
 Nick: after each publishes, set the long video as its related video in YouTube Studio.
