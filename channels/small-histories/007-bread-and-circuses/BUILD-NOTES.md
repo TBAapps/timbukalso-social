@@ -9,3 +9,5 @@
 - Music: audio/full/music.mp3 copied from 002 (looped).
 - After render: captions (tools/captions.py needs adapting to chunk names), youtube-post.md, thumbnails, Shorts. Nick reviews voice and imagery in the morning.
 - Voice service content filter refused some wording; script was reworded with Nick's OK (see git log).
+
+- Dec 10 ~04:15 CT: v1 rendered (22:49, 395 MB), captions-en.srt and youtube-post.md written. Waiting on Nick to review voice and imagery. Not done yet: thumbnails, Shorts, Spanish captions.
