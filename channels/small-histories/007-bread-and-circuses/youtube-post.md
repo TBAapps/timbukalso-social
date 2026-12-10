@@ -1,0 +1,33 @@
+# 007 posting sheet: three true stories behind The Hunger Games
+
+Video file: "Hunger Games full v1.mp4" (22:48). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
+
+## Title (pick one)
+- 3 True Stories That Became The Hunger Games
+- The Hunger Games Is Three True Stories. Here They Are.
+- The Hunger Games Were Real. They Lasted 600 Years.
+
+## Description
+Suzanne Collins did not invent The Hunger Games from nothing. The reaping, Katniss, and the name Panem each came from a story that is around two thousand years old, and she has said so herself. Here are all three, told the way they were first told.
+
+Small spoiler warning: there is one short spoiler for Sunrise on the Reaping at 18:48. The video tells you when to skip.
+
+0:00 Three true stories
+1:36 Story 1: The Black Sail
+6:22 Story 2: The Kitchen
+13:43 Story 3: The Letter
+19:42 Everything else Rome gave Panem
+
+Sources: Plutarch (Lives of Theseus and Crassus), Appian (Civil Wars), Juvenal (Satire 10), Tacitus (Annals), Cassius Dio, Seneca, and Suzanne Collins's own interviews with Scholastic, School Library Journal, TIME and The New York Times.
+
+The narration and drawings in this video were made with AI tools. The research and script were written and fact-checked for History Smalls.
+
+## Tags
+hunger games, sunrise on the reaping, hunger games history, panem, spartacus, theseus and the minotaur, bread and circuses, suzanne collins, roman gladiators, katniss everdeen
+
+## Mid-roll ad slots
+- 6:21 (between stories 1 and 2)
+- 13:42 (between stories 2 and 3)
+
+## End card
+Starts 22:36; the right half is left clear for the watch-next tile.
