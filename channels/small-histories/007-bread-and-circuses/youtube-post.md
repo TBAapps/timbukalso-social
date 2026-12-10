@@ -1,6 +1,6 @@
 # 007 posting sheet: three true stories behind The Hunger Games
 
-Video file: "Hunger Games full v2.mp4" (22:59). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
+Video file: "Hunger Games full v3.mp4" (22:59; v3 = v2 with the opening voice fixed, re-uploaded Dec 10). Captions: captions-en.srt. Category: Entertainment. AI-use question: No.
 
 ## Title (Nick's picks, Dec 10; A/B test the two)
 - The Hunger Games Really Happened In More Ways Than One
@@ -46,14 +46,8 @@ La narración y los dibujos de este video se hicieron con herramientas de IA. La
 - thumb-B-rebel-and-games.png: THE REBEL AND THE GAMES (Nick's wording)
 - thumb-C-real-katniss.png: THE REAL KATNISS (alternate on the same drawing)
 
-## Shorts (scheduled in Buffer for Dec 10, Entertainment, public)
-- 1:00 pm CT: "The Hunger Games reaping comes from an ancient Greek myth #shorts" (Hunger Games short 1 reaping.mp4, 66 s), Buffer post 6b1af172b77b51842b12af44
-- 3:00 pm CT: "The real rebel behind Katniss escaped a mountain on vines #shorts" (short 2 vines, 48 s), Buffer post 6b1af173852692b83dfe3e5b
-- 5:00 pm CT: "Panem is a real Latin word, and a Roman poet meant it as an insult #shorts" (short 3 panem, 56 s), Buffer post 6b1af194200229e2e5b25953
+## Shorts (Buffer, Entertainment, public)
+- Live since 1:00 pm CT Dec 10: "The Hunger Games reaping comes from an ancient Greek myth #shorts" (youtube.com/shorts/kTasfeFklXs)
+- 5:00 pm CT Dec 10: "The real rebel behind Katniss escaped a mountain on vines #shorts" (short 2 vines, 65 s), Buffer post 6b1af173852692b83dfe3e5b
+- 7:00 am CT Dec 11: "Panem is a real Latin word, and a Roman poet meant it as an insult #shorts" (short 3 panem, 65 s), Buffer post 6b1af194200229e2e5b25953
 Nick: after each publishes, set the long video as its related video in YouTube Studio.
-
-
-## Shorts, final (Dec 10)
-All three rebuilt with a spoken Hunger Games hook (see BUILD-NOTES). Scheduled in Buffer for 1:00, 3:00 and 5:00 pm CT with the v2 files. Any earlier Shorts record above is superseded.
-
-Final Shorts schedule (Nick, Dec 10 1:06 pm): Short 1 live 1:00 pm Dec 10 (youtube.com/shorts/kTasfeFklXs); Short 2 v3 at 5:00 pm Dec 10; Short 3 at 7:00 am Dec 11. Nick approved Short 1 and Short 2 v3.
