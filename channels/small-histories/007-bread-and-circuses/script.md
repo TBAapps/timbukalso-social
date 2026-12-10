@@ -248,6 +248,26 @@ Panem.
 
 It was never the name of a place. It is the name of a trade. Your say in how you are ruled, in exchange for a full stomach and a good show.
 
+And that is the question behind the film that is in theaters right now.
+
+For Sunrise on the Reaping, Collins did not start from a myth, or from a battle. She started from a question that a Scottish philosopher named David Hume asked almost three hundred years ago.
+
+The many always outnumber the few. So why is it so easy for the few to rule them?
+
+Hume's answer was that rulers do not really hold power by force. They hold it by what people believe. Which means that whoever controls what people believe, controls everything.
+
+A small spoiler is coming, so skip ahead thirty seconds if you have not seen it yet.
+
+In the new story, the Capitol does not only win. It edits. What the country is shown of Haymitch's Games has been cut and rearranged, until every sign that anyone fought back is gone.
+
+Rome did that too.
+
+After that October day, the Senate ordered the memory of Sejanus destroyed. His name was cut out of the public records. There were coins with his name stamped on them. Somebody went through those coins and scratched it off, one at a time.
+
+Some of them still exist. You can see the scar where the name used to be.
+
+The crowd melted the statues. The state erased the name. And the people went back to the bread, and the games.
+
 ## WRAP-UP. EVERYTHING ELSE
 
 Those are the three big ones. The lottery came from Athens. The rebel came from Capua. And the name came from a Roman who was sick of his neighbors.
@@ -326,6 +346,14 @@ It took six hundred years for one of them to stand up.
   entertainment: Scholastic Q&A with Collins.
 - Wrap-up items (names, tesserae, sponsor, volunteers' oath, Celadus, net and trident, one fight in five, channel
   flipping, 325 ban, Telemachus, 1 January 404): sourced as in draft 3.
+
+- Sunrise on the Reaping: Collins named David Hume's idea of implicit submission and "the easiness with which the
+  many are governed by the few" (essay "Of the First Principles of Government", 1741; rulers depend on opinion
+  because force is on the side of the governed): Scholastic announcement, June 2024; Mental Floss. The Capitol
+  editing Haymitch's Games and the reaping footage: NPR review (Mar 2025); LitCharts; Collider. This is presented as
+  the same question and a parallel, not as Collins's source. On-screen "SPOILER" label during that paragraph.
+- Sejanus's memory condemned: statues destroyed, name removed from public records, coins of Augusta Bilbilis
+  marking his consulship with L. AELIO SEIANO scratched off: World History Encyclopedia; E-Sylum (coinbooks.org).
 
 ## Fact-check notes
 - CONFIRMED tonight: Collins named Spartacus as the model for Katniss, in three separate interviews.
