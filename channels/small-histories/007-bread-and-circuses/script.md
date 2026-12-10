@@ -22,19 +22,17 @@ Ad slots: one after story 2 (just before the call to action), one after story 3.
 
 ## OPENING
 
-Suzanne Collins did not make up The Hunger Games from nothing. She built it out of three stories that are thousands of years old.
-
 A ship with a black sail is leaving a harbor. On board are fourteen teenagers. Their parents are standing on the dock, and every one of them knows that this ship has made the trip twice before. Nobody it carried has ever come home.
 
-A slave is being trained to kill other slaves, in front of a cheering crowd. One night he breaks out, with seventy-seven others, armed with kitchen knives. Within a year he is the face of a rebellion. And the state he humiliated is planning a punishment that will stretch for more than a hundred miles.
+A slave is being trained to kill other slaves, in front of a cheering crowd. One night he breaks out, with seventy-seven others, armed with kitchen knives. Within a year he is the face of a rebellion. And the state he humiliated will not stop until it has made a statement nobody can miss.
 
-And a poet stands in a city where the people have handed over their votes, and been given free food and endless shows in return. He watches them cheer a man in the morning and kick his corpse by evening. And he writes down two words for what they have become. One of those words is on every map of the Hunger Games.
+And a poet stands in the middle of a city where the people have given up their votes to rulers who keep them distracted with free food and endless entertainment. He watches them cheer a man in the morning and turn on him by evening. And he sums up what they have become in two words. One of those words sits at the center of the world of The Hunger Games.
 
 Three stories. The newest of them is almost two thousand years old.
 
-And each one became a piece of The Hunger Games. That is not a guess. Suzanne Collins has said so herself.
+And each one became a piece of The Hunger Games. Suzanne Collins confirmed it herself.
 
-I am going to tell you each story the way it was first told. See if you can spot the piece before I get to it.
+I am going to tell you each story the way it was first told.
 
 ## STORY 1. THE BLACK SAIL
 
