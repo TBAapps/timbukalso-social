@@ -24,7 +24,7 @@ Ad slots: one between stories 1 and 2, one between stories 2 and 3.
 
 A ship with a black sail is leaving a harbor. On board are fourteen teenagers. Their parents are standing on the dock, and every one of them knows that this ship has made the trip twice before. Nobody it carried has ever come home.
 
-A slave is being trained to kill other slaves, in front of a cheering crowd. One night he breaks out, with seventy-seven others, armed with kitchen knives. Within a year he is the face of a rebellion. And the state he humiliated will not stop until it has made sure nobody ever dares to try it again.
+A slave is being trained to fight to the death, in front of a cheering crowd. One night he breaks out, with seventy-seven others, armed with kitchen knives. Within a year he is the face of a rebellion. And the state he humiliated will not stop until it has made sure nobody ever dares to try it again.
 
 And a poet stands in the middle of a city where the people have given up their votes to rulers who keep them distracted with free food and endless entertainment. He watches them cheer a man in the morning and turn on him by evening. And he sums up what they have become in two words. One of those words sits at the center of the world of The Hunger Games.
 
@@ -36,7 +36,7 @@ I am going to tell you each story the way it was first told.
 
 ## CALL TO ACTION (voiced, right after the previews)
 
-But before we start: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, the first story.
+But before we start: if you like little-known history like this, hit that like button, and subscribe, so you never miss one of our videos. Now, let's get to the stories. And stay to the end, because after the third story come all the other details and connections.
 
 ## STORY 1. THE BLACK SAIL
 
