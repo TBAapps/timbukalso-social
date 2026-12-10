@@ -1,6 +1,6 @@
 # History Smalls 007: the real history behind The Hunger Games
 
-SCRIPT, DRAFT 3 (long cut, about 20 minutes, fact-checked Dec 9 2026), for Nick's notes. Not voiced or drawn yet.
+SCRIPT, DRAFT 3 (long cut, 2,598 words, about 18 minutes, fact-checked Dec 9 2026), for Nick's notes. Not voiced or drawn yet.
 Timely: the new film is number one in theaters until Dec 18. No film images, characters or quotes from the books.
 Earlier drafts kept: script-draft1-short.md (8.5 min), script-draft2-12min.md (12 min).
 Ad slots at this length: one after section 6 (about 11 minutes in), one just before the call to action.
