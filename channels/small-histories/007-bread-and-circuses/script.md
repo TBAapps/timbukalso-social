@@ -56,11 +56,11 @@ The first time, Athens pays. Nine years later, Athens pays again. The ship that 
 
 Then the third time comes around.
 
-Every father in Athens who has a son the right age has to bring him forward. The names go into a draw. And as the lots are pulled, the crowd turns on its own king, a man named Aegeus. This is your fault, they say. And your son is not even in the draw.
+Every father in Athens who has a son the right age has to bring him forward. The names go into a drawing, like a lottery. And as the names are pulled, one by one, the crowd turns on its own king, a man named Aegeus. This is your fault, they say. And your son's name is not even in there.
 
 The king's son is standing right there. His name is Theseus.
 
-He does not wait for a lot. He steps forward, and says he will go.
+Nobody has picked him. He steps forward anyway, and says he will go.
 
 His father begs him not to. And when that fails, the old king walks down to the ship and hands the pilot a second sail. A white one. If my son is alive, he says, raise this on the way home. Then I will know before you reach the harbor.
 
@@ -94,7 +94,7 @@ The monster is not what stays with her. The price is. Years later, she described
 
 Her name is Suzanne Collins.
 
-When she built a country of her own, she kept the price. She only changed the count. Not seven and seven. One boy and one girl, from each of twelve districts. Drawn by lot, in public, in front of their parents.
+When she built a country of her own, she kept the price. She only changed the count. Not seven and seven. One boy and one girl, from each of twelve districts. Their names pulled in a drawing, in public, in front of their parents.
 
 She called it the reaping.
 
@@ -106,19 +106,19 @@ Collins has said it plainly. Katniss Everdeen is Theseus.
 
 Capua, in southern Italy. The year is 73 BC.
 
-A man named Batiatus owns a school here. But nobody enrolled. The men inside were bought. Most of them are prisoners of war, from Gaul and from Thrace, and they are being trained for one job. To fight each other, to the death, in front of a crowd.
+A man named Batiatus owns a school here. But nobody enrolled. The men inside were brought here against their will. Most of them are prisoners of war, from Gaul and from Thrace, and they are being trained for one job. To fight each other, to the death, in front of a crowd.
 
 The Greek writer Plutarch, who tells this story, makes a point of saying something about them. They had done nothing wrong. They were locked up because of the man who owned them.
 
 About two hundred of them plan an escape.
 
-Somebody talks. The plan is betrayed.
+But before anything can happen, somebody lets the plan slip. The escape is betrayed.
 
 So the ones who find out in time do not wait. Seventy-eight of them break into the kitchen, grab the cooks' choppers and roasting spits, and fight their way out of the gate.
 
 On the road, they run into a line of wagons. The wagons are carrying gladiator weapons to another city. Now they are armed.
 
-They climb a mountain nearby and make camp. The mountain is Vesuvius. And among the leaders they choose is a Thracian. Plutarch says he was strong, and that he was smarter and gentler than a man in his position had any reason to be.
+They climb a mountain nearby and make camp. You might recognize its name. The mountain is Vesuvius. And among the leaders they choose is a Thracian. Plutarch says he was strong, and that he was smarter and gentler than a man in his position had any reason to be.
 
 His name is Spartacus.
 
@@ -128,39 +128,51 @@ Glaber does the sensible thing. There is only one path down the mountain. He blo
 
 But the top of Vesuvius is covered in wild vines.
 
-The gladiators cut them. They twist them into ladders, long enough to reach the bottom of the cliffs on the far side. They climb down where nobody is watching. They walk around the mountain. And they hit the Roman camp from behind.
+The gladiators cut them. They twist them into ladders, long enough to reach the bottom of the cliffs on the far side. They climb down where nobody is watching. They walk around the mountain. And they hit the Roman camp from behind, and defeat it.
 
 Now it is a war.
 
-Slaves run from the farms to join them. Herdsmen come down from the hills. Spartacus splits whatever they capture into equal shares, and word of that travels fast. By one ancient count, seventy thousand people are following him.
+Slaves run from the farms to join them. Herdsmen come down from the hills. Spartacus is fair with everyone. He even splits whatever they capture into equal shares, and word of that travels fast. By one ancient count, seventy thousand people are following him.
 
-And Spartacus has a plan for them. He does not think he can beat Rome. He wants to march north to the Alps, cross the mountains, and send everyone home. Some to Thrace. Some to Gaul.
+And Spartacus has a plan for them. He does not think he can beat Rome. He wants to march north to the Alps, the mountains at the top of Italy. Once his people are over those mountains, they are out of Rome's reach. They are free, and everyone can go back to the homeland they were taken from. Some to Thrace. Some to Gaul.
 
-He gets them to the north.
+So he does get them all to the north.
 
-And his army will not leave. They have beaten every Roman sent against them. Italy is rich. They turn around.
+But his army will not leave. They have had so much success. They have beaten every Roman who has been sent against them. And they know Italy is rich. So they turn around, to see how much more of it they can take.
 
 So the Senate hands the war to the richest man in Rome. A general named Crassus.
 
-The first men Crassus kills are his own. One of his units has run from a fight. He takes five hundred of those soldiers and splits them into groups of ten. In each group, they draw lots. The man who loses is put to death, in front of the whole army.
+Crassus wants his army to understand what kind of general he is. So the first men he kills are his own.
+
+He had sent one unit ahead with orders to follow Spartacus, and not to fight him. They attacked anyway. They lost, and many of them threw down their weapons and ran.
+
+Crassus takes five hundred of those soldiers and splits them into groups of ten. In each group, one man is picked at random. And that man is put to death, in front of the whole army.
 
 After that, his soldiers are more afraid of Crassus than of Spartacus.
 
-Spartacus falls back to the toe of Italy. Across a narrow strip of water, he can see Sicily. He finds pirates with ships, and pays them to carry his army across.
+Spartacus leads his army south, all the way down to the toe of Italy. That is the very tip of the country, with the sea on three sides.
 
-The pirates take the payment. And sail away.
+He has a reason for going there. From the toe, he can see the island of Sicily, just across a narrow strip of water. If he can get his army onto that island, Rome will have to cross the sea to reach him.
 
-Behind him, Crassus digs. A ditch fifteen feet wide and fifteen feet deep, with a wall above it, cutting off the toe of Italy. Spartacus waits for a night of snow and storm, fills a stretch of the ditch with earth and branches, and breaks out.
+But he has no ships. So he finds pirates who do, and he pays them to carry his army across.
 
-But there is nowhere left to go. More Roman armies are landing. In 71 BC, he turns around to face Crassus.
+The pirates take the payment. And they sail away without him.
 
-Before the battle, his horse is brought to him.
+So Spartacus never leaves Italy. He is stuck at the very tip of it, with the sea at his back. And Crassus sees his chance.
 
-He draws his sword, and kills it.
+Crassus has his soldiers dig a ditch straight across the land, from one coast to the other. It is fifteen feet wide and fifteen feet deep, with a wall on top. Now Spartacus has water on three sides and a wall on the fourth. All Crassus has to do is wait for him to starve.
 
-If we win today, he says, I will have my pick of the enemy's horses. And if we lose, I will not need one.
+Spartacus waits too. He waits for the worst night of the winter, with snow falling and a storm blowing. In the dark, his people fill in one stretch of the ditch with dirt and branches. They get across, and break out into open country.
 
-Then he goes for Crassus himself. On foot, through the middle of the fight. He never reaches him. Two Roman officers come at him, and he cuts down both. A spear catches him in the thigh. He goes down on one knee, puts his shield in front of him, and keeps fighting until they close in around him.
+But it only buys him time. Two more Roman armies are on their way, coming home from wars abroad. Soon there will be three of them closing in. So in 71 BC, Spartacus stops running. He turns his army around, and marches straight at Crassus.
+
+Before the battle, Spartacus has his horse brought to him.
+
+In front of his whole army, he draws his sword, and kills it.
+
+If we win today, Spartacus tells them, I will have my pick of the enemy's horses. And if we lose, I will not need one.
+
+Then the battle begins, and Spartacus goes straight for Crassus. On foot, through the middle of the battle. He never gets there. Two Roman officers block his way, and Spartacus cuts down both. Then a spear hits him in the thigh. Spartacus drops to one knee, holds his shield out in front, and keeps fighting until the Romans close in around him.
 
 His body was never found.
 
