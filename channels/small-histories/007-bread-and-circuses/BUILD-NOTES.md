@@ -1,0 +1,11 @@
+# 007 build notes (Dec 10 2026, overnight build for Nick)
+- Script approved (script.md). Voice done: audio/full/<chunk>.mp3/.json for all 16 chunks in narration.py (raw fal timestamp json).
+- make_narration.py rebuilds narration.py from script.md; fetch_audio.py <result.json> saves voice results.
+- shots.py = one line per page (134 pages). video.py builds pages from it: `python3 video.py check|sheet|render`. Output "Hunger Games full v1.mp4".
+- Drawings: 95, names in sketch/names.json (index = position). Generated with fal endpoint google/nano-banana-2.1, aspect 4:3, 1K,
+  prompt = "Graphite pencil sketch on pure white paper, grey pencil only, loose confident linework with light hatching, no colour, no text,
+  no lettering, no border. <subject>. Subject centred with white space all around."  Batches of 16 via submit_jobs; index in the request = index in names.json.
+  Download: `python3 get_sketches.py 0=<url> 1=<url> ...` (flat-fields each).
+- Music: audio/full/music.mp3 copied from 002 (looped).
+- After render: captions (tools/captions.py needs adapting to chunk names), youtube-post.md, thumbnails, Shorts. Nick reviews voice and imagery in the morning.
+- Voice service content filter refused some wording; script was reworded with Nick's OK (see git log).
