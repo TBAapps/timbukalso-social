@@ -94,7 +94,7 @@ That is a myth. There was no Minotaur. But the Athenians told it for centuries, 
 
 Now jump forward to the 1900s. An eight-year-old girl in America opens a book of Greek myths and reads that story.
 
-The monster is not what stays with her. The price is. Years later, she described what Crete was really telling Athens. Cross us, and we will do something worse than kill you. We will kill your children.
+The monster is not what stays with her. The price is. Years later, she described what Crete was really telling Athens. Cross us, and we will not come for you. We will come for your children.
 
 Her name is Suzanne Collins.
 
@@ -146,11 +146,11 @@ But his army will not leave. They have had so much success. They have beaten eve
 
 The Senate hands the war to the richest man in Rome. A general named Crassus.
 
-Crassus wants his army to understand what kind of general he is. So the first men he kills are his own.
+Crassus wants his army to understand what kind of general he is. So the first men he punishes are his own.
 
 He had sent one unit ahead with orders to follow Spartacus, and not to fight him. They attacked anyway. They lost, and many of them threw down their weapons and ran.
 
-Crassus takes five hundred of those soldiers and splits them into groups of ten. In each group, one man is picked at random. And that man is put to death, in front of the whole army.
+Crassus takes five hundred of those soldiers and splits them into groups of ten. In each group, one man is picked at random. And that man pays with his life, in front of the whole army.
 
 After that, his soldiers are more afraid of Crassus than of Spartacus.
 
@@ -220,7 +220,7 @@ It is long. It wanders. A little about this, a little about that. A mild complai
 
 And at the very end, it orders that Sejanus be placed under guard.
 
-The room turns. The same men who cheered him a few minutes ago are shouting him down. He is led out. By evening, he has been strangled, and his body has been thrown onto a flight of steps in the middle of the city, for the crowd.
+The room turns. The same men who cheered him a few minutes ago are shouting him down. He is led out. By evening, he has been executed, and his body left on a flight of steps in the middle of the city, for the crowd.
 
 And the crowd goes to work on his statues. They are dragged down with ropes and fed to the furnaces. The face that Rome bowed to that morning is melted down and turned into jugs, and basins, and frying pans.
 
@@ -236,7 +236,7 @@ Nothing like that, says the other. A long, wordy letter came from Capri.
 
 Ah, says the first. Then I will not ask.
 
-And a third voice says: quick, let us run down and kick the body while it is still on the bank. And make sure our slaves see us do it.
+And a third voice says: quick, let us go down and be seen stamping on the emperor's enemy. And make sure our slaves see us do it.
 
 Juvenal is disgusted. These people, he says, follow whoever wins. If it had gone the other way this morning, the same crowd would be hailing Sejanus as emperor this very hour.
 
