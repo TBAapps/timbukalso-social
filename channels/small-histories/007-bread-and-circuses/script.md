@@ -22,11 +22,13 @@ Ad slots: one after story 2 (just before the call to action), one after story 3.
 
 ## OPENING
 
+Suzanne Collins did not make up The Hunger Games from nothing. She built it out of three stories that are thousands of years old.
+
 A ship with a black sail is leaving a harbor. On board are fourteen teenagers. Their parents are standing on the dock, and every one of them knows that this ship has made the trip twice before. Nobody it carried has ever come home.
 
-In a kitchen in southern Italy, seventy-eight men are grabbing every meat chopper and roasting spit they can find. Two years from now, the most powerful state on earth will have lost army after army to them.
+A slave is being trained to kill other slaves, in front of a cheering crowd. One night he breaks out, with seventy-seven others, armed with kitchen knives. Within a year he is the face of a rebellion. And the state he humiliated is planning a punishment that will stretch for more than a hundred miles.
 
-And a man walks into a meeting, smiling. He has been told that today he will be named heir to the Roman Empire. By sunset, his statues are being melted into frying pans.
+And a poet stands in a city where the people have handed over their votes, and been given free food and endless shows in return. He watches them cheer a man in the morning and kick his corpse by evening. And he writes down two words for what they have become. One of those words is on every map of the Hunger Games.
 
 Three stories. The newest of them is almost two thousand years old.
 
