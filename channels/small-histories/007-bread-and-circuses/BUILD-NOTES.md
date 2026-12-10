@@ -26,3 +26,8 @@ Nick rejected the first three Shorts: no Hunger Games recognition in second 1. s
 - panem (65 s): hook "Panem et circenses. If you know The Hunger Games, you already know the first word. Here is where it comes from." -> Juvenal -> ends "...the name of her country. Panem."
 Buffer posts kept, video assets swapped to the v2 files (clips/2026-12-10/*-v2.mp4): 1:00, 3:00, 5:00 pm CT. Titles and descriptions unchanged.
 Checked: durations, stills at 2 s and 40 s. Not checked: the audio joins between stretches (cannot listen).
+
+## Dec 10, 1:10 pm: Short 2 v3
+Nick: Short 1 works; Short 2 must not name Spartacus at the start. New recording audio/full/vines_new.mp3 (his wording, lightly tidied; vines_new.json
+timestamps are rebuilt from phrase anchors, not the raw fal file), then b5 from "When Suzanne Collins was a girl" to "...a whole uprising gathers around"
+so the name lands as the reveal (Nick asked for the part from 0:44, "A fighter who is forced..."; the lead-in was added for the name). Buffer 3:00 pm post asset swapped to -v3.

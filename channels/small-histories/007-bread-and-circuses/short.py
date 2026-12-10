@@ -17,8 +17,9 @@ SHORTS = {
  'reaping': (['the reaping', 'r:came from a Greek myth'], 'lottery_urn',
              [('a1', 'Every nine years', 'The first time, Athens pays'), ('a1', 'Then the third time', 'And as the names are pulled'), ('a3', 'When she built a country', 'And she kept the other thing')],
              'Hunger Games short 1 reaping.mp4'),
- 'vines': (['Katniss Everdeen', 'r:was a real person'], 'spartacus',
-           [('b2', 'They send an officer', 'Slaves run from'), ('b5', 'A fighter who is forced', 'And look at what comes next')],
+ # vines v3 (Nick, Dec 10): no separate hook; one new recording (vines_new) that never names Spartacus, then the reveal from the long video
+ 'vines': (None, 'spartacus',
+           [('vines_new', 'Katniss Everdeen', None), ('b5', 'When Suzanne Collins', 'And look at what comes next')],
            'Hunger Games short 2 vines.mp4'),
  'panem': (['panem et circenses', 'r:you know the first word'], 'two_words',
            [('c3', 'A few generations earlier', 'It was never the name')],
@@ -29,16 +30,21 @@ dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_
 def load(k):
     raw = json.load(open(HERE + f'audio/full/{k}.json'))
     return {'text': ''.join(c for s in raw for c in s['characters']), 'starts': [t for s in raw for t in s['character_start_times_seconds']]}
-HOOKF = HERE + f'audio/full/hook_{NAME}.mp3'; HDUR = dur(HOOKF)
-PLAN = []; _t = HDUR + 0.35            # (chunk data, first char, last char, audio in, audio out, place on the Short's clock)
+HOOKF = HERE + f'audio/full/hook_{NAME}.mp3'; HDUR = dur(HOOKF) if HOOK else 0.0
+ALL = ALL + [('vines_new', 'Katniss Everdeen', 'spartacus', ['Katniss Everdeen@Katniss', 'r:was a real person@a real person']),
+             ('vines_new', 'A leader has', 'joining', ['a leader@A leader', 'runaway rebels@runaway', 'r:freedom from Rome@freedom']),
+             ('vines_new', 'The first Roman', 'glaber_march', ['Roman troops@Roman troops', 'cornered on Mount Vesuvius@cornered']),
+             ('vines_new', 'But the rebels', 'vine_ladders', ['ladders made of vines@twist', 'down the back side@climb']),
+             ('vines_new', 'and surprise', 'camp_attack', ['from behind@from behind', 'r:this is now a war@This is now'])]
+PLAN = []; _t = HDUR + 0.35 if HOOK else 0.0            # (chunk data, first char, last char, audio in, audio out, place on the Short's clock)
 for k, a, b in SEGS:
-    S = load(k); i0 = S['text'].index(a); i1 = S['text'].index(b, i0)
-    t0 = max(0.0, S['starts'][i0] - 0.12); t1 = S['starts'][i1] - 0.25
+    S = load(k); i0 = S['text'].index(a); i1 = S['text'].index(b, i0) if b else len(S['text'])
+    t0 = max(0.0, S['starts'][i0] - 0.12); t1 = S['starts'][i1] - 0.25 if b else dur(HERE + f'audio/full/{k}.mp3')
     PLAN.append((k, S, i0, i1, t0, t1, _t)); _t += t1 - t0 + 0.3
 VO_END = _t - 0.3; END = VO_END + 3.6; T0 = 0.0
 VOFILE = f'/tmp/vo_{NAME}.m4a'
 def voice():
-    ins = ['-i', HOOKF]; f = ['[0:a]anull[h]']; lab = ['[h]']
+    ins = ['-i', HOOKF if HOOK else HERE + 'audio/full/music.mp3']; f = ['[0:a]anull[h]' if HOOK else '[0:a]atrim=0:0.05,volume=0[h]']; lab = ['[h]']
     for n, (k, S, i0, i1, t0, t1, at) in enumerate(PLAN):
         ins += ['-i', HERE + f'audio/full/{k}.mp3']
         f.append(f'[{n + 1}:a]atrim={t0:.3f}:{t1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={t1 - t0 - 0.06:.3f}:d=0.06,adelay={int(at * 1000)}|{int(at * 1000)}[s{n}]'); lab.append(f'[s{n}]')
@@ -71,9 +77,8 @@ def wrap(s, n=20):
 
 def build():
     """hook page, then the long video's pages that fall inside each stretch, re-laid out tall: drawing on top, labels underneath"""
-    p = Page(0.0); p.sk(FALLBACK, 40, 300, 1000, t=0.3); y = 1130
-    p.tx('The Hunger Games', 0.15, 110, 120, 96, RUST)
-    for j, lab in enumerate(HOOK):
+    if HOOK: p = Page(0.0); p.sk(FALLBACK, 40, 300, 1000, t=0.3); y = 1130; p.tx('The Hunger Games', 0.15, 110, 120, 96, RUST)
+    for j, lab in enumerate(HOOK or []):
         rust = lab.startswith('r:'); lab = lab[2:] if rust else lab
         for n, part in enumerate(wrap(lab)): p.tx(part, 0.5 + j * HDUR * 0.45 + 0.15 * n, 110, y, 124 if len(lab) <= 18 else 92, RUST if rust else GRAPH); y += 170 if len(lab) <= 18 else 128
     for k, S, I0, I1, t0, t1, at in PLAN:
@@ -93,6 +98,7 @@ def build():
                 lp = li; tt = max(p.t + 0.3, tm(li) + 0.05); big = len(text) <= 16
                 for n, part in enumerate(wrap(text)):
                     p.tx(part, tt + 0.15 * n, 110, y, 124 if big else 90, RUST if rust else GRAPH); y += 170 if big else 126
+    if not HOOK: PAGES[0].tx('The Hunger Games', 0.15, 110, 120, 96, RUST)
     p = Page(VO_END + 0.3); p.sk('thumb', 330, 330, 420)
     p.tx('the full story', VO_END + 0.5, 110, 880, 116); p.tx('is on our channel', VO_END + 0.9, 110, 1030, 100, RUST)
     e = p.tx('History Smalls', VO_END + 1.5, 110, 1260, 124); p.under(e, VO_END + 2.2)
