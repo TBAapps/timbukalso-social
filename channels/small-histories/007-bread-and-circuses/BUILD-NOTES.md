@@ -33,3 +33,10 @@ timestamps are rebuilt from phrase anchors, not the raw fal file), then b5 from 
 so the name lands as the reveal (Nick asked for the part from 0:44, "A fighter who is forced..."; the lead-in was added for the name). Buffer 3:00 pm post asset swapped to -v3.
 
 Final Shorts schedule (Nick, Dec 10 1:06 pm): Short 1 live 1:00 pm Dec 10 (youtube.com/shorts/kTasfeFklXs); Short 2 v3 at 5:00 pm Dec 10; Short 3 at 7:00 am Dec 11. Nick approved Short 1 and Short 2 v3.
+
+## Dec 10, 1:20 pm: v2 had no voice from 0:21 to 1:16 (FAULT, fixed in v3)
+Nick found the voice stopped in the Story 2 preview after publishing; he deleted the upload. Cause: when the opening was cut into open1-4, open2.mp3 was
+silent after 3.8 s and open3/open4 were fully silent. The pre-delivery check was stills + durations only, so it was missed.
+Fix: re-cut open1-4 from _open_original.mp3 (17.44 / 38.59 / 61.68 s), rebuilt the sound track with video.audio(), muxed onto the v2 picture -> "Hunger Games full v3.mp4".
+Check now run (do this on every video before delivery): mean volume of every 30 s window of the final file; none below -32 dB (silent-voice windows read about -40).
+Captions and chapters unchanged. Shorts were not affected (they do not use open1-4).

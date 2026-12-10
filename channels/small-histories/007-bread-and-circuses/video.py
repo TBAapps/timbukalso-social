@@ -221,7 +221,7 @@ def render(n=2):
     for p in ps: p.wait()
     open(HERE + '_list.txt', 'w').write(''.join(f"file '{p}'\n" for p in parts))
     audio(HERE + '_a.m4a')
-    out = HERE + 'Hunger Games full v2.mp4'
+    out = HERE + 'Hunger Games full v3.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', HERE + '_list.txt', '-i', HERE + '_a.m4a', '-c', 'copy', '-movflags', '+faststart', out], check=True)
     for p in parts + [HERE + '_list.txt', HERE + '_a.m4a']: os.remove(p)
     print('wrote', out, round(END, 1), 's')
