@@ -1,4 +1,5 @@
-"""Vertical Shorts (1080x1920) cut from the 007 long video. Uses the long video's narration and its shot list; no new voice.
+"""Vertical Shorts (1080x1920) cut from the 007 long video. Each opens on a short spoken hook that names The Hunger Games
+(Nick, Dec 10), then plays one or more stretches of the long video's narration, ending on the payoff.
 python3 short.py <reaping|vines|panem> [times...]   (times = contact sheet to /tmp/short.png instead of a render)"""
 import json, math, os, subprocess, sys
 import numpy as np
@@ -10,20 +11,39 @@ from sketch_test import Sketch, Text, Stroke, circle, ease, GRAPH, RUST
 from shots import SHOTS as ALL
 K.HERE = HERE + 'sketch/'
 W, H, FPS = 1080, 1920, 30
-# name: (voice chunk, first phrase or None, phrase where it stops or None for the end of the chunk, top label, output file)
-SHORTS = {'reaping': ('a1', 'Every nine years', None, 'the myth behind the reaping', 'Hunger Games short 1 reaping.mp4', 'ship_black'),
-          'vines': ('b2', None, 'Slaves run from', 'the real rebel behind Katniss', 'Hunger Games short 2 vines.mp4', 'spartacus'),
-          'panem': ('c3', 'A few generations earlier', 'It was never the name', 'where the name Panem comes from', 'Hunger Games short 3 panem.mp4', 'two_words')}
+# name: hook labels (shown while audio/full/hook_<name>.mp3 plays), drawing for the hook and for pages without one,
+#       stretches of narration (voice chunk, first phrase, phrase where it stops), output file
+SHORTS = {
+ 'reaping': (['the reaping', 'r:came from a Greek myth'], 'lottery_urn',
+             [('a1', 'Every nine years', 'The first time, Athens pays'), ('a1', 'Then the third time', 'And as the names are pulled'), ('a3', 'When she built a country', 'And she kept the other thing')],
+             'Hunger Games short 1 reaping.mp4'),
+ 'vines': (['Katniss Everdeen', 'r:was a real person'], 'spartacus',
+           [('b2', 'They send an officer', 'Slaves run from'), ('b5', 'A fighter who is forced', 'And look at what comes next')],
+           'Hunger Games short 2 vines.mp4'),
+ 'panem': (['panem et circenses', 'r:you know the first word'], 'two_words',
+           [('c3', 'A few generations earlier', 'It was never the name')],
+           'Hunger Games short 3 panem.mp4')}
 NAME = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] in SHORTS else 'reaping'
-SEC, START, STOP, TOP, OUT, FALLBACK = SHORTS[NAME]      # FALLBACK: drawing for pages that have none
-_raw = json.load(open(HERE + f'audio/full/{SEC}.json'))
-S = {'text': ''.join(c for s in _raw for c in s['characters']), 'starts': [t for s in _raw for t in s['character_start_times_seconds']]}
-DUR = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', HERE + f'audio/full/{SEC}.mp3']))
-I0 = S['text'].index(START) if START else 0
-I1 = S['text'].index(STOP) if STOP else len(S['text'])
-T0 = max(0.0, S['starts'][I0] - 0.15)
-VO_END = (S['starts'][I1] - 0.3 if STOP else DUR) - T0
-END = VO_END + 3.6
+HOOK, FALLBACK, SEGS, OUT = SHORTS[NAME]
+dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
+def load(k):
+    raw = json.load(open(HERE + f'audio/full/{k}.json'))
+    return {'text': ''.join(c for s in raw for c in s['characters']), 'starts': [t for s in raw for t in s['character_start_times_seconds']]}
+HOOKF = HERE + f'audio/full/hook_{NAME}.mp3'; HDUR = dur(HOOKF)
+PLAN = []; _t = HDUR + 0.35            # (chunk data, first char, last char, audio in, audio out, place on the Short's clock)
+for k, a, b in SEGS:
+    S = load(k); i0 = S['text'].index(a); i1 = S['text'].index(b, i0)
+    t0 = max(0.0, S['starts'][i0] - 0.12); t1 = S['starts'][i1] - 0.25
+    PLAN.append((k, S, i0, i1, t0, t1, _t)); _t += t1 - t0 + 0.3
+VO_END = _t - 0.3; END = VO_END + 3.6; T0 = 0.0
+VOFILE = f'/tmp/vo_{NAME}.m4a'
+def voice():
+    ins = ['-i', HOOKF]; f = ['[0:a]anull[h]']; lab = ['[h]']
+    for n, (k, S, i0, i1, t0, t1, at) in enumerate(PLAN):
+        ins += ['-i', HERE + f'audio/full/{k}.mp3']
+        f.append(f'[{n + 1}:a]atrim={t0:.3f}:{t1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={t1 - t0 - 0.06:.3f}:d=0.06,adelay={int(at * 1000)}|{int(at * 1000)}[s{n}]'); lab.append(f'[s{n}]')
+    f.append(''.join(lab) + f'amix=inputs={len(lab)}:normalize=0:duration=longest[a]')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(f), '-map', '[a]', '-c:a', 'aac', '-b:a', '192k', VOFILE], check=True)
 PAGES = []
 
 
@@ -40,7 +60,7 @@ class Page:
     def under(self, e, t): self.line([(e.x - self.x0 + 8, e.y + e.h - 4), (e.x - self.x0 + e.w - 12, e.y + e.h - 12)], t)
 
 
-def wrap(s, n=24):
+def wrap(s, n=20):
     if len(s) <= n: return [s]
     w = s.split(); best = None
     for i in range(1, len(w)):
@@ -50,34 +70,36 @@ def wrap(s, n=24):
 
 
 def build():
-    """the long video's pages that fall inside this Short, re-laid out tall: drawing on top, labels underneath"""
-    pos = 0; first = True
-    for k, cue, img, labels in ALL:
-        if k != SEC: continue
-        i = S['text'].find(cue, pos)
-        if i < 0: continue
-        pos = i; nxt = [S['text'].find(c2, i + 1) for k2, c2, _, _ in ALL if k2 == SEC and S['text'].find(c2, i + 1) > i]
-        if (min(nxt) if nxt else len(S['text'])) <= I0 or i >= I1: continue
-        p = Page(0.0 if first else S['starts'][i] - T0 - 0.25)
-        p.sk(img or FALLBACK, 40, 300, 1000)
-        if first: p.tx(TOP, 0.2, 110, 110, 70, RUST)
-        y = 1130; lp = i
-        for j, lab in enumerate(labels):
-            text, _, c = lab.partition('@'); rust = text.startswith('r:'); text = text[2:] if rust else text
-            li = S['text'].find(c, lp) if c else i
-            if li < 0 or li >= I1 or li < I0: continue          # only labels the narrator actually says inside this Short
-            lp = li; tt = max(p.t + 0.3, S['starts'][li] - T0 + 0.05)
-            big = len(text) <= 16
-            for n, part in enumerate(wrap(text, 20)):
-                p.tx(part, tt + 0.15 * n, 110, y, 124 if big else 90, RUST if rust else GRAPH); y += 170 if big else 126
-        first = False
+    """hook page, then the long video's pages that fall inside each stretch, re-laid out tall: drawing on top, labels underneath"""
+    p = Page(0.0); p.sk(FALLBACK, 40, 300, 1000, t=0.3); y = 1130
+    p.tx('The Hunger Games', 0.15, 110, 120, 96, RUST)
+    for j, lab in enumerate(HOOK):
+        rust = lab.startswith('r:'); lab = lab[2:] if rust else lab
+        for n, part in enumerate(wrap(lab)): p.tx(part, 0.5 + j * HDUR * 0.45 + 0.15 * n, 110, y, 124 if len(lab) <= 18 else 92, RUST if rust else GRAPH); y += 170 if len(lab) <= 18 else 128
+    for k, S, I0, I1, t0, t1, at in PLAN:
+        pos = 0; tm = lambda i: at + S['starts'][i] - t0
+        for kk, cue, img, labels in ALL:
+            if kk != k: continue
+            i = S['text'].find(cue, pos)
+            if i < 0: continue
+            pos = i; nxt = [S['text'].find(c2, i + 1) for k2, c2, _, _ in ALL if k2 == k and S['text'].find(c2, i + 1) > i]
+            if (min(nxt) if nxt else len(S['text'])) <= I0 or i >= I1: continue
+            p = Page(max(at - 0.25, tm(max(i, I0)) - 0.25)); p.sk(img or FALLBACK, 40, 300, 1000)
+            y = 1130; lp = i
+            for j, lab in enumerate(labels):
+                text, _, c = lab.partition('@'); rust = text.startswith('r:'); text = text[2:] if rust else text
+                li = S['text'].find(c, lp) if c else i
+                if li < 0 or li >= I1 or li < I0: continue          # only labels the narrator actually says inside this Short
+                lp = li; tt = max(p.t + 0.3, tm(li) + 0.05); big = len(text) <= 16
+                for n, part in enumerate(wrap(text)):
+                    p.tx(part, tt + 0.15 * n, 110, y, 124 if big else 90, RUST if rust else GRAPH); y += 170 if big else 126
     p = Page(VO_END + 0.3); p.sk('thumb', 330, 330, 420)
     p.tx('the full story', VO_END + 0.5, 110, 880, 116); p.tx('is on our channel', VO_END + 0.9, 110, 1030, 100, RUST)
     e = p.tx('History Smalls', VO_END + 1.5, 110, 1260, 124); p.under(e, VO_END + 2.2)
 
 
 def render(times=None):
-    build(); rng = np.random.default_rng(4); CW = W * len(PAGES) + 40
+    voice(); build(); rng = np.random.default_rng(4); CW = W * len(PAGES) + 40
     n = np.array(Image.fromarray((rng.normal(0, 1, (H // 3, CW // 3)) * 20 + 128).clip(0, 255).astype(np.uint8)).resize((CW, H), Image.BICUBIC)).astype(np.float32) - 128
     P = np.tile(K.PAPER, (H, CW, 1)) + n[..., None] * 0.22
     cuts = []
@@ -113,7 +135,7 @@ def render(times=None):
     out = HERE + OUT
     filt = (f'[1:a]atrim={T0:.2f}:{T0 + VO_END:.2f},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,afade=t=out:st={VO_END - 0.1:.2f}:d=0.1[v];[2:a]atrim=0:{END:.2f},volume=0.13,afade=t=in:d=1,afade=t=out:st={END - 1.5:.2f}:d=1.5[m];'
             '[v][m]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.95[a]')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', HERE + f'audio/full/{SEC}.mp3', '-i', HERE + 'audio/full/music.mp3', '-filter_complex', filt, '-map', '0:v', '-map', '[a]',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', VOFILE, '-i', HERE + 'audio/full/music.mp3', '-filter_complex', filt, '-map', '0:v', '-map', '[a]',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{END:.2f}', '-movflags', '+faststart', out], check=True)
     os.remove(tmp); print('wrote', out, round(END, 1))
 
