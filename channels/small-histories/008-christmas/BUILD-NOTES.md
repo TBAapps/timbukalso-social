@@ -6,3 +6,4 @@
 - Voice filter test (Bill): heist tomb scene and Fredericksburg/puppet lines both generated without refusal.
 - Nick's title ideas: "You Haven't Heard This Christmas History", "Small Histories Behind Christmas". Thumbnail mockups A/B/C in thumbnails/ (make.py).
 - Nothing fact-checked yet; do it at script stage.
+- Dec 10 8:05 pm: Nick rejected thumbnails A/B/C (would not grab attention) and wants red and green in place of rust for this video. Round 2 (make2.py): D Santa behind bars, E Puritan arresting Santa, F banned tree. E and F show a Puritan, which gives away who banned it.
