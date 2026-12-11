@@ -43,3 +43,8 @@ Each video's shoutout swaps in a new silly phrase; 008 uses "If this lights up y
 Charles's sign-off: "I'm Charles. This is History Smalls. I'll see you in the next one."
 
 Shoutout wording updated by Nick (Dec 11): it opens "But before we get to the story, welcome to History Smalls!" and the thanks line is "I can't express how much I appreciate you joining me here."
+
+## No teasing asides (Nick, Dec 11)
+Never have the narrator step out of the story to announce that something is being held back or will come later ("I am not going to tell you which one. Not yet.", "I'll come back to it", "I'll tell you before we are done"). Withhold by simply not saying it.
+Scripts are told in past tense; present tense only for a scene we are standing inside, such as the cold open.
+Build the emotional connection to the people before the loss: show the joy of love and family against the struggle, not only a list of events.

@@ -1,6 +1,6 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 4 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
+SCRIPT, DRAFT 5 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,630 spoken words, roughly 17 minutes with the shoutout and title card.
 
 Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, Gene Autry, or the song's title. Everything else is told in full.
 
@@ -34,7 +34,7 @@ TITLE CARD: The Saddest Christmas Rags To Riches Story
 
 Robert May was born in 1905 and grew up in New Rochelle, New York. His father owned a lumber company, and the family was comfortable. On paper, he had everything going for him.
 
-At school it was a different story. He was younger than the other kids in his class, so young that he finished high school at sixteen. He was also smaller than all of them, and painfully shy.
+At school it was a different story. He was younger than the other kids in his class, and smaller than all of them, and painfully shy. Making friends did not come easily. But he had his intelligence, and it carried him through high school by the age of sixteen.
 
 Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
@@ -44,141 +44,151 @@ And somewhere along the way, the shy kid found out he could make people laugh. A
 
 ## 4. THE JOB
 
-That is not what happens.
+That is not what happened.
 
-He takes a job writing advertising copy for Macy's in New York. Then for a department store in Omaha. Then one in Atlanta. In the late 1920s he marries a woman named Evelyn. In 1932, in the middle of the Great Depression, he loses his job. He finds another. At the end of 1934 their daughter, Barbara, is born.
+He took a job writing advertising copy for Macy's in New York. Then he ran the advertising for a department store in Omaha. Then one in Atlanta. Then it was back to New York. Four jobs in about four years, and not one page of a novel.
 
-And early in 1936 the family moves to Chicago, where Robert takes a job as a catalog copywriter for the mail-order giant Montgomery Ward.
+But somewhere in all that moving, something went right. He met Evelyn.
 
-He later summed up that part of his life in one line. He had always hoped to write the great American novel. And instead, he was describing men's white shirts.
+Evelyn Heymann was from New York City. She had a degree from Radcliffe, and she was a social worker, which meant she spent her days looking after people nobody else was looking after. In the late 1920s, she married the small, shy copywriter with the limericks. For the first time in his life, Robert was not the one left standing at the edge of the dance floor.
+
+Then the Depression arrived. His father's lumber company went under, and the family's money went with it. In the summer of 1932, Robert lost his own job. He picked up whatever writing he could find. For a while he was ghostwriting for a well-known expert on the card game bridge, with another man's name on his words.
+
+He found steady work again. And at the end of 1934, the best thing that had ever happened to the two of them happened. Evelyn gave birth to a daughter. They named her Barbara.
+
+Money was tight. The work was nothing special. But every evening Robert came home to a wife who believed in him, and a little girl who thought he was the funniest man alive.
+
+Early in 1936 the three of them packed up and moved to Chicago, where Robert took a low-paying job as a catalog copywriter for the mail-order giant Montgomery Ward.
+
+He later summed up that job in one line. He had always hoped to write the great American novel. And instead, he was describing men's white shirts.
 
 All day, every day, at a desk in a room full of clattering typewriters.
 
-Then it gets worse. Evelyn has cancer. It is a long fight, and an expensive one. By the start of 1939, Robert May is thirty-three years old, heavily in debt, and watching his wife get sicker. He writes about shirts all day, and he sits with her at night.
+He could live with that. He had Evelyn and Barbara to go home to.
+
+And then Evelyn got sick. It was cancer. The fight was long, and it was expensive, and every month the bills climbed higher. By the start of 1939, Robert May was thirty-three years old and heavily in debt. He wrote about shirts all day. He sat with Evelyn at night. And Barbara was four, too young to understand why her mother was so tired.
 
 ## 5. THE ASSIGNMENT
 
-Early that year, his boss calls him in. Robert walks down the hall half expecting bad news. The boss is a man named H. E. MacDonald, and he runs retail sales.
+Early that year, his boss called him in. Robert walked down the hall half expecting bad news. The boss was a man named H. E. MacDonald, and he ran retail sales.
 
-Every Christmas, Montgomery Ward buys coloring books and gives them away to the children who come into its stores. This year the company has decided it can save money by making a booklet of its own. So MacDonald wants a story. Something cheerful. An animal story, he says, along the lines of Ferdinand the Bull, the gentle bull from a children's book that had just been made into a cartoon.
+Every Christmas, Montgomery Ward bought coloring books and gave them away to the children who came into its stores. This year the company had decided it could save money by making a booklet of its own. So MacDonald wanted a story. Something cheerful. An animal story, he said, along the lines of Ferdinand the Bull, the gentle bull from a children's book that had just been made into a cartoon.
 
-And he wants Robert to write it.
+And he wanted Robert to write it.
 
-It is a throwaway. A giveaway. But think about who has just been handed it. A man who has wanted his whole life to be a writer has been asked, for the first time, to write a story.
+It was a throwaway. A giveaway. But this job had just been handed to a man who had dreamed his whole life of being a successful writer. And now, for the first time, Robert had been asked to write a story.
 
-So he takes it seriously. He decides his hero has to be an underdog. An ugly duckling. Somebody the others laugh at and shut out, who gets a happy ending anyway. And he knows exactly how to write that, because he is describing himself.
+So he took it seriously. He decided his hero had to be an underdog. An ugly duckling. Somebody the others laughed at and shut out, who got a happy ending anyway. And he knew exactly how to write that, because he was describing himself.
 
-He invents a little animal. I am not going to tell you which one. Not yet.
+He invented a little animal. Then he needed the reason. Why did the others laugh at him?
 
-Then he needs the reason. Why do the others laugh at him? At first, Robert gives the little animal unusual eyes. He throws that idea out. Eyes like that would not be a handicap.
+At first, Robert gave the little animal unusual eyes. He read it over. Then he sighed, crumpled up the page, and tossed it aside. Eyes like that would not be a handicap.
 
-So he gives him something else. One thing, right in the middle of his face. Something he was born with, that he cannot hide, and that the others will never let him forget.
+So he gave him something else. One thing, right in the middle of his face. Something he was born with, that he could not hide, and that the others would never let him forget.
 
-The whole story hangs on it.
+The whole story hung on it.
 
 ## 6. THE PITCH
 
-He takes it to MacDonald, and he stands there while the boss reads. And by Robert's own account, the boss throws up his hands. He says an animal that looks like that would be a monstrosity. He asks if Robert can't come up with something better.
+He took it to MacDonald, and he stood there while the boss read. And by Robert's own account, the boss threw up his hands. An animal that looked like that, he said, would be a monstrosity. He asked if Robert couldn't come up with something better.
 
-Understand what that means. The boss is not cutting a detail. He is rejecting the one thing that makes the hero an outcast. Without it, there is no story.
-
-And the boss has a reason. For 1939, it is a good one. I'll come back to it.
+Understand what that meant. The boss was not cutting a detail. He was rejecting the one thing that made the hero an outcast. Without it, there was no story.
 
 ## 7. THE ZOO
 
-A different man would drop it. Robert doesn't.
+A different man would have dropped it. Robert didn't.
 
-He goes to the art department, to a friend of his, an artist named Denver Gillen, and asks for help. That Saturday, Robert, Gillen, and four-year-old Barbara go to the Lincoln Park Zoo. Gillen finds a bench, opens his sketch pad, and starts to draw. Barbara stands with her hands on the railing, as close as she is allowed to get. And what comes off his pencil is no monstrosity. It is alert. It is bouncy. It is cute.
+He went to the art department, to a friend of his, an artist named Denver Gillen, and asked for help. That Saturday, Robert, Gillen, and Robert's four-year-old daughter went to the Lincoln Park Zoo. Gillen found a bench, opened his sketch pad, and started to draw. Barbara stood with her hands on the railing, as close as she was allowed to get. And what came off Gillen's pencil was no monstrosity. It was alert. It was bouncy. It was cute.
 
-Robert carries the drawings back to the office. And they work. The bosses look at the sketches, and they change their minds.
+Robert carried the drawings back to the office. And they worked. The bosses looked at the sketches, and they changed their minds.
 
-Now he has to write it.
+Now he had to write it.
 
-He writes it in verse, on evenings and weekends and in spare minutes at the office. About fifty hours of work in all. And he has a test audience. Every time he finishes a section, he reads it to Barbara. She is four, and she is a tough editor. In one line he used the word stomach. She made a face. She thought it sounded icky. He changed it to tummy.
+He wrote it in verse, on evenings and weekends and in spare minutes at the office. About fifty hours of work in all. And he had a test audience. Every time he finished a section, he read it to Barbara. She was four, and she was a tough editor. In one line he used the word stomach. She made a face. She thought it sounded icky. He changed it to tummy.
 
-Then there is the name. Robert writes out a list of possibilities on a sheet of paper. One of them, he decides, sounds too happy. Another sounds too sophisticated. He settles on a third.
+Then there was the name. Robert wrote out a list of possibilities on a sheet of paper. One of them, he decided, sounded too happy. Another sounded too sophisticated. He settled on a third.
 
-That sheet of paper still exists. It is in the library at Dartmouth. I'll tell you what is written on it before we are done.
+That sheet of paper still exists. It is in the library at Dartmouth.
 
 ## 8. THE DEATH
 
-All that spring, while Robert writes about a little outcast who gets a happy ending, Evelyn is getting worse.
+All that spring, while Robert wrote about a little outcast who gets a happy ending, Evelyn was getting worse.
 
-On July 28, 1939, she dies. The day before had been Robert's thirty-fourth birthday.
+On July 28, 1939, she died. The day before had been Robert's thirty-fourth birthday.
 
 And now we are back where we started. The desk. The pages. The boss, offering to take the whole thing away and let someone else finish it.
 
 Robert later wrote down why he refused. He said he needed that story now more than ever.
 
-He goes back to work. The same desk. The same pencil. In late August, he finishes. And on the day it is done, he calls Barbara and her grandparents, Evelyn's mother and father, into the living room. Barbara sits on the floor. Her grandparents sit close together on the sofa. And he reads them the whole thing, start to finish. His voice catches once or twice, but he gets to the last line.
+He went back to work. The same desk. The same pencil. In late August, he finished. And on the day it was done, he called Barbara and her grandparents, Evelyn's mother and father, into the living room. Barbara sat on the floor. Her grandparents sat close together on the sofa. And he read them the whole thing, start to finish. His voice caught once or twice, but he got to the last line.
 
 He wrote afterward that he could see it in their eyes. The story had done what he hoped it would.
 
 ## 9. THE GIVEAWAY
 
-That Christmas the booklet goes out to Montgomery Ward stores all over the country. Thirty-two pages, a soft cover, free to any child who walks in. They carry it out tucked under their arms.
+That Christmas the booklet went out to Montgomery Ward stores all over the country. Thirty-two pages, a soft cover, free to any child who walked in. They carried it out tucked under their arms.
 
 At the time, a book that sold fifty thousand copies was a best seller.
 
-Montgomery Ward gives away two point four million.
+Montgomery Ward gave away two point four million.
 
 ## 10. THE MONEY
 
-And here is what Robert May earns in royalties from that. Nothing.
+And here is what Robert May earned in royalties from that. Nothing.
 
-He wrote it as an employee, on assignment. So the company owns it. Every page. Every character. The name.
+He had written it as an employee, on assignment. So the company owned it. Every page. Every character. The name.
 
-He goes back to grinding out catalog copy. The medical bills are still there, and he will be paying them off for years.
+He went back to grinding out catalog copy. The medical bills were still there, and he would be paying them off for years.
 
-In 1941 he marries again, a secretary at the company named Virginia. Then the war comes. Paper is rationed, and the booklet disappears.
+In 1941 he married again, a secretary at the company named Virginia. Then the war came. Paper was rationed, and the booklet disappeared.
 
-In 1946, with the war over, Montgomery Ward brings it back and gives away three point six million more. That makes six million copies in American homes. A record company wants to make a record of the story.
+In 1946, with the war over, Montgomery Ward brought it back and gave away three point six million more. That made six million copies in American homes. A record company wanted to make a record of the story.
 
-It can't. The rights belong to the company, not to the man who wrote it.
+It couldn't. The rights belonged to the company, not to the man who wrote it.
 
 ## 11. THE GIFT
 
-The man who runs Montgomery Ward is named Sewell Avery, and he is known as a tough businessman. But a vice president named Wilbur Norton, who knows what Robert has been through, pushes for him.
+The man who ran Montgomery Ward was named Sewell Avery, and he was known as a tough businessman. But a vice president named Wilbur Norton, who knew what Robert had been through, pushed for him.
 
-And Avery does something companies do not do.
+And Avery did something companies do not do.
 
-On January 1, 1947, Montgomery Ward signs the copyright over to Robert May. Free and clear. To this day, nobody has fully explained why.
+On January 1, 1947, Montgomery Ward signed the copyright over to Robert May. Free and clear. To this day, nobody has fully explained why.
 
-After eight years, the story he wrote is finally his.
+After eight years, the story he wrote was finally his.
 
 ## 12. THE PUBLISHERS
 
 You would think that is the happy ending. Not yet.
 
-Robert goes looking for someone to publish it as a real book. He writes letters. He makes calls. And by his own account, nobody wants it. Why would they? Six million copies are already out there, and every one of them was free.
+Robert went looking for someone to publish it as a real book. He wrote letters. He made calls. And by his own account, nobody wanted it. Why would they? Six million copies were already out there, and every one of them had been free.
 
-Finally a small New York publisher named Harry Elbaum, whose company is barely two years old, takes the chance. For Christmas 1947 he prints one hundred thousand hardcover copies and prices them at fifty cents.
+Finally a small New York publisher named Harry Elbaum, whose company was barely two years old, took the chance. For Christmas 1947 he printed one hundred thousand hardcover copies and priced them at fifty cents.
 
-They sell.
+They sold.
 
 ## 13. THE SONG
 
 One more piece.
 
-In 1947, Robert's sister Margaret marries a songwriter named Johnny Marks. Marks is nearly forty and still looking for a hit. And Robert talks him into turning the story into a song.
+In 1947, Robert's sister Margaret married a songwriter named Johnny Marks. Marks was nearly forty and still looking for a hit. And Robert talked him into turning the story into a song.
 
-Marks boils the whole thing down to about a hundred words and a simple tune. Then he tries to find someone to sing it.
+Marks boiled the whole thing down to about a hundred words and a simple tune. Then he tried to find someone to sing it.
 
-Perry Como says no, after Marks refuses to let him change the words. Bing Crosby turns it down. Dinah Shore turns it down.
+Perry Como said no, after Marks refused to let him change the words. Bing Crosby turned it down. Dinah Shore turned it down.
 
-So Marks sends it to a singing cowboy. A western movie star. And the cowboy, by his own account, doesn't care for it either.
+So Marks sent it to a singing cowboy. A western movie star. And the cowboy, by his own account, didn't care for it either.
 
-But his wife, Ina, hears the demo. She likes the little ugly duckling in it. She tells him he should record it.
+But his wife, Ina, heard the demo. She liked the little ugly duckling in it. She told him he should record it.
 
-On June 27, 1949, in a studio in Hollywood, he does. His bandleader's wife said later that they got it in one take.
+On June 27, 1949, in a studio in Hollywood, he did. His bandleader's wife said later that they got it in one take.
 
 Marks said he thought it would be a mild hit.
 
 ## 14. THE REVEAL
 
-By Christmas week, 1949, it is the number one record in America.
+By Christmas week, 1949, it was the number one record in America.
 
-It sells nearly two million copies that first year. Over the decades that follow, about twenty-five million more. For years, only one single in history had ever sold more, and that was White Christmas.
+It sold nearly two million copies that first year. Over the decades that followed, about twenty-five million more. For years, only one single in history had ever sold more, and that was White Christmas.
 
 And you can sing every word of it.
 
@@ -190,7 +200,7 @@ The one he chose was Rudolph.
 
 The little animal was a reindeer. The thing in the middle of his face, the thing the boss called a monstrosity, was a nose. A big red one, so bright that it glowed.
 
-And that was the boss's good reason. In 1939, a big red nose meant one thing to a grown-up. It meant a man who drank too much. Montgomery Ward was not sure it wanted that on the cover of a children's Christmas book. It took Denver Gillen's sketches of the deer at the zoo to change their minds.
+And that is why the boss threw up his hands. In 1939, a big red nose meant one thing to a grown-up. It meant a man who drank too much. Montgomery Ward was not sure it wanted that on the cover of a children's Christmas book. It took Denver Gillen's sketches of the deer at the zoo to change their minds.
 
 The singing cowboy was Gene Autry.
 
@@ -283,7 +293,14 @@ Other Draft 2 changes: the shoutout's silly phrase is "If this lights up your tr
 - Father Milton ran the May Lumber Co.; the family was fairly affluent. (The business closed in the Depression and the family lost most of its wealth; not yet used in part 4.)
 - New Rochelle High School class of 1922; born July 27, 1905, so he was sixteen.
 - Dartmouth 1926, magna cum laude, psychology major, exposed to Alfred Adler's work. Adler was a Vienna physician; the "made to feel small" line is a plain-words summary of his inferiority and compensation idea.
-- Part 3 is now in past tense. Parts 4 to 13 are still in present tense until Nick decides.
+
+## Draft 5 (Nick's notes on parts 3 to 7, Dec 11)
+- Whole story (parts 3 to 14) is now in past tense to match part 3. Present tense stays only in the cold open and the return to the desk in part 8. The present-tense version is draft 4 in git if Nick wants it back.
+- Part 4 rewritten to build Evelyn and Barbara. New checked facts, all from Wikipedia, "Robert L. May": Evelyn Ruth Heymann of New York City, Radcliffe 1927, full-time social worker; Butterick in New York in 1930 (the fourth job); ghostwriter for bridge writer Milton C. Work, 1930 to 1934; father's lumber business closed in the Depression and the family lost most of its wealth; the Ward job was low-paying.
+- Invented colour in part 4 (not from a source): "looking after people nobody else was looking after"; the dance floor line; "a wife who believed in him, and a little girl who thought he was the funniest man alive"; "He could live with that"; bills climbing every month; Barbara too young to understand why her mother was tired. "Making friends did not come easily" in part 3 is an inference from his shyness.
+- Invented in part 5: he read it over, sighed, crumpled the page and tossed it aside.
+- "Monstrosity" is real: it is the word May himself reported in Family Weekly, Dec 22 1963.
+- Removed all narrator asides that tease what is being held back ("I am not going to tell you which one", "I'll come back to it", "I'll tell you what is written on it"). This is now a standing rule in brand/STYLE.md.
 
 ## Left out on purpose
 
