@@ -77,3 +77,4 @@ La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos p
 
 ## Dec 11 2026: new thumbnails in the sketchbook style
 Nick asked for the Moon and Purple thumbnails to be redone in the channel style (pencil sketch plus an over-the-top exaggeration of something in the story; not a fixed small-hero formula). Three options each in thumbnails/thumb-sketch-*.png, lettering generated in the picture, each checked at full size. Waiting on his pick.
+- Dec 11 1:38 pm: Nick did not like any of thumb-sketch-1..3. Four more made, simpler and built on one gag each: thumb-sketch-4-gunslinger-moon, -5-moon-bomb, -6-tasted-it, -7-notes-of-gunpowder. Checked at full size. Waiting on his pick.

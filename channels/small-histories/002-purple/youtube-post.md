@@ -84,3 +84,4 @@ La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos p
 
 ## Dec 11 2026: new thumbnails in the sketchbook style
 Nick asked for the Moon and Purple thumbnails to be redone in the channel style (pencil sketch plus an over-the-top exaggeration of something in the story; not a fixed small-hero formula). Three options each in thumbnails/thumb-sketch-*.png, lettering generated in the picture, each checked at full size. Waiting on his pick.
+- Dec 11 1:38 pm: Nick chose thumbnails/thumb-sketch-3-worth-more-than-gold.png as the new thumbnail. He uploads it in YouTube Studio.
