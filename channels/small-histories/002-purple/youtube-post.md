@@ -81,3 +81,6 @@ La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos p
 - 9:00 am  Short 2 (smell), post 6b19d98e98a36609c6c7f0f1, "Roman purple dye smelled so bad nobody wanted to live near it #shorts"
 - 11:00 am Short 3 (Perkin), post 6b19d98fd456f1c6e6286a0a, "A teenager invented purple dye by mistake #shorts"
 - Long video: scheduled by Nick in YouTube Studio for 7:00 am. Title: The Lost Color That Was Worth More Than Gold.
+
+## Dec 11 2026: new thumbnails in the sketchbook style
+Nick asked for the Moon and Purple thumbnails to be redone in the channel style (pencil sketch plus an over-the-top exaggeration of something in the story; not a fixed small-hero formula). Three options each in thumbnails/thumb-sketch-*.png, lettering generated in the picture, each checked at full size. Waiting on his pick.

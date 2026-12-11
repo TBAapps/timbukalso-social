@@ -74,3 +74,6 @@ Description (Spanish):
 En diciembre de 1972, el geólogo Jack Schmitt volvió a subir a su módulo lunar, se quitó el casco y dijo que la Luna olía a pólvora. Todas las tripulaciones anteriores habían dicho lo mismo. Pero el polvo lunar no contiene nada de lo que hay en la pólvora, y de vuelta en la Tierra no huele a nada. Entonces, ¿qué estaban oliendo?
 
 La narración usa una voz de IA. Las ilustraciones son dibujos a lápiz hechos para este video, no fotografías.
+
+## Dec 11 2026: new thumbnails in the sketchbook style
+Nick asked for the Moon and Purple thumbnails to be redone in the channel style (pencil sketch plus an over-the-top exaggeration of something in the story; not a fixed small-hero formula). Three options each in thumbnails/thumb-sketch-*.png, lettering generated in the picture, each checked at full size. Waiting on his pick.
