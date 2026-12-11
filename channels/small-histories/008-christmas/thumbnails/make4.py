@@ -18,6 +18,7 @@ def sticker(name,h):
     for s in [(0,0),(g.shape[1]-1,0),(0,g.shape[0]-1),(g.shape[1]-1,g.shape[0]-1),(g.shape[1]//2,0)]:
         if f[s[1],s[0]]==255: cv2.floodFill(f,m,s,128)
     fig=(f!=128).astype(np.uint8)*255; fig=cv2.morphologyEx(fig,cv2.MORPH_CLOSE,np.ones((9,9),np.uint8))
+    n,lab,stt,_=cv2.connectedComponentsWithStats(fig); fig=np.where(stt[lab,cv2.CC_STAT_AREA]>=0.02*stt[1:,cv2.CC_STAT_AREA].max(),fig,0).astype(np.uint8)   # drop stray specks
     ys,xs=np.where(fig>0); a=a[ys.min():ys.max()+1,xs.min():xs.max()+1]; fig=fig[ys.min():ys.max()+1,xs.min():xs.max()+1]
     sc=h/a.shape[0]; a=cv2.resize(a,None,fx=sc,fy=sc,interpolation=cv2.INTER_AREA); fig=cv2.resize(fig,(a.shape[1],a.shape[0]))
     pad=26; a=np.pad(a,((pad,pad),(pad,pad),(0,0)),constant_values=255); fig=np.pad(fig,pad)
