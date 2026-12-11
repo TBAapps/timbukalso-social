@@ -132,7 +132,7 @@ It can't. The rights belong to the company, not to the man who wrote it.
 
 ## 11. THE GIFT
 
-The man who runs Montgomery Ward is named Sewell Avery, and he is known as a hard-nosed businessman. But a vice president named Wilbur Norton, who knows what Robert has been through, pushes for him.
+The man who runs Montgomery Ward is named Sewell Avery, and he is known as a tough businessman. But a vice president named Wilbur Norton, who knows what Robert has been through, pushes for him.
 
 And Avery does something companies do not do.
 
