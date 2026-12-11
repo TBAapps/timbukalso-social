@@ -1,6 +1,6 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 3 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
+SCRIPT, DRAFT 4 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
 
 Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, Gene Autry, or the song's title. Everything else is told in full.
 
@@ -12,7 +12,7 @@ Chicago. The summer of 1939.
 
 A man sits at a desk on the advertising floor of Montgomery Ward, looking at a stack of handwritten pages. They are covered in his frantic writing, crossed out and written over. Days ago, his wife died. He is thirty-four years old. He has a four-year-old daughter at home, and medical bills he cannot pay.
 
-His boss walks over, pulls up a chair, and keeps his voice low. As kindly as he can, he makes him an offer. Give me whatever you have finished. Somebody else can finish this. Go home.
+His boss walks over, pulls up a chair, and keeps his voice low. As kindly as he can, he makes him an offer. Give me whatever you have finished. I'll have someone else take it from here. Go home.
 
 It is a small job. A free booklet the store will hand out to children at Christmas. Nobody would blame him for letting it go.
 
@@ -32,11 +32,15 @@ TITLE CARD: The Saddest Christmas Rags To Riches Story
 
 ## 3. THE BOY
 
-Robert May is born in 1905 and grows up in New Rochelle, New York. And from the start, he is the small one. He is younger than the other kids in his class, and smaller than all of them, and painfully shy.
+Robert May was born in 1905 and grew up in New Rochelle, New York. His father owned a lumber company, and the family was comfortable. On paper, he had everything going for him.
+
+At school it was a different story. He was younger than the other kids in his class, so young that he finished high school at sixteen. He was also smaller than all of them, and painfully shy.
 
 Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
-But Robert is smart. In 1926 he graduates from Dartmouth College with high honors. He is funny, too. At parties he is known for his limericks and his parodies. And he has a plan for his life. He is going to write the great American novel.
+But Robert was smart. He went to Dartmouth, studied psychology, and graduated in 1926 with high honors. One of the ideas he came across there was new at the time. A doctor in Vienna was arguing that people who are made to feel small spend the rest of their lives trying to make up for it.
+
+And somewhere along the way, the shy kid found out he could make people laugh. At parties he became known for his limericks and his parodies. And he had a plan for his life. He was going to write the great American novel.
 
 ## 4. THE JOB
 
@@ -274,6 +278,12 @@ Nick asked for small MrBallen-style physical details that cannot be checked but 
 - The publishers: letters and calls.
 
 Other Draft 2 changes: the shoutout's silly phrase is "If this lights up your tree"; Charles's sign-off is now final.
+
+## Draft 4 additions to part 3 (checked Dec 11 against Wikipedia, Robert L. May)
+- Father Milton ran the May Lumber Co.; the family was fairly affluent. (The business closed in the Depression and the family lost most of its wealth; not yet used in part 4.)
+- New Rochelle High School class of 1922; born July 27, 1905, so he was sixteen.
+- Dartmouth 1926, magna cum laude, psychology major, exposed to Alfred Adler's work. Adler was a Vienna physician; the "made to feel small" line is a plain-words summary of his inferiority and compensation idea.
+- Part 3 is now in past tense. Parts 4 to 13 are still in present tense until Nick decides.
 
 ## Left out on purpose
 
