@@ -19,3 +19,6 @@ Read this before starting any new video.
 
 ## Story format
 - One story told MrBallen-style: a 30-second cold open, the shoutout and title card, then the story from the beginning, with the key fact held back until the end.
+
+## Logo (Dec 11): options in the sketchbook cartoon style
+Nick asked for the channel logo to be redone in the new style. Four options in brand/logo-sketch/ (Charles with a magnifying glass; a magnifying glass over tiny historical figures; a book with video characters climbing out; hand lettering with a tiny knight). The options sheet shows each as a circle and at 48 px. Each drawing has its own pencil circle with a margin, so the chosen one must be cropped tight to that circle before upload. Waiting on his pick.
