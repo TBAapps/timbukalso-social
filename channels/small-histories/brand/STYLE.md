@@ -41,3 +41,5 @@ Nick liked all four logo options and asked for logos plus matching banners. Fina
 Scripts should include small, specific physical details in the MrBallen manner (a shaking hand, where someone sat, what a room sounded like). They may be invented when they cannot be known, as long as they are too minor to matter if wrong. Never invent quotes, numbers, dates, names or anything the plot depends on. List the invented details at the bottom of each script.
 Each video's shoutout swaps in a new silly phrase; 008 uses "If this lights up your tree". "Strums your banjo" has not been used yet.
 Charles's sign-off: "I'm Charles. This is History Smalls. I'll see you in the next one."
+
+Shoutout wording updated by Nick (Dec 11): it opens "But before we get to the story, welcome to History Smalls!" and the thanks line is "I can't express how much I appreciate you joining me here."

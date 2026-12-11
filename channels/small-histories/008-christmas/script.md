@@ -1,6 +1,6 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 2 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
+SCRIPT, DRAFT 3 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
 
 Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, Gene Autry, or the song's title. Everything else is told in full.
 
@@ -10,29 +10,27 @@ Rule for the whole script until section 14: never say reindeer, deer, nose, red,
 
 Chicago. The summer of 1939.
 
-A man sits at a desk on the advertising floor of Montgomery Ward, looking at a stack of handwritten pages. They are covered in his own pencil, crossed out and written over, and he has not turned one in a long time. Days ago, his wife died. He is thirty-four years old. He has a four-year-old daughter at home, and medical bills he cannot pay.
+A man sits at a desk on the advertising floor of Montgomery Ward, looking at a stack of handwritten pages. They are covered in his frantic writing, crossed out and written over. Days ago, his wife died. He is thirty-four years old. He has a four-year-old daughter at home, and medical bills he cannot pay.
 
-His boss walks over, pulls up a chair, and keeps his voice low. As kindly as he can, he makes him an offer. Give me the pages. Somebody else can finish this. Go home.
+His boss walks over, pulls up a chair, and keeps his voice low. As kindly as he can, he makes him an offer. Give me whatever you have finished. Somebody else can finish this. Go home.
 
 It is a small job. A free booklet the store will hand out to children at Christmas. Nobody would blame him for letting it go.
 
-Robert looks down at the pages for a moment. Then he shakes his head.
+The man looks down at his work for a moment. Then he shakes his head.
 
 He says no.
 
 What he finishes that summer will be printed by the million before the year is out. It will make a fortune. And for years, none of that fortune will be his.
 
-You know what he wrote. You have known it by heart since you were about three years old. You just never knew it came from him.
+You know what he wrote. It's a familiar, cherished part of Christmas. You just probably never knew the story behind how it all started.
 
 ## 2. CHANNEL SHOUTOUT (Charles on screen, eight poses)
 
-Welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If this lights up your tree, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I just wanted to say I appreciate you being here for this video! Now, let's get this starty parted!
+But before we get to the story, welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If this lights up your tree, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I can't express how much I appreciate you joining me here. Now, let's get this starty parted!
 
 TITLE CARD: The Saddest Christmas Rags To Riches Story
 
 ## 3. THE BOY
-
-To understand why he said no, we have to go back.
 
 Robert May is born in 1905 and grows up in New Rochelle, New York. And from the start, he is the small one. He is younger than the other kids in his class, and smaller than all of them, and painfully shy.
 
@@ -265,7 +263,7 @@ Every factual line above traces to at least one of these. Quotes are kept short 
 ## Added storytelling details (Draft 2, at Nick's request)
 
 Nick asked for small MrBallen-style physical details that cannot be checked but do not change the story. These are invented, not from a source. None is a quote, a number, a date or a motive that matters to the plot:
-- Cold open: the pages covered in crossed-out pencil; the boss pulling up a chair and keeping his voice low; Robert looking down and shaking his head.
+- Cold open: the pages covered in frantic, crossed-out writing; the boss pulling up a chair and keeping his voice low; Robert looking down and shaking his head.
 - The boy: crossing the floor with his heart pounding.
 - The job: the room full of clattering typewriters; sitting with Evelyn at night.
 - The assignment: walking down the hall half expecting bad news.
