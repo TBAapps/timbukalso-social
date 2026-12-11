@@ -1,0 +1,21 @@
+# History Smalls: standing style rules (set by Nick, Dec 10-11 2026)
+
+Read this before starting any new video.
+
+## Thumbnails
+- A pencil sketch on cream paper with a little colour, and a few handwritten words underlined in red.
+- The picture is an ultra-interesting, over-the-top exaggeration of some aspect of that video's story. Pick what to exaggerate from the story itself.
+- There is no fixed formula. The "small shy hero beside a huge villain" was right for the Rudolph video only, because that hero really was small and shy.
+- One simple gag that reads in a second beats a busy scene. Words big enough to read on a phone.
+- Never the loud cut-out look (solid colour background, sticker figure, huge block capitals). Nick dislikes it.
+- Check every drawing enlarged before sending: spelling, hands, hats, noses, anything drawn twice or in the wrong place.
+
+## Art inside the videos (from video 008 on)
+- Fun cartoons in the same style as the thumbnails: pencil, a little colour, exaggerated and playful. Not the plain realistic sketches of videos 001-007. The older videos stay as they are.
+
+## The host
+- Charles, the guy behind the channel: brand/charles/ (blue hoodie, white cap worn backwards, empty hands). Same voice as the narration.
+- He delivers the channel shoutout near the start of every video, moving through several poses. The shoutout text is in 008-christmas/BUILD-NOTES.md; one silly phrase in it changes every video.
+
+## Story format
+- One story told MrBallen-style: a 30-second cold open, the shoutout and title card, then the story from the beginning, with the key fact held back until the end.
