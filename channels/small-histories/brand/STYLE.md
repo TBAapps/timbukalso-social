@@ -22,3 +22,6 @@ Read this before starting any new video.
 
 ## Logo (Dec 11): options in the sketchbook cartoon style
 Nick asked for the channel logo to be redone in the new style. Four options in brand/logo-sketch/ (Charles with a magnifying glass; a magnifying glass over tiny historical figures; a book with video characters climbing out; hand lettering with a tiny knight). The options sheet shows each as a circle and at 48 px. Each drawing has its own pencil circle with a margin, so the chosen one must be cropped tight to that circle before upload. Waiting on his pick.
+
+## Logos and banners (Dec 11): four matching sets
+Nick liked all four logo options and asked for logos plus matching banners. Final files in brand/: logo-history-smalls-<n>-800.png (800x800, cropped to fill YouTube circle; set 2 keeps its pencil ring) and banner-history-smalls-<n>-2560x1440.png, built by banner-sketch/make_banners.py from the raw drawings. Banner rule: the name and main character must sit inside the middle 1546x423 (phone view); extras may sit in the middle 2560x423 (desktop). The Charles banner uses the second drawing (v2); the first put his face outside the phone area. logo-banner-sets-preview.jpg shows each set as a desktop channel page. Waiting on his pick; he uploads them himself.
