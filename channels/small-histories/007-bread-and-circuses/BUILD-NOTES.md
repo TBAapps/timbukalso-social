@@ -40,3 +40,7 @@ silent after 3.8 s and open3/open4 were fully silent. The pre-delivery check was
 Fix: re-cut open1-4 from _open_original.mp3 (17.44 / 38.59 / 61.68 s), rebuilt the sound track with video.audio(), muxed onto the v2 picture -> "Hunger Games full v3.mp4".
 Check now run (do this on every video before delivery): mean volume of every 30 s window of the final file; none below -32 dB (silent-voice windows read about -40).
 Captions and chapters unchanged. Shorts were not affected (they do not use open1-4).
+
+## Dec 11, 1:23 pm: new thumbnails in the sketchbook style
+Nick: the video is getting reach but a low click-through rate, so he wants an exaggerated thumbnail in the new channel style (pencil on cream paper, a little colour, handwriting underlined in red).
+Four options in thumbnails/: thumb-sketch-1-real-reaping, -2-it-really-happened, -3-bread-and-circuses, -4-minotaur ("where the hunger games began"). Lettering is generated in the picture; each was checked at full size (spelling, hands, stray marks) and the dark page edge was cropped off 1, 2 and 4. None shows a character from the books or films.
