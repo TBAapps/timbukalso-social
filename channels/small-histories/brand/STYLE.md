@@ -36,3 +36,8 @@ Nick liked all four logo options and asked for logos plus matching banners. Fina
 - Three stories under a known name in the title (Hunger Games style) stays as an occasional second format.
 - Test plan: Rudolph is the first video in this format; run two more in the same shape before judging it.
 - Idea bank (unchecked, from memory; verify before scripting): Monopoly / Lizzie Magie; "The Lion Sleeps Tonight" / Solomon Linda; Winnie the Pooh / Harry Colebourn; "Happy Birthday" / the Hill sisters; Barbie / Bild Lilli; Super Mario / the landlord; Frankenstein / the 1815 eruption; Wonder Woman / the lie detector; the marathon's 26.2 miles; Uncle Sam / Samuel Wilson; the teddy bear / Roosevelt; Braille; the word "boycott".
+
+## Storytelling details (Nick, Dec 11)
+Scripts should include small, specific physical details in the MrBallen manner (a shaking hand, where someone sat, what a room sounded like). They may be invented when they cannot be known, as long as they are too minor to matter if wrong. Never invent quotes, numbers, dates, names or anything the plot depends on. List the invented details at the bottom of each script.
+Each video's shoutout swaps in a new silly phrase; 008 uses "If this lights up your tree". "Strums your banjo" has not been used yet.
+Charles's sign-off: "I'm Charles. This is History Smalls. I'll see you in the next one."

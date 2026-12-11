@@ -1,6 +1,6 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 1 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,150 spoken words, roughly 15 minutes with the shoutout and title card.
+SCRIPT, DRAFT 2 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,330 spoken words, roughly 15 minutes with the shoutout and title card.
 
 Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, Gene Autry, or the song's title. Everything else is told in full.
 
@@ -10,11 +10,13 @@ Rule for the whole script until section 14: never say reindeer, deer, nose, red,
 
 Chicago. The summer of 1939.
 
-A man sits at a desk on the advertising floor of Montgomery Ward, looking at a stack of handwritten pages. Days ago, his wife died. He is thirty-four years old. He has a four-year-old daughter at home, and medical bills he cannot pay.
+A man sits at a desk on the advertising floor of Montgomery Ward, looking at a stack of handwritten pages. They are covered in his own pencil, crossed out and written over, and he has not turned one in a long time. Days ago, his wife died. He is thirty-four years old. He has a four-year-old daughter at home, and medical bills he cannot pay.
 
-His boss walks over and, as kindly as he can, makes him an offer. Give me the pages. Somebody else can finish this. Go home.
+His boss walks over, pulls up a chair, and keeps his voice low. As kindly as he can, he makes him an offer. Give me the pages. Somebody else can finish this. Go home.
 
 It is a small job. A free booklet the store will hand out to children at Christmas. Nobody would blame him for letting it go.
+
+Robert looks down at the pages for a moment. Then he shakes his head.
 
 He says no.
 
@@ -24,7 +26,7 @@ You know what he wrote. You have known it by heart since you were about three ye
 
 ## 2. CHANNEL SHOUTOUT (Charles on screen, eight poses)
 
-Welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If that strums your banjo, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I just wanted to say I appreciate you being here for this video! Now, let's get this starty parted!
+Welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If this lights up your tree, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I just wanted to say I appreciate you being here for this video! Now, let's get this starty parted!
 
 TITLE CARD: The Saddest Christmas Rags To Riches Story
 
@@ -34,7 +36,7 @@ To understand why he said no, we have to go back.
 
 Robert May is born in 1905 and grows up in New Rochelle, New York. And from the start, he is the small one. He is younger than the other kids in his class, and smaller than all of them, and painfully shy.
 
-Years later he described what that was like. He would work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
+Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
 But Robert is smart. In 1926 he graduates from Dartmouth College with high honors. He is funny, too. At parties he is known for his limericks and his parodies. And he has a plan for his life. He is going to write the great American novel.
 
@@ -48,11 +50,13 @@ And early in 1936 the family moves to Chicago, where Robert takes a job as a cat
 
 He later summed up that part of his life in one line. He had always hoped to write the great American novel. And instead, he was describing men's white shirts.
 
-Then it gets worse. Evelyn has cancer. It is a long fight, and an expensive one. By the start of 1939, Robert May is thirty-three years old, heavily in debt, and watching his wife get sicker.
+All day, every day, at a desk in a room full of clattering typewriters.
+
+Then it gets worse. Evelyn has cancer. It is a long fight, and an expensive one. By the start of 1939, Robert May is thirty-three years old, heavily in debt, and watching his wife get sicker. He writes about shirts all day, and he sits with her at night.
 
 ## 5. THE ASSIGNMENT
 
-Early that year, his boss calls him in. The boss is a man named H. E. MacDonald, and he runs retail sales.
+Early that year, his boss calls him in. Robert walks down the hall half expecting bad news. The boss is a man named H. E. MacDonald, and he runs retail sales.
 
 Every Christmas, Montgomery Ward buys coloring books and gives them away to the children who come into its stores. This year the company has decided it can save money by making a booklet of its own. So MacDonald wants a story. Something cheerful. An animal story, he says, along the lines of Ferdinand the Bull, the gentle bull from a children's book that had just been made into a cartoon.
 
@@ -72,7 +76,7 @@ The whole story hangs on it.
 
 ## 6. THE PITCH
 
-He takes it to MacDonald. And by Robert's own account, the boss throws up his hands. He says an animal that looks like that would be a monstrosity. He asks if Robert can't come up with something better.
+He takes it to MacDonald, and he stands there while the boss reads. And by Robert's own account, the boss throws up his hands. He says an animal that looks like that would be a monstrosity. He asks if Robert can't come up with something better.
 
 Understand what that means. The boss is not cutting a detail. He is rejecting the one thing that makes the hero an outcast. Without it, there is no story.
 
@@ -82,13 +86,13 @@ And the boss has a reason. For 1939, it is a good one. I'll come back to it.
 
 A different man would drop it. Robert doesn't.
 
-He goes to the art department, to a friend of his, an artist named Denver Gillen, and asks for help. That Saturday, Robert, Gillen, and four-year-old Barbara go to the Lincoln Park Zoo. Gillen sits down and sketches. And what comes off his pencil is no monstrosity. It is alert. It is bouncy. It is cute.
+He goes to the art department, to a friend of his, an artist named Denver Gillen, and asks for help. That Saturday, Robert, Gillen, and four-year-old Barbara go to the Lincoln Park Zoo. Gillen finds a bench, opens his sketch pad, and starts to draw. Barbara stands with her hands on the railing, as close as she is allowed to get. And what comes off his pencil is no monstrosity. It is alert. It is bouncy. It is cute.
 
 Robert carries the drawings back to the office. And they work. The bosses look at the sketches, and they change their minds.
 
 Now he has to write it.
 
-He writes it in verse, on evenings and weekends and in spare minutes at the office. About fifty hours of work in all. And he has a test audience. Every time he finishes a section, he reads it to Barbara. She is four, and she is a tough editor. In one line he used the word stomach. She thought it sounded icky. He changed it to tummy.
+He writes it in verse, on evenings and weekends and in spare minutes at the office. About fifty hours of work in all. And he has a test audience. Every time he finishes a section, he reads it to Barbara. She is four, and she is a tough editor. In one line he used the word stomach. She made a face. She thought it sounded icky. He changed it to tummy.
 
 Then there is the name. Robert writes out a list of possibilities on a sheet of paper. One of them, he decides, sounds too happy. Another sounds too sophisticated. He settles on a third.
 
@@ -104,13 +108,13 @@ And now we are back where we started. The desk. The pages. The boss, offering to
 
 Robert later wrote down why he refused. He said he needed that story now more than ever.
 
-He goes back to work. In late August, he finishes. And on the day it is done, he calls Barbara and her grandparents, Evelyn's mother and father, into the living room. And he reads them the whole thing, start to finish.
+He goes back to work. The same desk. The same pencil. In late August, he finishes. And on the day it is done, he calls Barbara and her grandparents, Evelyn's mother and father, into the living room. Barbara sits on the floor. Her grandparents sit close together on the sofa. And he reads them the whole thing, start to finish. His voice catches once or twice, but he gets to the last line.
 
 He wrote afterward that he could see it in their eyes. The story had done what he hoped it would.
 
 ## 9. THE GIVEAWAY
 
-That Christmas the booklet goes out to Montgomery Ward stores all over the country. Thirty-two pages, a soft cover, free to any child who walks in.
+That Christmas the booklet goes out to Montgomery Ward stores all over the country. Thirty-two pages, a soft cover, free to any child who walks in. They carry it out tucked under their arms.
 
 At the time, a book that sold fifty thousand copies was a best seller.
 
@@ -144,7 +148,7 @@ After eight years, the story he wrote is finally his.
 
 You would think that is the happy ending. Not yet.
 
-Robert goes looking for someone to publish it as a real book. And by his own account, nobody wants it. Why would they? Six million copies are already out there, and every one of them was free.
+Robert goes looking for someone to publish it as a real book. He writes letters. He makes calls. And by his own account, nobody wants it. Why would they? Six million copies are already out there, and every one of them was free.
 
 Finally a small New York publisher named Harry Elbaum, whose company is barely two years old, takes the chance. For Christmas 1947 he prints one hundred thousand hardcover copies and prices them at fifty cents.
 
@@ -204,7 +208,6 @@ And Barbara, the four-year-old who made him change stomach to tummy? Years later
 
 "Rudolph was born when I was five, so I'm his big sister."
 
-[Suggested sign-off, yours to keep, change or cut:]
 I'm Charles. This is History Smalls. I'll see you in the next one.
 
 ---
@@ -258,6 +261,21 @@ Every factual line above traces to at least one of these. Quotes are kept short 
 - **Barbara's age.** She was four when it was written (born late 1934) and turned five around the time it came out, which is what her quote refers to.
 - **Wedding year.** Wikipedia's text says 1928 and its info box says 1927, so the script says "the late 1920s".
 - **The family tie.** The Library of Congress blog has it backwards (it says Marks's sister married May). Wikipedia and the Census Bureau page both say May's sister Margaret married Marks; the script follows those.
+
+## Added storytelling details (Draft 2, at Nick's request)
+
+Nick asked for small MrBallen-style physical details that cannot be checked but do not change the story. These are invented, not from a source. None is a quote, a number, a date or a motive that matters to the plot:
+- Cold open: the pages covered in crossed-out pencil; the boss pulling up a chair and keeping his voice low; Robert looking down and shaking his head.
+- The boy: crossing the floor with his heart pounding.
+- The job: the room full of clattering typewriters; sitting with Evelyn at night.
+- The assignment: walking down the hall half expecting bad news.
+- The pitch: standing there while the boss reads.
+- The zoo: Gillen's bench and sketch pad; Barbara's hands on the railing; Barbara making a face at "stomach".
+- The death: the same desk and pencil; where the family sat for the reading; his voice catching.
+- The giveaway: children carrying the booklet out under their arms.
+- The publishers: letters and calls.
+
+Other Draft 2 changes: the shoutout's silly phrase is "If this lights up your tree"; Charles's sign-off is now final.
 
 ## Left out on purpose
 
