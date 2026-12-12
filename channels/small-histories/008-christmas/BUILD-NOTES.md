@@ -121,3 +121,6 @@
   the planted clue must stay quiet (the pink nose is enough); build the thumbnail on the story's emotional centre and on what the title promises.
   New options: thumb-sketch-8 "he wrote it the summer she died" (grey grieving man by an empty bed, colourful Christmas doodles pouring from his page),
   -9 "she heard it first" (reading to his daughter, empty armchair behind), -10 "he wrote it. they kept it." (father and daughter in the snow outside the store window).
+- 1:55 pm: Nick picked option 8 and asked for a new layout: words in one line across the top, the Christmas stream flowing under them and off the right edge
+  (important things in the top third, so TV viewers see them without scrolling a row). Saved as thumbnails/thumb-sketch-11-summer-she-died-top.png (+ a 1280 px jpg).
+  The model added a full stop after "died"; painted out in code.
