@@ -107,3 +107,6 @@
 - short.py now builds three Shorts (`python3 short.py <1|2|3>`). 2 = "His boss called it a monstrosity" (hook + end of s05a + s05b + s06, 74 s).
   3 = "He wrote it. He did not own it." (hook + s11 from "His name was Sewell Avery", 75 s). Neither names the thing. Hooks: audio/hook_short2.mp3, hook_short3.mp3
   (no timestamps; hook captions are spread by word length). Copies for Buffer in clips/2026-12-12/.
+- 12:29 pm: Nick approved Shorts 2 and 3. Scheduled in Buffer on the History Smalls YouTube channel: Short 2 at 7:00 pm CT Dec 12 (post 6b1d9292f30f22d706e02059,
+  "His boss called it a monstrosity. You know it by heart."), Short 3 at 8:00 am CT Dec 13 (post 6b1d9293466ad54a078419cb, "He wrote it. For eight years he did not own it.").
+  None of the three Short descriptions has a link to the long video yet (URL not given).
