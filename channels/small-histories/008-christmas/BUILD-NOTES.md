@@ -46,3 +46,17 @@
 - RULE: never draw Rudolph himself (protected character), even after the reveal. No reindeer with a red or glowing nose anywhere. The reveal is carried by the handwritten name,
   ordinary zoo deer in Gillen's sketches, a red glow in fog, and Robert's own pink nose. Do not draw Ferdinand the Bull either (use generic picture-book animals).
 - Scene prompt wrapper: "New 16:9 scene in the exact style and with the exact characters of the reference sheets (pencil on cream paper, a little colour, exaggerated cartoon, 1930s). No text or letters. Scene: ..."
+
+## Dec 11, 11:50 pm: BLOCKED on fal credits (account autobk@proton.me is out of credits; batch 2 was rejected, nothing charged)
+- Done and on disk: voice (22 chunks, checked), video.py (new colour engine, tested on the cold open: 0.05 s/frame), shots.py (208 shots, all cues found,
+  average shot 5.4 s, 18.8 min total), prompts.py (scene prompt for every drawing), captions.py -> captions-en.srt, get_art.py, check_audio.py.
+- Drawings in art/: 13 (co_city, co_floor, co_pages, co_photo, co_barbara, co_bills, co_boss, co_hand, co_no, co_press, co_fortune, z_bench, ch_tree) + art/ref sheets.
+  193 still to draw: `python3 prompts.py missing`. `python3 prompts.py batch 16` prints the next 16 as ready-made requests (job index i = i-th name printed).
+- LESSONS from batch 1: (1) the model reuses sheet characters as extras unless told "everyone else is a new invented face" (now in WRAP); (2) Robert's parents must be
+  described as new faces (slim bearded father in a bowler hat, fair-haired mother in lilac); (3) avoid extreme close-ups of Robert before the reveal, his pink nose gets huge;
+  (4) Charles drawings can come back with a grey notebook edge on the left: WRAPC now says "no notebook edge", check each one.
+- To save context: submit two batches of 16, then one wait_for_jobs call with all 32 (index 0-15 for the first, give the second batch indexes 16-31 when submitting);
+  the big result is saved to a file: `python3 get_art.py @<file> name1 ... name32`. wait_for_jobs needs only index, endpoint_id, request_id.
+- x_paper (blank sheet for the big "Rudolph" lettering) and title_card can be made in code instead of generated.
+- Still to do after the art: view every drawing (contact sheets, then enlarge anything doubtful), redo bad ones, title card, render, 30 s loudness windows,
+  speech-to-text check of the final mix (fal-ai/speech-to-text), stills across the whole video, Spanish captions, posting sheet, commit and push.
