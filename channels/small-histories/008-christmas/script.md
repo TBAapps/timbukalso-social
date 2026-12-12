@@ -1,8 +1,8 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 5 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,630 spoken words, roughly 17 minutes with the shoutout and title card.
+SCRIPT, DRAFT 6 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,930 spoken words, roughly 18 minutes with the shoutout and title card.
 
-Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, Gene Autry, or the song's title. Everything else is told in full.
+Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, or the song's title. Gene Autry is named once, as the last line of section 13, at Nick's request. Everything else is told in full.
 
 ---
 
@@ -34,13 +34,13 @@ TITLE CARD: The Saddest Christmas Rags To Riches Story
 
 Robert May was born in 1905 and grew up in New Rochelle, New York. His father owned a lumber company, and the family was comfortable. On paper, he had everything going for him.
 
-At school it was a different story. He was younger than the other kids in his class, and smaller than all of them, and painfully shy. Making friends did not come easily. But he had his intelligence, and it carried him through high school by the age of sixteen.
+At school it was a different story. He was younger than the other kids in his class, smaller than all of them, and painfully shy. Making friends did not come easily. But he had his intelligence, and it carried him through high school by the age of sixteen.
 
 Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
-But Robert was smart. He went to Dartmouth, studied psychology, and graduated in 1926 with high honors. One of the ideas he came across there was new at the time. A doctor in Vienna was arguing that people who are made to feel small spend the rest of their lives trying to make up for it.
+That intelligence took him on to Dartmouth College, where he studied psychology. One idea he came across there was brand new at the time. A doctor in Vienna was arguing that people who are made to feel small spend the rest of their lives trying to make up for it. Robert graduated in 1926 with high honors.
 
-And somewhere along the way, the shy kid found out he could make people laugh. At parties he became known for his limericks and his parodies. And he had a plan for his life. He was going to write the great American novel.
+By then the shy kid had discovered something else about himself. He could make people laugh. Put him at a party and he was the one with the limericks and the parodies. So he left Dartmouth with a plan for his life. He was going to write the great American novel.
 
 ## 4. THE JOB
 
@@ -90,13 +90,13 @@ The whole story hung on it.
 
 ## 6. THE PITCH
 
-He took it to MacDonald, and he stood there while the boss read. And by Robert's own account, the boss threw up his hands. An animal that looked like that, he said, would be a monstrosity. He asked if Robert couldn't come up with something better.
+He took it to MacDonald, and he stood there while the boss read. By Robert's own account, the boss threw up his hands. An animal that looked like that, he said, would be a monstrosity. He asked if Robert couldn't come up with something better.
 
 Understand what that meant. The boss was not cutting a detail. He was rejecting the one thing that made the hero an outcast. Without it, there was no story.
 
 ## 7. THE ZOO
 
-A different man would have dropped it. Robert didn't.
+A different man would have given up. Robert didn't.
 
 He went to the art department, to a friend of his, an artist named Denver Gillen, and asked for help. That Saturday, Robert, Gillen, and Robert's four-year-old daughter went to the Lincoln Park Zoo. Gillen found a bench, opened his sketch pad, and started to draw. Barbara stood with her hands on the railing, as close as she was allowed to get. And what came off Gillen's pencil was no monstrosity. It was alert. It was bouncy. It was cute.
 
@@ -120,9 +120,13 @@ And now we are back where we started. The desk. The pages. The boss, offering to
 
 Robert later wrote down why he refused. He said he needed that story now more than ever.
 
-He went back to work. The same desk. The same pencil. In late August, he finished. And on the day it was done, he called Barbara and her grandparents, Evelyn's mother and father, into the living room. Barbara sat on the floor. Her grandparents sat close together on the sofa. And he read them the whole thing, start to finish. His voice caught once or twice, but he got to the last line.
+He went back to work. The same desk. The same pencil. In late August, he wrote the last line.
 
-He wrote afterward that he could see it in their eyes. The story had done what he hoped it would.
+On the day it was done, he called Barbara and her grandparents, Evelyn's mother and father, into the living room. It had been about a month since they lost her, and the house was still too quiet. Barbara settled on the rug at his feet. Her grandparents sat close together on the sofa. Robert stood in front of them with the pages in both hands, and the pages were not quite steady.
+
+Then he read them the whole thing, start to finish. His voice caught once or twice. He kept going. Somewhere in the middle, Barbara stopped fidgeting. By the last line she was up on her knees, and her grandmother was smiling with wet eyes.
+
+He wrote afterward that he could see it in their eyes. The story had done what he hoped it would. For a few minutes, a family that had spent the whole summer grieving was somewhere else, cheering for a little outcast who wins in the end. Robert had needed that story. It turned out they did too.
 
 ## 9. THE GIVEAWAY
 
@@ -148,13 +152,25 @@ It couldn't. The rights belonged to the company, not to the man who wrote it.
 
 ## 11. THE GIFT
 
-The man who ran Montgomery Ward was named Sewell Avery, and he was known as a tough businessman. But a vice president named Wilbur Norton, who knew what Robert had been through, pushed for him.
+So the question went all the way up to the man who ran Montgomery Ward. His name was Sewell Avery, and he was not known for giving things away.
 
-And Avery did something companies do not do.
+Avery was one of the most stubborn businessmen in America. Two years earlier, in a wartime fight with the government, he had been ordered out of his own office. He refused. He stayed in his chair until two soldiers picked him up and carried him out of the building, with his arms folded across his chest. The photograph ran on front pages all over the country.
 
-On January 1, 1947, Montgomery Ward signed the copyright over to Robert May. Free and clear. To this day, nobody has fully explained why.
+That was the man who owned Robert's story.
 
-After eight years, the story he wrote was finally his.
+But Robert had a friend upstairs. A vice president named Wilbur Norton knew what Robert had been through, and he went to Avery and made the case.
+
+All Robert could do was wait. He was forty-one years old. He was still at Montgomery Ward, still writing catalog copy, and still paying off the bills from Evelyn's illness.
+
+Then the answer came down. Avery was not offering a bonus. He was not offering a share.
+
+As of January 1, 1947, Montgomery Ward signed the entire copyright over to Robert May. Free and clear.
+
+Robert read it twice to be sure.
+
+To this day, nobody has fully explained why Avery did it.
+
+After eight years, the story Robert wrote was finally his.
 
 ## 12. THE PUBLISHERS
 
@@ -164,7 +180,7 @@ Robert went looking for someone to publish it as a real book. He wrote letters. 
 
 Finally a small New York publisher named Harry Elbaum, whose company was barely two years old, took the chance. For Christmas 1947 he printed one hundred thousand hardcover copies and priced them at fifty cents.
 
-They sold.
+Every last one of them sold.
 
 ## 13. THE SONG
 
@@ -184,6 +200,8 @@ On June 27, 1949, in a studio in Hollywood, he did. His bandleader's wife said l
 
 Marks said he thought it would be a mild hit.
 
+The singing cowboy's name was Gene Autry.
+
 ## 14. THE REVEAL
 
 By Christmas week, 1949, it was the number one record in America.
@@ -202,11 +220,9 @@ The little animal was a reindeer. The thing in the middle of his face, the thing
 
 And that is why the boss threw up his hands. In 1939, a big red nose meant one thing to a grown-up. It meant a man who drank too much. Montgomery Ward was not sure it wanted that on the cover of a children's Christmas book. It took Denver Gillen's sketches of the deer at the zoo to change their minds.
 
-The singing cowboy was Gene Autry.
-
 And the idea itself? In one telling, Robert said it came to him at his office window, watching the fog roll in off Lake Michigan. Then he had it. A nose bright enough to shine through fog like a spotlight.
 
-Rudolph the Red-Nosed Reindeer is not an old legend. He did not exist before 1939. He was invented on evenings and weekends, for a free department store booklet, by a small, shy man in Chicago who was losing his wife. A man who took his own childhood and wrote it again. Only this time, the kid nobody wanted turns out to be the one everybody needs.
+Rudolph the Red-Nosed Reindeer is not an old legend. He did not exist before 1939. He was invented on evenings and weekends, for a free department store booklet, by a small, shy man in Chicago who was losing his wife. A man who took the hardest parts of his own childhood and turned them into a story. Only this time, the kid nobody wanted turns out to be the one everybody needs.
 
 ## 15. THE BUTTON
 
@@ -216,11 +232,11 @@ Rudolph made him millions of dollars. It took care of his family for the rest of
 
 Robert May died in 1976.
 
-And Barbara, the four-year-old who made him change stomach to tummy? Years later, she put it like this.
+And Barbara, the four-year-old girl who helped make sure the story was perfect? Years later, she put it like this.
 
 "Rudolph was born when I was five, so I'm his big sister."
 
-I'm Charles. This is History Smalls. I'll see you in the next one.
+If you made it to the end of the story, you deserve all the Christmas cookies you can eat! And if you liked this one, check out my other stories. Turn on notifications so you can catch the next Smalls story! See you in the next one!
 
 ---
 
@@ -302,8 +318,15 @@ Other Draft 2 changes: the shoutout's silly phrase is "If this lights up your tr
 - "Monstrosity" is real: it is the word May himself reported in Family Weekly, Dec 22 1963.
 - Removed all narrator asides that tease what is being held back ("I am not going to tell you which one", "I'll come back to it", "I'll tell you what is written on it"). This is now a standing rule in brand/STYLE.md.
 
+## Draft 6 (Nick's notes on the full read, Dec 11)
+- Part 11 rebuilt as a scene. New checked facts: on April 27, 1944, in a wartime dispute with the government, Avery refused to leave his office and two soldiers carried him out, arms crossed over his chest; the photo ran on front pages (Wikipedia "Sewell Avery"; Lawfare; National WWII Museum; History.com). The transfer took effect January 1, 1947; Norton encouraged it (Wikipedia, "Robert L. May"). No source says how May was told, so "the answer came down" and "Robert read it twice to be sure" are invented staging, as is "All Robert could do was wait".
+- Part 8 reading scene: invented details are the quiet house, Barbara on the rug and later up on her knees, the unsteady pages, the grandmother smiling with wet eyes. May only wrote that he could see in their eyes that the story did what he had hoped; he did not say what the hope was. The line about a grieving family cheering for the outcast is the narrator's reading, not May's words.
+- Part 3: "Put him at a party" keeps the NPR fact (limericks and parodies) without tying it to a date.
+- Gene Autry is now named at the end of part 13 and removed from part 14.
+- New closing lines are Nick's.
+
 ## Left out on purpose
 
 - The popular version in which he invents the story at his daughter's bedside to explain her mother's illness. It was a work assignment.
-- His salary, anything about Sewell Avery beyond this story, and the claim that only the Bible had been printed in larger numbers. None of these was confirmed well enough to say out loud.
+- His salary, and the claim that only the Bible had been printed in larger numbers. None of these was confirmed well enough to say out loud.
 - Any line of the song or the poem.

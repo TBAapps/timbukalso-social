@@ -48,3 +48,6 @@ Shoutout wording updated by Nick (Dec 11): it opens "But before we get to the st
 Never have the narrator step out of the story to announce that something is being held back or will come later ("I am not going to tell you which one. Not yet.", "I'll come back to it", "I'll tell you before we are done"). Withhold by simply not saying it.
 Scripts are told in past tense; present tense only for a scene we are standing inside, such as the cold open.
 Build the emotional connection to the people before the loss: show the joy of love and family against the struggle, not only a list of events.
+
+Charles's closing (Nick, Dec 11) replaces the earlier sign-off: a line tied to the video ("If you made it to the end of the story, you deserve all the Christmas cookies you can eat!"), then "And if you liked this one, check out my other stories. Turn on notifications so you can catch the next Smalls story! See you in the next one!"
+Big moments get a scene with physical detail, not a flat summary.
