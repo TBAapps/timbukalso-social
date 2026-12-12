@@ -6,6 +6,7 @@ Read this before starting any new video.
 - A pencil sketch on cream paper with a little colour, and a few handwritten words underlined in red.
 - The picture is an ultra-interesting, over-the-top exaggeration of some aspect of that video's story. Pick what to exaggerate from the story itself.
 - There is no fixed formula. The "small shy hero beside a huge villain" was right for the Rudolph video only, because that hero really was small and shy.
+- Build it on the story's emotional centre and on what the title promises (Nick, Dec 12). The planted clue stays quiet: on the Rudolph video a red glow was too obvious, the hero's pink nose was enough.
 - One simple gag that reads in a second beats a busy scene. Words big enough to read on a phone.
 - Never the loud cut-out look (solid colour background, sticker figure, huge block capitals). Nick dislikes it.
 - Check every drawing enlarged before sending: spelling, hands, hats, noses, anything drawn twice or in the wrong place.

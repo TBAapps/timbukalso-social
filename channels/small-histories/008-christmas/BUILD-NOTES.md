@@ -117,3 +117,7 @@
   planted clue is a red glow): thumb-sketch-5 "his boss hated it" (boss dunks the page in a bin that glows red), -6 "that's mine" (soldiers carry the tycoon out in his
   chair, he hugs a glowing booklet), -7 "the saddest summer" (Robert crying over a glowing page, his daughter beside him). A fourth idea ("6 million copies. paid $0",
   empty pockets and a wave of booklets) was declined by the image model's content filter; not retried. Waiting for Nick's pick.
+- 1:50 pm: Nick on options 5-7: "the red glow has gotten too obvious. Look at the focal points of the story, the emotional spots and the title." Lesson for STYLE:
+  the planted clue must stay quiet (the pink nose is enough); build the thumbnail on the story's emotional centre and on what the title promises.
+  New options: thumb-sketch-8 "he wrote it the summer she died" (grey grieving man by an empty bed, colourful Christmas doodles pouring from his page),
+  -9 "she heard it first" (reading to his daughter, empty armchair behind), -10 "he wrote it. they kept it." (father and daughter in the snow outside the store window).
