@@ -234,12 +234,13 @@ def part(i, n, out):
 
 
 def audio(out):
+    # the raw mix measures about -24 LUFS; YouTube plays at -14 and never turns a quiet video up, so lift it 8.5 dB into a limiter (about -15.5 LUFS, peaks at -1 dB)
     ins = []; filt = []; n = len(CLIPS)
     for i, k in enumerate(CLIPS):
         ins += ['-i', HERE + f'audio/{k}.mp3']; filt.append(f'[{i}:a]adelay={int(OFF[k] * 1000)}|{int(OFF[k] * 1000)}[v{i}]')
     ins += ['-stream_loop', '5', '-i', HERE + 'audio/music.mp3']
     filt.append(f'[{n}:a]atrim=0:{END:.2f},volume=0.12,afade=t=in:d=2,afade=t=out:st={END - 5:.2f}:d=5[m]')
-    filt.append(''.join(f'[v{i}]' for i in range(n)) + f'[m]amix=inputs={n + 1}:normalize=0:duration=longest,alimiter=limit=0.95[a]')
+    filt.append(''.join(f'[v{i}]' for i in range(n)) + f'[m]amix=inputs={n + 1}:normalize=0:duration=longest,volume=8.5dB,alimiter=limit=0.89:attack=4:release=60:level=disabled[a]')
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 

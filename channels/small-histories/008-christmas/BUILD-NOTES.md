@@ -68,3 +68,21 @@
   modern tower in the 1936 skyline), a_dream (first try drew grey-haired Robert). d_ghost was still generating: request 01a268c3-d64b-7ef2-8180-bbe59164a523.
   Next to draw, in shot order: v_bed ... (run `python3 prompts.py missing`). Use sheet A alone for 1939 scenes, sheet B (Older Robert, Avery, Norton, Virginia, Marks, Cowboy)
   for 1946 onward. Grandparents: white-haired grandmother in a grey dress, grandfather with a white moustache and cardigan.
+
+## Dec 12: finished, v1 rendered
+- All 208 drawings are in art/ (generated in batches G to N; job ids in art/jobs.txt). Redone after viewing: v_desk, r_call, x_window, x_aha, f_small (Robert came out child-size; fixed by
+  saying "a grown man of 34 ... adult proportions"), v_last and m_moths-style close-ups (v_last redone as a hand only), r_tear (grey hair), m_war (scribble on a shop sign),
+  u_sold (bystanders looked like Robert), x_charm (the deer sketch came out as a spotted cartoon fawn; redone as a lifelike deer study). First versions are in art/rejected/.
+- title_card.png is made by make_title.py on a drawn holly border (art/ref/title_bg.png). x_paper.png is a drawn blank page; the name on it is a tag from shots.py.
+- ch_tree.png had a notebook edge down the left side; cropped 6.5% off and rescaled.
+- Engine trap: video.build() appends to S every time it runs, and Renderer() calls it. Calling build() and then sheet() doubles the shot list and gives nonsense frames.
+  For a spot check, call build() once and then set video.build = lambda: None before sheet().
+- Render: `python3 video.py render`, about 13 minutes on two cores, 1920x1080 at 30 fps, 651 MB.
+- Checks on the finished file: stills every 19 s (all drawings present, tags readable, nothing blank); tag frames for all 67 tagged shots; 30 s loudness windows all within
+  1.5 dB of each other; longest quiet stretch is the 3.8 s fade at the very end; speech-to-text of the final mix (fal-ai/wizper; fal-ai/speech-to-text returned a 410)
+  matches the script sentence for sentence, first word at 0.4 s.
+- Loudness: the raw mix measured -24.1 LUFS, which is 10 dB under YouTube's playback level (YouTube turns loud videos down but never turns quiet ones up).
+  audio() now adds 8.5 dB into a limiter: the file measures -15.6 LUFS. The 007 Hunger Games video already on the channel measures -23.7 LUFS, the same fault.
+- The voice says "Heymann" close to "Hyman", and "Rollo" as "Rolo". Not checked by ear.
+- Spanish: es_text.py (one line per sentence) + captions_es.py -> captions-es.srt, 346 cues. Posting sheet: youtube-post.md.
+- Not done: Shorts for this video (waiting for Nick's publish time).
