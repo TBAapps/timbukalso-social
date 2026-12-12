@@ -96,3 +96,9 @@
 - End card: Renderer.watch_next() writes a "watch next" note and draws a pencil box (BOX in video.py) on the right, as in the older videos; the rest of the card is unchanged.
 - Render settings now crf 23, preset faster, maxrate 3000k, so the file comes out under the 500 MB chat limit in one pass (392 MB). Output name is now v2.
 - Posting sheet times corrected: the name is first said and shown at 16:13; "What he wrote" chapter starts 15:38.
+
+## Dec 12, 12:15 pm: long video live; Short 1 built
+- short.py: vertical 1080x1920, 84 s. New hook recording audio/hook_short1.mp3 ("You have known this Christmas story your whole life. But you have never heard how it
+  was written.", Bill, same settings, request 01a26b76-dbf5-7580-bc83-5e7c2298ee7f) + the whole cold open (s01) + a 4 s end card ("Watch the full story on History Smalls").
+  It never names the thing. Heading, panning drawing window, word captions kept above the Shorts buttons. Same loudness lift as the long video.
+- Not scheduled anywhere yet: waiting for Nick to approve it and give a time.
