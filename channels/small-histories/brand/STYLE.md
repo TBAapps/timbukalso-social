@@ -8,6 +8,7 @@ Read this before starting any new video.
 - There is no fixed formula. The "small shy hero beside a huge villain" was right for the Rudolph video only, because that hero really was small and shy.
 - Build it on the story's emotional centre and on what the title promises (Nick, Dec 12). The planted clue stays quiet: on the Rudolph video a red glow was too obvious, the hero's pink nose was enough.
 - Put the words and the most eye-catching part in the top third (Nick, Dec 12): on a TV the lower part of a thumbnail row can be cut off until the viewer scrolls.
+- Export at exactly 16:9 (1920x1080). The image model's "16:9" is 2752x1536, a little too wide, and YouTube adds a thin black bar unless it is cropped.
 - One simple gag that reads in a second beats a busy scene. Words big enough to read on a phone.
 - Never the loud cut-out look (solid colour background, sticker figure, huge block capitals). Nick dislikes it.
 - Check every drawing enlarged before sending: spelling, hands, hats, noses, anything drawn twice or in the wrong place.

@@ -124,3 +124,4 @@
 - 1:55 pm: Nick picked option 8 and asked for a new layout: words in one line across the top, the Christmas stream flowing under them and off the right edge
   (important things in the top third, so TV viewers see them without scrolling a row). Saved as thumbnails/thumb-sketch-11-summer-she-died-top.png (+ a 1280 px jpg).
   The model added a full stop after "died"; painted out in code.
+- 1:55 pm: the image model's 16:9 is 2752x1536 (1.792), slightly wider than true 16:9, so YouTube showed a thin black bar. Thumbnails must be cropped to exactly 16:9 before sending: thumb-sketch-11-...-1920x1080.png is the upload file.
