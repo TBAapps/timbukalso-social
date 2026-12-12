@@ -1,0 +1,97 @@
+# Mystery Smalls: start here
+
+Written Dec 12 2026 by the History Smalls producer session, for the Mystery Smalls Video Producer.
+Mystery Smalls is Nick's second faceless YouTube channel: true crime and mysteries, made the same way as
+History Smalls. This file is everything learned on History Smalls that carries over. Keep it current.
+
+## Read first, in this order
+1. `channels/RULES.md` (production rules for all long-form channels)
+2. `channels/small-histories/brand/STYLE.md` (Nick's standing style rules; they apply here unless he says otherwise)
+3. `channels/small-histories/008-christmas/BUILD-NOTES.md` (a full video from idea to Shorts, with every mistake and fix)
+4. This folder's `NOTES.md` once it exists (decisions and Nick's feedback for this channel)
+
+## Not decided yet (ask Nick; do not assume)
+- The first case. Nick suggested JonBenet Ramsey; the History Smalls producer advised against it as a first video
+  (child victim limits ads, active investigation with no ending, living people never charged, tone). Offered
+  instead: the Somerton Man, the Gardner Museum heist, D.B. Cooper. Nick has not picked.
+- The host: whether Charles appears here too or the channel gets its own character, and the shoutout wording.
+- The look: same sketchbook cartoon style, or a variation (darker paper, a different accent colour).
+- The channel itself: not created yet, not connected to Buffer, no logo or banner.
+- Schedule. Nick wants to test one video first and see how production goes.
+
+## What Nick expects (standing rules)
+- He is the director and approves each stage. Nothing is posted for him unless he asks for that specific post.
+  He uploads long videos and thumbnails himself in YouTube Studio; he gives the publish time and the producer
+  schedules the Shorts in Buffer.
+- Never fake his voice. No emojis. No sound effects. Direct, practical answers.
+- Ask before big batches of paid generation, but cost must never limit quality or length.
+- Show small tests early. Read files before changing them.
+- After each session: update the notes, commit as Claude, push.
+
+## The process, stage by stage (stop for his approval at each)
+1. Research notes with sources; mark where sources disagree.
+2. Plain chronological baseline of the story.
+3. Twist layout: the beats, what is held back, when viewers may guess.
+4. Title and thumbnail.
+5. Full script, past tense, with a sources table and a list of invented small details at the bottom.
+6. Build: voice, drawings, video, checks.
+7. Captions (English and Spanish), posting sheet with chapters, three Shorts each with its own spoken hook.
+
+## Story rules that carry over
+- MrBallen structure: 30-second cold open, host shoutout and title card, then the story from the beginning,
+  with the key fact held until the end. The title never names the thing held back.
+- Choose a case for its ending. No payoff, no video.
+- Small invented physical details are allowed if too minor to matter. Never invent quotes, numbers, dates, names.
+- No narrator asides that tease what is being held back. Big moments get a scene. Build feeling for the people
+  before the loss.
+- Target 12 to 20 minutes, longer only if it stays gripping.
+
+## Extra rules for true crime (checked Dec 12 2026)
+- Every fact real and sourced. A fabricated "true crime" channel was terminated by YouTube.
+- Never have a victim speak or be recreated realistically. YouTube strikes AI content that realistically
+  simulates deceased minors or victims describing their deaths. Real people are drawn as generic cartoon faces.
+- Keep it non-graphic: no gore in art, title or thumbnail. Coverage of deaths with little or no violence shown
+  can earn ads; mass shootings and terrorist attacks are excluded; a focus on child abuse is not fully monetised.
+- Living people never charged are not presented as guilty. Prefer solved cases, old cases, heists, cons,
+  disappearances and mysteries. Tone down the silliness when a real victim is involved.
+- The channel must not look like a template farm: original script, original art, a real host.
+- Test the voice early on the most violent passage; the voice model can refuse content.
+- AI-use question on upload: No, as on History Smalls; the description discloses the AI voice and drawings.
+  Re-check this against YouTube's current disclosure rules before the first upload.
+
+## Tools and settings
+- Voice: fal `fal-ai/elevenlabs/tts/eleven-v4`, input `{text, voice:"Bill", stability:0.35, timestamps:true}`.
+  Nick picked Bill for History Smalls; confirm he wants the same voice here.
+- Drawings: fal `google/nano-banana-2.1/edit` with reference images, `aspect_ratio:"16:9"`, `resolution:"2K"`.
+  Prompt lessons: state adult age and proportions for adults; "Only the characters I name come from the sheet";
+  do not end a lettering prompt with a full stop. Check every drawing enlarged.
+- fal jobs: `submit_jobs` (up to 16), `wait_for_jobs` (up to 32). Large results are saved to a file; parse it.
+- Transcript check: `fal-ai/wizper` with a public URL. (`fal-ai/speech-to-text` is gone.)
+- Music at low level under the voice. Final mix about -15.6 LUFS: raw voice is about -24, so add
+  `volume=8.5dB,alimiter=limit=0.89:attack=4:release=60:level=disabled`.
+- Render: crf 23, preset faster, maxrate 3000k keeps an 18-minute video under 400 MB (chat limit 500 MB).
+- Thumbnails: export exactly 1920x1080 JPG under 2 MB. Words and the eye-catching part in the top third.
+- Buffer: upload by public URL (push clips to `clips/<date>/` and use the raw GitHub link), then create the post
+  with YouTube type short, category 24, public, not made for kids.
+
+## The engine
+Copy these from `channels/small-histories/008-christmas/` into the new video's folder and adapt them:
+`narration.py`, `make_narration.py`, `fetch_audio.py`, `check_audio.py` (voice); `prompts.py`, `get_art.py` (art);
+`shots.py`, `video.py` (`python3 video.py check|sheet|render|audio`); `make_title.py`; `captions.py`,
+`captions_es.py`, `es_text.py`; `short.py` (vertical Shorts, `python3 short.py <n> [sheet]`).
+Trap: `build()` in video.py appends each time it is called; for spot checks call it once and then stub it.
+Video files are not committed (gitignored).
+
+## Checks before Nick sees a video
+- `video.py check` shows no bad cues; contact sheet stills viewed every 15 to 20 seconds.
+- No empty screens, no scene held past about 15 seconds, zooms land on the subject.
+- A drawing of a named real place is a real view of that place.
+- Transcript of the final mix matches the script; loudness measured.
+- Shorts: spoken hook, and the story never starts with "he" when someone else was named last.
+
+## Housekeeping
+- Folder per video: `channels/mystery-smalls/001-<slug>/`. Brand files in `channels/mystery-smalls/brand/`.
+- Commit: `git -c user.name=Claude -c user.email=noreply@anthropic.com commit`, then
+  `git -c user.name=Claude -c user.email=noreply@anthropic.com pull -q --rebase origin main` and
+  `git -c push.negotiate=true push -q origin main`.
+- Finished files can be saved to Nick's computer when his desktop app is connected; ask which folder.
