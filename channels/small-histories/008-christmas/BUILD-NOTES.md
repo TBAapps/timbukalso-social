@@ -113,3 +113,7 @@
 - 1:20 pm: Short 2 v2 (Nick): new opening recording audio/hook_short2.mp3 + .json ("It is one of the most beloved Christmas characters ever. But a department store
   manager called it a monstrosity. Robert invented a little animal. Then he needed the reason. Why did the others laugh at him?"), then s05b and s06 from the long video.
   The first take is kept as audio/hook_short2_v1.mp3. Moved to 5:00 pm CT tonight.
+- 1:30 pm: Nick finds the HO NO NO thumbnail not interesting enough. Three new sketch options (style reference: thumb-sketch-1; lettering drawn in the picture; the
+  planted clue is a red glow): thumb-sketch-5 "his boss hated it" (boss dunks the page in a bin that glows red), -6 "that's mine" (soldiers carry the tycoon out in his
+  chair, he hugs a glowing booklet), -7 "the saddest summer" (Robert crying over a glowing page, his daughter beside him). A fourth idea ("6 million copies. paid $0",
+  empty pockets and a wave of booklets) was declined by the image model's content filter; not retried. Waiting for Nick's pick.
