@@ -34,4 +34,10 @@ for k in V.CLIPS:
         if cue and (ln > 78 or (cue[-1][0][-1] in '.?!"' and ln > 30) or (cue[-1][0][-1] in ',:;' and ln > 56)): flush()
         cue.append(w)
     flush()
+# no caption may run past the start of the next one
+import re as _re
+def _sec(x): h, m, r = x.split(':'); return int(h) * 3600 + int(m) * 60 + float(r.replace(',', '.'))
+for i in range(len(out) - 1):
+    a = out[i].split('\n'); b0 = out[i + 1].split('\n')[1].split(' --> ')[0]; s0, e0 = a[1].split(' --> ')
+    if _sec(e0) > _sec(b0) - 0.02: a[1] = s0 + ' --> ' + ts(_sec(b0) - 0.02); out[i] = '\n'.join(a)
 open(HERE + 'captions-en.srt', 'w').write('\n'.join(out)); print(n, 'captions; last ends', out[-1].split('\n')[1])
