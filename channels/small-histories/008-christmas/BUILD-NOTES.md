@@ -30,3 +30,19 @@
 - Dec 11 12:15 am: Nick picked Charles sheet B. LOCKED as the host. Individual poses cut to brand/charles/poses/charles-1-wave.png ... charles-8-fist-pump.png (cut_poses.py), checked on a contact sheet: all eight whole, one bill each, no neighbours bleeding in. Still open: which sketch thumbnail (thumb-sketch-1..4), then the script.
 - Dec 11 12:28 am: Nick picked thumbnails thumb-sketch-2 (buried under the paper mountain) and thumb-sketch-1 (holding the paper cloud); use both, for a thumbnail test. He asked for the full script with nothing unverified.
 - script.md DRAFT 1 written: 15 sections, the reveal held to section 14, sources table, a list of where sources disagree, and what was left out. Checked by script that none of the withheld words (reindeer, deer, nose, red, Santa, sleigh, Rudolph, Autry) appears before section 14. Voice test: the cold open, the death lines and the "drank too much" line all generated with no refusal. Waiting on Nick's read.
+
+## Dec 11, 11:05 pm: PRODUCTION STARTED (Nick: "go for it", wants a finished product)
+- Script is draft 7 (script.md). make_narration.py -> narration.py (22 chunks: s01 ... s15, close). Voice done for all 22: audio/<chunk>.mp3 + .json
+  (Bill, eleven-v4, stability 0.35, timestamps). fetch_audio.py saves them from saved wait_for_jobs result files; large results must be read 1-2 jobs at a time.
+- check_audio.py: timing text matches the script for every chunk; no silent stretches; total voice 1091 s (18.2 min). Four single short words ("it.", "up") flagged
+  as quiet are alignment noise, not dropouts.
+- Art plan: full-frame colour cartoons (pencil on cream paper, thumbnail style), new renderer in 008-christmas/video.py (the old engine only draws grey pencil).
+  Characters kept consistent with a reference sheet passed to fal endpoint google/nano-banana-2.1/edit (image_urls, aspect_ratio 16:9, resolution 2K).
+  Nothing in the art before part 14 may show a reindeer, antlers, a red nose, Santa or a sleigh.
+- Speech check on the final mix: fal-ai/speech-to-text (audio_url) can transcribe it; the file has to be reachable by URL (commit to the public repo).
+- Character sheets (art/ref/cast-a.png: Robert, Evelyn, Barbara, MacDonald, Gillen; cast-b.png: Boy Robert, Older Robert, Avery, Norton, Virginia, Marks, Cowboy).
+  fal URLs used as references: A https://v3b.fal.media/files/b/0ab61587/1I7QT0Aok-CMoiSyHiGWQ_91qpZf0m.png  B https://v3b.fal.media/files/b/0ab61587/-3HS3DK_mTPige_JpMwsK_2uIDbECU.png
+  (if they expire use the raw GitHub URLs of art/ref/cast-a.png and cast-b.png). Charles reference: raw GitHub URL of brand/charles/charles-pose-sheet-B-clean.png.
+- RULE: never draw Rudolph himself (protected character), even after the reveal. No reindeer with a red or glowing nose anywhere. The reveal is carried by the handwritten name,
+  ordinary zoo deer in Gillen's sketches, a red glow in fog, and Robert's own pink nose. Do not draw Ferdinand the Bull either (use generic picture-book animals).
+- Scene prompt wrapper: "New 16:9 scene in the exact style and with the exact characters of the reference sheets (pencil on cream paper, a little colour, exaggerated cartoon, 1930s). No text or letters. Scene: ..."
