@@ -17,8 +17,10 @@ SHORTS = {
  '1': ("You have known this Christmas story your whole life. But you have never heard how it was written.",
        [0.0, .32, .48, .84, 1.16, 1.44, 1.92, 2.4, 2.64, 3.6, 3.76, 3.96, 4.16, 4.64, 4.88, 5.04, 5.2, 5.56],
        'x_carol', ('The saddest', 'Christmas story'), [('s01', None, None)], 'The Saddest Christmas Story short 1.mp4'),
- '2': ("A department store boss once looked at one of the most loved Christmas characters ever written, and called it a monstrosity.", None,
-       'a_boss', ('His boss called it', 'a monstrosity'), [('s05a', 'He invented a little animal', None), ('s05b', None, None), ('s06', None, None)],
+ # 2, v2 (Nick, Dec 12): his hook wording, and the story starts "Robert invented" (not "He") because the only person named so far is the manager.
+ #    One new recording covers the hook and those first three sentences; its timings are in audio/hook_short2.json.
+ '2': ("It is one of the most beloved Christmas characters ever. But a department store manager called it a monstrosity. Robert invented a little animal. Then he needed the reason. Why did the others laugh at him?", None,
+       [('', 'a_boss'), ('Robert invented', 'a_hide'), ('Why did the others', 'a_laugh')], ('His boss called it', 'a monstrosity'), [('s05b', None, None), ('s06', None, None)],
        'The Saddest Christmas Story short 2 monstrosity.mp4'),
  '3': ("The man who wrote one of the most loved Christmas stories of all time did not own it. This man did.", None,
        'm_owned', ('He wrote it.', 'He did not own it.'), [('s11', 'His name was Sewell Avery', None)],
@@ -31,13 +33,18 @@ ease = lambda t: 0.0 if t <= 0 else 1.0 if t >= 1 else t * t * (3 - 2 * t)
 
 # ---- clock: the hook, then each stretch of the long video's narration
 HOOKF = HERE + f'audio/hook_short{NAME}.mp3'; HDUR = dur(HOOKF)
-hw = HOOK.split()
-if HTIMES is None:                                                            # no timings for this hook: spread the words over it by length
+hw = HOOK.split(); HJ = HERE + f'audio/hook_short{NAME}.json'
+if HTIMES is None and os.path.exists(HJ):                                     # word times from the recording's own timings
+    raw = json.load(open(HJ)); ht = ''.join(c for s in raw for c in s['characters']); hs = [t for s in raw for t in s['character_start_times_seconds']]
+    HTIMES = []; i = 0
+    for w in hw: i = ht.index(w, i); HTIMES.append(hs[i]); i += len(w)
+    hook_t = lambda phrase: hs[ht.index(phrase)]
+elif HTIMES is None:                                                          # no timings for this hook: spread the words over it by length
     tot = sum(len(w) + 1 for w in hw); acc = 0; HTIMES = []
     for w in hw: HTIMES.append(0.05 + (HDUR - 0.5) * acc / tot); acc += len(w) + 1
 WORDS = list(zip(hw, HTIMES))
 from shots import SHOTS
-SH = [(0.0, HIMG, None)]; PLAN = []; _t = HDUR + 0.35
+SH = [(0.0, HIMG, None)] if isinstance(HIMG, str) else [(hook_t(ph) - 0.25 if ph else 0.0, im, None) for ph, im in HIMG]; PLAN = []; _t = HDUR + 0.35
 for k, a, b in SEGS:
     raw = json.load(open(HERE + f'audio/{k}.json'))
     TEXT = ''.join(c for s in raw for c in s['characters']); STARTS = [t for s in raw for t in s['character_start_times_seconds']]

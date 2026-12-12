@@ -110,3 +110,6 @@
 - 12:29 pm: Nick approved Shorts 2 and 3. Scheduled in Buffer on the History Smalls YouTube channel: Short 2 at 7:00 pm CT Dec 12 (post 6b1d9292f30f22d706e02059,
   "His boss called it a monstrosity. You know it by heart."), Short 3 at 8:00 am CT Dec 13 (post 6b1d9293466ad54a078419cb, "He wrote it. For eight years he did not own it.").
   None of the three Short descriptions has a link to the long video yet (URL not given).
+- 1:20 pm: Short 2 v2 (Nick): new opening recording audio/hook_short2.mp3 + .json ("It is one of the most beloved Christmas characters ever. But a department store
+  manager called it a monstrosity. Robert invented a little animal. Then he needed the reason. Why did the others laugh at him?"), then s05b and s06 from the long video.
+  The first take is kept as audio/hook_short2_v1.mp3. Moved to 5:00 pm CT tonight.
