@@ -14,10 +14,13 @@ History Smalls. This file is everything learned on History Smalls that carries o
 - The first case. Nick suggested JonBenet Ramsey; the History Smalls producer advised against it as a first video
   (child victim limits ads, active investigation with no ending, living people never charged, tone). Offered
   instead: the Somerton Man, the Gardner Museum heist, D.B. Cooper. Nick has not picked.
-- The host: whether Charles appears here too or the channel gets its own character, and the shoutout wording.
-- The look: same sketchbook cartoon style, or a variation (darker paper, a different accent colour).
+  Dec 12: Nick asked for a list of ten; see `case-shortlist.md`. Still waiting on his pick.
+- The shoutout wording for this channel.
 - The channel itself: not created yet, not connected to Buffer, no logo or banner.
 - Schedule. Nick wants to test one video first and see how production goes.
+
+Decided Dec 12 2026 (Nick): the host is Charles, same as History Smalls; the look is the same sketchbook cartoon
+style; the voice is Bill.
 
 ## What Nick expects (standing rules)
 - He is the director and approves each stage. Nothing is posted for him unless he asks for that specific post.
@@ -61,7 +64,7 @@ History Smalls. This file is everything learned on History Smalls that carries o
 
 ## Tools and settings
 - Voice: fal `fal-ai/elevenlabs/tts/eleven-v4`, input `{text, voice:"Bill", stability:0.35, timestamps:true}`.
-  Nick picked Bill for History Smalls; confirm he wants the same voice here.
+  Nick confirmed Bill for this channel too (Dec 12 2026).
 - Drawings: fal `google/nano-banana-2.1/edit` with reference images, `aspect_ratio:"16:9"`, `resolution:"2K"`.
   Prompt lessons: state adult age and proportions for adults; "Only the characters I name come from the sheet";
   do not end a lettering prompt with a full stop. Check every drawing enlarged.
