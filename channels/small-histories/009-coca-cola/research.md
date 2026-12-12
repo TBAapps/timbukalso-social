@@ -25,6 +25,16 @@ Status: first pass for the baseline story. Not yet enough for a script: several 
 ## To check before scripting
 Pendergrast (primary for addiction, money, the son); Emory University's Candler papers; the Atlanta Constitution obituary of August 1888; the date cocaine left the formula; the legend that the syrup was mixed with soda water by accident.
 
+## Second pass, Dec 12 evening
+- Morphine: HistoryNet, Hektoen International, Pharmacy Times (citing Pendergrast) and Smithsonian all say he became dependent on morphine after the wound and looked for an opium-free substitute. Pharmacy Times, citing Pendergrast: he sold pieces of the company because he needed money for his family and his habit. Script wording: "historians say". Pendergrast's own pages still not read directly (book not reachable online).
+- Coca as a cure: a medical article of the day claimed coca was the best substitute for opium (Hektoen); another doctor claimed to cure opium habits with coca (Pharmacy Times). French Wine Coca was advertised to veterans with drug habits (HistoryNet).
+- Cause of death: stomach cancer (Wikipedia, Find a Grave, encyclopedia.com).
+- Death notice called him "the oldest druggist of Atlanta and one of its best-known citizens" (Museum of Arts and Sciences article quoting the newspaper). Candler closed his store and attended with the other druggists (Nation's Restaurant News 1996, reprinted by Library of Congress).
+- Charley: found unconscious June 23, 1894 with a stick of opium beside him, died ten days later at Grady Hospital, aged 40 (secondary retellings; Pharmacy Times says "according to several sources"). Usable as "accounts say".
+- His widow: left "in a difficult financial situation" (encyclopedia.com); "a pauper" (Pharmacy Times). Use the milder wording.
+- He wanted to keep a share for Charley and is said to have believed it would be "a national drink" one day (Wikipedia, citing a book). Origin of the quote not confirmed: do not put it in quotation marks.
+- Dropped: the "$50 sales against $70 costs" line (no origin found); the funeral-offer story ($300 to the widow at the funeral) is "one of several stories", leave out.
+
 ## Things to keep in mind
 - Advertiser-friendliness: the story involves morphine addiction and the coca leaf. Told as history it is normally fine; keep it factual and unsensational.
 - Art: no Coca-Cola logo, script lettering, bottle shape or trade dress drawn. The reveal is the name, a plain glass at a soda fountain, and a hand-lettered tag.
