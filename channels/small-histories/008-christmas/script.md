@@ -1,6 +1,6 @@
 # 008: The Saddest Christmas Rags To Riches Story
 
-SCRIPT, DRAFT 6 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,930 spoken words, roughly 18 minutes with the shoutout and title card.
+SCRIPT, DRAFT 7 (Dec 11, 2026). Narrator and host: Charles (Bill voice). About 2,880 spoken words, roughly 19 minutes with the shoutout and title card.
 
 Rule for the whole script until section 14: never say reindeer, deer, nose, red, Santa, sleigh, Rudolph, or the song's title. Gene Autry is named once, as the last line of section 13, at Nick's request. Everything else is told in full.
 
@@ -38,9 +38,9 @@ At school it was a different story. He was younger than the other kids in his cl
 
 Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
-That intelligence took him on to Dartmouth College, where he studied psychology. One idea he came across there was brand new at the time. A doctor in Vienna was arguing that people who are made to feel small spend the rest of their lives trying to make up for it. Robert graduated in 1926 with high honors.
+That intelligence took him on to Dartmouth College, where he studied psychology. In his studies he was taught an idea that was gaining traction at the time: that people who are made to feel small spend the rest of their lives trying to make up for it. Robert did some making up of his own. In 1926 he graduated with high honors.
 
-By then the shy kid had discovered something else about himself. He could make people laugh. Put him at a party and he was the one with the limericks and the parodies. So he left Dartmouth with a plan for his life. He was going to write the great American novel.
+And by then he had found the thing he was best at. Words. He was the one at parties with the limericks and the parodies, the one who could get a whole room laughing with a few lines of verse. So he left Dartmouth with a plan to match. He was going to write the great American novel.
 
 ## 4. THE JOB
 
@@ -122,9 +122,9 @@ Robert later wrote down why he refused. He said he needed that story now more th
 
 He went back to work. The same desk. The same pencil. In late August, he wrote the last line.
 
-On the day it was done, he called Barbara and her grandparents, Evelyn's mother and father, into the living room. It had been about a month since they lost her, and the house was still too quiet. Barbara settled on the rug at his feet. Her grandparents sat close together on the sofa. Robert stood in front of them with the pages in both hands, and the pages were not quite steady.
+On the day it was done, he called Barbara and her grandparents, Evelyn's mother and father, into the living room. It had been about a month since they lost her, and the house was still too quiet. Barbara settled in snugly on the rug at his feet. Her grandparents sat close together on the sofa. Robert stood in front of them with the pages in both hands, and the pages were not quite steady.
 
-Then he read them the whole thing, start to finish. His voice caught once or twice. He kept going. Somewhere in the middle, Barbara stopped fidgeting. By the last line she was up on her knees, and her grandmother was smiling with wet eyes.
+Then he read them the whole thing, start to finish. His voice caught once or twice. That didn't stop him. When he reached the last line, he looked up.
 
 He wrote afterward that he could see it in their eyes. The story had done what he hoped it would. For a few minutes, a family that had spent the whole summer grieving was somewhere else, cheering for a little outcast who wins in the end. Robert had needed that story. It turned out they did too.
 
@@ -160,13 +160,9 @@ That was the man who owned Robert's story.
 
 But Robert had a friend upstairs. A vice president named Wilbur Norton knew what Robert had been through, and he went to Avery and made the case.
 
-All Robert could do was wait. He was forty-one years old. He was still at Montgomery Ward, still writing catalog copy, and still paying off the bills from Evelyn's illness.
-
-Then the answer came down. Avery was not offering a bonus. He was not offering a share.
+Then a Christmas miracle came through for Robert.
 
 As of January 1, 1947, Montgomery Ward signed the entire copyright over to Robert May. Free and clear.
-
-Robert read it twice to be sure.
 
 To this day, nobody has fully explained why Avery did it.
 
@@ -324,6 +320,11 @@ Other Draft 2 changes: the shoutout's silly phrase is "If this lights up your tr
 - Part 3: "Put him at a party" keeps the NPR fact (limericks and parodies) without tying it to a date.
 - Gene Autry is now named at the end of part 13 and removed from part 14.
 - New closing lines are Nick's.
+
+## Draft 7 (Nick's notes, late Dec 11)
+- Part 3: the psychology idea now leads straight into his graduating with honors; the limericks are tied to the novel through words and verse. "Get a whole room laughing" is colour.
+- Part 8: Barbara "settled in snugly"; "That didn't stop him"; the fidgeting, knees and wet-eyes lines are cut; "When he reached the last line, he looked up" is the one invented beat left there.
+- Part 11: the waiting and "answer came down" paragraphs and "read it twice" are cut, replaced by Nick's "Then a Christmas miracle came through for Robert."
 
 ## Left out on purpose
 
