@@ -1,8 +1,9 @@
 """Vertical Short (1080x1920) for 008: a new spoken hook (audio/hook_short1.mp3), then the long video's cold open (voice chunk s01), then an end card.
 It never names the thing: it ends on "You just probably never knew the story behind how it all started" and sends people to the full video.
 Layout: handwritten heading at the top, the drawing in a wide window that pans across it, word captions under it (kept above the Shorts buttons).
-python3 short.py            render "The Saddest Christmas Story short 1.mp4"
-python3 short.py sheet      contact sheet of frames to /tmp/short.jpg"""
+Short 1 = the cold open; 2 = the boss calls it a monstrosity (end of s05a, s05b, s06); 3 = the man who owned it (s11).
+python3 short.py <1|2|3>          render that Short
+python3 short.py <1|2|3> sheet    contact sheet of frames to /tmp/short.jpg"""
 import json, os, subprocess, sys
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
@@ -11,36 +12,56 @@ ART = HERE + 'art/'; FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'
 W, H, FPS = 1080, 1920, 30
 PAPER = (240, 243, 248); GRAPH = (66, 62, 62); RED = (48, 44, 196)             # BGR
 WY0, WH = 400, 980                                                            # drawing window: top and height (full width)
-OUT = 'The Saddest Christmas Story short 1.mp4'
+# name: (hook line, hook's word times or None, hook drawing, heading (2 lines), [(voice chunk, first phrase or None, phrase it stops before or None)], output file)
+SHORTS = {
+ '1': ("You have known this Christmas story your whole life. But you have never heard how it was written.",
+       [0.0, .32, .48, .84, 1.16, 1.44, 1.92, 2.4, 2.64, 3.6, 3.76, 3.96, 4.16, 4.64, 4.88, 5.04, 5.2, 5.56],
+       'x_carol', ('The saddest', 'Christmas story'), [('s01', None, None)], 'The Saddest Christmas Story short 1.mp4'),
+ '2': ("A department store boss once looked at one of the most loved Christmas characters ever written, and called it a monstrosity.", None,
+       'a_boss', ('His boss called it', 'a monstrosity'), [('s05a', 'He invented a little animal', None), ('s05b', None, None), ('s06', None, None)],
+       'The Saddest Christmas Story short 2 monstrosity.mp4'),
+ '3': ("The man who wrote one of the most loved Christmas stories of all time did not own it. This man did.", None,
+       'm_owned', ('He wrote it.', 'He did not own it.'), [('s11', 'His name was Sewell Avery', None)],
+       'The Saddest Christmas Story short 3 owner.mp4'),
+}
+NAME = next((a for a in sys.argv[1:] if a in SHORTS), '1')
+HOOK, HTIMES, HIMG, HEAD, SEGS, OUT = SHORTS[NAME]
 dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 ease = lambda t: 0.0 if t <= 0 else 1.0 if t >= 1 else t * t * (3 - 2 * t)
 
-# ---- clock
-HOOKF = HERE + 'audio/hook_short1.mp3'; HDUR = dur(HOOKF)
-HOOK_WORDS = [('You', 0.0), ('have', .32), ('known', .48), ('this', .84), ('Christmas', 1.16), ('story', 1.44), ('your', 1.92), ('whole', 2.4), ('life.', 2.64),
-              ('But', 3.6), ('you', 3.76), ('have', 3.96), ('never', 4.16), ('heard', 4.64), ('how', 4.88), ('it', 5.04), ('was', 5.2), ('written.', 5.56)]
-raw = json.load(open(HERE + 'audio/s01.json'))
-TEXT = ''.join(c for s in raw for c in s['characters']); STARTS = [t for s in raw for t in s['character_start_times_seconds']]
-T1 = HDUR + 0.35                                                              # where s01 starts
-VOEND = T1 + dur(HERE + 'audio/s01.mp3'); END = VOEND + 0.5 + 4.0
-
-# ---- shots: (start, drawing, focus x or None); the cold-open rows of shots.py
+# ---- clock: the hook, then each stretch of the long video's narration
+HOOKF = HERE + f'audio/hook_short{NAME}.mp3'; HDUR = dur(HOOKF)
+hw = HOOK.split()
+if HTIMES is None:                                                            # no timings for this hook: spread the words over it by length
+    tot = sum(len(w) + 1 for w in hw); acc = 0; HTIMES = []
+    for w in hw: HTIMES.append(0.05 + (HDUR - 0.5) * acc / tot); acc += len(w) + 1
+WORDS = list(zip(hw, HTIMES))
 from shots import SHOTS
-SH = [(0.0, 'x_carol', None)]; pos = 0
-for row in SHOTS:
-    if row[0] != 's01': continue
-    i = TEXT.find(row[1], pos); assert i >= 0, row[1]; pos = i
-    fx = (row[4] if len(row) > 4 else {}).get('focus', (None,))[0]
-    SH.append((T1 if len(SH) == 1 else T1 + STARTS[i] - 0.25, row[2], fx))
+SH = [(0.0, HIMG, None)]; PLAN = []; _t = HDUR + 0.35
+for k, a, b in SEGS:
+    raw = json.load(open(HERE + f'audio/{k}.json'))
+    TEXT = ''.join(c for s in raw for c in s['characters']); STARTS = [t for s in raw for t in s['character_start_times_seconds']]
+    i0 = TEXT.index(a) if a else 0; i1 = TEXT.index(b, i0) if b else len(TEXT)
+    t0 = max(0.0, STARTS[i0] - 0.12); t1 = STARTS[i1] - 0.25 if b else dur(HERE + f'audio/{k}.mp3')
+    PLAN.append((k, t0, t1, _t)); loc = lambda i: _t + STARTS[i] - t0
+    rows = [(TEXT.find(r[1]), r) for r in SHOTS if r[0] == k]; assert all(i >= 0 for i, _ in rows)
+    first = True
+    for n, (i, r) in enumerate(rows):
+        nxt = rows[n + 1][0] if n + 1 < len(rows) else len(TEXT)
+        if nxt <= i0 or i >= i1: continue
+        fx = (r[4] if len(r) > 4 else {}).get('focus', (None,))[0]
+        SH.append((_t if first else loc(i) - 0.25, r[2], fx)); first = False
+    i = i0
+    while i < i1:
+        if TEXT[i] == ' ': i += 1; continue
+        j = TEXT.find(' ', i); j = len(TEXT) if j < 0 else j
+        WORDS.append((TEXT[i:j], loc(i))); i = j
+    _t += t1 - t0 + 0.3
+VOEND = _t - 0.3; END = VOEND + 0.5 + 4.0
 SH.append((VOEND + 0.5, 'ch_point', 0.5))
 ENDS = [b[0] for b in SH[1:]] + [END]
 
 # ---- captions: a few words at a time
-WORDS = list(HOOK_WORDS); i = 0
-while i < len(TEXT):
-    if TEXT[i] == ' ': i += 1; continue
-    j = TEXT.find(' ', i); j = len(TEXT) if j < 0 else j
-    WORDS.append((TEXT[i:j], T1 + STARTS[i])); i = j
 CAPS = []; cur = []
 for n, (w, t) in enumerate(WORDS):
     cur.append((w, t))
@@ -94,7 +115,7 @@ def frame(t):
     f[WY0:WY0 + WH] = win
     cv2.line(f, (0, WY0 - 2), (W, WY0 - 2), GRAPH, 3, cv2.LINE_AA); cv2.line(f, (0, WY0 + WH + 1), (W, WY0 + WH + 1), GRAPH, 3, cv2.LINE_AA)
     # heading
-    put(f, 'The saddest', 205, 96); x0, w = put(f, 'Christmas story', 305, 96)
+    put(f, HEAD[0], 205, 96); x0, w = put(f, HEAD[1], 305, 96)
     u = ease((t - 0.4) / 0.6)
     if u > 0: cv2.line(f, (x0 + 6, 362), (x0 + 6 + int((w - 12) * u), 356), RED, 7, cv2.LINE_AA)
     # captions / end card
@@ -109,15 +130,19 @@ def frame(t):
     return f
 
 def audio(out):
-    fc = (f'[0:a]anull[h];[1:a]adelay={int(T1 * 1000)}|{int(T1 * 1000)}[v];[2:a]atrim=20:{20 + END:.2f},asetpts=PTS-STARTPTS,volume=0.12,afade=t=in:d=1,afade=t=out:st={END - 2:.2f}:d=2[m];'
-          '[h][v][m]amix=inputs=3:normalize=0:duration=longest,volume=8.5dB,alimiter=limit=0.89:attack=4:release=60:level=disabled[a]')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', HOOKF, '-i', HERE + 'audio/s01.mp3', '-i', HERE + 'audio/music.mp3', '-filter_complex', fc, '-map', '[a]',
-                    '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
+    ins = ['-i', HOOKF]; f = ['[0:a]anull[h]']; lab = ['[h]']
+    for n, (k, t0, t1, at) in enumerate(PLAN):
+        ins += ['-i', HERE + f'audio/{k}.mp3']
+        f.append(f'[{n + 1}:a]atrim={t0:.3f}:{t1:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.04,afade=t=out:st={t1 - t0 - 0.06:.3f}:d=0.06,adelay={int(at * 1000)}|{int(at * 1000)}[s{n}]'); lab.append(f'[s{n}]')
+    ins += ['-i', HERE + 'audio/music.mp3']
+    f.append(f'[{len(PLAN) + 1}:a]atrim=20:{20 + END:.2f},asetpts=PTS-STARTPTS,volume=0.12,afade=t=in:d=1,afade=t=out:st={END - 2:.2f}:d=2[m]'); lab.append('[m]')
+    f.append(''.join(lab) + f'amix=inputs={len(lab)}:normalize=0:duration=longest,volume=8.5dB,alimiter=limit=0.89:attack=4:release=60:level=disabled[a]')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(f), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 if __name__ == '__main__':
     os.chdir(HERE)
-    if len(sys.argv) > 1 and sys.argv[1] == 'sheet':
-        ts = [0.2, 3.0, T1 + 1, T1 + 12, T1 + 22, T1 + 33, T1 + 45, T1 + 58, T1 + 68, VOEND + 2.5]
+    if 'sheet' in sys.argv:
+        ts = [0.2, 3.0] + [HDUR + 1 + (VOEND - HDUR - 2) * i / 6 for i in range(7)] + [VOEND + 2.5]
         S = np.concatenate([cv2.resize(frame(t), (270, 480)) for t in ts], axis=1); cv2.imwrite('/tmp/short.jpg', S, [cv2.IMWRITE_JPEG_QUALITY, 88])
         print('END', round(END, 1), 'shots', len(SH), 'captions', len(CAPS)); print(CAPS[:6], CAPS[-3:])
     else:

@@ -102,3 +102,8 @@
   was written.", Bill, same settings, request 01a26b76-dbf5-7580-bc83-5e7c2298ee7f) + the whole cold open (s01) + a 4 s end card ("Watch the full story on History Smalls").
   It never names the thing. Heading, panning drawing window, word captions kept above the Shorts buttons. Same loudness lift as the long video.
 - Not scheduled anywhere yet: waiting for Nick to approve it and give a time.
+- 12:20 pm: Short 1 posted to the History Smalls YouTube channel through Buffer at Nick's request (post 6b1d906a669944ad5fec4a0b, share now).
+  Title "He wrote it the summer his wife died. You know every word." Category Entertainment, AI flag off, description discloses AI voice and drawings.
+- short.py now builds three Shorts (`python3 short.py <1|2|3>`). 2 = "His boss called it a monstrosity" (hook + end of s05a + s05b + s06, 74 s).
+  3 = "He wrote it. He did not own it." (hook + s11 from "His name was Sewell Avery", 75 s). Neither names the thing. Hooks: audio/hook_short2.mp3, hook_short3.mp3
+  (no timestamps; hook captions are spread by word length). Copies for Buffer in clips/2026-12-12/.
