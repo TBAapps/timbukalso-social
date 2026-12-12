@@ -380,7 +380,7 @@
         "Pocket Watch",
         "Prairie Sabertooth"
       ],
-      "used": null
+      "used": "2026-12-13"
     },
     {
       "id": 22,
@@ -398,7 +398,7 @@
         "Dusty Trail",
         "Sophistication"
       ],
-      "used": null
+      "used": "2026-12-13"
     },
     {
       "id": 23,
@@ -416,7 +416,7 @@
         "Far And Away",
         "Camera Man"
       ],
-      "used": null
+      "used": "2026-12-14"
     },
     {
       "id": 24,
@@ -434,7 +434,7 @@
         "Open Trail",
         "Law And Order"
       ],
-      "used": null
+      "used": "2026-12-14"
     },
     {
       "id": 25,
@@ -452,7 +452,7 @@
         "Black Friday",
         "Printing Press"
       ],
-      "used": null
+      "used": "2026-12-15"
     },
     {
       "id": 26,
@@ -470,7 +470,7 @@
         "Madman",
         "Stormy Wanderer"
       ],
-      "used": null
+      "used": "2026-12-15"
     },
     {
       "id": 27,
@@ -488,7 +488,7 @@
         "Night Crawler",
         "Feisty"
       ],
-      "used": null
+      "used": "2026-12-16"
     },
     {
       "id": 28,
@@ -506,7 +506,7 @@
         "Double Trouble",
         "Hazy Renegade"
       ],
-      "used": null
+      "used": "2026-12-16"
     },
     {
       "id": 29,
@@ -1735,6 +1735,102 @@
       "Swept Away",
       "Counterfactual",
       "Validated"
+    ],
+    "32": [
+      "Shark Attack",
+      "Metropolis Man",
+      "Laser Tag Massacre",
+      "Backfire Louie",
+      "Laughing Out Loud",
+      "Pumpkin Seed"
+    ],
+    "33": [
+      "Spilled Milk",
+      "Willy Nilly",
+      "Velvet Compass",
+      "Miss Corona",
+      "Irish Whisper",
+      "Glow Worm"
+    ],
+    "34": [
+      "White Walls",
+      "Salty Falcon",
+      "Karaoke Nights",
+      "Lightspeed",
+      "Winter Magic",
+      "Jackknife"
+    ],
+    "35": [
+      "Mumbo Jumbo",
+      "Trippin' Timmy",
+      "Modern Music",
+      "So Misunderstood",
+      "Active Attack",
+      "Cornelius"
+    ],
+    "36": [
+      "Raising Chaos",
+      "Syrup Station",
+      "Scarlet Echo",
+      "Ragged Mirage",
+      "Logical Thinking",
+      "Stable Way"
+    ],
+    "37": [
+      "Laser Tag Massacre",
+      "Black Friday",
+      "Sly Fox",
+      "Social Outreach",
+      "Burn The Boats",
+      "Rocket Ronnie"
+    ],
+    "38": [
+      "Pink Diamond",
+      "Rainbow Sky",
+      "Lickity-Split",
+      "Flying Squirrel",
+      "Shining Moment",
+      "Stalemate"
+    ],
+    "39": [
+      "Camera Man",
+      "Box Of Chocolates",
+      "Ranch Rebel",
+      "Rough Estimation",
+      "Flabbergast",
+      "Tanker"
+    ],
+    "40": [
+      "Rainbow Sky",
+      "Campfire Story",
+      "Funny Business",
+      "Professor Dan",
+      "Tranquil Creek",
+      "Remote Location"
+    ],
+    "41": [
+      "Galactic Fanatic",
+      "Cornelius",
+      "High Idea",
+      "Missing Memory",
+      "Round About Way",
+      "Hugo's Revenge"
+    ],
+    "42": [
+      "Pen Pal",
+      "Mumbo Jumbo",
+      "Carousel Horse",
+      "Split Time",
+      "Honing In",
+      "Son of Zeus"
+    ],
+    "43": [
+      "Buddy Brown",
+      "Punk Rocker",
+      "Black Friday",
+      "Stubborn Nomad",
+      "Rusty Bike",
+      "Raising Chaos"
     ]
   }
 }
