@@ -60,3 +60,11 @@
 - x_paper (blank sheet for the big "Rudolph" lettering) and title_card can be made in code instead of generated.
 - Still to do after the art: view every drawing (contact sheets, then enlarge anything doubtful), redo bad ones, title card, render, 30 s loudness windows,
   speech-to-text check of the final mix (fal-ai/speech-to-text), stills across the whole video, Spanish captions, posting sheet, commit and push.
+- Dec 11 11:45 pm: credits added by Nick. Batches A+B (32 drawings) done and viewed: cold-open redos, 8 Charles shoutout scenes, boyhood, early jobs. All good except four moved
+  to art/rejected and queued again: e_meet, e_wedding, e_dance (Robert came out looking like a child next to Evelyn: he must read as a short grown man in every scene with her,
+  now written into WRAP, and those scenes get sheet A only so Boy Robert cannot leak in) and b_honors (a MacDonald lookalike among the graduates).
+- Nick: text on screen is fine as short handwritten tags; no art that could get the channel in trouble.
+- Dec 12 12:03 am: batches C-F downloaded and viewed (about 105 drawings in art/ now). Redone and fixed: e_meet, e_wedding, e_dance, b_honors, c_move (first try had a
+  modern tower in the 1936 skyline), a_dream (first try drew grey-haired Robert). d_ghost was still generating: request 01a268c3-d64b-7ef2-8180-bbe59164a523.
+  Next to draw, in shot order: v_bed ... (run `python3 prompts.py missing`). Use sheet A alone for 1939 scenes, sheet B (Older Robert, Avery, Norton, Virginia, Marks, Cowboy)
+  for 1946 onward. Grandparents: white-haired grandmother in a grey dress, grandfather with a white moustache and cardigan.

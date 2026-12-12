@@ -1,0 +1,70 @@
+# fal jobs (google/nano-banana-2.1/edit): index name request_id   -- batch A, Dec 11 11:37 pm
+0 co_booklet 01a268c0-6f0d-7563-bc30-bb7caa753c9e
+1 co_look 01a268c0-6f44-7b11-afae-1c6952f88da2
+2 co_gift 01a268c0-6f48-7f92-a4a3-671f4ef21286
+3 ch_wave 01a268c0-6f4d-7683-9a70-4b74f1d0a179
+4 ch_guy 01a268c0-6f49-7c40-8475-b744c0ca03bc
+5 ch_small 01a268c0-6f4b-7731-a63c-f1d165379fae
+6 ch_curtain 01a268c0-6f46-78a1-9ff3-39ec63313780
+7 ch_bell 01a268c0-6f4b-7581-80bd-ed3cbd6dd072
+8 ch_ear 01a268c0-704e-70a3-9763-b79bb460282e
+9 ch_heart 01a268c0-70f1-7f00-ae59-fef44d4f1563
+10 ch_party 01a268c0-711d-7a53-ba3f-6e77a36152ce
+11 b_house 01a268c0-7151-7a10-a7e4-657fd720944f
+12 b_lumber 01a268c0-7152-75d0-9cb7-f3f8da418a80
+13 b_class 01a268c0-7153-73a2-9b5d-83c52b773adb
+14 b_alone 01a268c0-7152-7b91-8cc8-c9e377e2813b
+15 b_grad16 01a268c0-7152-7120-87b7-c0c2cb16ee2f
+# batch C, Dec 11 11:50 pm (index name request_id)
+0 e_meet 01a268c3-d5ed-73f0-80e1-d8e66b304642
+1 e_wedding 01a268c3-d5ed-7d13-9cd7-91f4ead26a8c
+2 e_dance 01a268c3-d651-74c3-a8b4-7fbae0314bce
+3 b_honors 01a268c3-d64c-7cc0-8905-badcffa4ac96
+4 d_fired 01a268c3-d650-7962-b48b-9575daba995d
+5 d_ghost 01a268c3-d64b-7ef2-8180-bbe59164a523
+6 e_baby 01a268c3-d64f-7011-ae37-28b4b5f258d0
+7 e_finger 01a268c3-d64e-7411-8f20-e097bdf75ae2
+8 h_home 01a268c3-d6f8-77e2-869f-8fd13a5af4b9
+9 h_funny 01a268c3-d752-73a0-abb9-cefa4bfc2918
+10 c_move 01a268c3-d7df-7232-858f-b1319ac543a9
+11 c_catalog 01a268c3-d96d-7192-a4ae-4be8f6a15d32
+12 c_dream 01a268c3-d982-7c43-997a-83ac80dc03d0
+13 c_shirts 01a268c3-d982-7031-a202-d8ab188e347e
+14 c_typers 01a268c3-d9a7-7ff0-926b-c348cdb4111a
+15 h_window 01a268c3-d9a8-7983-a113-a12cf1dfdb69
+# batch D, Dec 11 11:52 pm
+16 s_sick 01a268c4-9314-7a80-93cf-8449d279c396
+17 s_debt 01a268c4-934b-7e20-a2ff-b78ff89f8697
+18 s_night 01a268c4-934c-76a2-9023-f9e6d8eb41b9
+19 s_peek 01a268c4-9350-7c01-9329-f60bd682b470
+20 a_call 01a268c4-9351-7a03-a854-c39431b1613b
+21 a_hall 01a268c4-9351-7140-aeb3-605d4329da93
+22 a_boss 01a268c4-934f-73b0-81f6-e873eda9cd71
+23 a_coloring 01a268c4-9349-78f0-a9ba-cc8c305ad326
+24 a_save 01a268c4-942c-7cb1-adac-61f6a7f0b768
+25 a_animals 01a268c4-94c6-7892-887e-9dcea6135931
+26 a_handed 01a268c4-94c5-7ac1-930e-7886f0b29f68
+27 a_bin 01a268c4-94c5-7d13-ab75-7ef0cc7b948e
+28 a_dream 01a268c4-94c6-7530-8930-f5ecab53b494
+29 a_serious 01a268c4-94c6-75e0-b326-43713f05cd51
+30 a_duckling 01a268c4-94d3-7033-ad6a-9c4378fe63cc
+31 a_mirror 01a268c4-94d6-74f0-92b4-cf9ac1a5e63a
+# still pending from batch C: d_ghost 01a268c3-d64b-7ef2-8180-bbe59164a523
+# batch E, Dec 11 11:57 pm (c_move and a_dream are redos: modern tower in the skyline; wrong-age Robert)
+0 c_move 01a268c7-a264-7813-9bdf-795594a9ddeb
+1 a_dream 01a268c7-a266-7b72-a343-2e9b39d73fe3
+2 a_hide 01a268c7-a266-7fa0-8f98-1573b972e522
+3 a_laugh 01a268c7-a2c9-7913-adc6-f434d82c1403
+4 i_eyes 01a268c7-a2b9-7570-aacc-5f78b1c098b4
+5 i_crumple 01a268c7-a2c1-7c73-ae2c-84f1ca7892d3
+6 i_idea 01a268c7-a2c1-7e52-9dac-a94a33ae9dba
+7 i_middle 01a268c7-a2be-7462-9fab-a97f53910c42
+8 i_thread 01a268c7-a373-7ec2-8374-2843f952e23f
+9 p_read 01a268c7-a384-77c2-86e6-32ad33347152
+10 p_hands 01a268c7-a395-7e61-9734-224f1b6adef1
+11 p_monster 01a268c7-a3ed-7062-b5bc-91b328f026ae
+12 p_slump 01a268c7-a3ee-7892-ba21-55561bb6aa4f
+13 p_blank 01a268c7-a3ef-7630-ae98-aeb9a57dd4d7
+14 z_stairs 01a268c7-a3fe-7c43-829e-dc6f6804e094
+15 z_art 01a268c7-a47b-7be0-9093-92a4b8efc5ed
+# batches E and F (c_move ... v_split) downloaded Dec 12 12:02 am; d_ghost still to fetch (01a268c3-d64b-7ef2-8180-bbe59164a523)

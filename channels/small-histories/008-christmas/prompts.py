@@ -4,7 +4,8 @@ with image_urls = the two character sheets (REF) or the Charles sheet (REFC) for
 REF = ['https://v3b.fal.media/files/b/0ab61587/1I7QT0Aok-CMoiSyHiGWQ_91qpZf0m.png', 'https://v3b.fal.media/files/b/0ab61587/-3HS3DK_mTPige_JpMwsK_2uIDbECU.png']
 REFC = ['https://raw.githubusercontent.com/TBAapps/timbukalso-social/main/channels/small-histories/brand/charles/charles-pose-sheet-B-clean.png']
 WRAP = ('Same style as the reference sheets (pencil on cream paper filling the frame, a little colour, exaggerated cartoon). Only the characters I name come '
-        'from the sheets; everyone else is a new invented face. No text or letters. Scene: ')
+        'from the sheets; everyone else is a new invented face. Robert is a grown man: short and thin, with adult proportions and an adult face, never child-like. '
+        'No text or letters. Scene: ')
 WRAPC = ('New 16:9 scene with the exact man from the reference sheet, same style (pencil on cream paper filling the whole frame edge to edge with no notebook edge, '
          'soft coloured pencil, fun cartoon). One figure only. No text or letters. Same blue hoodie and white baseball cap worn backwards (one bill only, pointing '
          'behind his head, never a bill over his face). Scene: ')
