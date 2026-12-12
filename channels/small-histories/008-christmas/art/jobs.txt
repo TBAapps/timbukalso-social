@@ -189,3 +189,4 @@
 12 m_war(redo) 01a268d3-ac1b-7470-9d22-11657dcc1010
 13 u_sold(redo) 01a268d3-ac27-7531-bd98-d1685f71a0b9
 # batch M downloaded; redo batch N: x_charm 01a268d4-84b8-7610-a355-426685089508, x_window 01a268d4-84f6-7c40-bbed-91f4d6baa43b, x_aha 01a268d4-84f3-7cd0-a0db-7013519747d8, f_small 01a268d4-84f5-7d33-b7d8-1513ef719dad (downloaded)
+# Dec 12 revisions: s03a voice 01a26b38-8154-7e61-9154-01a7df529879; co_city redo (real Chicago view) 01a26b38-815b-73a3-b94e-0a2deeed5b3c

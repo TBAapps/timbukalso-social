@@ -14,6 +14,7 @@ sys.path.insert(0, HERE)
 from narration import SECTIONS
 from shots import SHOTS
 W, H, FPS = 1920, 1080, 30
+BOX = (1110, 330, 1850, 746)         # end card: where the drawn 'watch next' box goes (16:9, right side)
 ART = HERE + 'art/'
 FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'
 PAPER = (240, 243, 248)            # BGR of the cream paper the drawings are on (used for fades and tags)
@@ -184,6 +185,23 @@ class Renderer:
         M = np.float32([[sc, 0, W / 2 - sc * cx * 2560], [0, sc, H / 2 - sc * cy * 1440]])
         return cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
+    def watch_next(self, f, t):
+        """end card: a 'watch next' note, then a pencil box drawn round the spot where YouTube's end-screen video tile goes (Nick, Dec 12:
+        'I just like how the box gets drawn and grabs the eyes')"""
+        if not hasattr(self, 'wn'):
+            self.wn = Tag('watch next', ENDPAGE + 1.5, 64); self.wn.x = BOX[0] + (BOX[2] - BOX[0] - self.wn.w) // 2; self.wn.y = BOX[1] - self.wn.h - 26
+            rng = np.random.default_rng(8); x0, y0, x1, y1 = BOX; pts = []
+            for (ax, ay), (bx, by) in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0 - 14))):
+                n = max(2, int(max(abs(bx - ax), abs(by - ay)) / 16))
+                for i in range(n): pts.append((ax + (bx - ax) * i / n + rng.normal(0, 1.3), ay + (by - ay) * i / n + rng.normal(0, 1.3)))
+            self.wnpts = np.array(pts, np.float32)
+        self.wn.draw(f, t)
+        p = (t - (ENDPAGE + 2.2)) / 1.1
+        if p > 0:
+            n = max(2, int(len(self.wnpts) * min(1.0, ease(p))))
+            for dx, dy in ((0, 0), (1.5, 1.0)):                          # two passes, slightly apart, like a pencil gone over twice
+                cv2.polylines(f, [np.round((self.wnpts[:n] + (dx, dy)) * 8).astype(np.int32)], False, GRAPH, 4, cv2.LINE_AA, 3)
+
     def frame(self, t):
         i = max(j for j, s in enumerate(S) if s.t - 0.42 <= t) if t >= S[0].t - 0.42 else 0
         s = S[i]; tr0 = s.t - 0.42; p = (t - tr0) / 0.42
@@ -200,6 +218,7 @@ class Renderer:
         else:
             f = self.shot_frame(s, t)
             for tg in s.tags: tg.draw(f, t)
+            if s.k == 'end': self.watch_next(f, t)
         if t < 0.5: f = cv2.addWeighted(self.paper, 1 - t / 0.5, f, t / 0.5, 0)
         if t > END - 1.0: f = cv2.addWeighted(self.paper, 1 - max(0, END - t), f, max(0, END - t), 0)
         return f
@@ -227,8 +246,8 @@ def sheet(times, out='/tmp/sheet.jpg', cols=4, tw=480):
 
 def part(i, n, out):
     R = Renderer(); N = int(END * FPS); f0, f1 = N * i // n, N * (i + 1) // n
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '21',
-                          '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '23', '-maxrate', '3000k', '-bufsize', '6000k',
+                          '-preset', 'faster', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     for k in range(f0, f1): p.stdin.write(R.frame(k / FPS).tobytes())
     p.stdin.close(); p.wait()
 
@@ -244,7 +263,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'The Saddest Christmas Rags To Riches Story v1.mp4'
+OUT = 'The Saddest Christmas Rags To Riches Story v2.mp4'
 
 
 def render(n=2):

@@ -86,3 +86,13 @@
 - The voice says "Heymann" close to "Hyman", and "Rollo" as "Rolo". Not checked by ear.
 - Spanish: es_text.py (one line per sentence) + captions_es.py -> captions-es.srt, 346 cues. Posting sheet: youtube-post.md.
 - Not done: Shorts for this video (waiting for Nick's publish time).
+
+## Dec 12, later: v2 after Nick's review notes
+- Opening drawing co_city redrawn as a real 1939 Chicago view: Michigan Avenue Bridge with the Wrigley Building (left) and Tribune Tower (right). The first try had a glass
+  tower in the middle; a second edit pass replaced it with a 1920s setback tower. Old versions in art/rejected/.
+- Part 3 reordered (Nick): shy, friends hard -> the dance -> "What he did have was his intelligence. It carried him through high school by the age of sixteen, and then on
+  to Dartmouth College". Only chunk s03a changed and was re-voiced (same settings: text, voice Bill, stability 0.35, timestamps true). shots.py cues and es_text.py updated.
+- b_lecture push-in now aims at the chalkboard and Robert: focus (0.27, 0.52). The old focus (0.55, 0.4) was empty wall.
+- End card: Renderer.watch_next() writes a "watch next" note and draws a pencil box (BOX in video.py) on the right, as in the older videos; the rest of the card is unchanged.
+- Render settings now crf 23, preset faster, maxrate 3000k, so the file comes out under the 500 MB chat limit in one pass (392 MB). Output name is now v2.
+- Posting sheet times corrected: the name is first said and shown at 16:13; "What he wrote" chapter starts 15:38.

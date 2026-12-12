@@ -34,11 +34,11 @@ TITLE CARD: The Saddest Christmas Rags To Riches Story
 
 Robert May was born in 1905 and grew up in New Rochelle, New York. His father owned a lumber company, and the family was comfortable. On paper, he had everything going for him.
 
-At school it was a different story. He was younger than the other kids in his class, smaller than all of them, and painfully shy. Making friends did not come easily. But he had his intelligence, and it carried him through high school by the age of sixteen.
+At school it was a different story. He was younger than the other kids in his class, smaller than all of them, and painfully shy. Making friends did not come easily.
 
 Years later he described what that was like. He would cross the floor with his heart pounding and work up the nerve to ask a girl to dance. And then, over his shoulder, he would catch her winking at a taller boy, asking to be rescued.
 
-That intelligence took him on to Dartmouth College, where he studied psychology. In his studies he was taught an idea that was gaining traction at the time: that people who are made to feel small spend the rest of their lives trying to make up for it. Robert did some making up of his own. In 1926 he graduated with high honors.
+What he did have was his intelligence. It carried him through high school by the age of sixteen, and then on to Dartmouth College, where he studied psychology. In his studies he was taught an idea that was gaining traction at the time: that people who are made to feel small spend the rest of their lives trying to make up for it. Robert did some making up of his own. In 1926 he graduated with high honors.
 
 And by then he had found the thing he was best at. Words. He was the one at parties with the limericks and the parodies, the one who could get a whole room laughing with a few lines of verse. So he left Dartmouth with a plan to match. He was going to write the great American novel.
 
