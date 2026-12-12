@@ -77,7 +77,7 @@
 - ch_tree.png had a notebook edge down the left side; cropped 6.5% off and rescaled.
 - Engine trap: video.build() appends to S every time it runs, and Renderer() calls it. Calling build() and then sheet() doubles the shot list and gives nonsense frames.
   For a spot check, call build() once and then set video.build = lambda: None before sheet().
-- Render: `python3 video.py render`, about 13 minutes on two cores, 1920x1080 at 30 fps, 651 MB.
+- Render: `python3 video.py render`, about 13 minutes on two cores, 1920x1080 at 30 fps, 651 MB. Delivered copy re-encoded to 388 MB (crf 23, maxrate 3000k) because the chat upload limit is 500 MB; the first render is kept locally as _v1-621MB-original.mp4.
 - Checks on the finished file: stills every 19 s (all drawings present, tags readable, nothing blank); tag frames for all 67 tagged shots; 30 s loudness windows all within
   1.5 dB of each other; longest quiet stretch is the 3.8 s fade at the very end; speech-to-text of the final mix (fal-ai/wizper; fal-ai/speech-to-text returned a 410)
   matches the script sentence for sentence, first word at 0.4 s.
