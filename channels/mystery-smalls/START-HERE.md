@@ -17,7 +17,9 @@ History Smalls. This file is everything learned on History Smalls that carries o
   Dec 12: Nick asked for a list of ten; see `case-shortlist.md`.
   DECIDED Dec 12: video 1 is the 1926 disappearance of Agatha Christie, folder `001-eleven-days/`.
 - The shoutout wording for this channel.
-- The channel: created by Nick Dec 12. Not connected to Buffer yet, no logo or banner yet.
+- The channel: created by Nick Dec 12. Not connected to Buffer yet. Logo chosen (brand/); banner being chosen.
+- NOT PHONE-VERIFIED (Dec 12): Nick's number has hit YouTube's two-channels-a-year limit. Until it is verified the
+  channel cannot take videos over 15 minutes or custom thumbnails. Check this before planning a video's length.
 - Schedule. Nick wants to test one video first and see how production goes.
 
 Decided Dec 12 2026 (Nick): the host and narrator is Charles alone, same as History Smalls, voice Bill, same

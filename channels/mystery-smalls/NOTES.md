@@ -179,3 +179,20 @@
 - Once Nick picks: save the chosen raw drawings, make_brand.py and the final files to `brand/`.
 - Research gate: Nick has not commented on `001-eleven-days/research.md` beyond confirming the case. Next step is
   the second research pass and the baseline.
+
+### 7:19 pm: logo picked, cork board banner, verification problem
+- Nick: "I like the charles logo but for the banner can we make it just sat twistories and make it on a coark board
+  with lines connecting clues all over it?" and "also i cant verify the channel.... only 2 per phone number per year"
+- DECIDED: logo = set 1, Charles with a flashlight. Saved: `brand/logo-twistories-1-charles-800.png`, raw drawing
+  and the build script in `brand/src/` (the script's banner part still points at the first three banner drawings,
+  which were not kept).
+- Banner: two cork board versions made, the only word on each is "Twistories" (stray words on a ticket and a tag
+  were removed with an edit pass). A = name on a pinned card, B = name on a wide torn strip. Full-frame cork, so
+  they fill phone, desktop and TV views. Sent in chat as JPG (the PNGs were over YouTube's 6 MB banner limit).
+  Producer prefers B (the name fills the phone view cleanly). Waiting on Nick's pick; then save it to `brand/`.
+  Job ids: A 01a26cfb-9e51-7c03-a946-06e0f2061163 then clean-up 01a26cfc-61cd-7283-9ee8-ddb87bde0005;
+  B 01a26cfb-9e88-7103-87b1-c2e2673cca66 then clean-up 01a26cfc-6247-75b2-a8ef-67017d66bf4b.
+- BLOCKER for publishing: Nick cannot phone-verify the new channel (YouTube allows a phone number to verify two
+  channels a year). Without it: no videos over 15 minutes and no custom thumbnails. Options given to Nick: verify
+  with a different phone number he has the right to use; or wait until one of this year's two verifications is a
+  year old; until then keep the video under 15 minutes. START-HERE updated.
