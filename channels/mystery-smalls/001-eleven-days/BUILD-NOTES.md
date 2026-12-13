@@ -46,3 +46,10 @@ How this video is built (read this first if you are picking the build up part-wa
   rejected: t_cape (the clerk came out as a different young man), s_frontpage (a gibberish masthead and date), s_drag (summer
   foliage in December). t_bags redo pulled, not yet viewed. Lessons: pass cast sheet B whenever the clerk is in the scene; for
   newspapers say "no masthead, no headline, only the picture and scribbled columns"; say "bare winter trees" for outdoor scenes.
+- Dec 13, 1:00 am: t_bags redo viewed, good. Batches 7-8 submitted = redos t_cape s_drag s_frontpage + l_piano through l_she,
+  h_stares through h_ash, r_post. Next to submit: r_brother onward.
+- Dec 13, 1:10 am: batches 9-10 submitted = r_brother through g_stand, g_face through b_outside. Next to submit: w_grave onward.
+- Dec 13, 1:25 am: batches 7-10 pulled and viewed (64 drawings). Rejected: r_hotels (shop and hotel signs with made-up words),
+  m_name (register with readable month names and headings), l_charleston and l_worth (a second red-haired woman in the scene),
+  h_interview (the reporter came out as a boy). Everything else good. Lessons: say "she is the only red-haired person"; for streets
+  say "no signs, no awnings with writing"; say the age of extras.
