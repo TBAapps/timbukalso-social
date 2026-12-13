@@ -85,7 +85,7 @@ PLAN = [
 ('s05', 'and a heavy drinker', 'a_drink', 'JB slumped at a tavern table among empty bottles, ranting and waving a mug', [], {}),
 ('s05', 'When the boy was still', 'a_tour', 'a boy of thirteen with big sad dark eyes and dark wavy hair lugging a heavy trunk behind JB along a muddy small-town street', [], {}),
 ('s05', 'to keep him out of the taverns', 'a_pull', 'the boy of thirteen with big dark eyes and dark wavy hair tugging JB by the sleeve away from a tavern door with all his strength', [], {}),
-('s05', 'He sat backstage', 'a_wings', 'night, the boy with big dark eyes and dark wavy hair sitting on a stool in the dark wings of a theatre beside a candle, mouthing the lines as he watches JB on the bright stage', [], {'focus': (0.35, 0.5)}),
+('s05', 'He sat backstage', 'a_wings', 'night, the boy with big dark eyes and dark wavy hair sitting on a stool in the wings of a theatre beside a candle and painted scenery flats (no ropes anywhere), mouthing the lines as he watches JB on the bright stage', [], {'focus': (0.35, 0.5)}),
 ('s05', 'And one night in New York', 'a_refuse', 'a hotel room: JB sitting on the bed with his arms folded, refusing, while a pleading teenager of seventeen with big dark eyes and dark wavy hair and a panicking theatre manager with a pocket watch beg him', [], {}),
 ('s05', 'and the boy went on', 'a_onstage', 'a nervous but brave teenager of seventeen with big dark eyes and dark wavy hair alone on a stage in a spotlight, dressed as a king with a crown and sword far too big for him', ['17 years old@seventeen'], {'pos': 'br'}),
 ('s05', 'By the time the war began', 'a_star', 'ED on stage as Hamlet in black, holding up a skull, the audience leaning forward spellbound', [], {}),
