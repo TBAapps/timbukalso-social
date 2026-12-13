@@ -16,7 +16,7 @@ History Smalls. This file is everything learned on History Smalls that carries o
   instead: the Somerton Man, the Gardner Museum heist, D.B. Cooper. Nick has not picked.
   Dec 12: Nick asked for a list of ten; see `case-shortlist.md`.
   DECIDED Dec 12: video 1 is the 1926 disappearance of Agatha Christie, folder `001-eleven-days/`.
-- The shoutout wording for this channel.
+- The shoutout wording: DECIDED Dec 12, written by Nick; full text in NOTES.md (10:02 pm) and 001-eleven-days/script.md section 2. The silly phrase changes each video (001: "peanut butters your jelly"). Sign-off into the story: "Now, let's twist and shout!"
 - The channel: created and phone-verified by Nick Dec 12 (long videos and custom thumbnails allowed). Logo and
   banner are in `brand/`. Not connected to Buffer yet.
 - Schedule. Nick wants to test one video first and see how production goes.

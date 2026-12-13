@@ -390,3 +390,21 @@
   autobiography. Nothing on that list may be recorded until checked.
 - The Guardian extract of Lucy Worsley's biography is blocked to the producer (SITE_BLOCKED).
 - Waiting on Nick's read.
+
+### 10:02 pm: Nick's notes on draft 2; script draft 3
+- Nick: "ok maybe too much details now haha somewhere in the middle. Here are my notes to start and then rewrite
+  the whole thing make sur ethe details are somehwere between the first and second drafts". He gave line edits for
+  the whole cold open and rewrote the shoutout himself.
+- TWISTORIES SHOUTOUT (Nick's words, use in every video; the silly phrase changes each time): "But before we get
+  to the rest of the story, welcome to Twistories! My name is Charles, and I'm the guy behind the channel. It may
+  be brand new, but this is THE best channel for true stories of crime, mystery and strange disappearances, told
+  with all of the twists and turns. If that peanut butters your jelly, like, subscribe and hit that bell so you
+  don't miss any of these twistories. Tell me in the comments which case I should take on next. I can't express
+  how much I appreciate you joining me here. Now, let's twist and shout!" ("brand new" will need changing later.)
+- Nick's cold open puts the car's front end "directly over the edge of the cliff of the chalk quarry" (his call;
+  matches the thumbnail and later writers, not the police report).
+- Detail level lesson: draft 1 was too thin, draft 2 too thick. Aim between: one or two physical details per
+  scene, not five.
+- script.md is DRAFT 3, about 3,050 words (about 20 minutes). Draft 2 kept as script-draft2.md. The lines written
+  from memory in draft 2 (wedding, summer at the house) were cut, so the verify list is now short.
+- Waiting on Nick's read of draft 3.
