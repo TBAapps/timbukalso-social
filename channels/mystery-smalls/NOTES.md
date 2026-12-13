@@ -377,3 +377,16 @@
   details and a still-to-verify list are at the bottom of the file.
 - The shoutout in section 2 is the producer's draft; Nick has not written the Twistories one yet.
 - Next: Nick's notes on the script; verify the flagged lines; then voice and art.
+
+### 9:36 pm: length is not a limit; script draft 2
+- Nick: "wait before I read it, I am ok with it being even up to 40min long, don't shorten it just to shorten it.
+  Make sure it has the level of detailed touches I have asked for. If that means making it longer, then make it
+  longer"
+- STANDING RULE (Nick): never trim a Twistories script for length alone; up to 40 minutes is fine. Detail first.
+- script.md is now DRAFT 2: same 15 sections, every scene filled out, about 3,850 words (about 25 minutes).
+  More research went in (her mother's house, the Great Sunday Hunt, the Silent Pool legend, hotel life from the
+  1926 Yorkshire Post, Abney Hall, the carpet slippers, the 1928 court remark). The bottom of the file lists where
+  each addition comes from, every invented detail, and a "verify or cut" list of lines written from memory of her
+  autobiography. Nothing on that list may be recorded until checked.
+- The Guardian extract of Lucy Worsley's biography is blocked to the producer (SITE_BLOCKED).
+- Waiting on Nick's read.
