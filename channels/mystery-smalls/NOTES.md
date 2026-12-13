@@ -205,3 +205,8 @@
 - Channel keywords given to Nick (in chat): true crime, mystery, unsolved mysteries, strange disappearances,
   true stories, twist endings, missing persons, heists, con artists, cold cases, storytelling, history mysteries,
   Twistories.
+
+### 7:43 pm: channel description
+- Nick: "yes now a solid description". Written and saved in `brand/channel-about.md` (description and keywords).
+  It discloses the AI voice and drawings, promises sourced true stories, and points to History Smalls.
+  No upload schedule is promised in it (schedule is still undecided).
