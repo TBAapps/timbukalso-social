@@ -346,3 +346,34 @@
   follow sources and treat the quarry as a point where accounts differ until checked.
 - The running woman is tiny, from behind, a generic cartoon figure.
 - Waiting on Nick's pick and the title.
+
+### 9:28 pm: thumbnail picked; script draft 1
+- Nick: "perfect! 13 it is! time for the script and then video once we tighten the script! Remember, in the script
+  provide good specific detail that allows the viewer to be transported into the story." He gave his own cold open
+  ("...gripping the steering wheel so tight she cant feel her fingers anymore, drives her car off the road, loses
+  contol as she rattles around inside, and finally comes to a stop teetering on the edge of a cliff overlooking a
+  chalk quarry... Just minutes ago she was kissing her young daughter goodnight. Now she has escaped death by
+  inches and vanished into the night....") then the channel shoutout. "Its not perfect, take it and do what you
+  think is needed with it... Make sure you do that through the story to help the viewers be able to feel, think,
+  see, smell, hear, whatever the scene is."
+- STANDING RULE (Nick): every scene carries specific sensory detail (feel, see, smell, hear). The cold open hits
+  the thumbnail's scene immediately.
+- THUMBNAIL CHOSEN: 13 cliff edge. Saved as 001-eleven-days/thumbnails/thumb-13-cliff-edge-1920x1080.jpg (+ raw).
+- Research pass 3 (re-reading sources): police report re-read (no quarry in it; headlights burning; 6.20 witness;
+  costs); Hansard re-read (Feb 10 1927, Mr Lunn, £12 10s, "cruel hoax"); her 1928 words confirmed across several
+  reprints ("I turned the car off the road down the hill toward it. I left the wheel and let the car run");
+  new details from Wikipedia's "Disappearance of Agatha Christie" page and a history article built on Lucy
+  Worsley's biography: 9.45 p.m., the terrier Peter, the secretary's note, Archie burned his letter, reporters
+  checked Harrogate hotels on Dec 7, arrival about 7 p.m. Dec 4 by taxi, shopping, billiards, the Charleston,
+  the price tag on the shawl, breakfast in bed on the search Sunday, two bandsmen (Tappin and Leeming) on Dec 12,
+  Archie arriving about 6.30 p.m. Dec 14 and her coming down about 7.30. The Sunday Post page is gone (site
+  closed Nov 25 2026); paperspast blocked the fetch; the Guardian page still could not be opened.
+- Source conflict to remember: Tappin is a banjo player in most accounts and a drummer in Wikipedia; the script
+  says "two musicians". Who found the car: Jack Best (Countryfile) or Frederick Dore (Wikipedia); the script
+  says "was found".
+- Written: 001-eleven-days/script.md DRAFT 1, 15 sections on layout v2, 2,678 words (about 17 to 18 minutes;
+  the plan was 14 to 16, so it needs trimming). Held words checked by script: none before section 14 except
+  "crime" and "mystery" inside the channel shoutout. Sources table, departures from Nick's opening, invented
+  details and a still-to-verify list are at the bottom of the file.
+- The shoutout in section 2 is the producer's draft; Nick has not written the Twistories one yet.
+- Next: Nick's notes on the script; verify the flagged lines; then voice and art.
