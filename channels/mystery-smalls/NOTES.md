@@ -421,3 +421,22 @@
   reporters' near miss in Harrogate, the musicians, the name). Sections 7 to 15 unchanged. Draft 3 kept as
   script-draft3.md. This changes layout v2 beats 3 to 5 only.
 - Waiting on Nick's read of draft 4.
+
+### 10:41 pm: Nick's notes on draft 4; script draft 5
+- Nick's line edits to section 3: remove "about fifteen miles from the woman's home", remove "and half-way down
+  the slope,", and join the headlights sentences: "The headlights had been left on all night and were still
+  glowing, weak and yellow, in the grey morning light."
+- Nick on the passage that followed (the driving licence "so the police had a name", her age, "already a
+  well-known woman", her photograph in every paper): "I dont like this part. Its honestly bad storytelling. this
+  should be held until much later because if we give this info now, its no longer a mystery, it just makes the
+  viewer feel like we are just rubbing in their face that we know who it is and arent telling them. This needs to
+  be a story. We are telling a story. We are not lecturing, we are not just providing information."
+- STANDING RULE (Nick): tell a story, do not lecture or list information. Never let the narration signal that it
+  knows something and is keeping it back ("the police had a name", "she was a well-known woman"). Withhold by
+  staying inside the scene, with the people who were there.
+- script.md is DRAFT 5 (about 3,040 words, about 20 minutes). Sections 3 to 7 retold: the police trace the car to
+  the house and meet the servants and the child; no mention of her name, fame or work; the newspapers take up the
+  story because of the car, the coat and the pond; the passage correcting the press numbers moved from the search
+  to section 12; "Her own work was going better" cut from section 8; "And it was not just any name" cut from
+  section 7. Her age now sits in section 8. Draft 4 kept as script-draft4.md.
+- Waiting on Nick's read of draft 5.
