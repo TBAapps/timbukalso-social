@@ -111,3 +111,10 @@
   (rubberband, formant shifted): Jessica +2 and +4 semitones (214 and 244 Hz), Lily +2 and +4 (240 and 282 Hz).
   A shifted voice would be applied to Beans's lines in the mix (one ffmpeg filter).
 - Still open: who narrates; whether Beans speaks and in which voice; her eye, chest and paw colours.
+
+### 6:45 pm: Beans's voice
+- Nick on the pitch-shifted tests: "ok those don work they are very shakey/electronic-y, we can go with jessica then"
+- DECIDED: Beans's voice is Jessica, unshifted (eleven-v4, voice "Jessica"). No pitch shifting: it sounds shaky and
+  electronic. Lesson: do not pitch-shift generated voices.
+- Still open: whether Beans narrates the whole video or Charles narrates (Bill) with Beans as helper; her eye,
+  chest and paw colours; approval of the no-collar sheet.

@@ -71,7 +71,8 @@ Every upload is set Not made for kids; Beans is drawn and packaged as an adult m
 
 ## Tools and settings
 - Voice: fal `fal-ai/elevenlabs/tts/eleven-v4`, input `{text, voice:"Bill", stability:0.35, timestamps:true}`.
-  Narrator voice for this channel is still open (Bill with Charles, or a woman's voice for Beans); see NOTES.md.
+  Beans's voice is "Jessica", unshifted (Nick, Dec 12). Never pitch-shift a generated voice: Nick found it shaky
+  and electronic. Still open: whether Beans or Charles (Bill) narrates; see NOTES.md.
 - Drawings: fal `google/nano-banana-2.1/edit` with reference images, `aspect_ratio:"16:9"`, `resolution:"2K"`.
   Prompt lessons: state adult age and proportions for adults; "Only the characters I name come from the sheet";
   do not end a lettering prompt with a full stop. Check every drawing enlarged.
