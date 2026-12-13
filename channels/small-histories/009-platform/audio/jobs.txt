@@ -16,3 +16,4 @@
 14 s11 01a27062-431b-7561-a7b4-cf2b84d07846
 15 s12 01a27062-4354-7743-8f55-1242b5c1b6e6
 16 close 01a27062-4b42-75d1-a1c0-e0d26b4d19b9
+s09 v3 (approved softer text) 01a2706d-92f5-7710-a303-f7d7781465a3 (json rebuilt from inline chunk times, linear inside chunks)

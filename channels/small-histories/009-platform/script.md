@@ -155,7 +155,7 @@ At twenty-two minutes past seven the next morning, Abraham Lincoln dies.
 
 ## 9. REVEAL TWO
 
-The man who shot him was an actor. A famous one. He had walked into the President's box, fired a single shot, and jumped down onto the stage in front of the whole audience.
+The night before, the President had been attacked in his box at the theater by an actor. A famous one. Afterward, he jumped down onto the stage, in front of the whole audience.
 
 He was the youngest of the three brothers who had played Julius Caesar that November night in New York.
 
@@ -165,7 +165,7 @@ And the stranger on the platform in Jersey City, the man who had reached down in
 
 Edwin Booth.
 
-One brother had saved the President's son. The other brother killed the President.
+One brother had saved the President's son. The other brother took the President's life.
 
 ## 10. AFTER (documentary)
 

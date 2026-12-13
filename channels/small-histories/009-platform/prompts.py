@@ -1,4 +1,4 @@
-"""Scene prompts for every drawing in Twistories 001, built from plan.py. Sent to fal endpoint google/nano-banana-2.1/edit
+"""Scene prompts for every drawing in History Smalls 009, built from plan.py. Sent to fal endpoint google/nano-banana-2.1/edit
 (image_urls = the reference sheets the scene needs, aspect_ratio 16:9, resolution 2K).
   python3 prompts.py missing        drawings in the plan that are not in art/ yet
   python3 prompts.py batch N [skip] the next N missing drawings as ready-made requests (job index i = i-th name printed); skip = how many missing to pass over
@@ -7,23 +7,27 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)) + '/'; sys.path.insert(0, HERE)
 from plan import PLAN
 RAW = 'https://raw.githubusercontent.com/TBAapps/timbukalso-social/main/channels/'
-REF = {'A': RAW + 'mystery-smalls/001-eleven-days/art/ref/cast-a.png', 'B': RAW + 'mystery-smalls/001-eleven-days/art/ref/cast-b.png',
-       'C': RAW + 'mystery-smalls/001-eleven-days/art/ref/car.png', 'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
-TOK = {'W1': ('A', 'the red-haired woman from the cast sheet in her grey felt hat, green jumper and grey cardigan (no fur coat on unless I say so)'),
-       'W2': ('A', 'the red-haired woman from the cast sheet in her thin pale blue dress, no hat'),
-       'W3': ('A', 'the red-haired woman from the cast sheet in her rose evening dress and fringed shawl'),
-       'AR': ('A', 'her husband, the tall dark-haired man from the cast sheet,'), 'RO': ('A', 'the little dark-haired girl from the cast sheet'),
-       'PE': ('A', 'the small white and tan terrier from the cast sheet'),
-       'CH': ('B', 'the stout police chief with the big moustache from the cast sheet'), 'MA': ('B', 'the young housemaid from the cast sheet'),
-       'BJ': ('B', 'the fair-haired young banjo player from the cast sheet'), 'SX': ('B', 'the dark curly-haired young saxophone player from the cast sheet'),
-       'NA': ('B', 'the young woman with the short dark bob from the cast sheet'), 'CL': ('B', 'the thin hotel clerk with round glasses from the cast sheet'),
-       'CAR': ('C', 'the small open-top 1920s two-seater car from the car reference (no roof, rounded radiator, thin spoked wheels)'),
+REF = {'A': 'https://v3b.fal.media/files/b/0ab6486f/79NvMarG-sfGmrR-SrEyX_2smHGZbx.png',   # art/ref/cast-a.png (Rudolph-style sheet, Dec 13)
+       'B': 'https://v3b.fal.media/files/b/0ab6486f/ua49fHYQVQp-FVOwtLFXj_B7QYIxQM.png',   # art/ref/cast-b.png
+       'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
+TOK = {'ROB': ('A', 'ROBERT from the cast sheet (long dark grey overcoat, small black bow tie)'),
+       'ROC': ('A', 'CAPTAIN ROBERT from the cast sheet (dark blue Union captain\'s uniform)'),
+       'ED': ('A', 'EDWIN from the cast sheet (sad dark eyes, dark wavy hair, clean-shaven, long dark cloak)'),
+       'JW': ('A', 'JOHN from the cast sheet (curly jet-black hair, thick black moustache)'),
+       'JU': ('A', 'JUNIUS from the cast sheet (receding hairline, short dark beard)'),
+       'AL': ('B', 'LINCOLN from the cast sheet (very tall and thin, chin beard, black frock coat)'),
+       'MA': ('B', 'MARY from the cast sheet (short and plump, dark hair parted in the middle)'),
+       'WI': ('B', 'WILLIE from the cast sheet (boy of eleven, tousled brown hair)'),
+       'JB': ('B', 'JUNIUS SENIOR from the cast sheet (wild-eyed old actor, untidy grey hair)'),
+       'BA': ('B', 'BADEAU from the cast sheet (Union colonel, round spectacles, neat moustache)'),
+       'GR': ('B', 'GRANT from the cast sheet (rumpled Union general, short brown beard, slouch hat)'),
        'CZ': ('Z', 'the exact man from the reference sheet (blue hoodie, white baseball cap worn backwards with one bill pointing behind his head)')}
-WRAP = ('New 16:9 scene in the exact drawing style of the reference images: pencil on cream paper filling the whole frame edge to edge, no border, no notebook edge, '
-        'soft coloured pencil, a little colour, friendly exaggerated cartoon. England in the 1920s. Only the characters I name come from the references, with the '
-        'same faces, hair and clothes; everyone else is a new invented face. Adults have adult proportions. No text, letters or numbers anywhere. Scene: ')
-WRAPZ = ('New 16:9 scene in the same drawing style as the reference sheet: pencil on cream paper filling the whole frame edge to edge, no border, no notebook edge, '
-         'soft coloured pencil, fun cartoon. One figure only, plain cream background. No text, letters or numbers anywhere. Scene: ')
+WRAP = ('Same style as the reference sheet: pencil and soft coloured pencil on cream paper filling the frame, light and airy, a fun exaggerated cartoon with big round heads, '
+        'small round noses and rosy cheeks. Night scenes stay light: a soft blue pencil wash over the cream paper, never heavy black shading. 1860s America unless I say otherwise. '
+        'Only the characters I name come from the sheet; everyone else is a new invented face. Robert is a grown young man, never child-like. No text, letters or numbers anywhere. Scene: ')
+WRAPZ = ('New 16:9 scene with the exact man from the reference sheet, same style (pencil on cream paper filling the whole frame edge to edge with no notebook edge, '
+         'soft coloured pencil, fun cartoon). One figure only. No text or letters. Same blue hoodie and white baseball cap worn backwards (one bill only, pointing '
+         'behind his head, never a bill over his face). Scene: ')
 
 
 def request(name):
@@ -35,7 +39,7 @@ def request(name):
             if re.search(r'\b' + t + r'\b', words):
                 words = re.sub(r'\b' + t + r'\b', TOK[t][1], words)
                 if TOK[t][0] not in refs: refs.append(TOK[t][0])
-    if not refs: refs = ['A']; words = 'None of the reference characters appear. ' + words
+    if not refs: refs = ['A']; words = 'No reference characters appear. ' + words
     wrap = WRAPZ if refs == ['Z'] else WRAP
     return {'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': wrap + words[0].upper() + words[1:] + '.', 'image_urls': [REF[r] for r in sorted(refs)], 'aspect_ratio': '16:9', 'resolution': '2K'}}
 

@@ -1,4 +1,4 @@
-"""Twistories 001 (Famous Woman Vanishes, Lives a New Life for 11 Days), full video. Engine copied from History Smalls 008-christmas/video.py.
+"""History Smalls 009 (The Stranger on the Platform), full video. Engine copied from Twistories 001 (itself from 008-christmas/video.py).
 Changed for this video: pauses, title/end timing, output name, font path; a push-in happens only on shots that name a focus point (so the
 camera never pushes into empty space); each drawing is trimmed 4% at the edges (rounded paper corners).
 Original header: History Smalls 008, full video, colour cartoon style.
@@ -22,11 +22,10 @@ ART = HERE + 'art/'
 FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'  # channels/fonts
 PAPER = (240, 243, 248)            # BGR of the cream paper the drawings are on (used for fades and tags)
 GRAPH = (66, 62, 62)               # BGR graphite
-RED = (48, 44, 196)                # BGR: the red of the string on the Twistories cork board
+RED = (40, 92, 196)                # BGR: History Smalls rust/orange accent (the usual colour for every video except 002 and 008)
 GAP = 0.55                         # default pause between voice chunks
 TITLE = 3.4                        # title card, shown in the pause after the channel shoutout
-PAUSE = {'s01': 1.0, 's02': TITLE + 0.9, 's03b': 1.1, 's04': 1.1, 's05': 1.0, 's06b': 1.1, 's07b': 1.1, 's08b': 1.5, 's09': 0.9, 's10': 1.3, 's11': 1.5,
-         's12': 1.3, 's13b': 1.4, 's14a': 0.8, 's14b': 1.4, 's15a': 1.1, 's15b': 1.6}
+PAUSE = {'s01b': 1.1, 's02': TITLE + 0.9, 's03b': 1.0, 's04': 1.6, 's05': 1.0, 's06': 1.1, 's07b': 1.1, 's08': 1.5, 's09': 1.5, 's10b': 1.2, 's11': 1.2, 's12': 1.6}
 ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
 
 # ---- narration timing: where each voice chunk sits on the clock
@@ -266,7 +265,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'Twistories 001 Famous Woman Vanishes v2.mp4'
+OUT = 'The Most Unbelievable Coincidence In US History v1.mp4'
 
 
 def render(n=2):
