@@ -17,13 +17,14 @@ History Smalls. This file is everything learned on History Smalls that carries o
   Dec 12: Nick asked for a list of ten; see `case-shortlist.md`.
   DECIDED Dec 12: video 1 is the 1926 disappearance of Agatha Christie, folder `001-eleven-days/`.
 - The shoutout wording for this channel.
-- The channel itself: not created yet, not connected to Buffer, no logo or banner.
+- The channel: created by Nick Dec 12. Not connected to Buffer yet, no logo or banner yet.
 - Schedule. Nick wants to test one video first and see how production goes.
 
 Decided Dec 12 2026 (Nick): the host and narrator is Charles alone, same as History Smalls, voice Bill, same
 sketchbook cartoon look. A cat mascot, Beans, was designed and then shelved the same evening ("we can add beans in
 the future if we decide to"); details are in NOTES.md. The channel is called Twistories (Nick, Dec 12; the
-working folder is still mystery-smalls). The @Twistories handle is taken; handle not chosen yet. Every upload is set Not made for kids.
+working folder is still mystery-smalls). Handle: @WatchTwistories (to be confirmed by Nick; plain
+@Twistories belongs to a small unrelated channel). Every upload is set Not made for kids.
 
 ## What Nick expects (standing rules)
 - He is the director and approves each stage. Nothing is posted for him unless he asks for that specific post.

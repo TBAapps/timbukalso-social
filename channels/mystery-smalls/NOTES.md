@@ -152,3 +152,12 @@
   @TheTwistories, @TwistoriesChannel. Asked Nick to look at who holds @Twistories (active channel in the same niche
   or not) before committing. Waiting on his pick.
 - Repo folder and skill are still named mystery-smalls; rename once the handle is settled.
+
+### 7:10 pm: handle
+- Nick: "ok I did your suggestion. the clean handle is some lady from a different country who has 2 videos from 2
+  years ago and shorts the latest being from jan 2026"
+- Taken as: handle is @WatchTwistories (the producer's first pick); asked Nick to confirm the exact spelling.
+  The plain @Twistories is a small, mostly inactive, unrelated channel abroad: low confusion risk.
+- Channel exists now (Nick created it). Still to do: connect it to Buffer, logo and banner, shoutout wording,
+  rename the repo folder and the skill from mystery-smalls to twistories (both together, so the skill's paths
+  keep working).
