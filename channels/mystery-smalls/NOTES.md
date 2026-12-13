@@ -482,3 +482,13 @@
   and, by her own account, eleven days of her memory", because whether she lost her memory is the open question.
 - script.md is DRAFT 7: 16 sections, about 3,400 words (about 23 minutes). Draft 6 kept as script-draft6.md.
 - Waiting on Nick's read of draft 7.
+
+### 11:52 pm: SCRIPT LOCKED
+- Nick on the Roger Ackroyd line ("an ending so shocking that people are still arguing about whether it was
+  fair"): "i dont understand this, why was it not fair? does it tie to her own life soon to come? need more
+  clarity here if this is needed in the story". Then: "everything else is good to go!"
+- The line was not needed: replaced with the book's title and "was selling fast". Lesson: no insider references
+  the viewer cannot follow without outside knowledge.
+- Last unverified lines checked or cut (list at the bottom of script.md). script.md is LOCKED: 16 sections, about
+  3,470 words, about 23 minutes.
+- Next: Nick's go-ahead for production (voice, about 250 drawings, render), then captions, posting sheet, Shorts.

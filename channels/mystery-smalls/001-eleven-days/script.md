@@ -1,4 +1,4 @@
-# Twistories 001: script, DRAFT 7 (Dec 12 2026, 11:42 pm: Nick's notes on draft 6; no comment prompt; her name given plainly at the start of section 14; 16 sections)
+# Twistories 001: script, LOCKED Dec 12 2026, 11:52 pm (Nick: "everything else is good to go!"). Was DRAFT 7 (Dec 12 2026, 11:42 pm: Nick's notes on draft 6; no comment prompt; her name given plainly at the start of section 14; 16 sections)
 
 Working title: Famous Woman Vanishes, Lives a New Life for 11 Days
 Thumbnail: 13 cliff edge (thumbnails/thumb-13-cliff-edge-1920x1080.jpg)
@@ -134,9 +134,9 @@ But to understand what was waiting for him in that hotel, we have to go back.
 
 Twelve years earlier. Christmas Eve, 1914. The Great War was four months old.
 
-In a cold church in Bristol, a young woman stood beside a young pilot in uniform, and married him. He was home on leave from France, and nobody knew how long a pilot would live. Days later she watched him go back to the war.
+In a cold church in Bristol, a young woman stood beside a young pilot in uniform, and married him. He was home on leave from France, and nobody knew how long a pilot would live. Then he went back to the war.
 
-Eventually, he came home. They had a daughter, Rosalind. And by the beginning of 1926, when she was thirty-five, they had a big house, a car that she loved to drive, and a little dog. From the outside, there was nothing missing.
+Eventually, he came home. They had a daughter, Rosalind. And by the beginning of 1926, when she was thirty-five, they had a big house, a car, and a little dog. From the outside, there was nothing missing.
 
 ## 10. THE WORST YEAR
 
@@ -214,7 +214,7 @@ She never said another word about it.
 
 ## 15. AFTER
 
-In December 1926 she was not yet the Agatha Christie the world knows now. But she was already a name. She had published six novels, and the latest, that very summer, had an ending so shocking that people are still arguing about whether it was fair.
+In December 1926 she was not yet the Agatha Christie the world knows now. But she was already a name. She had published six novels, and the latest, The Murder of Roger Ackroyd, had come out that very summer and was selling fast.
 
 That is why the newspapers would not let her go. It is why Sir Arthur Conan Doyle, the man who created Sherlock Holmes, got hold of one of her gloves and took it to a psychic, to ask whether she was alive or dead. And it is why one of the volunteers out on the hills for the Great Sunday Hunt was another young mystery writer, Dorothy L. Sayers. A woman who invented murders for a living had walked into one of her own plots.
 
@@ -331,10 +331,13 @@ not recorded which hotels the reporters checked). Section 9: dresses, letters an
 Section 10: "a silent house". Section 11: Archie's newspaper; guests in ones and twos; "half an hour, then an
 hour"; the nod (sources say he signalled); the party comparison; people not staring. Section 12: "hurried".
 
-## Still to verify before the voice is recorded (verify or cut)
-- Section 8: "home on leave from France" at the wedding; "a car that she loved to drive".
-- Section 10: that they lived under the same roof from August to December.
-- Section 14: "thirteen years younger" (Max Mallowan, born 1904).
-- The original 1928 Daily Mail text has not been seen, only reprints. The Guardian extract of Lucy Worsley's
-  book is blocked to the producer.
-- Left out because not re-read: the Times advertisement for "Teresa Neele".
+## Verified or cut at lock (Dec 12, 11:52 pm)
+- "Home on leave" at the 1914 wedding: confirmed [WIK]. "Days later she watched him go" cut to "Then he went back
+  to the war."
+- "A car that she loved to drive" cut to "a car" (not confirmed).
+- "Thirteen years younger": confirmed, [WIK] says 13 years her junior.
+- "Living under the same roof" August to December: [WIK] has her leaving "their home" on Dec 3; kept.
+- The Roger Ackroyd line no longer talks about its ending (Nick found it unclear, and it is not needed). "Selling
+  fast": a second printing within weeks [SMI].
+- Still true: the original 1928 Daily Mail text has been seen only in reprints; the plain-clothes officers rest
+  on one source; the Times advertisement is left out.
