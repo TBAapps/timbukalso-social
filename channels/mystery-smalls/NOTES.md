@@ -221,3 +221,14 @@
   and the name she used are settled well enough to write from.
 - Gate 2 delivered: `001-eleven-days/baseline.md`, 15 steps in chronological order. Waiting on Nick's OK.
 - Order agreed on History Smalls and kept here: baseline, then twist layout, then title and thumbnail, then script.
+
+### 8:03 pm: baseline approved; order of work; twist layout
+- Nick: "ok good, so I knoe everyone says to create thumbnail and title first before the content but I think we
+  need to create the story first then the title and thumbnail. but what in you expert opinion should we do?"
+  then "sorry keep going".
+- Baseline APPROVED ("ok good").
+- Producer's answer on order: pick the story for its ending, lock the twist layout, then title and thumbnail, then
+  the full script and build. That is story first (as Nick wants) while still testing clickability before the
+  expensive work (as the "packaging first" advice intends). Same order as the Rudolph video.
+- Gate 3 delivered: `001-eleven-days/twist-layout.md` (16 beats, two reveals: alive under the lover's surname at
+  beat 11; who she is at beat 15). Waiting on Nick's OK, then title and thumbnail.
