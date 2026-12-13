@@ -196,3 +196,12 @@
   channels a year). Without it: no videos over 15 minutes and no custom thumbnails. Options given to Nick: verify
   with a different phone number he has the right to use; or wait until one of this year's two verifications is a
   year old; until then keep the video under 15 minutes. START-HERE updated.
+
+### 7:30 pm: banner picked, channel verified
+- Nick: "ok got it fixed! i will use B. what channel keywords should I use?"
+- DECIDED: banner = cork board B. Saved as `brand/banner-twistories-corkboard-2560x1440.jpg`, raw drawing in
+  `brand/src/raw-banner-corkboard.png` (built by scaling the raw to 1440 high and cropping the width to 2560).
+- The channel is phone-verified now: videos over 15 minutes and custom thumbnails are available. Blocker cleared.
+- Channel keywords given to Nick (in chat): true crime, mystery, unsolved mysteries, strange disappearances,
+  true stories, twist endings, missing persons, heists, con artists, cold cases, storytelling, history mysteries,
+  Twistories.
