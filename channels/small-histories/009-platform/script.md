@@ -1,0 +1,258 @@
+# 009: The Most Unbelievable Coincidence In US History
+
+SCRIPT, DRAFT 1 (Dec 13 2026, about 2:30 am). For Nick's review. Narrator and host: Charles (Bill voice).
+About 2,450 spoken words, roughly 16 minutes with the shoutout and title card (Rudolph: 2,880 words ran 18:47).
+Thumbnail: thumb-5-saved-no-charles ("SAVED HIS LIFE"; Nick, Dec 13: no Charles reaction face on History Smalls thumbnails for now; test it on Twistories first). Title (47 characters): The Most Unbelievable Coincidence In US History.
+Layout: twist-layout.md (Nick's Christie model: movie-style scenes in present tense from one person's eyes,
+documentary-style sections in past tense with dates and context).
+
+Held back:
+- Until section 4: Lincoln, Abraham, president, White House, Springfield, Prince of Rails.
+- Until section 9: Booth, Edwin, John Wilkes, Junius, Ford's, assassin, Our American Cousin. The rescuer is
+  "the stranger", then "the actor". His brothers are "the older brother" and "the youngest brother".
+
+---
+
+## 1. COLD OPEN (movie, present tense)
+
+Jersey City, New Jersey. Sometime in the middle of the Civil War. It is almost midnight.
+
+The railway platform is packed. Gas lamps hiss overhead, and steam drifts low across the boards. A night train for Washington stands waiting, and a crowd of tired passengers is shoving toward the door of the sleeping car, where the conductor stands on the platform, selling berths for the night.
+
+Somewhere in that crush is a young man of about twenty. He is polite. He steps back to let the others go first. And the crowd pushes him back, and back, until he is pressed flat against the side of the car.
+
+Then, without any warning, the train begins to move.
+
+The car lurches forward and twists him right off his feet. The platform is built level with the floor of the car, and between its edge and the side of the car there is a narrow, dark gap. He drops straight down into it, feet first. His hat is gone. His legs hang down into the dark, beside the turning wheels. He cannot climb out. There is nothing he can do.
+
+And then a hand grabs him by the coat collar. Hard. And with one strong pull, he is hauled up out of the gap and back onto the platform.
+
+He gets to his feet, shaking, and turns around to thank the stranger who saved him.
+
+And he knows that face.
+
+Almost everyone in America knows that face.
+
+Neither of them could have known it that night, but they would soon be bound together by one of the darkest nights in American history.
+
+## 2. CHANNEL SHOUTOUT (Charles on screen, eight poses)
+
+But before we get to the story, welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If that strums your banjo, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I can't express how much I appreciate you joining me here. Now, let's get this starty parted!
+
+TITLE CARD: The Most Unbelievable Coincidence In US History
+
+## 3. THE YOUNG MAN (documentary)
+
+The young man's name was Robert.
+
+He was born in 1843, in a small house in Illinois. His father was a country lawyer, a tall, rumpled man who seemed to be always somewhere else. He rode from courthouse to courthouse across the prairie for weeks at a time, and when he was not in court, he was making speeches.
+
+Years later, Robert wrote that during his childhood and early youth, his father was almost constantly away from home.
+
+He was a quiet boy, short and serious, more like his mother than his father. When he was sixteen, he went east to take the entrance exams for Harvard. There were sixteen subjects. He failed fifteen of them. So he spent a year at a hard school in New Hampshire, catching up. He worked, and he passed, and in 1860 he walked into Harvard College.
+
+And that same year, back home, his father's career took off in a way nobody could have predicted.
+
+From then on, the newspapers knew who Robert was. Strangers stared at him in the street. And he hated it.
+
+He was seldom home. And on the rare visits when he was, his father was surrounded by people from morning to night. Robert later said that in those years he scarcely had ten minutes of quiet talk with him.
+
+In 1862, his little brother Willie fell sick with a fever and died. He was eleven years old. His mother was shattered, and she never really recovered.
+
+And then the war. All around him, young men Robert's age were putting on uniforms and marching south. Robert wanted to go. His mother would not hear of it. She had already buried two sons. She was not going to lose another one.
+
+So Robert stayed in his classrooms in Cambridge, Massachusetts, while other mothers' sons went off to die. And people noticed. They wondered out loud why this young man, of all young men, was not in the army.
+
+Because his father was not just a country lawyer anymore.
+
+## 4. REVEAL ONE
+
+In 1860, Robert's father had been elected President of the United States.
+
+The young man in the gap was Robert Todd Lincoln. The eldest son of Abraham Lincoln.
+
+That night in Jersey City, he had been on his way home from Harvard to the White House. A President's son, in the middle of a war, alone on a crowded platform at midnight. No guard. No escort. And in one moment, he had dropped out of sight between a moving train and the platform.
+
+Which brings us back to the hand on his collar. Because the face Robert saw when he turned around was not the face of a soldier, or a politician, or a policeman.
+
+It was the face of the most famous actor in America.
+
+MID-ROLL AD BREAK HERE.
+
+## 5. THE ACTOR (documentary)
+
+The actor had been born on a farm in Maryland in 1833. His father was an actor too, a brilliant, wild man, one of the greatest stage stars of his day, and a heavy drinker.
+
+When the boy was still in his early teens, he was taken out of school and sent on tour with his father, to keep him out of the taverns and get him onto the stage on time. He sat backstage night after night, and learned every play by heart. And one night in New York, when he was seventeen, his father refused to go on, and the boy went on in his place.
+
+By the time the war began, he was the greatest tragic actor in the country. Critics called him the Prince of Players. In New York he ran his own theater, the Winter Garden, on Broadway.
+
+His private life was another matter. In 1863 his young wife died, and left him alone with a baby daughter. He was so wrecked by it that for a while, friends feared for him.
+
+And he was a Union man, through and through. Years before, when he had cast his very first vote, it was for the man who would become President. Abraham Lincoln.
+
+## 6. THREE BROTHERS (movie, present tense)
+
+New York City. The twenty-fifth of November, 1864. The Winter Garden Theatre.
+
+Two thousand people are packed into the seats tonight, because for the first time ever, three famous brothers are on one stage. The actor. His older brother. And the youngest brother, who is the handsomest of the three, charming, and adored by audiences all across the South.
+
+Their mother sits in a box and watches her boys.
+
+The play is Shakespeare's Julius Caesar, and the money is going toward a statue of Shakespeare in Central Park. A statue that still stands there today.
+
+It is a play about killing a ruler. The actor plays Brutus, one of the men who stab Caesar to death. The youngest brother plays Mark Antony, the man who stands over the body and mourns him.
+
+The house roars. It is a triumph. It is the only time the three of them will ever share a stage.
+
+Because offstage, the brothers do not agree about very much at all. The actor and his older brother are for the Union, and for the President. The youngest brother is for the South. He has told them, angrily, that they will all live to see that President crown himself king.
+
+## 7. THE LETTER (documentary, then movie)
+
+By early 1865, the war was nearly over, and Robert Lincoln finally got his wish.
+
+His father wrote to General Ulysses S. Grant and asked, quietly, if there was a place for his son on Grant's staff. There was. In February 1865, Robert put on the uniform of a captain and went to Grant's headquarters, at a place called City Point, Virginia.
+
+There, one evening, he told another officer the story of the night he had nearly gone under a train in Jersey City, and the famous man who had pulled him out.
+
+That officer was Colonel Adam Badeau. And it just so happened that Adam Badeau was one of the actor's closest friends.
+
+So Badeau wrote to him.
+
+Picture the actor in New York, opening that letter. A friend sending his compliments. Well done, it said, on what you did at Jersey City. And by the way, do you know whose life you saved?
+
+The young man he had pulled up by the collar, the one he had never thought about again, was the President's son.
+
+According to one of his biographers, General Grant himself wrote to him too, to thank him, and to say that if there was ever anything he could do for him, he would.
+
+And the actor wrote back that, when Grant finally took the Confederate capital of Richmond, he would come and perform for him there.
+
+At the beginning of April, Richmond fell. A few days later, the Confederate army surrendered at Appomattox. Robert Lincoln was there.
+
+The war was over.
+
+## 8. THE NIGHT (movie, present tense)
+
+Washington. Friday, the fourteenth of April, 1865.
+
+Robert Lincoln is home. He has spent weeks sleeping on the ground and riding in army wagons, and he is bone tired.
+
+That evening, his mother and father are going to the theater to see a comedy. They ask him to come with them.
+
+He says no. Not tonight. He just wants to go to bed.
+
+So his parents go without him, and Robert goes upstairs in the White House, and falls asleep.
+
+Sometime late that night, there are voices. Doors. Someone is shaking him awake.
+
+His father has been shot.
+
+Robert runs. Through the dark streets, to a narrow boarding house across the road from the theater, where they have carried the President. They have laid his father on a bed in a little back room. He is too tall for it, so they have laid him across it, diagonally.
+
+Robert stands at that bed all night. In the next room, his mother is sobbing. When it gets too much, he goes to her, and holds her, and then he comes back.
+
+At twenty-two minutes past seven the next morning, Abraham Lincoln dies.
+
+## 9. REVEAL TWO
+
+The man who shot him was an actor. A famous one. He had walked into the President's box, fired one shot into the back of his head, and jumped down onto the stage in front of the whole audience.
+
+He was the youngest of the three brothers who had played Julius Caesar that November night in New York.
+
+His name was John Wilkes Booth.
+
+And the stranger on the platform in Jersey City, the man who had reached down into the dark and hauled Robert Lincoln out by his collar, was his older brother.
+
+Edwin Booth.
+
+One brother had saved the President's son. The other brother killed the President.
+
+## 10. AFTER (documentary)
+
+Edwin Booth was in Boston that night. The next morning, the whole country woke up to his family's name.
+
+The day after that, he wrote to his friend Adam Badeau, the same friend who had told him whose life he had saved. "Abraham Lincoln was my president," he wrote. "I voted, and for him." All of the beautiful plans he had for his future, he said, were blasted now.
+
+To his sister he wrote that they should think no more of their youngest brother. He is dead to us now, he wrote. Then he walked away from the stage. For months, he would not act at all. When he finally came back, audiences stood and cheered him, but he was never quite the same man again. He never set foot in Washington again for the rest of his life.
+
+He hardly ever spoke about the platform in Jersey City. But years later, a close friend of his said that, through all of it, there was one thing that had given Edwin Booth some comfort. He knew that once, he had saved the life of Abraham Lincoln's son.
+
+As for Robert, he did not like the story being told about him. Years later, when it had been written up again and again, each time more dramatic than the last, he wrote that the train had only moved a few feet. Whether it was his life Edwin Booth saved that night, or just his legs, we will never know for sure.
+
+But that was not the end of Robert Lincoln's strange luck.
+
+## 11. THE SHADOW (documentary)
+
+In 1881, Robert Lincoln was the Secretary of War. On the morning of the second of July, he went to a train station in Washington to meet the new President, James Garfield, who was leaving on a trip.
+
+He was about forty feet away, walking toward him, when a man stepped up behind the President and shot him twice.
+
+Robert was at his side, by his own count, in fifteen seconds. He sent for a doctor, and sent for soldiers. Garfield died eleven weeks later. The next day, Robert told a reporter: How many hours of sorrow I have passed in this town.
+
+Twenty years later, in September 1901, Robert and his family were travelling by train to the World's Fair in Buffalo, New York, where President William McKinley was greeting the public. When their train pulled into the station, a railroad man handed Robert a telegram.
+
+The President had just been shot.
+
+You may have heard that Robert Lincoln was there at three presidential assassinations. He wasn't. He was in bed for the first, forty feet away for the second, and still on a train for the third. But it is hard to blame him for feeling cursed.
+
+## 12. THE LAST COINCIDENCE (documentary)
+
+Edwin Booth lived to be fifty-nine. He died in New York on the seventh of June, 1893, in a small apartment at the top of a club for actors that he had founded himself.
+
+His funeral was held on the morning of Friday, the ninth of June, at a little church in New York. His coffin was carried out of the church to a train that would take him to Boston to be buried.
+
+And at almost the same hour, two hundred miles away in Washington, inside a building that had been turned into government offices, a brick pillar in the basement gave way, and three floors came crashing down, one on top of another. Twenty-two clerks were killed.
+
+The building had once been a theater.
+
+It was Ford's Theatre. The place where Edwin Booth's brother had shot Abraham Lincoln.
+
+## 13. CHARLES'S CLOSE (Charles on screen)
+
+If you made it to the end of the story, you deserve a whole sleeping car to yourself, and a stranger to catch you if you fall! And if you liked this one, check out my other stories. Turn on notifications so you can catch the next Smalls story! See you in the next one!
+
+---
+
+## Sources (what each claim rests on)
+| Claim | Source |
+|---|---|
+| Jersey City, midnight train, "1863 or 1864" | Robert Lincoln to Emilie Todd Helm (K. Helm, Mary, Wife of Lincoln, 251-252, via rogerjnorton.com); HistoryNet |
+| Crowd buying sleeping-car berths from the conductor at the car door; platform level with the car floor; narrow gap; train moved, twisted off his feet, dropped feet first, helpless; collar seized; recognised Booth and called him by name | Robert Lincoln to R. W. Gilder, 1909 (quoted on HistoryNet, iHeart, todayifoundout) |
+| Stepped back to be polite | Mental Floss |
+| Later said the train had moved only a few feet | Robert Lincoln letter, 1918 (HistoryNet) |
+| Father "almost constantly away from home"; "scarcely ten minutes quiet talk" | Robert Lincoln, quoted by biography.com, Shapell, mrlincolnandfriends |
+| Failed 15 of 16 subjects in the 1859 Harvard entrance exam; a year at Phillips Exeter; Harvard 1860 | Wikipedia; National Archives (Reagan Library blog); Papers of Abraham Lincoln |
+| Hated the attention ("Prince of Rails") | mrlincolnswhitehouse.org |
+| Willie died 1862 aged 11 | standard |
+| Mother kept him out of the army; Lincoln wrote to Grant; captain on Grant's staff Feb 1865 | Wikipedia; mrlincolnandfriends; vintagenews |
+| Told Badeau at City Point; Badeau wrote to Booth; Grant reportedly wrote; Booth would perform for Grant in Richmond | HistoryNet |
+| Robert present at the surrender at Appomattox | NPS (Lincoln Home; Appomattox) |
+| Declined Ford's invitation, planned to retire early; at bedside 7:22 am | NPS |
+| Petersen house, diagonal on the bed, Robert comforted his mother | NPS; John Hay via werehistory.org; diagonal: CHECK |
+| Booth born 1833 Maryland; father Junius Brutus Booth; first wife Mary Devlin died 1863 | Wikipedia; EBSCO |
+| Taken out of school to mind his father on tour; learned the plays backstage; went on as Richard III in New York in 1851 when his father refused | History.com; Commonplace; Encyclopedia.com; The Chiseler |
+| Winter Garden manager from 1862 | HistoryNet |
+| Julius Caesar Nov 25 1864, Winter Garden, Edwin Brutus, John Wilkes Mark Antony, Junius Cassius, mother in a box, Shakespeare statue fund, about 2,000 people, only joint appearance | Wikipedia (Winter Garden); IBDB; History News Network; American Heritage |
+| "Darling of the South" | American Heritage |
+| Brothers' fight: John Wilkes said they would live to see Lincoln king | American Heritage; HistoryNet |
+| Edwin's first vote was for Lincoln (1860) | Edwin Booth letter of Nov 11 1860, quoted in The Century, April 1909 |
+| Edwin in Boston; letter to Badeau April 16 1865: "Abraham Lincoln was my president... I voted and for HIM... beautiful plans... all blasted now" | The Century, April 1909 (archive.org); allthatsinteresting |
+| "Think no more of him as your brother; he is dead to us now" (to his sister); did not perform for months (HNN: eight; Century: nearly a year) | History News Network; The Century, April 1909 |
+| Never visited Washington again | Temuka Leader (NZ), July 29 1893 |
+| Comfort of having saved the President's son, told to William Bispham | HistoryNet |
+| Garfield: about 40 feet away, "in fifteen seconds", doctor and soldiers, "How many hours of sorrow..." | NPS |
+| McKinley: Robert's train arrived in Buffalo, telegram handed to him by a Pullman employee | NPS |
+| "Present at three assassinations" is a myth | NPS; werehistory.org |
+| Edwin died June 7 1893 at The Players | Wikipedia; Britannica 1911 |
+| Funeral June 9, Little Church Around the Corner, body taken to Grand Central for Boston | Utah newspaper, June 1893 |
+| Ford's Theatre collapse June 9 1893, 9:30 am, 22 killed; same hour as the funeral | NPS; Wikipedia; American Heritage |
+
+## Small details added for the picture (unverifiable, too minor to matter)
+- Gas lamps hissing, steam across the boards (lighting is plausible for 1863-64; not documented).
+- His hat falling; "shaking" as he stands.
+- Edwin opening Badeau's letter in New York (where he read it is not recorded).
+- Voices and doors waking Robert (he said only that many people came to him with the news).
+
+## Points to confirm before the build
+- Lincoln laid diagonally across the bed at the Petersen house (widely stated; confirm).
+- Garfield died 80 days later: "eleven weeks later" fits (NPS: 80 days).

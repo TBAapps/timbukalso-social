@@ -12,6 +12,9 @@ Read this before starting any new video.
 - One simple gag that reads in a second beats a busy scene. Words big enough to read on a phone.
 - Never the loud cut-out look (solid colour background, sticker figure, huge block capitals). Nick dislikes it.
 - Check every drawing enlarged before sending: spelling, hands, hats, noses, anything drawn twice or in the wrong place.
+- From video 009 (Dec 13): the thumbnail is the cold open's scene, and the video's first sentences describe exactly what it shows (Nick's Christie model). Bold hand-lettered capitals and stronger, darker colour are allowed for this (as on Twistories), still drawn in pencil on cream paper, never the sticker look.
+- No Charles reaction face on History Smalls thumbnails for now (Nick, Dec 13). It is being tested on Twistories first; bring it here only if it performs well there.
+- The thumbnail must show what really happened. Exaggerate the moment, never invent a different event (009: no oncoming train, because Robert fell beside a car that had started to move).
 
 ## Art inside the videos (from video 008 on)
 - Fun cartoons in the same style as the thumbnails: pencil, a little colour, exaggerated and playful. Not the plain realistic sketches of videos 001-007. The older videos stay as they are.
