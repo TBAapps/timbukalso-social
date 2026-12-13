@@ -1,10 +1,10 @@
-# Twistories 001: script, DRAFT 6 (Dec 12 2026, 10:56 pm: her scenes written as film scenes, the search as documentary; each part stays on one side; now 17 sections)
+# Twistories 001: script, DRAFT 7 (Dec 12 2026, 11:42 pm: Nick's notes on draft 6; no comment prompt; her name given plainly at the start of section 14; 16 sections)
 
 Working title: Famous Woman Vanishes, Lives a New Life for 11 Days
 Thumbnail: 13 cliff edge (thumbnails/thumb-13-cliff-edge-1920x1080.jpg)
 Voice: Bill. Host and narrator: Charles. Layout: v2 (Nick's), approved Dec 12.
-Held back until section 16: her first name, her surname, and her trade. Words that must not appear before
-section 16: Agatha, Christie, novelist, writer, author, book, novel, detective, crime, mystery, Poirot, Marple,
+Held back until section 14: her first name, her surname, and her trade. Words that must not appear before
+section 14: Agatha, Christie, novelist, writer, author, book, novel, detective, crime, mystery, Poirot, Marple,
 Conan Doyle, Sherlock, Sayers, Styles. Her husband is "Archie" or "the Colonel".
 Past tense throughout, except the cold open, which is a scene we are standing inside.
 
@@ -50,7 +50,7 @@ The police thanked the maid, asked her to send word if she found anything else t
 
 They had not been back long when a local man came forward. At twenty past six that Saturday morning, he said, in the dark before sunrise, he had helped a woman on that same road get a car started. He remembered her because she was, in his words, "sparsely dressed for such an inclement morning". No coat. And there was something strange about the way she behaved.
 
-So at dawn, it seemed, she had been alive, and on her feet. But where could she have gone?
+So at dawn, it seemed, she had been alive. But where could she have gone?
 
 ## 4. THE TAXI
 
@@ -60,11 +60,11 @@ A taxi swung in off the wet road and stopped under the lamps of a big, ivy-cover
 
 She stood for a moment, looking up at the lit windows. She was carrying a handbag and one small case. Nothing else.
 
-Inside, it was warm, and somewhere a piano was playing. The hotel was called the Swan Hydro, in the spa town of Harrogate. People came here to rest, to soak in the hot mineral baths, and to dance after dinner. But it was nearly Christmas, and tonight the lounge was half empty.
+Inside, it was warm, and somewhere a piano was playing. The hotel was called the Swan Hydro, in the spa town of Harrogate. People came here to rest, soak in the hot mineral baths, and dance after dinner. But it was nearly Christmas, and tonight the lounge was half empty.
 
-She crossed to the desk and asked, pleasantly, if they had a room. She had lately arrived from Cape Town, she explained, in South Africa. She had been in England three weeks. And she was very, very tired.
+She crossed to the desk and asked, pleasantly, if they had a room. She had come over from Cape Town, she explained, in South Africa, and had been in England for three weeks. And she was very, very tired.
 
-The clerk turned the register round and held out the pen. She bent over the page, wrote a name, and wrote Cape Town after it.
+The clerk turned the register round and held out the pen. She bent over the page, wrote Mrs Teresa Neele, and wrote Cape Town after it.
 
 Then she took her key, picked up her little case, and climbed the stairs to bed.
 
@@ -72,7 +72,7 @@ Then she took her key, picked up her little case, and climbed the stairs to bed.
 
 In Surrey, the police officer in charge of the search had made up his mind. A woman in a thin dress could not have walked far on a night like that. She was dead, he believed, and she was lying somewhere close to that car.
 
-So he sent lines of policemen and volunteers across the hills, beating through the wet bracken and bramble with sticks. He brought in bloodhounds.
+So he sent policemen, bloodhounds and volunteers across the hills, searching for a scent and beating through the wet bracken and bramble with sticks.
 
 At the bottom of the hill at Newlands Corner there was a deep, still, green pond among the trees, called the Silent Pool. The local legend said a girl had drowned there in the days of King John. The police dragged it from end to end, and brought up nothing.
 
@@ -86,9 +86,9 @@ In Harrogate, the lady from Cape Town came down late to breakfast, and looked a 
 
 She had arrived with almost nothing, so she went out into the town to shop. She came back up the hotel steps with her arms full of parcels: a new hat, a coat, a pair of evening shoes. On the way she had stopped at the lending library and picked out an armful of thrillers.
 
-In the afternoons she took the hot baths, or played billiards, leaning low over the green cloth to line up her shot. One day she fell into conversation with another guest, a Russian musician. The next, she came back from town with sheet music under her arm, sat down at the grand piano in the lounge, and began to sing. She played for herself. Around the room the teacups stopped clinking.
+In the afternoons she took the hot baths, or played billiards, leaning low over the green cloth to line up her shot. One day she fell into conversation with another guest, a Russian musician. The next, she came back from town with sheet music under her arm, sat down at the grand piano in the lounge, and began to play and sing. One by one, the other guests in the room stopped talking to listen.
 
-After dinner the hotel band struck up, and she danced. One guest remembered her having a go at the Charleston, though not very well.
+After dinners the hotel band struck up, and she danced. One guest remembered her having a go at the Charleston, though not very well.
 
 One evening she came down the stairs in a new shawl, with the price tag still dangling from it. Somebody at the next table teased her: was that all she was worth? She looked down, saw the tag, and laughed. She thought, she said, that she was worth rather more than that.
 
@@ -116,29 +116,29 @@ Her name was not in any of them. So the reporters went home, and the letter was 
 
 ## 8. SUNDAY
 
-By the second weekend, the public had stopped reading about the search and started joining it. On Sunday the twelfth of December, the lanes to Newlands Corner filled with cars, and thousands of men and women in overcoats and Sunday hats spread out across the hills to look for her body. The papers called it the Great Sunday Hunt. They searched until the light went, and they found nothing.
+By the second weekend, the public had stopped reading about the search and started joining it. On Sunday the twelfth of December, the lanes to Newlands Corner filled with cars, and thousands of men and women in overcoats and Sunday hats spread out across the hills to look for her body. The papers called it the Great Sunday Hunt. They searched until it was too dark to see, and they found nothing.
 
 That same Sunday morning, in a quiet room in Harrogate, the curtains were still drawn at ten o'clock. There was a knock at the door, and a maid came in with a tray. The lady from Cape Town sat up against the pillows, and had her breakfast in bed.
 
 Downstairs, two of the young men from the hotel dance band were not thinking about breakfast. Night after night, from the bandstand, they had watched her out on the dance floor. And every morning they had seen that same face looking up at them from the newspaper. That Sunday, while the crowds were still out on the Surrey hills, the two of them put on their coats and walked down to Harrogate police station.
 
-The police came to the hotel, and asked to see the register. They ran a finger down the page to the line she had written on the night she arrived.
+The police took it seriously. They sent plain-clothes officers to the hotel to take a quiet look at her, and they asked to see the register.
 
-It said: Mrs Teresa Neele.
+The face matched the photograph in the newspapers. The name did not. According to the register, this was Mrs Teresa Neele, of Cape Town.
 
-## 9. COMMENT
+There was one man who could settle it. The Harrogate police telephoned Surrey, and Surrey sent for her husband.
 
-So she was alive. She was two hundred miles from her car. She was shopping, and singing, and dancing, under a name that was not hers. Why that name? Let me know in the comments what you think is going on here. Because to understand it, we have to go back.
+But to understand what was waiting for him in that hotel, we have to go back.
 
-## 10. BEFORE
+## 9. BEFORE
 
 Twelve years earlier. Christmas Eve, 1914. The Great War was four months old.
 
 In a cold church in Bristol, a young woman stood beside a young pilot in uniform, and married him. He was home on leave from France, and nobody knew how long a pilot would live. Days later she watched him go back to the war.
 
-He came home. They had a daughter, Rosalind. And by the beginning of 1926, when she was thirty-five, they had a big house, a car that she loved to drive, and a little dog. From the outside, there was nothing missing.
+Eventually, he came home. They had a daughter, Rosalind. And by the beginning of 1926, when she was thirty-five, they had a big house, a car that she loved to drive, and a little dog. From the outside, there was nothing missing.
 
-## 11. THE WORST YEAR
+## 10. THE WORST YEAR
 
 Then, in April 1926, her mother died.
 
@@ -146,13 +146,13 @@ They had been very close. Her husband was abroad on business, and he did not com
 
 So she went down to her mother's house by the sea, the house she had been born in, to clear it out. She spent that whole summer on her knees among open trunks, sorting a lifetime of dresses and letters, with only her small daughter for company. She stopped sleeping. She stopped eating properly.
 
-One day she sat down to sign a cheque. She uncapped her pen, and held it over the paper. And nothing came. She could not remember her own name.
+One day she sat down to sign a cheque. She uncapped her pen, and held it over the paper. And nothing came. She could not remember her own name. She was unraveling.
 
 In August, Archie came down to join them for their daughter's seventh birthday. And there, in her dead mother's house, he told her. He had fallen in love with someone else: a younger woman, a keen golfer, like him. He wanted a divorce.
 
 The other woman's name was Nancy Neele.
 
-## 12. THAT FRIDAY
+## 11. THAT FRIDAY
 
 For a few more months they went on living under the same roof. It was no good.
 
@@ -160,7 +160,7 @@ On the morning of Friday the third of December, they had their worst quarrel yet
 
 That evening the house was very quiet. She sat downstairs alone. At a quarter to ten she got up, climbed the stairs, and opened the nursery door. She leaned over the little bed and kissed her sleeping daughter. In the hall she crouched and stroked the dog. Then she picked up her fur coat, went out to the car, and switched on the headlights.
 
-## 13. THE STAIRS
+## 12. THE STAIRS
 
 Eleven days later, on the evening of Tuesday the fourteenth of December, Archie walked into the Swan Hydro with a police officer at his side.
 
@@ -174,7 +174,7 @@ Archie looked across at the policeman, and nodded. It was his wife.
 
 He stood up, and crossed the room to her. And she looked at him the way you look at somebody you have met once, at a party, and cannot quite place. She was perfectly polite to him. Then the two of them walked in to dinner, together, past a roomful of people who were trying very hard not to stare.
 
-## 14. THE BILL
+## 13. THE BILL
 
 That same night, Archie went out to face the press. He told them that his wife had lost her memory completely. He said she did not know who she was.
 
@@ -186,19 +186,25 @@ A great many people did not believe a word of it.
 
 They had given up their weekends to tramp through wet woods, looking for a dead body, while she had been doing the Charleston in a hotel. Some of them wanted their money back. And in February the matter reached Parliament, where one angry member called the whole thing a "cruel hoax", and demanded to know what the search had cost the country.
 
-The answer turned out to be twelve pounds and ten shillings.
+The answer turned out to be twelve pounds and ten shillings. In today's money, that is roughly nine hundred dollars. For a manhunt that had filled the front pages for eleven days, it was next to nothing.
 
 The newspapers had written of a thousand policemen, and aeroplanes circling the hills. The officer who ran the search told the government that on his biggest day he had about three dozen men, and that the aeroplanes had nothing to do with him. He put his own costs at about twenty-five pounds, most of it for hired cars and for refreshments for the volunteers. The police asked the Colonel if he would care to pay it. The Colonel said no. That, he told them, was a matter for the police.
 
 The marriage did not survive. The divorce became final in October 1928. One week later, Archie married Nancy Neele.
 
-## 15. HER ONLY ANSWER
+## 14. HER NAME
 
-She spoke about those eleven days in public exactly once, in a newspaper, in 1928.
+After losing her husband, and, by her own account, eleven days of her memory, she had to start her life over. Luckily, she was able to go back to what she knew best: writing detective mystery novels.
+
+Her name was Agatha Christie.
+
+Christie spoke about those eleven days publicly only one time, in a newspaper, in 1928.
 
 She said she had left home that night in despair, "with the intention of doing something desperate". She had driven for hours through the dark, with no plan. When she came to the hill near the quarry, she turned the car off the road, and pointed it down the slope. And then, in her own words: "I left the wheel and let the car run."
 
-The car hit something and stopped. She was thrown against the steering wheel, and her head struck something hard. And after that, she said, she was no longer herself. For a whole day she wandered as if in a dream. And then she found herself in Harrogate, a contented and perfectly happy woman, who believed she had just arrived from South Africa.
+The car hit something and stopped. She was thrown against the steering wheel, and her head struck something hard. "Up to this moment," she said, "I was Mrs Christie."
+
+After it, she was not. For a whole day she wandered as if in a dream. And then she found herself in Harrogate, a contented and perfectly happy woman, who believed she had just arrived from South Africa.
 
 Was that the truth?
 
@@ -206,27 +212,19 @@ The people who have spent years studying her life still cannot agree. Some belie
 
 She never said another word about it.
 
-## 16. THE TWIST
+## 15. AFTER
 
-So why did a whole country drop everything to look for one colonel's wife?
+In December 1926 she was not yet the Agatha Christie the world knows now. But she was already a name. She had published six novels, and the latest, that very summer, had an ending so shocking that people are still arguing about whether it was fair.
 
-Why did the man who created Sherlock Holmes get hold of one of her gloves, and carry it to a psychic, to ask whether she was alive or dead?
+That is why the newspapers would not let her go. It is why Sir Arthur Conan Doyle, the man who created Sherlock Holmes, got hold of one of her gloves and took it to a psychic, to ask whether she was alive or dead. And it is why one of the volunteers out on the hills for the Great Sunday Hunt was another young mystery writer, Dorothy L. Sayers. A woman who invented murders for a living had walked into one of her own plots.
 
-Why was one of the volunteers out on those hills, on the day of the Great Sunday Hunt, a young woman who wrote detective stories for a living?
+After those eleven days, Christie went quietly back to work. Four years later she married again, happily this time, to an archaeologist thirteen years younger than she was. She wrote sixty more detective novels. Hercule Poirot. Miss Marple. Murder on the Orient Express. They have sold more than two billion copies, which makes her the best-selling novelist who has ever lived.
 
-Because the missing woman was one of them. She wrote murder mysteries. That very summer she had published one with an ending so shocking that people are still arguing about whether it was fair.
-
-Remember what she said about the moment the car stopped? Here is the last sentence of it. "Up to this moment, I was Mrs Christie."
-
-Her name was Agatha Christie.
-
-After those eleven days she went quietly back to work. Four years later she married again, happily this time, to an archaeologist thirteen years younger than she was. She wrote sixty more detective novels. Hercule Poirot. Miss Marple. Murder on the Orient Express. They have sold more than two billion copies, which makes her the best-selling novelist who has ever lived.
-
-And in every one of them, on the last page, somebody gathers the suspects together in one room and explains exactly what happened.
+In every one of them, on the last page, somebody gathers the suspects together in one room and explains exactly what happened.
 
 Late in her life she wrote her own story, too. The eleven days are not in it.
 
-## 17. CLOSE
+## 16. CLOSE
 
 It is the one Agatha Christie mystery with no last page. So you get to be the detective. Memory loss? Revenge? Or something sadder than either? Tell me in the comments what you think really happened.
 
@@ -307,7 +305,7 @@ a grassy slope with the bonnet in bushes and does not mention a quarry. Section 
   autobiography. Nancy Neele a golfer: two secondary sources.
 
 ## Section numbers
-Draft 6 has 17 sections. The sources table above and the lists below still use the 15-section numbering of drafts
+Draft 7 has 16 sections. The sources table above and the lists below still use the 15-section numbering of drafts
 1 to 5; they will be renumbered when the script is locked. New in draft 6, all invented and minor: the police
 thanking the maid and driving back; the taxi scene (wet road, lamps, gravel, looking up at the windows, the piano,
 the clerk, the pen, the key); late to breakfast; parcels; leaning over the billiard table; teacups; looking down
@@ -316,6 +314,13 @@ bandsmen "young", on the bandstand, putting on coats; the police asking for the 
 "watched him go"; on her knees among trunks; uncapping the pen; "in her dead mother's house"; sitting downstairs
 alone, the nursery door, crouching, picking up the coat, switching on the headlights. Ivy on the hotel: true of
 the building today; check a 1920s photograph. "Three weeks in England": [WD]. Church in Bristol: [WIK].
+
+## New in draft 7
+- £12 10s as roughly 900 US dollars today: the Smithsonian gives about $910 [SMI].
+- Plain-clothes officers sent to the hotel after the bandsmen's tip: one source (a Daily Mail feature quoted on
+  voxday.net). Harrogate police contacting Surrey: [TT].
+- "She had published six novels" by the end of 1926: counted from her bibliography [WIK].
+- Invented: "the face matched the photograph" (inferred from the tip being taken seriously).
 
 ## Invented details (too small to matter if wrong)
 Section 1 (Nick's): numb fingers; wind over the windscreen; the coat beside her, not worn; her mind elsewhere;

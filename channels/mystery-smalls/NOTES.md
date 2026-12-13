@@ -463,3 +463,22 @@
   the two lines meet at the register), 9 Comment, 10 Before, 11 The worst year, 12 That Friday (scene), 13 The
   stairs, 14 The bill, 15 Her only answer, 16 The twist, 17 Close. Draft 5 kept as script-draft5.md.
 - Waiting on Nick's read of draft 6.
+
+### 11:42 pm: Nick's notes on draft 6; script draft 7
+- Line notes applied: cut "and on her feet"; "to rest, soak ... and dance"; "lately arrived" reworded; the taxi
+  scene now shows the name she writes (Nick: "its a good misdirection"); the search sentence joined; the piano
+  line made plain; "After dinners"; "until it was too dark to see"; "Eventually, he came home"; "She was
+  unraveling."; £12 10s given as roughly 900 US dollars today with a line saying it was next to nothing.
+- Nick asked how the police would know it was her from the name. They did not: the bandsmen's tip sent
+  plain-clothes officers to look at her, Harrogate rang Surrey, and her husband was sent for to identify her.
+  Section 8 now ends that way.
+- Nick: "no no no, no cta to comment, its tacky these days". STANDING RULE: no mid-video call to comment. The
+  comment section was removed. (He called the sign-off "great", so the closing question stays.)
+- Nick: put the reveal at the start of the "her only answer" part and do not play it up: "it doesn't need to be
+  played up, it just needs to be revealed. The whole lead up to this point is all that we need to build it up."
+  His wording used for the opening of section 14. STANDING RULE: reveal plainly; no drum roll, no run of
+  rhetorical questions.
+- Fact adjustment to his line "After losing her memory and her husband": written as "After losing her husband,
+  and, by her own account, eleven days of her memory", because whether she lost her memory is the open question.
+- script.md is DRAFT 7: 16 sections, about 3,400 words (about 23 minutes). Draft 6 kept as script-draft6.md.
+- Waiting on Nick's read of draft 7.
