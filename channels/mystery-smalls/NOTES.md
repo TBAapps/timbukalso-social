@@ -250,3 +250,11 @@
 - Gate 4 delivered: `001-eleven-days/title-thumbnail.md` with six titles and three crash-scene thumbnails (sent in
   chat as 1920x1080 JPGs). Producer's pairing: "Thousands Searched for Her Body. She Was Out Dancing" with the
   "11 days missing" crowd thumbnail. Waiting on Nick's pick; then the full script.
+
+### 8:20 pm: Nick's title idea
+- Nick: What about "This Missing Woman Lived a Different Life For 11 Days"
+- Producer's view: the "different life" idea is stronger than "dancing" (more intriguing, spoils less). Suggested
+  sharpening it with the search for contrast: "The Whole Country Searched for Her. She Was Living as Someone Else",
+  "While Thousands Searched, She Lived Another Life for 11 Days", "A Missing Woman Lived a Second Life for 11 Days".
+  If the title keeps "11 days", the thumbnail words change from "11 days missing" (e.g. "where is she?").
+  Waiting on Nick.
