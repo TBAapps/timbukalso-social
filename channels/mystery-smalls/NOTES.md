@@ -134,3 +134,13 @@
   "Twisted Mysteries" and "Twisted and Mysterious" podcasts. Producer's view given to Nick: Twistery Mystery over
   Mystery Coaster; Mystery Smalls still the strongest because it ties to History Smalls and Charles's "Smalls story"
   lines. Waiting on Nick.
+
+### 7:02 pm: overlap with History Smalls, and name wordplay
+- Nick: "does myster smalls take away content from mystery smalls? Are there any play on words for a title that uses
+  'stories' as the second word?" (read as: does the mystery channel take content away from History Smalls)
+- Producer's answer: yes, there is overlap, and the Christie video is the clearest case (its ending is "you know
+  who this is", which is the History Smalls format). Proposed dividing line: ending reveals a thing or person the
+  viewer already knows = History Smalls; ending answers "what happened" in a crime, con or disappearance = the
+  mystery channel. Nick to decide which channel Christie goes on.
+- "___ Stories" name ideas offered: Mystories, Likely Stories, Cover Stories, Second Story, Missed Stories,
+  Twist Stories, Smalls Stories. None availability-checked.
