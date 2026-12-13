@@ -127,3 +127,10 @@
 - OPEN: the channel name. "Beans on the Case" was chosen for the cat; asked Nick whether it goes back to
   Mystery Smalls.
 - Next: Nick's OK on `001-eleven-days/research.md`, second pass on its open points, then the baseline (gate 2).
+
+### 7:00 pm: channel name still open
+- Nick: "but not sure what to call it. hmmm maybe mystery coaster? or twistery mystery?"
+- A web search found no channel or podcast using either exact name (not a full handle check). Near names exist:
+  "Twisted Mysteries" and "Twisted and Mysterious" podcasts. Producer's view given to Nick: Twistery Mystery over
+  Mystery Coaster; Mystery Smalls still the strongest because it ties to History Smalls and Charles's "Smalls story"
+  lines. Waiting on Nick.
