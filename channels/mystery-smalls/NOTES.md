@@ -289,3 +289,15 @@
 - Thumbnail rule learned: Nick wants thumbnails exaggerated, a "what the heck is happening here?" reaction,
   not a calm accurate scene.
 - Waiting on Nick's pick of thumbnail and title.
+
+### 8:57 pm: Charles thumbnail, round 2
+- Nick: "I love this charles one but the crash needs more exaggeration, the coat needs to be messier, they car
+  shouldn't be levitating. Is full color the right path? shouldn't it be closer to the style the video art will be?"
+- Drawn from thumbnail 8: 10 Charles sketchbook (light pencil, like the video art; too pale, crash not changed;
+  job 01a26d55-88c4-7b93-be91-60564a2e4558); 11 Charles full colour (crumpled front, skid trench, steam, flying
+  leaves, coat dragged out with leaves in it; job 01a26d55-88fb-7cb0-8237-d31205622ffc); 12 = 11 redrawn in
+  sketchbook pencil with muted colour and a dark hatched night (job 01a26d56-8299-77e0-bd1b-76d2b1fbe21a).
+- Producer's answer on colour: same pencil line and paper as the video, but darker and higher contrast than a
+  video frame, so 12. Pure video-style (10) is too pale to read small.
+- Known flaw in 11 and 12: back wheels are still up in the air (nose is planted, but the pose is the same as 8).
+- Waiting on Nick.
