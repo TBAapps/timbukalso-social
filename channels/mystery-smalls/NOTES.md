@@ -80,3 +80,22 @@
 - Needed from Nick: photos of Beans (colour, markings, eyes) before any drawing; spelling of the name
   (Beans Clues / Beans' Clues).
 - Not done yet: repo folder and skill are still named mystery-smalls. Rename once the name is final.
+
+### 6:35 pm: name settled, host question reopened
+- Nick: "Beans on the case is good! And it's available. I like Jessica but are there any other voices that are more
+  characture-y to test? That would be more risky but could be good. Or!! Maybe we do Charles as the narrator but
+  have beans come in as the channel mascot and helper for Charles? That might be the right way to go?"
+- DECIDED: the channel is called "Beans on the Case" (replaces Beans Clues).
+- Voice: Nick likes Jessica of the first six. Four character-style tests sent in chat (Jessica, Aria, Laura,
+  Charlotte; stability 0.25 with [sly]/[amused]/[serious] tags; a made-up Beans intro line, test only).
+- OPEN, Nick to choose: (a) Beans narrates in a woman's voice, or (b) Charles narrates (Bill) and Beans is the
+  mascot and helper. Producer recommends (b): proven voice, an adult narrator for dark cases, lower made-for-kids
+  risk, and Beans gets a job in every video (her paw lands on the planted clue, with no spoken tease).
+- Beans, from Nick's two photos: adult brown-grey mackerel tabby, dark M on the forehead, dark back, white muzzle
+  and chin, brownish-pink nose, heavy-lidded unimpressed look. To confirm with Nick: eye colour, chest and paw
+  colour, collar.
+- First drawings (sent in chat, not in the repo): a five-pose Beans model sheet and a Charles-and-Beans desk scene.
+  Described in the prompt, Nick's photos were not uploaded to fal. Style reference: the Charles sheet.
+  Flaws seen at full size: human-style fingers on the pointing paw and the paw holding the magnifying glass; white
+  chest bib and white paws are guesses; Charles's hoodie came out as a zip-up. Job ids
+  01a26cd3-bc84-7771-844e-8879b89deab7 (sheet), 01a26cd3-bcbb-7b41-8f74-4fc28c2697ef (desk).
