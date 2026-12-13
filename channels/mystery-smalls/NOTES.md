@@ -520,3 +520,17 @@
 - Next: Nick watches v1 and gives notes; confirm the upload title; three Shorts once he gives a publish time (he uploads the long
   video and thumbnail himself). Still open from before: Twistories music, upload schedule, handle spelling, Buffer connection,
   renaming this folder and the skill to twistories, renumbering the sources table in script.md to 16 sections.
+
+### Dec 13, 9:54 am: Nick's notes on v1 ("The video was good but these images need to be fixed because they don't make sense")
+- Coat on the seat with nobody in the car, during the driving scene: "So where did she go?" Redrawn with her at the wheel.
+- Crash site: "Every other image of the crash should be based on that one so that it's all consistent. It cannot be different bushes
+  in different places, it happened once in the one place." The one he approved is o_edge (car in the bush on the lip of the quarry).
+  STANDING RULE: one location = one master drawing; every other view of it is generated with the master as the reference image.
+  Redrawn from o_edge: o_crash o_head o_stuck o_still o_door o_legs o_sway o_away (night), c_car c_lights c_coat c_case s_chief
+  s_frontpage (morning and after).
+- "the husband on the phone has 3 arms" (h_phone); "The desk of the police station ... has a lot of ink jars and 2 pen holders?"
+  (h_yard); "The cars ... are not all going the same direction and looks weird like they are crashing" (g_cars); "The pencil has 2
+  tip ends?" (q_costs); "What the heck is happening to Charles' neck here???" (e_nolast). All redrawn.
+- "the end card needs to have space for a video to go eventually": the drawn "watch next" box from History Smalls 008 is back, 12 s.
+- Lesson for my own checking: count hands, check both ends of objects, check that vehicles in a queue face one way, and compare every
+  drawing of a place against the others, not only each drawing on its own.
