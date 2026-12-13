@@ -51,3 +51,17 @@
 - Named from memory, not checked: Aimee Semple McPherson (1926), Steven Kubacki (1978), Bobby Dunbar (1912, child),
   Martin Guerre (1500s).
 - Producer's pick from this group: Agatha Christie, then Bader. Waiting on Nick.
+
+### 6:23 pm: first case decided
+- Nick: "I love all of these, the first one is perfect for our first video. I love these style of videos but also
+  true crime topics as well. Mr Ballen and others do perfectly fine with true crime, just look atr Mr Ballens top 5
+  popular videos, they aren't easy or clean topics. so we can still do good work but need to do them well and right"
+- DECIDED: video 1 = Agatha Christie's 1926 disappearance. Folder `001-eleven-days/`. Her name is the held-back fact.
+- Channel lane (Nick): strange disappearances and strange endings, plus true crime. Dark cases are allowed if done
+  well and right. START-HERE updated.
+- Liked for later videos: Lawrence Bader, Petra Pazsitka (caution, living private person), canoe man, Google Earth car.
+- Could not pull MrBallen's top-five titles tonight (stat sites showed view counts, no titles). Still to do.
+- Gate 1 first pass done: `001-eleven-days/research.md`. Best find: the 1927 Surrey police report (National
+  Archives HO 45/25904) contradicts the legend of 1,000 police and aeroplanes, and has a witness helping a woman
+  start the car at 6.20 a.m.
+- Next: Nick reads the research; second pass on the open points; then the chronological baseline (gate 2).

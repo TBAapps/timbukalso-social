@@ -14,7 +14,8 @@ History Smalls. This file is everything learned on History Smalls that carries o
 - The first case. Nick suggested JonBenet Ramsey; the History Smalls producer advised against it as a first video
   (child victim limits ads, active investigation with no ending, living people never charged, tone). Offered
   instead: the Somerton Man, the Gardner Museum heist, D.B. Cooper. Nick has not picked.
-  Dec 12: Nick asked for a list of ten; see `case-shortlist.md`. Still waiting on his pick.
+  Dec 12: Nick asked for a list of ten; see `case-shortlist.md`.
+  DECIDED Dec 12: video 1 is the 1926 disappearance of Agatha Christie, folder `001-eleven-days/`.
 - The shoutout wording for this channel.
 - The channel itself: not created yet, not connected to Buffer, no logo or banner.
 - Schedule. Nick wants to test one video first and see how production goes.
@@ -50,6 +51,10 @@ style; the voice is Bill.
 - Target 12 to 20 minutes, longer only if it stays gripping.
 
 ## Extra rules for true crime (checked Dec 12 2026)
+- Nick, Dec 12: the channel does both strange-ending mysteries and real true crime. Hard cases are in scope
+  ("Mr Ballen and others do perfectly fine with true crime... they aren't easy or clean topics. so we can still do
+  good work but need to do them well and right"). A case is not ruled out for being dark; it is ruled out only by
+  the points below.
 - Every fact real and sourced. A fabricated "true crime" channel was terminated by YouTube.
 - Never have a victim speak or be recreated realistically. YouTube strikes AI content that realistically
   simulates deceased minors or victims describing their deaths. Real people are drawn as generic cartoon faces.
