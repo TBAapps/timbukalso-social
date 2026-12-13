@@ -36,3 +36,13 @@ How this video is built (read this first if you are picking the build up part-wa
   (`python3 prompts.py missing` shows what has no file yet; anything listed here may simply be waiting to be pulled).
   Prompt prefix in use: "Same style as the reference (pencil and coloured pencil cartoon on cream paper, full frame, no border),
   1920s England, no text. Scene: ..." with the cast sheet(s) and/or car reference as image_urls.
+- Dec 13, 12:40 am: batches 3-4 pulled and viewed. Rejected: o_crash twice (a driver in a hat and fur coat; resubmitted naming the
+  woman), o_legs (she was drawn kneeling at the front of the car), n_strange (drawn in a town street), t_bags (two cut-off hands
+  floating on blank paper). Batch 5 submitted = those four redos + t_empty t_desk t_cape t_register t_sign t_stairs s_chief s_map
+  s_lines s_hounds s_pool s_ghost. Next to submit: s_drag onward.
+- Dec 13, 12:45 am: batch 6 submitted = s_drag s_press s_frontpage s_photo s_reward s_desc s_bob s_nobody l_breakfast l_better l_shop
+  l_parcels l_library l_billiards l_russian l_music. Next to submit: l_piano onward (run `python3 prompts.py missing` after pulling).
+- Dec 13, 12:50 am: batches 5-6 pulled and viewed. Good: the o_crash, o_legs, n_strange redos and all the rest except three, now
+  rejected: t_cape (the clerk came out as a different young man), s_frontpage (a gibberish masthead and date), s_drag (summer
+  foliage in December). t_bags redo pulled, not yet viewed. Lessons: pass cast sheet B whenever the clerk is in the scene; for
+  newspapers say "no masthead, no headline, only the picture and scribbled columns"; say "bare winter trees" for outdoor scenes.
