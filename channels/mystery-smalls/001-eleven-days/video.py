@@ -22,12 +22,12 @@ ART = HERE + 'art/'
 FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'  # channels/fonts
 PAPER = (240, 243, 248)            # BGR of the cream paper the drawings are on (used for fades and tags)
 GRAPH = (66, 62, 62)               # BGR graphite
-RED = (48, 44, 196)                # BGR: this video's accent is Christmas red (Nick, Dec 10), not the usual rust
+RED = (48, 44, 196)                # BGR: the red of the string on the Twistories cork board
 GAP = 0.55                         # default pause between voice chunks
 TITLE = 3.4                        # title card, shown in the pause after the channel shoutout
 PAUSE = {'s01': 1.0, 's02': TITLE + 0.9, 's03b': 1.1, 's04': 1.1, 's05': 1.0, 's06b': 1.1, 's07b': 1.1, 's08b': 1.5, 's09': 0.9, 's10': 1.3, 's11': 1.5,
          's12': 1.3, 's13b': 1.4, 's14a': 0.8, 's14b': 1.4, 's15a': 1.1, 's15b': 1.6}
-ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
+ENDCARD = 9.0                      # silent end card after Charles's closing lines (room for YouTube's subscribe button)
 
 # ---- narration timing: where each voice chunk sits on the clock
 CLIPS = [k for k, _ in SECTIONS]
@@ -189,21 +189,13 @@ class Renderer:
         return cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
     def watch_next(self, f, t):
-        """end card: a 'watch next' note, then a pencil box drawn round the spot where YouTube's end-screen video tile goes (Nick, Dec 12:
-        'I just like how the box gets drawn and grabs the eyes')"""
+        """end card. This is the channel's first video, so there is nothing to 'watch next' yet: two handwritten notes instead, on the
+        empty right side of the drawing (when there is a second video, bring back 008's drawn box for the end-screen tile)"""
         if not hasattr(self, 'wn'):
-            self.wn = Tag('watch next', ENDPAGE + 1.5, 64); self.wn.x = BOX[0] + (BOX[2] - BOX[0] - self.wn.w) // 2; self.wn.y = BOX[1] - self.wn.h - 26
-            rng = np.random.default_rng(8); x0, y0, x1, y1 = BOX; pts = []
-            for (ax, ay), (bx, by) in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0 - 14))):
-                n = max(2, int(max(abs(bx - ax), abs(by - ay)) / 16))
-                for i in range(n): pts.append((ax + (bx - ax) * i / n + rng.normal(0, 1.3), ay + (by - ay) * i / n + rng.normal(0, 1.3)))
-            self.wnpts = np.array(pts, np.float32)
-        self.wn.draw(f, t)
-        p = (t - (ENDPAGE + 2.2)) / 1.1
-        if p > 0:
-            n = max(2, int(len(self.wnpts) * min(1.0, ease(p))))
-            for dx, dy in ((0, 0), (1.5, 1.0)):                          # two passes, slightly apart, like a pencil gone over twice
-                cv2.polylines(f, [np.round((self.wnpts[:n] + (dx, dy)) * 8).astype(np.int32)], False, GRAPH, 4, cv2.LINE_AA, 3)
+            self.wn = [Tag('subscribe', ENDPAGE + 1.3, 110, True), Tag('for the next Twistory', ENDPAGE + 2.3, 70)]
+            cx = (BOX[0] + BOX[2]) // 2; y = BOX[1] + 40
+            for tg in self.wn: tg.x = cx - tg.w // 2; tg.y = y; y += tg.h + 34
+        for tg in self.wn: tg.draw(f, t)
 
     def frame(self, t):
         i = max(j for j, s in enumerate(S) if s.t - 0.42 <= t) if t >= S[0].t - 0.42 else 0

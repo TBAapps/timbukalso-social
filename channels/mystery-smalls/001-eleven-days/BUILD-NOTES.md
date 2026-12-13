@@ -60,3 +60,13 @@ How this video is built (read this first if you are picking the build up part-wa
 - Dec 13, 2:00 am: batches 11-15 pulled and viewed (80 drawings; documents and the slippers checked enlarged). Redos of r_hotels,
   m_name, l_charleston, l_worth, h_interview all good. Rejected: x_look (drawn out in the street, not in the hotel), a_truth (her face
   came out half-realistic), v_door (a coloured realistic blonde head, not a plain outline).
+- Dec 13, 2:05 am: batches 16-17 submitted = redos x_look a_truth v_door + v_silent, all z_*, y_*, e_*, end_card. That is every drawing in the plan.
+- Dec 13, 2:40 am: ALL 247 DRAWINGS DONE AND VIEWED. Last batches: z_room rejected once (a bald man from behind read as Poirot; now a
+  brown-haired man in tweed). Then every drawing with a newspaper, sign or document was viewed larger: g_plain, s_press, s_photo,
+  l_papers, l_talk, l_shop had made-up headlines or shop names and were redrawn clean ("Absolutely no letters, words or numbers
+  anywhere" works). tesseract was tried as an automatic check and is useless on hand-drawn lettering; look instead.
+- Title card: art/ref/title_bg.png (drawn cork board, blank sheet) + make_title.py. It says "The Eleven Days / a true story", not the
+  upload title, so the title can still change. End card: no "watch next" box (first video on the channel, nothing to point at);
+  Charles (cut from art/ref/end_card_raw.png) + two notes "subscribe / for the next Twistory", 9 s.
+- Push-ins: shots.py FOCUS gives the subject position per drawing, set after viewing; frames at every note and every push-in were
+  rendered and viewed (7 sheets). Two notes were sitting on Charles's face (ch_wave, ch_twist) and were moved.

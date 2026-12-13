@@ -27,14 +27,14 @@ PLAN = [
 ('s01', 'She stands there', 'o_sway', 'night, full figure of W2 standing unsteadily on the hillside in her thin dress, arms out for balance, the glowing headlights of CAR behind her', [], {}),
 ('s01', 'Before she can even', 'o_away', 'night, wide: the small figure of W2 stumbling away up the dark hill, CAR left behind in the bush with its headlights on', [], {'move': 'out'}),
 # ---- 2 shoutout (Charles)
-('s02', 'But before we get', 'ch_wave', 'CZ waving both hands, big friendly grin', ['r:Twistories@welcome to Twistories'], {'pos': 'tc', 'size': 96, 'still': 1}),
+('s02', 'But before we get', 'ch_wave', 'CZ waving both hands, big friendly grin', ['r:Twistories@welcome to Twistories'], {'pos': 'bc', 'size': 96, 'still': 1}),
 ('s02', 'My name is Charles', 'ch_guy', 'CZ pointing at himself with both thumbs, proud', ['Charles@Charles'], {'pos': 'bl', 'still': 1}),
 ('s02', 'but this is THE best', 'ch_board', 'CZ standing beside a cork board covered in pinned blank photos joined by red string, holding a magnifying glass', ['true crime, mysteries,|strange disappearances@true stories'], {'pos': 'bc', 'size': 54, 'still': 1}),
 ('s02', 'If that peanut butters', 'ch_pbj', 'CZ happily holding up a huge peanut butter and jelly sandwich, jelly dripping', [], {'still': 1}),
 ('s02', 'like, subscribe', 'ch_bell', 'CZ ringing a big brass hand bell above his head', ['like@like,', 'subscribe@subscribe', 'r:bell@bell'], {'pos': 'tl', 'still': 1}),
 ('s02', 'Tell me in the comments', 'ch_ear', 'CZ cupping one hand behind his ear, listening, eyebrows up', [], {'still': 1}),
 ("s02", "I can't express", 'ch_heart', 'CZ with one hand on his heart, warm smile', [], {'still': 1}),
-("s02", "Now, let's twist", 'ch_twist', 'CZ dancing the twist, knees bent, arms swinging, motion lines', ['r:twist and shout!@twist and'], {'pos': 'tc', 'size': 84, 'still': 1}),
+("s02", "Now, let's twist", 'ch_twist', 'CZ dancing the twist, knees bent, arms swinging, motion lines', ['r:twist and shout!@twist and'], {'pos': 'bl', 'size': 84, 'still': 1}),
 ('title', '', 'title_card', '', [], {'still': 1, 'move': 'in'}),
 # ---- 3 the car
 ('s03a', 'The car was found', 'c_dawn', 'grey frosty dawn on top of a high grassy English hill with a huge view over misty valleys, bare trees, nobody about', ['Saturday, December 4'], {'pos': 'bl'}),
