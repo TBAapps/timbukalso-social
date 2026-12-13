@@ -1,20 +1,19 @@
-# Twistories 001 posting sheet: Famous Woman Vanishes, Lives a New Life for 11 Days
+# Twistories 001 posting sheet: The Famous Woman Who Vanished Into the Night
 
-Video file: "Twistories 001 Famous Woman Vanishes v2.mp4" (22:11). Captions: captions-en.srt (English), captions-es.srt (Spanish).
+Video file: "Twistories 001 Famous Woman Vanishes v4.mp4" (22:11). Captions: captions-en.srt (English), captions-es.srt (Spanish).
 Category: Entertainment. AI-use question: No. Made for kids: No.
 
 ## Title
-Famous Woman Vanishes, Lives a New Life for 11 Days
+The Famous Woman Who Vanished Into the Night
 
-This is the short form of Nick's title ("Famous Woman Goes Missing And Lives A New Life For 11 Days"); he has not confirmed the short form
-yet. Whatever the title ends up as, it must not name her: the name is first said and shown at 18:26. The title card inside the video says
+Nick's title, confirmed Dec 13 (replaces "Famous Woman Vanishes, Lives a New Life for 11 Days"). It must not name her: the name is first said and shown at 18:26. The title card inside the video says
 "The Eleven Days", so a different upload title needs no re-render.
 
 ## Thumbnail
 thumbnails/thumb-13-cliff-edge-1920x1080.jpg (Nick's pick, Dec 12).
 
 ## Description
-England, December 1926. A car is found in the bushes above a chalk quarry, with its headlights still on and a fur coat on the seat. The woman who was driving it is gone. Thousands of people search the hills for her body, and the newspapers decide her husband knows more than he is saying.
+England, December 1926. A car is found in the bushes above a chalk quarry, with its headlights still on and a fur coat on the seat. The woman who was driving it is gone, and she stays gone for eleven days. Thousands of people search the hills for her body, and the newspapers decide her husband knows more than he is saying.
 
 Two hundred miles away, a lady from Cape Town checks into a hotel, buys a new hat, and dances the Charleston.
 
@@ -59,10 +58,10 @@ Charles's closing lines end at 21:58. The end card runs 21:59 to 22:11: Charles 
 None (Nick, Dec 12: no call-to-action comment, "its tacky these days"). Charles asks the question out loud at the end.
 
 ## Spanish (Subtitles > Add language > Spanish; upload captions-es.srt)
-Title: Mujer famosa desaparece y vive una vida nueva durante 11 días
+Title: La mujer famosa que desapareció en la noche
 
 Description:
-Inglaterra, diciembre de 1926. Encuentran un auto entre los arbustos sobre una cantera, con los faros encendidos y un abrigo de piel en el asiento. La mujer que lo manejaba no está. Miles de personas buscan su cuerpo en las colinas, y los periódicos deciden que su esposo sabe más de lo que dice.
+Inglaterra, diciembre de 1926. Encuentran un auto entre los arbustos sobre una cantera, con los faros encendidos y un abrigo de piel en el asiento. La mujer que lo manejaba no está, y sigue desaparecida durante once días. Miles de personas buscan su cuerpo en las colinas, y los periódicos deciden que su esposo sabe más de lo que dice.
 
 A trescientos kilómetros, una señora de Ciudad del Cabo llega a un hotel, se compra un sombrero nuevo y baila charlestón.
 
@@ -71,6 +70,5 @@ Es una historia real, y ya conoces su nombre.
 La narración y los dibujos de este video se hicieron con herramientas de IA. La investigación y el guion fueron escritos y verificados para Twistories.
 
 ## Still open
-- Upload title wording (above).
 - Music: the bed under the voice is the History Smalls track at the same low level. Twistories does not have its own music yet.
 - Shorts: three, to be cut once Nick gives a publish time.

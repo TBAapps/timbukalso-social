@@ -572,3 +572,9 @@
 - What I missed: I checked the clothes and the hands and did not ask "is each person where they would really be". Added to
   START-HERE.md.
 - v4 rendered, same audio.
+
+### Dec 13, 1:55 pm: title
+- Nick on v4: "ok great!". Upload title decided, his wording: "The Famous Woman Who Vanished Into the Night". The 11 days moved into the
+  first paragraph of the description (English and Spanish). Spanish title: "La mujer famosa que desapareció en la noche".
+- youtube-post.md updated (title, v4 file name). Thumbnail, both caption files and the posting sheet sent to Nick again.
+- Next: Nick uploads; he gives the publish time and the three Shorts get cut and scheduled.
