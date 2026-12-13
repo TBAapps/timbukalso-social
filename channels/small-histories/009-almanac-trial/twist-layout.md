@@ -105,3 +105,19 @@ PART THREE: BACK TO THE COURTROOM, where the cold open stopped: what the almanac
    "fake almanac" charge refuted.
 REVEAL 2: 1863, the last letter goes to the White House. Abraham Lincoln.
 Close.
+
+---
+
+# LAYOUT v3 (Dec 12, 10:43 pm): open on the fight. Proposed.
+
+Nick: "hmm idk, that doesn't sound as intriguing as we can get. the fight scene might be more appealing to open the
+intro with"
+
+Cold open = the camp meeting fight, August 29 1857 (a Saturday): tents and hymns, drinking at the edge of the light,
+Metzker caught between two men, a neck yoke and (by Allen's account) a slungshot, the hat flying, the ride home,
+dead three days later; one man 150 feet away says he saw every blow by the light of the moon. Thumbnail is that
+moment ("HE SAW EVERYTHING?", the moon drawn small and low as the quiet clue). Then the shoutout, then the order of
+v1 from beat 3 (charges, Norris convicted, Duff next, the letter, the flashback, the trial, the reveal). The
+courtroom almanac moment stays as the payoff in Part Three instead of being shown up front.
+Thumbnail options: thumb-7-fight-witness, thumb-8-fight-charles (flaws: the three men look alike; the neck yoke is
+drawn like stocks or a club; the moon should sit lower).
