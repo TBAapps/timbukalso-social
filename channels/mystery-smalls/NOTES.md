@@ -328,3 +328,21 @@
   grey cardigan): re-check against the report before the real build.
 - _check.mp3 in that folder is the audio pushed for the transcript check; safe to delete.
 - Waiting on Nick: his view of the art, then the thumbnail.
+
+### 9:15 pm: sample approved for style; cliff thumbnail
+- Nick on the sample: "ok so the style works". The video art style is settled (pencil, muted colour, as in the sample).
+- Nick: "for the thumbnail just make the fixes to the car, the coat, have a bonnet strung onto the ground and have a
+  lady in the distance running away." He pasted the opening of an Economist article (car dangling over a chalk
+  quarry, held by bushes, headlights blazing) and asked for it "even crazier and exaggerated": the car hanging on a
+  bush over the edge, drawn close up so it reads as a cliff, with her running away in the distance.
+- Drawn in the style of thumbnail 12 with the sample's car as reference: 13 cliff edge (nose over the edge, back
+  wheels on the grass; job 01a26d66-8910-7e42-9e18-ed4734780fdc) and 14 cliff hanging (whole car hanging from the
+  bush; job 01a26d66-8961-7af2-a0e8-51199cd8fd2c). Both have the messy coat, a lady's hat on the grass (read
+  "bonnet" as a hat this time), footprints and a tiny woman running away. Sent both in chat.
+- Flaws: 14 has a small stray scribble low in the middle and the flashlight no longer points at the car; in 13
+  the bush sits behind the car and does not visibly hold it.
+- Fact note: the quarry/cliff version is the Economist's and Gemini's; the 1927 police report says half-way down
+  a grassy slope with the bonnet in bushes. The thumbnail exaggerates on purpose (Nick's call). The script must
+  follow sources and treat the quarry as a point where accounts differ until checked.
+- The running woman is tiny, from behind, a generic cartoon figure.
+- Waiting on Nick's pick and the title.
