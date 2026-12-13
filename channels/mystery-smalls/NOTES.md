@@ -12,3 +12,23 @@
 - Still open: the first case (waiting on Nick's pick), shoutout wording for this channel, the channel itself
   (not created, not in Buffer, no logo or banner), schedule.
 - Next step: Nick picks a case, then gate 1, research notes with sources in `001-<slug>/`.
+
+### Later, same session (6:06 pm)
+- Nick on the shortlist: "hmm ok this is a good list. but for the first one we need something better, something
+  more. Is there any known topics going on youtube or a movie in the next 30-90 days?"
+- Checked the window Jan 11 to Mar 12 2027 (web search, Dec 12):
+  - Jan 15: "The Take" (Netflix plus select theaters), Denzel Washington and Robert Pattinson, Manhattan bank
+    heist. Fiction.
+  - Mar 5: "The Thomas Crown Affair" (Amazon MGM, theaters), Michael B. Jordan as an art thief who steals Van
+    Gogh's Sunflowers. Fiction.
+  - Feb 9: Luigi Mangione state murder trial (New York). Biggest true crime event in the window. Advised against:
+    recent killing, pending trial, politically charged.
+  - Jan 6: "Vanity Fair: Notorious" anthology on ID (recent cases). Mar 18: 37th anniversary of the Gardner heist.
+  - Nothing found in the window that dramatises one specific old case the way the JonBenet and Lizzie Borden
+    series did. Monster season 5 has no subject or date. Natalee Holloway (Netflix No. 1, Nov 4 2026) is already out.
+  - YouTube true crime right now is led by bodycam/interrogation channels and live trials (Mangione, D4vd):
+    not our lane and high risk.
+- Producer's suggestion: ride the two heist films with a real heist that has an ending. Candidates named from
+  memory and NOT yet checked: a real Van Gogh theft for Mar 5 (Van Gogh Museum 2002, paintings found 2016; or the
+  2020 Singer Laren theft, returned 2023), or a real bank job for Jan 15 (United California Bank 1972; Dunbar
+  Armored 1997; Brink's 1950). Waiting on Nick.
