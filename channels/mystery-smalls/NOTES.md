@@ -32,3 +32,22 @@
   memory and NOT yet checked: a real Van Gogh theft for Mar 5 (Van Gogh Museum 2002, paintings found 2016; or the
   2020 Singer Laren theft, returned 2023), or a real bank job for Jan 15 (United California Bank 1972; Dunbar
   Armored 1997; Brink's 1950). Waiting on Nick.
+
+### 6:12 pm
+- Nick: "what about any weird disappearances? or things that have very strange endings?"
+- Checked by web search (Dec 12), all with a strange, real ending:
+  - Agatha Christie's 11-day disappearance, Dec 3 to 14 1926. Centenary is this month (new book "Eleven Days",
+    Smithsonian, History, British Library exhibition to June 2027). Found at a Harrogate hotel under another name;
+    never explained it. Reveal could be who the missing woman is.
+  - Lawrence Bader / "Fritz" Johnson: vanished on Lake Erie 1957, declared dead 1960, recognised 1965 at a Chicago
+    archery show as an Omaha TV personality with an eyepatch; fingerprints matched; amnesia or hoax never settled.
+    Sources disagree on the date (March 15 or May 15 1957).
+  - Petra Pazsitka: German student vanished 1984, a man confessed to killing her, declared dead 1989, found alive
+    2015 when she reported a burglary. Living private person who wants no contact: caution.
+  - John Darwin, "canoe man": faked death 2002, walked into a police station 2007 claiming amnesia, undone by a
+    Panama photo a reader found by Googling. Convicted.
+  - William Moldt: missing 1997, car spotted in a pond on Google Earth in 2019; visible in the satellite photo
+    since 2007. Short story, may be thin for a full video.
+- Named from memory, not checked: Aimee Semple McPherson (1926), Steven Kubacki (1978), Bobby Dunbar (1912, child),
+  Martin Guerre (1500s).
+- Producer's pick from this group: Agatha Christie, then Bader. Waiting on Nick.
