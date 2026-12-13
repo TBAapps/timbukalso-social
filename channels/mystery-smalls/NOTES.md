@@ -258,3 +258,21 @@
   "While Thousands Searched, She Lived Another Life for 11 Days", "A Missing Woman Lived a Second Life for 11 Days".
   If the title keeps "11 days", the thumbnail words change from "11 days missing" (e.g. "where is she?").
   Waiting on Nick.
+
+### 8:29 pm: Nick's second title idea and a new thumbnail
+- Nick: What about "Famous Woman Goes Missing And Lives A New Life For 11 Days", its too long but what could it be
+  shorted to? And don't need the search or prtying in the thumbnail. "I think a better thumbnail is a car in a bush
+  on the side of a hill with the lights on, door open, bonnet on the ground, coats sprawled half in half out of the
+  car, footprints running away and the text saying 'what really happened?'" (with a Gemini description: she
+  steered toward a chalk pit and let go of the wheel; the car stopped in a hedge with its front wheels over the edge.)
+- Check on the Gemini description: NOT verified. The historic-uk page it links says only bushes at Newlands Corner,
+  headlights on, a suitcase and a coat in the back seat, and cites no source. The Guardian page could not be opened.
+  The 1927 police report puts the car half-way down a grassy slope with its bonnet buried in bushes. "Bonnet" is
+  British for the engine hood, so it is not drawn lying on the ground. One fur coat, not several.
+- New thumbnails, words "WHAT REALLY HAPPENED?": 4 crash wide (job 01a26d45-b39c-7c60-86f9-45db27c8338c),
+  5 crash close (01a26d45-b39b-7720-8854-9515a5708e0c), 6 = 5 with bold letters and two stray shoe shapes removed
+  (01a26d46-7a7c-7cf1-a10a-5f5906353088). Sent 6 and 4 in chat. Producer's pick: 6 (matches the police report).
+- Shortened titles offered: "Famous Woman Vanishes, Lives a New Life for 11 Days" (51); "A Famous Woman Vanished
+  and Lived a New Life for 11 Days" (56). Nick's original is 58 characters, inside the 50-60 target.
+- Invented in the thumbnail: the footprints and the coat hanging out of the door (sources put the coat inside).
+- Waiting on Nick's pick of title and thumbnail; then the full script.

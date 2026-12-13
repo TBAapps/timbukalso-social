@@ -32,3 +32,13 @@ hood where 1 has one; in 3 the car is drawn dark and a different shape from the 
 coloured, and the band is an invented jazz trio rather than a 1926 Yorkshire hotel band.
 
 Producer's pairing: title A with thumbnail 2. Waiting on Nick.
+
+## Round 2 (Nick, 8:29 pm Dec 12): no search, no dancing; the crash scene; words "what really happened?"
+Nick's title: "Famous Woman Goes Missing And Lives A New Life For 11 Days" (58).
+Shorter: G. Famous Woman Vanishes, Lives a New Life for 11 Days (51)
+         H. A Famous Woman Vanished and Lived a New Life for 11 Days (56)
+Thumbnails: 4 crash wide (front of car showing beside the bush), 6 crash close bold (front buried in the bush,
+seen from behind; producer's pick, it matches the police report). Jobs are in NOTES.md.
+Invented in the drawing: footprints; coat hanging out of the door (sources: coat inside the car).
+Not drawn: the engine cover on the ground (the report's "bonnet buried in bushes" means the front of the car),
+and the "front wheels over a chalk pit" detail, which is unverified.
