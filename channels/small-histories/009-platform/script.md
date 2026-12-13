@@ -155,7 +155,7 @@ At twenty-two minutes past seven the next morning, Abraham Lincoln dies.
 
 ## 9. REVEAL TWO
 
-The man who shot him was an actor. A famous one. He had walked into the President's box, fired one shot into the back of his head, and jumped down onto the stage in front of the whole audience.
+The man who shot him was an actor. A famous one. He had walked into the President's box, fired a single shot, and jumped down onto the stage in front of the whole audience.
 
 He was the youngest of the three brothers who had played Julius Caesar that November night in New York.
 
