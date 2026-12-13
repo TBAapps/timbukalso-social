@@ -161,3 +161,21 @@
 - Channel exists now (Nick created it). Still to do: connect it to Buffer, logo and banner, shoutout wording,
   rename the repo folder and the skill from mystery-smalls to twistories (both together, so the skill's paths
   keep working).
+
+### 7:11 pm: Christie confirmed for Twistories; logo and banner options
+- Nick: "yes I need a logo and banner now and we can put agetha christie in this one"
+- DECIDED: the Christie video is video 1 on Twistories, told as a disappearance.
+- Three logo and banner sets made in the History Smalls sketch style (style reference: the Charles sheet; name
+  lettered in the drawing; spelling checked on all six: "Twistories"):
+  1 Charles with a flashlight; 2 magnifying glass over three tiny mystery figures, red thread with a knot;
+  3 big lettering with a burglar, a 1920s lady and a detective, red underline ending in a spiral.
+  Logos 800x800 cropped to the pencil ring (set 2 keeps its ring). Banners 2560x1440 with the name and main
+  figure inside the phone area (middle 1546x423). Sent to Nick in chat with a preview sheet; not in the repo yet.
+- fal job ids: logos 01a26cf4-fc7e-77e3-852e-eb9f91339436, 01a26cf4-fc7e-7a83-be24-be0197e7b467,
+  01a26cf4-fcb5-7e01-9ec1-3e690efa1b2f; banners 01a26cf4-fcb7-7423-9289-4300e6d7dfe8,
+  01a26cf4-fcb3-77c1-ad60-1d43b12b2915, 01a26cf4-fcba-7662-9d2c-dd4719028236.
+- Known flaws: set 3 banner, the detective overlaps the last letter; set 2 logo, the name is too small to read at
+  comment size; set 1 logo has no name on it (same as History Smalls set 1).
+- Once Nick picks: save the chosen raw drawings, make_brand.py and the final files to `brand/`.
+- Research gate: Nick has not commented on `001-eleven-days/research.md` beyond confirming the case. Next step is
+  the second research pass and the baseline.
