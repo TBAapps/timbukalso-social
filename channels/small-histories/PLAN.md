@@ -4,9 +4,12 @@ Next three, all the same shape as the Rudolph video (one true story, the famous 
 
 | # | Publish | Story | Hidden reveal |
 |---|---|---|---|
-| 009 | Mon Dec 14, 6 am CT | John Pemberton, a wounded veteran and pharmacist | Coca-Cola |
-| 010 | Wed Dec 16, 6 am CT | The two brothers who sold on a handshake | McDonald's |
-| 011 | Sat Dec 19, 6 am CT | Lizzie Magie and the game against landlords | Monopoly |
+| 009 | Mon Dec 14, 6 am CT | A widow's son on trial for murder; his lawyer was her husband's old wrestling rival | Abraham Lincoln (the Almanac Trial) |
+| 010 | Wed Dec 16, 6 am CT | TBD (proposed: Monopoly) | |
+| 011 | Sat Dec 19, 6 am CT | TBD (proposed: the stranger on the platform) | Edwin Booth saved Robert Lincoln |
+
+Dec 12, 8:53 pm: Nick loves the almanac trial and the stranger on the platform. Coca-Cola can still be good but its
+layout needs real twists and turns; notes moved to ideas/coca-cola. McDonald's weakened by the film "The Founder".
 
 Each ships with three Shorts, each with its own spoken hook. After 011, compare click-through and retention across 008-011 before deciding the channel's direction.
 Then one variation: a famous-person story (Robert Lincoln saved by Edwin Booth is the front-runner).
