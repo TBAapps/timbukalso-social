@@ -74,3 +74,34 @@ THE REVEAL
 ## Risks
 - The flashback sits mid-video: keep it to about 3 minutes, every beat answering "why for free".
 - Murder content: one blow, no gore, said once.
+
+---
+
+# LAYOUT v2 (Dec 12, 10:10 pm): thumbnail = cold open. Proposed, waiting on Nick's OK.
+
+Nick: "We made the thumbnail the scene from the intro, the intro is a super intriguing action scene that is in the
+middle of the story. The thumbnail needs to tie to the intro so that the first few sentences of the video is
+literally describing what the thumbnail is telling viewers."
+
+So the cold open moves from the camp meeting to the courtroom, at the moment the almanac comes out, and the thumbnail
+(thumb-6-what-moon-daylight: hot May afternoon, the witness pointing at his imagined full moon, a black-sleeved hand
+holding up an almanac with a thin crescent, twelve sweating jurors, Charles baffled in front) is that moment.
+Still held back to the end: who the lawyer is. Still no face for him.
+
+1. COLD OPEN (courtroom, May 1858, present tense). Heat, hats as fans; the witness sure of himself, says it again
+   and again: 150 feet, the moon high and nearly full, bright as day. The tall lawyer, who has sat staring at the
+   ceiling, unfolds, reaches into his coat, pulls out an almanac, holds it up. Cut before we hear what it says.
+   Charles: by the end you will know exactly who that lawyer was, and you have known his name all your life.
+2. Shoutout and title card.
+PART ONE: HOW DID A YOUNG MAN'S LIFE COME TO HANG ON THE MOON?
+3. The camp meeting night, August 1857: the fight, the blow, the ride home, death three days later. (Moon drawn low.)
+4. Two charged; Norris convicted on Allen's word, eight years. Duff is next. The town is against him.
+5. REVEAL 1: the widow's letter; a lawyer she knew long ago takes the case for nothing. Why?
+6. Call to action and mid-roll slot.
+PART TWO: BEFORE (flashback, about 3 minutes): New Salem 1831, the wrestling match, friendship, Hannah's needle,
+   Jack's death in 1854. Back to the letter.
+PART THREE: BACK TO THE COURTROOM, where the cold open stopped: what the almanac said (first quarter, set 12:03),
+   the other almanacs, the doctor, the closing with the slipping suspender, one ballot, the honest part, the
+   "fake almanac" charge refuted.
+REVEAL 2: 1863, the last letter goes to the White House. Abraham Lincoln.
+Close.
