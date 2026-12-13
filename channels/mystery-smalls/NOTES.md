@@ -118,3 +118,12 @@
   electronic. Lesson: do not pitch-shift generated voices.
 - Still open: whether Beans narrates the whole video or Charles narrates (Bill) with Beans as helper; her eye,
   chest and paw colours; approval of the no-collar sheet.
+
+### 6:54 pm: Beans shelved
+- Nick: "hmmm nvm on the beans idea, lets start with just charles and we can add beans in the future if we decide to."
+- DECIDED: host and narrator is Charles alone, voice Bill, same as History Smalls. Beans is shelved, not dropped.
+- Kept for later if Beans comes back: voice "Jessica" unshifted; no collar; no-collar model sheet at
+  https://v3b.fal.media/files/b/0ab630f9/2CYlWhwBQLwGhaMANY71__tTqDtroT.png (fal link, may expire; Nick has the file).
+- OPEN: the channel name. "Beans on the Case" was chosen for the cat; asked Nick whether it goes back to
+  Mystery Smalls.
+- Next: Nick's OK on `001-eleven-days/research.md`, second pass on its open points, then the baseline (gate 2).
