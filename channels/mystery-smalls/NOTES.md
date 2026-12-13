@@ -243,3 +243,10 @@
   `001-eleven-days/twist-layout.md`, with two adjustments: cut to the flashback just before the husband meets
   her, and keep the flashback short. Waiting on his OK.
 - Note for future videos: Nick is open to starting on the event and flashing back, not only "from the beginning".
+
+### 8:16 pm: layout approved; title and thumbnail options
+- Nick: "perfect! So the title feels hardest for me. The thumbnail can be the crash scene"
+- Layout v2 (crash first, flashback, found, reveal) APPROVED, with the two adjustments.
+- Gate 4 delivered: `001-eleven-days/title-thumbnail.md` with six titles and three crash-scene thumbnails (sent in
+  chat as 1920x1080 JPGs). Producer's pairing: "Thousands Searched for Her Body. She Was Out Dancing" with the
+  "11 days missing" crowd thumbnail. Waiting on Nick's pick; then the full script.
