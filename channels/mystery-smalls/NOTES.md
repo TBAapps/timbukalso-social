@@ -534,3 +534,6 @@
 - "the end card needs to have space for a video to go eventually": the drawn "watch next" box from History Smalls 008 is back, 12 s.
 - Lesson for my own checking: count hands, check both ends of objects, check that vehicles in a queue face one way, and compare every
   drawing of a place against the others, not only each drawing on its own.
+- 10:30 am: v2 rendered (22:11, 385 MB straight from the render, -15.7 LUFS, peak -1.1 dB; same audio as v1) and sent. Stills from
+  the changed sections viewed. Known and told to Nick: o_kiss (used twice) shows her in a hat and cardigan at the bedside while
+  every other shot that night has her in the pale blue dress; to be redrawn with his next notes.

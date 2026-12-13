@@ -1,6 +1,6 @@
 # Twistories 001 posting sheet: Famous Woman Vanishes, Lives a New Life for 11 Days
 
-Video file: "Twistories 001 Famous Woman Vanishes v1.mp4" (22:08). Captions: captions-en.srt (English), captions-es.srt (Spanish).
+Video file: "Twistories 001 Famous Woman Vanishes v2.mp4" (22:11). Captions: captions-en.srt (English), captions-es.srt (Spanish).
 Category: Entertainment. AI-use question: No. Made for kids: No.
 
 ## Title
@@ -53,7 +53,7 @@ true story, unsolved mystery, strange disappearance, missing woman 1926, 1920s m
 Not at 18:09: that is the reveal.
 
 ## End card
-Charles's closing lines end at 21:58. The end card runs 21:59 to 22:08: Charles waving on the left, and two handwritten notes on the right, "subscribe" and "for the next Twistory". There is no "watch next" box because this is the only video on the channel. In YouTube Studio add a Subscribe element and put it in the empty space under the notes. When video 2 exists, come back and add it as a video element.
+Charles's closing lines end at 21:58. The end card runs 21:59 to 22:11: Charles waving on the left, and on the right a hand-drawn box labelled "watch next". In YouTube Studio add a video element and fit it inside the box. Until there is a second video, choose "Most recent upload" (it fills in by itself when video 2 goes up) and add a Subscribe element under Charles.
 
 ## Pinned comment
 None (Nick, Dec 12: no call-to-action comment, "its tacky these days"). Charles asks the question out loud at the end.
