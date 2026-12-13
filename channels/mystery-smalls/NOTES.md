@@ -99,3 +99,15 @@
   Flaws seen at full size: human-style fingers on the pointing paw and the paw holding the magnifying glass; white
   chest bib and white paws are guesses; Charles's hoodie came out as a zip-up. Job ids
   01a26cd3-bc84-7771-844e-8879b89deab7 (sheet), 01a26cd3-bcbb-7b41-8f74-4fc28c2697ef (desk).
+
+### 6:41 pm: Beans look approved, no collar
+- Nick: "beans images look good just make her with no collar. arethere any higher pitched voices for beans?"
+- DECIDED: Beans wears no collar. Model sheet redrawn (job 01a26cd9-1bc4-7771-a2b1-654e570559d8; fal URL
+  https://v3b.fal.media/files/b/0ab630f9/2CYlWhwBQLwGhaMANY71__tTqDtroT.png): no collar, real cat paws, magnifying
+  glass on the ground. Sent in chat. Once Nick approves it, save it to `brand/beans/` as the reference sheet.
+- Voices: this endpoint only accepts its built-in names ("Gigi" and "Mimi" were rejected as not found). Measured
+  median pitch of the tests: Alice about 212 Hz, Lily 208, Sarah 203, Aria and Laura 202, Matilda 198, Jessica
+  186 to 194. They all sit in the same range, so "higher" has to be made by shifting. Sent four shifted versions
+  (rubberband, formant shifted): Jessica +2 and +4 semitones (214 and 244 Hz), Lily +2 and +4 (240 and 282 Hz).
+  A shifted voice would be applied to Beans's lines in the mix (one ffmpeg filter).
+- Still open: who narrates; whether Beans speaks and in which voice; her eye, chest and paw colours.
