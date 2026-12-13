@@ -497,3 +497,26 @@
 - Nick: "yes go ahead and produce the video. just make sure when you are ready to send it to me, the art all makes sense without any
   abnormalities, the panning and zooms make sense in the right spots, the sound is at the right levels, and the voice has no issues."
 - Build state and procedure are in 001-eleven-days/BUILD-NOTES.md.
+
+### Dec 13, about 3:30 am: VIDEO v1 BUILT (waiting on Nick's watch)
+- File: "Twistories 001 Famous Woman Vanishes v1.mp4", 22:08, 1080p, sent to Nick in chat (videos are not kept in the repo).
+- 247 drawings + title card + end card. Every drawing was viewed on contact sheets; 31 were redrawn (list and reasons in
+  001-eleven-days/BUILD-NOTES.md). The commonest faults: made-up lettering on newspapers, shop signs and registers; a second
+  red-haired woman in crowd scenes; a hatted, coated driver when the car is seen from outside; one bald man from behind who read
+  as Poirot.
+- Checks run on the finished file: 60 evenly spaced stills viewed; frames at all 60 handwritten notes and all 39 push-ins viewed
+  before the render; loudness -15.7 LUFS, range 2.4 LU, every 30-second stretch of speech between -17.0 and -15.0, peak -1.1 dB;
+  a machine transcript of the final mix matches the locked script word for word (3,467 words; the only differences are spellings
+  and numbers written as digits).
+- NOT checked, and Nick needs to listen for it: how Bill says "Twistories" (the transcript hears "twist stories" three times and
+  "Twistery" once at the end), and the tone of the voice generally. I cannot hear it.
+- Decisions I made that Nick has not seen yet: the title card says "The Eleven Days / a true story" on a cork board (so the upload
+  title can still change); the end card has no "watch next" box (only video on the channel) but two notes, "subscribe / for the
+  next Twistory"; the music is still the History Smalls track at the same low level.
+- Also made: captions-en.srt, captions-es.srt (Spanish by Claude, es_text.py), youtube-post.md (title, description, chapters,
+  tags, ad slots, end card, Spanish title and description).
+- New files: plan.py, shots.py (FOCUS table), prompts.py, pull.py, make_title.py, es_text.py, captions_es.py, BUILD-NOTES.md,
+  art/ (drawings), art/ref/ (cast sheets, car, title_bg, end_card_raw), art/rejected/.
+- Next: Nick watches v1 and gives notes; confirm the upload title; three Shorts once he gives a publish time (he uploads the long
+  video and thumbnail himself). Still open from before: Twistories music, upload schedule, handle spelling, Buffer connection,
+  renaming this folder and the skill to twistories, renumbering the sources table in script.md to 16 sections.

@@ -108,3 +108,15 @@ Video files are not committed (gitignored).
   `git -c user.name=Claude -c user.email=noreply@anthropic.com pull -q --rebase origin main` and
   `git -c push.negotiate=true push -q origin main`.
 - Finished files can be saved to Nick's computer when his desktop app is connected; ask which folder.
+
+## Lessons from building 001 (Dec 13)
+- Drawing prompts: for anything with paper, signs or a street, write "Absolutely no letters, words or numbers anywhere" and name the
+  thing (no mastheads, no shop signs, no headlines); "no text" alone still gives made-up words. Then look at those drawings enlarged.
+- In crowd scenes say the main character "is the only red-haired person". Give the age of extras ("a grown man reporter of forty"),
+  or young ones come out as children. Say the season ("bare winter trees").
+- Never ask for a detective "seen from behind" without saying what he looks like: a bald back of a head reads as Poirot.
+- Workflow that keeps the conversation small: submit 16 drawings at a time, then read fal's request history into a file and let
+  `pull.py` download and name them (001-eleven-days/pull.py); view them 16 to a sheet.
+- A first video has nothing to "watch next": end card = Charles + "subscribe / for the next Twistory". Bring back the drawn box from
+  History Smalls 008 once there is a second video.
+- Audio: limiter at 0.80 (not 0.89) so the AAC file peaks under -1 dB.
