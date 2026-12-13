@@ -53,3 +53,10 @@ How this video is built (read this first if you are picking the build up part-wa
   m_name (register with readable month names and headings), l_charleston and l_worth (a second red-haired woman in the scene),
   h_interview (the reporter came out as a boy). Everything else good. Lessons: say "she is the only red-haired person"; for streets
   say "no signs, no awnings with writing"; say the age of extras.
+- Dec 13, 1:35 am: batches 11-13 submitted = redos r_hotels m_name l_charleston l_worth h_interview + w_grave through w_cake,
+  w_told through x_guests, x_half through p_slippers. Next to submit: p_doctors onward (57 left).
+- Dec 13, 1:45 am: batches 14-15 submitted = p_doctors through q_court, q_wed through v_home. Left to submit: v_silent, z_*, y_*,
+  e_*, end_card (25).
+- Dec 13, 2:00 am: batches 11-15 pulled and viewed (80 drawings; documents and the slippers checked enlarged). Redos of r_hotels,
+  m_name, l_charleston, l_worth, h_interview all good. Rejected: x_look (drawn out in the street, not in the hotel), a_truth (her face
+  came out half-realistic), v_door (a coloured realistic blonde head, not a plain outline).
