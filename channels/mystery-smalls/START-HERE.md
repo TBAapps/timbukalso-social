@@ -126,4 +126,9 @@ Video files are not committed (gitignored).
   did she arrive with, what did she buy), and write the outfit in full in every prompt, including what she is NOT wearing ("no hat,
   no cardigan, no coat"). Point-of-view shots need her bare arms and her dress in the lap. View every drawing of a character on one
   sheet in story order.
+- Check every drawing for sense, not only for the thing just fixed: is each person lying, sitting or standing the way a real person
+  would (head on the pillow at the headboard, feet toward the footboard, sitting ON the chair or bed, not behind it), does furniture
+  face the right way, would the pose be comfortable. For beds, chairs, cars and doors, say in the prompt which end is which.
+- fal request history is shared with Nick's other sessions on the same account: fetch results by the request ids from the submit
+  reply (wait_for_jobs), never by "the latest N in history".
 - A background render needs a long time limit (about 25 minutes for a 22 minute video); a short one kills it part-way.

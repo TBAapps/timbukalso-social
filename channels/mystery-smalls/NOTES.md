@@ -561,3 +561,14 @@
 - v3 rendered with the same audio as v2 (nothing in the sound changed).
 - Next: Nick watches v3; then the open items above (upload title, publish time and Shorts, music, schedule, handle spelling, Buffer,
   folder and skill rename, sources table).
+
+### Dec 13, 11:37 am: Nick's note on v3
+- "at 1:08 and 3:08, the daughter i slaying the wrong way in the bed, I need you to be able to catch things lik ethis better please.
+  once that scene gets fixed, the rest is perfect! Make sure the girl is laying in the bed the right way and christie is not weirdly
+  positioned. Make sur eit all looks natural"
+- o_kiss redrawn (used at 1:04, 3:08 and 14:41): bed from the side, headboard and pillow at one end, the girl's head on the pillow
+  and her body under the quilt toward the footboard, her mother sitting on the edge of the bed. Two versions were made; the one with
+  the mother kneeling came out with her behind the bed and was thrown away. Dress hem then shortened to match the other shots.
+- What I missed: I checked the clothes and the hands and did not ask "is each person where they would really be". Added to
+  START-HERE.md.
+- v4 rendered, same audio.
