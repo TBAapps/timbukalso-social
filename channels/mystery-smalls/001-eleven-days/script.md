@@ -1,4 +1,4 @@
-# Twistories 001: script, DRAFT 3 (Dec 12 2026, 10:02 pm: Nick's edits to sections 1 and 2 applied word for word; the rest set between drafts 1 and 2 for detail)
+# Twistories 001: script, DRAFT 4 (Dec 12 2026, 10:23 pm: sections 4 to 6 now cut back and forth between the search and the hotel; sections 1 and 2 are Nick's wording)
 
 Working title: Famous Woman Vanishes, Lives a New Life for 11 Days
 Thumbnail: 13 cliff edge (thumbnails/thumb-13-cliff-edge-1920x1080.jpg)
@@ -50,25 +50,45 @@ Then one more witness came forward. A local man said that at twenty past six tha
 
 So at dawn, it seemed, she had still been alive. After that, there was nothing.
 
-## 4. THE SEARCH
+## 4. THE TAXI
 
-The search began that same afternoon.
+That same evening, at about seven o'clock, two hundred miles to the north, a taxi pulled up outside a hotel.
 
-The officer in charge, the Deputy Chief Constable of Surrey, was sure of two things from the first day: that she was dead, and that her body was lying somewhere close to that car.
+It was called the Swan Hydro, and it stood in the Yorkshire spa town of Harrogate. People went there to rest, to take hot mineral baths, and to dance after dinner. It was nearly Christmas, and the place was half empty.
 
-So policemen and volunteers walked the Downs in long lines, beating through wet bracken and bramble with sticks. Bloodhounds were brought in. At the bottom of the hill there was a deep, still, green pond among the trees, called the Silent Pool. The local legend said a girl had drowned there in the days of King John. The police dragged it from end to end, and found nothing.
+A woman stepped out of the taxi. She had a handbag and one small case, and nothing else. She was pleasant, and she said she was very tired. She explained that she had lately arrived from Cape Town, in South Africa.
 
-A newspaper offered a reward of one hundred pounds. Her description went out to police stations across the country: five feet seven, grey eyes, red hair cut in a fashionable bob.
+She signed the register. She took a room. And she went up to bed.
 
-And every day she stayed missing, the story got bigger. By the second weekend, the public had stopped reading about it and started turning up. On Sunday the twelfth of December, in what the papers called the Great Sunday Hunt, the lanes to Newlands Corner filled with cars, and men and women in overcoats and Sunday hats spread out across the hills to look for her body. One newspaper counted two thousand of them. Others said fifteen thousand. They searched until the light went, and they found nothing at all.
+## 5. THE HUNT AND THE HOLIDAY
 
-The papers also reported a thousand policemen, and aeroplanes circling overhead. That part was not true. The officer in charge later told the government that on his biggest day he had about three dozen regular policemen, that the numbers in the press were wildly exaggerated, and that the aeroplanes had nothing to do with him.
+In Surrey, the search had begun.
 
-But it did not matter how many people looked. For more than a week, nobody found a single trace of her.
+The officer in charge, the Deputy Chief Constable, was sure of two things from the first day: that she was dead, and that her body was lying somewhere close to that car. So policemen and volunteers walked the Downs in long lines, beating through wet bracken and bramble with sticks. Bloodhounds were brought in.
 
-## 5. THE HUSBAND
+In Harrogate, the lady from Cape Town went shopping. She came back to the hotel with a new hat, a coat, and a pair of evening shoes.
 
-So people began to look at her husband.
+At the bottom of the hill at Newlands Corner there was a deep, still, green pond among the trees, called the Silent Pool. The local legend said a girl had drowned there in the days of King John. The police dragged it from end to end, and found nothing.
+
+In Harrogate, she borrowed thrillers from the lending library, and played billiards. She bought some sheet music, sat down at the grand piano in the hotel lounge, and sang, playing for herself, while the other guests listened.
+
+A newspaper offered a reward of one hundred pounds. Her description went out to police stations across the country: five feet seven, grey eyes, red hair cut in a fashionable bob. Her photograph was on every front page.
+
+In Harrogate, when the hotel band struck up after dinner, she danced. One guest remembered that she had a go at the Charleston, though not very well. One evening she came down in a new shawl with the price tag still hanging from it. Somebody teased her: was that all she was worth? And she laughed, and said she thought she was worth rather more than that.
+
+And every morning, she read the newspapers. Her own face looked up at her from the front page. She talked the case over with the other guests, quite calmly. Some of them even noticed the likeness, and began calling her by the missing woman's name. They meant it as a joke.
+
+By the second weekend, the public had stopped reading about the search and started joining it. On Sunday the twelfth of December, in what the papers called the Great Sunday Hunt, the lanes to Newlands Corner filled with cars, and men and women in overcoats and Sunday hats spread out across the hills to look for her body. One newspaper counted two thousand of them. Others said fifteen thousand. They searched until the light went, and they found nothing at all.
+
+That same Sunday morning, in Harrogate, she slept until ten o'clock, and had breakfast brought up to her in bed.
+
+The papers reported a thousand policemen on those hills, and aeroplanes circling overhead. That part was not true. The officer in charge later told the government that on his biggest day he had about three dozen regular policemen, that the numbers in the press were wildly exaggerated, and that the aeroplanes had nothing to do with him.
+
+But it would not have mattered how many people he had. They were looking in the wrong county.
+
+## 6. THE HUSBAND
+
+And since nobody could find her, people began to look at her husband.
 
 Colonel Archie was a former pilot who now worked in the City of London. And he had not been at home on the night his wife disappeared. He had been away for the weekend at a friend's house in the country. He only learned she was gone when her secretary telephoned him there.
 
@@ -78,31 +98,15 @@ But the days went by, and the way people looked at him began to change. He becam
 
 And then there were the letters.
 
-Before she left, she had written three. One was the note to her secretary. One was to her husband. Archie read it, and then he burned it, and he would never tell anyone exactly what it said. You can imagine how that looked.
+Before she left, his wife had written three. One was the note to her secretary. One was to him. Archie read it, and then he burned it, and he would never tell anyone exactly what it said. You can imagine how that looked.
 
 The third had been posted in London on the Saturday morning, hours after the car left the road. It was addressed to Archie's brother, and it said she was going away for the weekend, to a spa in Yorkshire.
 
-The newspapers got hold of that, and reporters raced north to the most famous spa town in Yorkshire: Harrogate. They went from hotel to hotel, checking the guest registers. Nobody of her name was staying at any of them.
+The newspapers got hold of that, and reporters raced north to the most famous spa town in Yorkshire: Harrogate. They went from hotel to hotel, checking the guest registers for her name.
 
-So the search went back to the hills and the ponds. And the question people were asking was no longer where she was. It was what the Colonel had done with her.
+They may well have stood in the same building she was in. But her name was not in any register. So they went home, and the letter was forgotten, and the search went back to the hills and the ponds. And the question people were asking was no longer where she was. It was what the Colonel had done with her.
 
-## 6. THE GUEST
-
-Two hundred miles to the north, in Harrogate, there was a grand old hotel called the Swan Hydro. People went there to rest, to take hot mineral baths, and to dance after dinner. It was nearly Christmas, and the place was half empty.
-
-At about seven o'clock on the evening of Saturday the fourth of December, the same day the car was found, a taxi had pulled up at its front door, and a woman had stepped out. She had a handbag and one small case. She was pleasant, and she said she was very tired. She explained that she had lately arrived from Cape Town, in South Africa.
-
-She took a room. And then she settled in.
-
-She went shopping in the town and came back with a new hat, a coat, and a pair of evening shoes. She borrowed thrillers from the lending library. She played billiards. She bought some sheet music, sat down at the grand piano in the lounge, and sang, playing for herself, while the other guests listened. In the evenings, when the hotel band struck up, she danced. One guest remembered that she had a go at the Charleston, though not very well.
-
-One evening she came down to dinner in a new shawl with the price tag still hanging from it. Somebody teased her: was that all she was worth? And she laughed, and said she thought she was worth rather more than that.
-
-On the Sunday morning of the Great Hunt, while thousands of strangers were combing the Surrey hills for her body, she slept until ten o'clock and had breakfast brought up to her in bed.
-
-And every day, she read the newspapers. They were full of the missing woman. Her own photograph looked up at her from the front page. She talked the case over with the other guests, quite calmly. Some of them even noticed the likeness, and began calling her by the missing woman's name. They meant it as a joke.
-
-In the end it was two musicians from the hotel dance band who said something. Night after night they had watched the lady from Cape Town out on the dance floor, and they had seen that face somewhere else. On the day of the Great Hunt, they walked into Harrogate police station.
+In the end, it was not a policeman or a reporter who found her. It was two musicians from the hotel dance band. Night after night they had watched the lady from Cape Town out on the dance floor, and they had seen that face somewhere else. On the day of the Great Sunday Hunt, they walked into Harrogate police station.
 
 And the name she had written in the hotel register, on the night she arrived, was Mrs Teresa Neele.
 
@@ -287,8 +291,9 @@ a grassy slope with the bonnet in bushes and does not mention a quarry. Section 
 ## Invented details (too small to matter if wrong)
 Section 1 (Nick's): numb fingers; wind over the windscreen; the coat beside her, not worn; her mind elsewhere;
 frozen brush; crack of branches; ticking engine; unsteady legs; thin dress; "her daughter's little bed".
-Section 3: "weak and yellow"; "No coat" (inferred: the coat was in the car). Section 4: sticks, bracken and
-bramble; overcoats and Sunday hats. Section 6: "she laughed". Section 9: dresses, letters and furniture.
+Section 3: "weak and yellow"; "No coat" (inferred: the coat was in the car). Section 4: "went up to bed". Section 5: sticks, bracken and
+bramble; overcoats and Sunday hats; "she laughed". Section 6: "they may well have stood in the same building" (it is
+not recorded which hotels the reporters checked). Section 9: dresses, letters and furniture.
 Section 10: "a silent house". Section 11: Archie's newspaper; guests in ones and twos; "half an hour, then an
 hour"; the nod (sources say he signalled); the party comparison; people not staring. Section 12: "hurried".
 

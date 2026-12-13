@@ -408,3 +408,16 @@
 - script.md is DRAFT 3, about 3,050 words (about 20 minutes). Draft 2 kept as script-draft2.md. The lines written
   from memory in draft 2 (wedding, summer at the house) were cut, so the verify list is now short.
 - Waiting on Nick's read of draft 3.
+
+### 10:17 to 10:23 pm: back and forth structure; script draft 4
+- Nick: "ok 1 and 2 are great." He asked whether to follow her to the hotel as part 3 before the husband and the
+  search. Producer's view: yes, and cut back and forth, because the title and thumbnail already tell the viewer
+  she lived, so the contrast (search against hotel life) is worth more than the "is she dead" question.
+- Nick: "Yes I want back and forth, the best videos have good contrast"
+- STANDING RULE (Nick): build contrast; cut between two things happening at once when the story allows it.
+- Sections 1 and 2 are APPROVED.
+- script.md is DRAFT 4: 3 The car, 4 The taxi (she arrives that evening), 5 The hunt and the holiday (search
+  against her days, ending "They were looking in the wrong county"), 6 The husband (suspicion, letters, the
+  reporters' near miss in Harrogate, the musicians, the name). Sections 7 to 15 unchanged. Draft 3 kept as
+  script-draft3.md. This changes layout v2 beats 3 to 5 only.
+- Waiting on Nick's read of draft 4.
