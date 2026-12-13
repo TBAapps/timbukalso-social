@@ -22,3 +22,17 @@ How this video is built (read this first if you are picking the build up part-wa
 ## Log
 - Dec 13, 12:00 am: voice done and checked. Cast sheets drawn and viewed (jobs 01a26dfe-9961-7711-8e89-f29cac690673,
   01a26dfe-9963-7343-a4bb-eaaade50c9b5). plan.py written. Drawings: none yet.
+- Dec 13, 12:20 am: drawing loop changed. Submit batches of 16 by hand (short prompts in the same wording as plan.py scenes), then call
+  fal search_request_history (endpoint google/nano-banana-2.1/edit, limit 40-100, include_payloads true): the result is saved to a file,
+  and `python3 pull.py <file>` downloads every finished drawing, matches it to its plan name by prompt wording, logs job ids in
+  art/jobs.txt and writes /tmp/art_sheet_<n>.jpg. Doubtful matches are printed; force them with name=request_id.
+  Batches 1-2 (cold open, Charles shoutout, start of "the car") downloaded and viewed. Rejected and resubmitted: o_grip, o_letgo
+  (fur sleeves on her arms: she is not wearing the coat), o_turn, o_hill, o_edge (a hatted driver was drawn). Lesson: say "bare
+  forearms, no coat" for her hands, and "nobody visible in the car" or name the woman whenever the car is shown from outside.
+- Dec 13, 12:30 am: plan trimmed to 265 shots / 247 drawings (average shot 5.0 s) by dropping 47 very short shots.
+  Submitted so far (names in submit order): batch 3 = o_grip o_letgo o_turn o_hill o_edge o_crash (redos) o_door o_legs o_sway o_away
+  c_servants c_upstairs c_dog c_dogwait n_note n_read; batch 4 = n_thanks n_man n_dark n_crank n_thin n_strange n_frost n_where
+  t_town t_taxi t_step t_look t_bags t_lounge t_front t_baths. Not yet pulled or viewed. Next to submit: t_empty onward
+  (`python3 prompts.py missing` shows what has no file yet; anything listed here may simply be waiting to be pulled).
+  Prompt prefix in use: "Same style as the reference (pencil and coloured pencil cartoon on cream paper, full frame, no border),
+  1920s England, no text. Scene: ..." with the cast sheet(s) and/or car reference as image_urls.
