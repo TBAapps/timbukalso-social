@@ -72,3 +72,63 @@ viewers may guess. Past tense except the cold open.
 
 ## Length
 About 14 to 16 minutes. The channel is verified, so there is no 15-minute ceiling.
+
+---
+
+# LAYOUT v2 (Dec 12, 8:11 pm): Nick's structure. Proposed, waiting on his OK. Replaces the beats above if approved.
+
+Nick: "my gut says to start with the car crash scene and take vieewers through every moment of her story until
+getting found. Her getting found creates more curiosity so we then flash back to the story that takes place
+before the crash, then connect back to the scene where she is found and then tell the rest of the story from
+there. with the biggest ah-ha reveal at the end!"
+
+Producer's view: this is the better structure. The action comes in the first minute instead of the fourth, and
+the name Neele becomes a puzzle first and an answer second, which is stronger than planting it early. Two
+adjustments to protect the second half: (1) cut to the flashback just BEFORE the husband comes face to face with
+her, so the reunion is still ahead of us; (2) keep the flashback short and end it on who Nancy Neele is.
+
+What is held back does not change: her name and her trade until the last minute.
+
+## Beats, v2
+PART ONE: THE DISAPPEARANCE
+1. Cold open, present tense: Friday night, December 3 1926. A woman drives alone over the Surrey Downs. The car
+   leaves the road, hits something, stops. Dawn: a man helps a thinly dressed woman start a car; she seems
+   strange. Hours later it is empty. Headlights on, fur coat on the seat, a driving licence.
+2. Charles's shoutout and title card.
+3. The search: a husband who says he has no idea; the Downs, the pools, the reward, the newspapers; the legend
+   against the police file. Days pass. Nothing.
+4. The husband under suspicion. He says she once talked of disappearing at will. He will not show the letter she
+   left him. A second letter mentions a spa in Yorkshire; the police do not believe it.
+   OPEN QUESTION: is she dead, and did he do it?
+5. Two hundred miles north: a cheerful hotel guest from Cape Town. Crosswords, shopping, singing, dancing, the
+   newspapers every morning. The name in the register: Mrs Teresa Neele. A banjo player in the hotel band looks
+   at her twice. The police telephone her husband.
+   OPEN QUESTIONS: why is she here, and why that name?
+6. Call to action and mid-roll slot, right on that question.
+
+PART TWO: BEFORE
+7. One flashback, clearly marked: twelve years earlier, a wartime wedding to a handsome flying officer. A
+   daughter. A house in Sunningdale. The best year of her working life.
+8. April 1926: her mother dies.
+9. August: he tells her he is in love with a younger woman. Her name is Nancy Neele. (The name lands.)
+10. Friday December 3: the quarrel. He leaves to spend the weekend with friends, Nancy among them. She kisses her
+    sleeping daughter and gets into the car. We are back where the video began.
+
+PART THREE: FOUND
+11. Tuesday December 14, the hotel lounge. He sits where he can watch the stairs. She comes down to dinner and
+    greets him like a man she cannot quite place.
+12. The fallout: "complete loss of memory", two doctors, an angry public, a question in Parliament, a bill of
+    £12 10s that he refuses to help pay. The divorce. He marries Nancy Neele a week later.
+13. Her only explanation, eighteen months on, in her own words: the quarry, the jolt, the blow to the head, the
+    woman from South Africa. Three readings in three sentences. Never settled.
+14. THE REVEAL. Why did a whole country search for one colonel's wife? Why did the man who created Sherlock Holmes
+    carry her glove to a medium? Because she was in the same trade. Her name was Agatha Christie. Sixty more
+    novels, two billion copies, every mystery solved on the last page. Except this one.
+15. Charles's close.
+
+## What changes from v1
+- The Neele name is no longer planted before the hotel; it is a question at beat 5 and answered at beat 9.
+- "She is alive" comes at about minute 5 instead of minute 10. The second half is carried by why, by the reunion
+  (held back to beat 11), and by who she is.
+- Risk: the flashback is the slowest material and now sits in the middle. Keep it to about two and a half minutes
+  and make every beat in it answer something the viewer already wants to know.

@@ -232,3 +232,14 @@
   expensive work (as the "packaging first" advice intends). Same order as the Rudolph video.
 - Gate 3 delivered: `001-eleven-days/twist-layout.md` (16 beats, two reveals: alive under the lover's surname at
   beat 11; who she is at beat 15). Waiting on Nick's OK, then title and thumbnail.
+
+### 8:11 pm: Nick's structure for the video
+- Nick: "I have different thoughts on the story layout. lets pick 1 of two paths. my gut says to start with the car
+  crash scene and take vieewers through every moment of her story until getting found. Her getting found creates
+  more curiosity so we then flash back to the story that takes place before the crash, then connect back to the
+  scene where she is found and then tell the rest of the story from there. with the biggest ah-ha reveal at the
+  end! what do you think?"
+- Producer agrees his structure is stronger and wrote it up as LAYOUT v2 at the bottom of
+  `001-eleven-days/twist-layout.md`, with two adjustments: cut to the flashback just before the husband meets
+  her, and keep the flashback short. Waiting on his OK.
+- Note for future videos: Nick is open to starting on the event and flashing back, not only "from the beginning".
