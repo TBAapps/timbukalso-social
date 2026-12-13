@@ -537,3 +537,27 @@
 - 10:30 am: v2 rendered (22:11, 385 MB straight from the render, -15.7 LUFS, peak -1.1 dB; same audio as v1) and sent. Stills from
   the changed sections viewed. Known and told to Nick: o_kiss (used twice) shows her in a hat and cardigan at the bedside while
   every other shot that night has her in the pale blue dress; to be redrawn with his next notes.
+
+### Dec 13, 10:48 am: Nick's notes on v2 (clothes)
+- "Ok yes all of the changes are good and the only changes left are all of the images of her need to be consistent. She's wearing a
+  blue dress that night so it can't look like a man driving, it can't look like a shirt sleeve top, it can't be here in a skirt and
+  cardigan, it all has to be consistent. Then as she shows up to the hotel, should she be in a blue dress or could she be in
+  anything? At th 18-19 minute point make sure all of those images align to what you charge at the beginning too. Here are some
+  examples but make sure you scrub it all to catch any I don't point out here"
+- "Also one more thing, all of the images of the crash have trees in the background except this one [the wide shot, o_still], make
+  sure you change it to fitt the consistency of the crash visual"
+- STANDING RULE: one outfit per stretch of story, decided before any drawing, and written into every prompt in full ("thin pale
+  blue sleeveless dress, bare arms, no hat, no cardigan, no coat"). Point-of-view shots must show her arms and lap, not a sleeve.
+- Decision on his hotel question (told to Nick): she stays in the pale blue dress, no hat or coat, from the kiss goodnight through
+  the crash, the taxi, the hotel desk and the stairs, and into the shop next morning, because the script says she arrived with
+  almost nothing and bought a hat, a coat and evening shoes the next day. The hat and cardigan outfit only appears after that
+  shopping trip. l_parcels: blue dress plus the new hat.
+- Every drawing of her was viewed again. Redrawn (22): o_grip o_face o_letgo o_kiss c_upstairs c_dog c_gone f_lights t_step t_look
+  t_bags t_desk t_cape t_sign t_stairs l_shop l_parcels a_wander v_plan r_post v_between, and o_still from the o_edge master with
+  the trees. Old versions in art/rejected/ (-v2). o_kiss was refused once by the image model (bedside kiss wording); the reworded
+  prompt ("a gentle family scene ... a mother ... goodnight kiss on the top of her head") went through.
+- FOCUS in shots.py updated for t_cape, t_sign, l_parcels, o_still, c_gone; v_between focus in plan.py. Start and end frames of all
+  28 changed shots and the note frames were rendered and viewed.
+- v3 rendered with the same audio as v2 (nothing in the sound changed).
+- Next: Nick watches v3; then the open items above (upload title, publish time and Shorts, music, schedule, handle spelling, Buffer,
+  folder and skill rename, sources table).

@@ -120,3 +120,10 @@ Video files are not committed (gitignored).
 - A first video has nothing to "watch next": end card = Charles + "subscribe / for the next Twistory". Bring back the drawn box from
   History Smalls 008 once there is a second video.
 - Audio: limiter at 0.80 (not 0.89) so the AAC file peaks under -1 dB.
+- One location = one master drawing. Draw the place once, get it approved, then make every other view of it with the master as the
+  reference image (001: art/o_edge.png for the crash site). Compare all drawings of a place side by side before Nick sees them.
+- Clothes: decide what each person wears in each stretch of the story before drawing anything, check it against the script (what
+  did she arrive with, what did she buy), and write the outfit in full in every prompt, including what she is NOT wearing ("no hat,
+  no cardigan, no coat"). Point-of-view shots need her bare arms and her dress in the lap. View every drawing of a character on one
+  sheet in story order.
+- A background render needs a long time limit (about 25 minutes for a 22 minute video); a short one kills it part-way.

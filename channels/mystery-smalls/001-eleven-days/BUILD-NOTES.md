@@ -74,3 +74,6 @@ How this video is built (read this first if you are picking the build up part-wa
   limiter was lowered to 0.80 and only the audio was rebuilt and swapped in (audio changes need no video re-render: run
   video.audio() and remux the old picture with -c copy). Final: 22:08, -15.7 LUFS, peak -1.1 dB. Transcript of the mix
   (audio/_mix.mp3, removed from the repo after the check) matches narration.py. Captions: captions.py, captions_es.py.
+- Dec 13 v3 (clothes): 22 drawings replaced by hand with one-off prompts, not through prompts.py; the scene text in plan.py for
+  o_kiss, c_upstairs, c_dog, t_*, l_shop, l_parcels, a_wander, v_plan still says W1 and is out of date. If any of these is ever
+  regenerated from plan.py, change W1 to W2 first. Output name is now '... v3.mp4'.

@@ -273,3 +273,25 @@ l_papers 01a26e29-42b4-7da3-a93a-9a4ca2f2f3c8
 g_plain 01a26e29-41f6-7321-90a5-d85b25a1c09f
 l_shop 01a26e29-42a4-7c21-a227-1c0fbd533dbe
 s_photo 01a26e29-42b2-74f2-a2ee-aaf5a92cc9ff
+o_grip v3-clothes 2026-12-13T16:55
+o_face v3-clothes 2026-12-13T16:55
+o_letgo v3-clothes 2026-12-13T16:55
+o_kiss v3-clothes 2026-12-13T16:55
+c_upstairs v3-clothes 2026-12-13T16:55
+c_dog v3-clothes 2026-12-13T16:55
+c_gone v3-clothes 2026-12-13T16:55
+f_lights v3-clothes 2026-12-13T16:55
+t_step v3-clothes 2026-12-13T16:55
+t_look v3-clothes 2026-12-13T16:55
+t_bags v3-clothes 2026-12-13T16:55
+t_desk v3-clothes 2026-12-13T16:55
+t_cape v3-clothes 2026-12-13T16:55
+t_sign v3-clothes 2026-12-13T16:55
+t_stairs v3-clothes 2026-12-13T16:55
+l_shop v3-clothes 2026-12-13T16:55
+l_parcels v3-clothes 2026-12-13T16:55
+a_wander v3-clothes 2026-12-13T16:55
+v_plan v3-clothes 2026-12-13T16:55
+r_post v3-clothes 2026-12-13T16:55
+v_between v3-clothes 2026-12-13T16:55
+o_still v3-clothes 2026-12-13T16:55

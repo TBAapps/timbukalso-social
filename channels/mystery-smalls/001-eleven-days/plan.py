@@ -257,7 +257,7 @@ PLAN = [
 ('s14b', 'Some believe every word', 'v_door', 'a simple pencil outline of a woman\'s head in profile with a small door in the side of it swinging shut', [], {}),
 ('s14b', 'Some think she knew', 'v_plan', 'W1 posting a letter in a red pillar box with a small private smile', [], {}),
 ('s14b', 'and wanted to give', 'v_weekend', 'AR sweating in the middle of a ring of reporters, policemen and pointing neighbours', [], {}),
-('s14b', 'And some think the truth', 'v_between', 'night: W2 standing beside CAR on the dark hillside, looking back over her shoulder at one small lit window far away', [], {'focus': (0.5, 0.45)}),
+('s14b', 'And some think the truth', 'v_between', 'night: W2 standing beside CAR on the dark hillside, looking back over her shoulder at one small lit window far away', [], {'focus': (0.24, 0.48)}),
 ('s14b', 'and then had no idea', 'v_home', 'dawn at a fork in a country road: W2 small between two ways, one leading to a distant house, the other to a railway station', [], {}),
 ('s14b', 'She never said', 'v_silent', 'close: a leather diary with a brass clasp, firmly shut, on a desk beside a pen', [], {'move': 'in'}),
 # ---- 15 after
