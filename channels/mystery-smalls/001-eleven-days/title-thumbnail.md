@@ -42,3 +42,8 @@ seen from behind; producer's pick, it matches the police report). Jobs are in NO
 Invented in the drawing: footprints; coat hanging out of the door (sources: coat inside the car).
 Not drawn: the engine cover on the ground (the report's "bonnet buried in bushes" means the front of the car),
 and the "front wheels over a chalk pit" detail, which is unverified.
+
+## Round 3 (Nick, 8:47 pm): exaggerated cartoon, "What the heck is happening here?"
+7 nose dive; 8 Charles baffled (producer's pick); 9 rejected by producer. Jobs in NOTES.md.
+The car standing on its nose is a deliberate exaggeration for the thumbnail only; the video's own drawings
+keep the car as the police report describes it.

@@ -276,3 +276,16 @@
   and Lived a New Life for 11 Days" (56). Nick's original is 58 characters, inside the 50-60 target.
 - Invented in the thumbnail: the footprints and the coat hanging out of the door (sources put the coat inside).
 - Waiting on Nick's pick of title and thumbnail; then the full script.
+
+### 8:47 pm: exaggerated thumbnails
+- Nick: "hmm good but lets make it an exaggerated cartoon style. We need people to see it and say out loud 'What the
+  heck is happening here?'"
+- Three drawn: 7 nose dive (car on its nose in the bush, back wheels in the air, giant footprints, moon; job
+  01a26d4c-461e-7531-a2f0-22cd027445d6); 8 Charles baffled (same crash, Charles large on the right with a
+  flashlight and a shocked face; job 01a26d4c-461f-7b23-876b-1d97b9360de5); 9 close question mark (job
+  01a26d4c-461f-7d73-b3e9-53bebd646a9c) NOT sent: car came out green and red, a stray "2" on the door, a light
+  on the back wheel.
+- Sent 8 and 7 in chat. Producer's pick: 8. Charles checked against his sheet (cap, stubble, blue hoodie match).
+- Thumbnail rule learned: Nick wants thumbnails exaggerated, a "what the heck is happening here?" reaction,
+  not a calm accurate scene.
+- Waiting on Nick's pick of thumbnail and title.
