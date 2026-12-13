@@ -65,3 +65,18 @@
   Archives HO 45/25904) contradicts the legend of 1,000 police and aeroplanes, and has a witness helping a woman
   start the car at 6.20 a.m.
 - Next: Nick reads the research; second pass on the open points; then the chronological baseline (gate 2).
+
+### 6:26 pm: channel renamed, new host
+- Nick: "I want to actually call the channel Beans Clues, My cats name is beans and want to make her the narrator.
+  so lets the make her the mascot, lets give her a woman narrator voice since she is a girl cat."
+- DECIDED (replaces the 6:04 pm host and voice decisions): channel name Beans Clues; host, narrator and mascot is
+  Beans, Nick's cat, a girl; a woman's narrator voice. Charles and Bill are History Smalls only.
+- Flagged to Nick, his call: (1) the name is close to "Blue's Clues", a children's TV brand; (2) a cartoon animal
+  mascot plus that name on a true crime channel raises YouTube's "made for kids" and "misleading family content"
+  risk, so every upload must be set Not made for kids and the mascot and packaging should read as adult mystery
+  (detective cat), not preschool.
+- Voice tests (eleven-v4, stability 0.35, same 30 s passage): Sarah, Charlotte, Alice, Matilda, Lily, Jessica.
+  Sent to Nick in chat, not saved in the repo. Waiting on his pick.
+- Needed from Nick: photos of Beans (colour, markings, eyes) before any drawing; spelling of the name
+  (Beans Clues / Beans' Clues).
+- Not done yet: repo folder and skill are still named mystery-smalls. Rename once the name is final.

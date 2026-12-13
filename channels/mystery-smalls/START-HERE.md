@@ -20,8 +20,10 @@ History Smalls. This file is everything learned on History Smalls that carries o
 - The channel itself: not created yet, not connected to Buffer, no logo or banner.
 - Schedule. Nick wants to test one video first and see how production goes.
 
-Decided Dec 12 2026 (Nick): the host is Charles, same as History Smalls; the look is the same sketchbook cartoon
-style; the voice is Bill.
+Decided Dec 12 2026 (Nick): the channel is called Beans Clues (working folder name is still mystery-smalls). The
+host, narrator and mascot is Beans, Nick's cat, a girl, with a woman's narrator voice (voice not picked yet; see
+NOTES.md). Charles and Bill belong to History Smalls only. The look is the same sketchbook cartoon style.
+Every upload is set Not made for kids; Beans is drawn and packaged as an adult mystery host, never preschool.
 
 ## What Nick expects (standing rules)
 - He is the director and approves each stage. Nothing is posted for him unless he asks for that specific post.
@@ -69,7 +71,7 @@ style; the voice is Bill.
 
 ## Tools and settings
 - Voice: fal `fal-ai/elevenlabs/tts/eleven-v4`, input `{text, voice:"Bill", stability:0.35, timestamps:true}`.
-  Nick confirmed Bill for this channel too (Dec 12 2026).
+  Bill is History Smalls only. Beans Clues uses a woman's voice, to be picked by Nick from the Dec 12 tests.
 - Drawings: fal `google/nano-banana-2.1/edit` with reference images, `aspect_ratio:"16:9"`, `resolution:"2K"`.
   Prompt lessons: state adult age and proportions for adults; "Only the characters I name come from the sheet";
   do not end a lettering prompt with a full stop. Check every drawing enlarged.
