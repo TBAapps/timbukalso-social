@@ -590,3 +590,6 @@
   + s06a from "After dinners" + s06b. Hooks: Bill, same settings; transcripts match. All about -15.7 LUFS.
 - Checked on 24 stills each. Short 1's bedside shot panned off the girl; fixed with a Shorts-only focus (SFOC in short.py).
 - Sent to Nick for approval. Not posted or scheduled. Waiting for: approval, publish time, titles.
+- 2:28 pm: Nick on the three Shorts: "those are great! I'll post them myself". Approved as built. He uploads them himself; nothing goes
+  through Buffer for this video. Suggested titles and description given in chat.
+- Still open: Twistories music, upload schedule, handle spelling, folder and skill rename to twistories, script.md sources table.
