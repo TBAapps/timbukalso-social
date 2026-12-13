@@ -214,3 +214,10 @@
 ### 7:48 pm: watermark
 - Nick: "need the water mark". Made the same way as the History Smalls one: the Charles logo as a round 150x150 PNG
   with transparent corners. Saved as `brand/watermark-twistories-charles-150.png` and sent in chat.
+
+### 7:51 pm: production started on video 1
+- Nick: "ok lets get the video production started! what is the thumbnail and title? first what is the baseline story"
+- Second research pass done (appended to `001-eleven-days/research.md`): cost, letters, route, who recognised her
+  and the name she used are settled well enough to write from.
+- Gate 2 delivered: `001-eleven-days/baseline.md`, 15 steps in chronological order. Waiting on Nick's OK.
+- Order agreed on History Smalls and kept here: baseline, then twist layout, then title and thumbnail, then script.

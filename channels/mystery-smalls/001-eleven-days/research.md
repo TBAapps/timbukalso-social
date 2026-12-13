@@ -150,3 +150,35 @@ After
 
 ## Next
 Second pass on points 2, 3, 4, 7 and 10, then the plain chronological baseline (gate 2).
+
+## Second pass, Dec 12 2026 (evening): the open points
+- Point 7, cost: both figures are right, they measure different things. Home Secretary Joynson-Hicks told
+  Parliament on Feb 10 1927 the search had cost the Exchequer "about £12 10s. 0d." (Hansard, HC Deb 10 Feb 1927,
+  "Mrs. Agatha Christie (Cost of Search)", question from Mr Lunn). Surrey police put their own expenses at about
+  £25 [KEN]. A second question followed on Feb 25 (Mr N. Maclean; HC Deb 25 Feb 1927 vol 202 c2060W).
+  https://api.parliament.uk/historic-hansard/commons/1927/feb/10/mrs-agatha-christie-cost-of-search
+- Point 10, letters: reported in the press at the time. One to her secretary (a schedule; said she would not be
+  home that night). One to her brother-in-law, postmarked the day after she vanished, saying she was going to a
+  Yorkshire spa "for rest and treatment"; police doubted it and the search went on. One to Archie, which he would
+  not share and was reported destroyed. [A&E 2026][HIS][NZ cables Dec 7 to 12 1926]. Use: the brother-in-law letter
+  and Archie's refusal. Names of secretary (Charlotte Fisher) and brother-in-law (Campbell Christie) still to confirm.
+- Point 4, the route: the police conclusion reported on Dec 15 1926 was that she left the car at Newlands Corner,
+  walked to Clandon station, took a train to London, then a train from King's Cross to Harrogate, and a taxi to
+  the hotel [NZ TDN Dec 16 1926][Sunday Post][on-magazine]. Arrival Saturday Dec 4 (Cade). The 6.20 a.m. witness
+  [KEN] fits this: she was with the car at dawn on Dec 4 and in Harrogate that evening. "Arrived on the night of
+  her disappearance" in the first cables is loose wording.
+- Point 3, who recognised her: Bob Tappin, banjo player in the hotel's band, is named by the Yorkshire Post,
+  Countryfile, the Sunday Post and others; some accounts add a second bandsman. Use Tappin, say "by most accounts".
+- Point 2, the name: 1926 press and the Times advertisement print "Teresa Neele"; Wikipedia reads the register as
+  "Tressa". Use Teresa. A photo of the register is still wanted for the drawing.
+- Who found the car: a 15-year-old Romani boy, Jack Best, at about 8 a.m. [Countryfile 2026]. One source only.
+- Her 1928 Daily Mail account, more of it (collected from several articles; re-read each before scripting):
+  she had passed the quarry earlier and "there came into my mind the thought of driving into it"; "I felt that I
+  could go on no longer"; "The car struck something with a jerk and pulled up suddenly. I was flung against the
+  steering wheel, and my head hit something. Up to this moment, I was Mrs. Christie."; "For 24 hours I wandered
+  in a dream and then found myself in Harrogate a well-contented and perfectly happy woman who believed she had
+  just come from South Africa." [A&E][Marina Amaral][Irish Times][SMI][Lucy Worsley]
+- Archie to the Daily Mail while she was missing: she "had discussed the possibility of disappearing at will".
+  [A&E, NG, via the Guardian]
+- Still unverified: "Fancy, my brother has just arrived" (one student page); the crowd at King's Cross on her
+  return; the song she danced to; the engagement-party claim.
