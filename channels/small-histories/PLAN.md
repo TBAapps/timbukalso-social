@@ -4,9 +4,9 @@ Next three, all the same shape as the Rudolph video (one true story, the famous 
 
 | # | Publish | Story | Hidden reveal |
 |---|---|---|---|
-| 009 | Mon Dec 14, 6 am CT | A widow's son on trial for murder; his lawyer was her husband's old wrestling rival | Abraham Lincoln (the Almanac Trial) |
+| 009 | Mon Dec 14, 6 am CT | A young man falls between a moving train and the platform; a stranger pulls him out | Edwin Booth saved Robert Lincoln |
 | 010 | Wed Dec 16, 6 am CT | TBD (proposed: Monopoly) | |
-| 011 | Sat Dec 19, 6 am CT | TBD (proposed: the stranger on the platform) | Edwin Booth saved Robert Lincoln |
+| 011 | Sat Dec 19, 6 am CT | TBD | |
 
 Dec 12, 8:53 pm: Nick loves the almanac trial and the stranger on the platform. Coca-Cola can still be good but its
 layout needs real twists and turns; notes moved to ideas/coca-cola. McDonald's weakened by the film "The Founder".
@@ -20,3 +20,5 @@ Nick's note: do not get stuck on pop-culture products. Also in range: why someth
 (Lincoln, Franklin, Michael Jordan), explorers and episodes like Lewis and Clark. Ideas for those are in the Dec 12 chat; none chosen yet.
 
 All facts in the idea lists were from memory. Nothing is scripted until it is source-checked (see each video's research.md).
+
+Dec 13, 12:18 am: Nick moved the stranger on the platform to Monday; the almanac trial (opening not intriguing enough yet) is in ideas/almanac-trial.
