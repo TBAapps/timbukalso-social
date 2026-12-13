@@ -301,3 +301,30 @@
   video frame, so 12. Pure video-style (10) is too pale to read small.
 - Known flaw in 11 and 12: back wheels are still up in the air (nose is planted, but the pose is the same as 8).
 - Waiting on Nick.
+
+### 9:04 pm: sample of the opening
+- Nick: "before we do any fixing, give me the first 20 seconds of the video, just use the script you would plan. I
+  know we havent done a script yet but just give me your best example. Once I see the art, I'll be able to see what
+  to do with the thumbnail"
+- Built `001-eleven-days/sample-open/`: video.py (copy of the 008 engine; changed only the pauses, end hold, music
+  fade, font path and output name), narration.py, shots.py, audio/s01.mp3 + s01.json, art/ (7 drawings), and
+  "Twistories 001 sample cold open.mp4" (27.3 s, 1920x1080, -15.3 LUFS). NOT the approved script; a sample only.
+- Sample words: "England. A Friday night in December, 1926. A woman kisses her sleeping daughter goodnight, walks
+  out to her car, and drives away into the dark. The next morning, that car is found halfway down a hillside, its
+  nose buried in the bushes. The headlights are still burning. Her fur coat is inside. And she is gone."
+  Voice job 01a26d5d-16f9-7a61-b851-b504612e16ee (Bill, stability 0.35), 24.3 s.
+- audio/s01.json was rebuilt by hand from the job's timestamps (word anchors, letters spread evenly between them),
+  because the result was read in chat and not saved to a file. Re-voice with a saved result for the real build.
+- Art: style references were 008 drawings h_window and d_storm. Jobs 01a26d5d-1732 (house), -1734-7e43 (kiss),
+  -1730 (drive), -1738 (hill), 01a26d5e-4fc1 (lights, redo), 01a26d5e-4ffb (gone, redo). First lights and gone had
+  the wrong car (a 1930s closed saloon); redone with the drive drawing as the car reference; old ones in
+  art/rejected/.
+- Checks: frame sheet of the finished file (all seven drawings present, tags readable); speech-to-text of the
+  final mix (fal-ai/wizper) matches the words exactly, first word at 0.46 s. Not checked by ear.
+- Known flaws: the car in the house drawing has swept 1930s wings and differs from the later ones; the woman has
+  no model sheet yet; drawings have rounded paper corners that show at the frame edges; music is the History
+  Smalls track (Twistories music not chosen). Invented details: the toy rabbit, rocking horse, dolls' house, the
+  robin, crows, her hair colour. Clothes follow the police description as remembered (small hat, green jumper,
+  grey cardigan): re-check against the report before the real build.
+- _check.mp3 in that folder is the audio pushed for the transcript check; safe to delete.
+- Waiting on Nick: his view of the art, then the thumbnail.
