@@ -440,3 +440,26 @@
   to section 12; "Her own work was going better" cut from section 8; "And it was not just any name" cut from
   section 7. Her age now sits in section 8. Draft 4 kept as script-draft4.md.
 - Waiting on Nick's read of draft 5.
+
+### 10:56 pm: Nick's notes on draft 5; script draft 6
+- Nick: section 3 needs a transition before the witness ("the police thanked the maid for her help, told her to
+  let them know if she finds anything else that could help, and headed back to the station"); "hill" to "road";
+  the end of section 3 read as if we would not see her alive again, so end on something like "But where could she
+  have gone?"; remove the double "and" in the handbag line.
+- Nick on the hotel arrival: "an opportunity to tell this like a story instead of like its just lecturing
+  information. like if you were to write it as a movie scene". Then: "oooo yes, anything with her should be
+  written like its a scene in a movie, the rest like the search can be written like its a documentary like you
+  have it written now."
+- Nick on the back and forth: "part 5 moves back and forth way too much and too fast. the back and forth style in
+  general is good but it should be like one part is one way and the next part is the other way. At a maximum it
+  should be half a part and not more, and at the minimum it should be 2 parts one way until the switch until we
+  get them merged intot the same timeline"
+- STANDING RULES (Nick): (1) scenes with the main character are written like film scenes (what the camera sees,
+  moment by moment); everything around her (search, press, police) is documentary voice. (2) Contrast is built
+  part against part: one whole part on one side, the next on the other; never switch more often than every half
+  part. No invented dialogue: speech stays reported.
+- script.md is DRAFT 6, 17 sections, about 3,300 words (about 22 minutes): 3 The car, 4 The taxi (scene),
+  5 The search, 6 The lady from Cape Town (scenes), 7 The husband, 8 Sunday (hunt, breakfast in bed, the bandsmen;
+  the two lines meet at the register), 9 Comment, 10 Before, 11 The worst year, 12 That Friday (scene), 13 The
+  stairs, 14 The bill, 15 Her only answer, 16 The twist, 17 Close. Draft 5 kept as script-draft5.md.
+- Waiting on Nick's read of draft 6.
