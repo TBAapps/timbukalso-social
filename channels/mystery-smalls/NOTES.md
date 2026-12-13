@@ -144,3 +144,11 @@
   mystery channel. Nick to decide which channel Christie goes on.
 - "___ Stories" name ideas offered: Mystories, Likely Stories, Cover Stories, Second Story, Missed Stories,
   Twist Stories, Smalls Stories. None availability-checked.
+
+### 7:07 pm: channel name
+- Nick on Twistories over Twistoried: "I agree but the handle is taken, so what would I call the handle?"
+- DECIDED: the channel is called Twistories (replaces Mystery Smalls / Beans Clues / Beans on the Case).
+- The @Twistories handle is taken. Handle options offered: @WatchTwistories, @TwistoriesTV, @TwistoriesShow,
+  @TheTwistories, @TwistoriesChannel. Asked Nick to look at who holds @Twistories (active channel in the same niche
+  or not) before committing. Waiting on his pick.
+- Repo folder and skill are still named mystery-smalls; rename once the handle is settled.

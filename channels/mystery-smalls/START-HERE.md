@@ -22,8 +22,8 @@ History Smalls. This file is everything learned on History Smalls that carries o
 
 Decided Dec 12 2026 (Nick): the host and narrator is Charles alone, same as History Smalls, voice Bill, same
 sketchbook cartoon look. A cat mascot, Beans, was designed and then shelved the same evening ("we can add beans in
-the future if we decide to"); details are in NOTES.md. The channel name is open again: Mystery Smalls, or Beans on
-the Case if Beans returns. Every upload is set Not made for kids.
+the future if we decide to"); details are in NOTES.md. The channel is called Twistories (Nick, Dec 12; the
+working folder is still mystery-smalls). The @Twistories handle is taken; handle not chosen yet. Every upload is set Not made for kids.
 
 ## What Nick expects (standing rules)
 - He is the director and approves each stage. Nothing is posted for him unless he asks for that specific post.
