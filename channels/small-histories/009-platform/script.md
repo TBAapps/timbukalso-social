@@ -1,6 +1,6 @@
 # 009: The Most Unbelievable Coincidence In US History
 
-SCRIPT, DRAFT 1 (Dec 13 2026, about 2:30 am). For Nick's review. Narrator and host: Charles (Bill voice).
+SCRIPT, DRAFT 2 (Dec 13 2026, 1:40 pm): adds the Christmas giveaway and its two hidden surprises. For Nick's review. Narrator and host: Charles (Bill voice).
 About 2,450 spoken words, roughly 16 minutes with the shoutout and title card (Rudolph: 2,880 words ran 18:47).
 Thumbnail: thumb-5-saved-no-charles ("SAVED HIS LIFE"; Nick, Dec 13: no Charles reaction face on History Smalls thumbnails for now; test it on Twistories first). Title (47 characters): The Most Unbelievable Coincidence In US History.
 Layout: twist-layout.md (Nick's Christie model: movie-style scenes in present tense from one person's eyes,
@@ -37,7 +37,7 @@ Neither of them could have known it that night, but they would soon be bound tog
 
 ## 2. CHANNEL SHOUTOUT (Charles on screen, eight poses)
 
-But before we get to the story, welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If that strums your banjo, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. I can't express how much I appreciate you joining me here. Now, let's get this starty parted!
+But before we get to the story, welcome to History Smalls! My name is Charles and I'm the guy behind the channel. It may be extremely small for now, but this is THE best channel for the true stories hiding behind the things you thought you already knew, and other little-known histories. If that strums your banjo, like, subscribe and hit that bell so you don't miss my multiple videos per week. Let me know which story I should tell next. And this week, it's the History Smalls Christmas giveaway! I've hidden two Christmas surprises in this story. One you can see, and one you can only hear. Keep your eyes and ears open, and I'll tell you how to enter at the very end. I can't express how much I appreciate you joining me here. Now, let's get this starty parted!
 
 TITLE CARD: The Most Unbelievable Coincidence In US History
 
@@ -143,6 +143,8 @@ He says no. Not tonight. He just wants to go to bed.
 
 So his parents go without him, and Robert goes upstairs in the White House, and falls asleep.
 
+Inside, all is calm. Outside, all is bright. Only the night before, the city put candles in nearly every window to celebrate the end of the war.
+
 Sometime late that night, there are voices. Doors. Someone is shaking him awake.
 
 His father has been shot.
@@ -209,9 +211,22 @@ It was Ford's Theatre. The place where Edwin Booth's brother had shot Abraham Li
 
 ## 13. CHARLES'S CLOSE (Charles on screen)
 
-If you made it to the end of the story, you deserve a whole sleeping car to yourself, and a stranger to catch you if you fall! And if you liked this one, check out my other stories. Turn on notifications so you can catch the next Smalls story! See you in the next one!
+If you made it to the end of the story, you deserve a whole sleeping car to yourself, and a stranger to catch you if you fall! Now, the Christmas giveaway. When Robert fell, his hat went down into the dark. But it did not stay lost. It turned up all over this story, with a little sprig of holly in its band. So, question one: which place it turned up was your favourite, and where should it turn up next? Question two: a Christmas carol was hiding in this story. Which one was it, and who in this story would you give that song to this Christmas, and why? Put both answers in one comment. My favourite answers win, and the rules are in the description. And if you liked this one, check out my other stories. Turn on notifications so you can catch the next Smalls story! See you in the next one!
 
 ---
+
+## Christmas giveaway: the two hidden surprises
+**Seen (visual):** Robert's bowler hat, lost in the gap in the cold open, with a small sprig of holly in its band. It turns up, small and never pointed at, in six drawings later in the video:
+1. s03, on a peg in the Harvard exam room.
+2. s05, on the costume rack backstage where the young actor learns his plays.
+3. s06, on the rail of the box where the brothers' mother sits.
+4. s07, hanging on Grant's tent pole at City Point.
+5. s08, on the bedpost while Robert sleeps in the White House.
+6. s12, on the shelf of Edwin's little apartment at the actors' club.
+In the cold open the falling hat already shows the holly, so viewers know what to look for. It is never in the cold open after he loses it, and never in a sad scene's focus (not at the deathbed).
+**Heard (audio):** "Silent Night", hidden in section 8: "Inside, all is calm. Outside, all is bright." It is true to the night: Washington held its Grand Illumination on April 13, 1865, the night before, with candles in nearly every window (Ford's Theatre Society; Salon).
+**Why the questions are subjective:** each one has a part you can only answer if you watched (where the hat turned up; which carol), and a part that is opinion (favourite spot and where it goes next; who gets the song and why). Winners are picked by Nick on the opinion part, from entries that get the watching part right. That makes it a judged contest, not a random draw.
+**Not in the audio, so it can change:** prize, number of winners, closing date. Those go in the description and the official rules.
 
 ## Sources (what each claim rests on)
 | Claim | Source |
@@ -227,6 +242,7 @@ If you made it to the end of the story, you deserve a whole sleeping car to your
 | Mother kept him out of the army; Lincoln wrote to Grant; captain on Grant's staff Feb 1865 | Wikipedia; mrlincolnandfriends; vintagenews |
 | Told Badeau at City Point; Badeau wrote to Booth; Grant reportedly wrote; Booth would perform for Grant in Richmond | HistoryNet |
 | Robert present at the surrender at Appomattox | NPS (Lincoln Home; Appomattox) |
+| Grand Illumination of Washington on the night of April 13, 1865 (candles in nearly every window) | Ford's Theatre Society (fords.org); Salon; Shaw Local |
 | Declined Ford's invitation, planned to retire early; at bedside 7:22 am | NPS |
 | Petersen house, diagonal on the bed, Robert comforted his mother | NPS; John Hay via werehistory.org; diagonal: CHECK |
 | Booth born 1833 Maryland; father Junius Brutus Booth; first wife Mary Devlin died 1863 | Wikipedia; EBSCO |
