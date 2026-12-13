@@ -1,4 +1,7 @@
-"""History Smalls 008 (The Saddest Christmas Rags To Riches Story), full video, colour cartoon style.
+"""Twistories 001 (Famous Woman Vanishes, Lives a New Life for 11 Days), full video. Engine copied from History Smalls 008-christmas/video.py.
+Changed for this video: pauses, title/end timing, output name, font path; a push-in happens only on shots that name a focus point (so the
+camera never pushes into empty space); each drawing is trimmed 4% at the edges (rounded paper corners).
+Original header: History Smalls 008, full video, colour cartoon style.
 New engine for 008 (Nick, Dec 11: art inside videos must be fun cartoons like the thumbnails). Every shot is one full-frame colour drawing
 from art/<name>.png. The picture never sits still: a slow move on every shot, a quick push-in to a detail on longer shots, and a wipe or
 slide between shots. Short handwritten notes on paper tags carry names, dates and numbers.
@@ -16,14 +19,14 @@ from shots import SHOTS
 W, H, FPS = 1920, 1080, 30
 BOX = (1110, 330, 1850, 746)         # end card: where the drawn 'watch next' box goes (16:9, right side)
 ART = HERE + 'art/'
-FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'
+FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'  # channels/fonts
 PAPER = (240, 243, 248)            # BGR of the cream paper the drawings are on (used for fades and tags)
 GRAPH = (66, 62, 62)               # BGR graphite
 RED = (48, 44, 196)                # BGR: this video's accent is Christmas red (Nick, Dec 10), not the usual rust
 GAP = 0.55                         # default pause between voice chunks
 TITLE = 3.4                        # title card, shown in the pause after the channel shoutout
-PAUSE = {'s01': 1.0, 's02': TITLE + 0.9, 's03b': 0.9, 's04b': 0.9, 's06': 0.8, 's07b': 1.0, 's08b': 1.3, 's09': 0.8, 's10': 0.8, 's11': 1.0,
-         's12': 0.8, 's13': 1.8, 's14a': 0.9, 's14b': 1.2, 's15': 1.2}
+PAUSE = {'s01': 1.0, 's02': TITLE + 0.9, 's03b': 1.1, 's04': 1.1, 's05': 1.0, 's06b': 1.1, 's07b': 1.1, 's08b': 1.5, 's09': 0.9, 's10': 1.3, 's11': 1.5,
+         's12': 1.3, 's13b': 1.4, 's14a': 0.8, 's14b': 1.4, 's15a': 1.1, 's15b': 1.6}
 ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
 
 # ---- narration timing: where each voice chunk sits on the clock
@@ -142,7 +145,7 @@ def build():
         dx = 0.035 if kind == 'left' else -0.035 if kind == 'right' else 0.0
         s.va = (0.5 + dx, 0.5, z0); s.vb = (0.5 - dx, 0.5 + (0.01 if kind == 'in' else 0), z1)
         s.punch = None
-        if d >= 6.6 and not s.o.get('still') and s.img:             # longer shots get a quick push-in to a detail part-way through
+        if d >= 4.6 and 'focus' in s.o and not s.o.get('still') and s.img:             # longer shots get a quick push-in to a detail part-way through
             s.punch = s.t + d * 0.52; s.vc = (fx, fy, s.o.get('zoom', 1.42)); s.vd = (fx, fy, s.o.get('zoom', 1.42) + 0.05)
         s.trans = ('wipe', 'slide', 'wipe', 'fade')[i % 4] if i else 'fade'
 
@@ -173,7 +176,7 @@ class Renderer:
             p = ART + name + '.png'
             if name and os.path.exists(p):
                 a = cv2.imread(p, cv2.IMREAD_COLOR); h, w = a.shape[:2]
-                sc = max(2560 / w, 1440 / h); a = cv2.resize(a, (round(w * sc), round(h * sc)), interpolation=cv2.INTER_AREA if sc < 1 else cv2.INTER_CUBIC)
+                sc = max(2560 / w, 1440 / h) * 1.085; a = cv2.resize(a, (round(w * sc), round(h * sc)), interpolation=cv2.INTER_AREA if sc < 1 else cv2.INTER_CUBIC)
                 y0 = (a.shape[0] - 1440) // 2; x0 = (a.shape[1] - 2560) // 2; a = a[y0:y0 + 1440, x0:x0 + 2560]
             else: a = np.full((1440, 2560, 3), PAPER, np.uint8)
             self.cache[name] = a
@@ -263,7 +266,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'The Saddest Christmas Rags To Riches Story v2.mp4'
+OUT = 'Twistories 001 Famous Woman Vanishes v1.mp4'
 
 
 def render(n=2):

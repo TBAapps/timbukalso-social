@@ -492,3 +492,8 @@
 - Last unverified lines checked or cut (list at the bottom of script.md). script.md is LOCKED: 16 sections, about
   3,470 words, about 23 minutes.
 - Next: Nick's go-ahead for production (voice, about 250 drawings, render), then captions, posting sheet, Shorts.
+
+### 11:56 pm Dec 12: production started
+- Nick: "yes go ahead and produce the video. just make sure when you are ready to send it to me, the art all makes sense without any
+  abnormalities, the panning and zooms make sense in the right spots, the sound is at the right levels, and the voice has no issues."
+- Build state and procedure are in 001-eleven-days/BUILD-NOTES.md.
