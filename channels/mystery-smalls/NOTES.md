@@ -210,3 +210,7 @@
 - Nick: "yes now a solid description". Written and saved in `brand/channel-about.md` (description and keywords).
   It discloses the AI voice and drawings, promises sourced true stories, and points to History Smalls.
   No upload schedule is promised in it (schedule is still undecided).
+
+### 7:48 pm: watermark
+- Nick: "need the water mark". Made the same way as the History Smalls one: the Charles logo as a round 150x150 PNG
+  with transparent corners. Saved as `brand/watermark-twistories-charles-150.png` and sent in chat.
