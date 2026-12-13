@@ -71,6 +71,6 @@ How this video is built (read this first if you are picking the build up part-wa
 - Push-ins: shots.py FOCUS gives the subject position per drawing, set after viewing; frames at every note and every push-in were
   rendered and viewed (7 sheets). Two notes were sitting on Charles's face (ch_wave, ch_twist) and were moved.
 - Dec 13, about 3:30 am: RENDERED. `python3 video.py render` took about 22 minutes on two cores (ffmpeg is the slow part). Then the
-  limiter was lowered to 0.80 and only the audio was rebuilt and swapped in (no video re-render needed for audio changes: see the
-  snippet in NOTES? no: run video.audio() and remux with -c copy). Final: 22:08, -15.7 LUFS, peak -1.1 dB. Transcript of the mix
+  limiter was lowered to 0.80 and only the audio was rebuilt and swapped in (audio changes need no video re-render: run
+  video.audio() and remux the old picture with -c copy). Final: 22:08, -15.7 LUFS, peak -1.1 dB. Transcript of the mix
   (audio/_mix.mp3, removed from the repo after the check) matches narration.py. Captions: captions.py, captions_es.py.
