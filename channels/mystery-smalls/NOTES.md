@@ -578,3 +578,15 @@
   first paragraph of the description (English and Spanish). Spanish title: "La mujer famosa que desapareció en la noche".
 - youtube-post.md updated (title, v4 file name). Thumbnail, both caption files and the posting sheet sent to Nick again.
 - Next: Nick uploads; he gives the publish time and the three Shorts get cut and scheduled.
+
+### Dec 13, 2:13 pm: Shorts
+- Nick: category question answered (Entertainment). Then: "awesome, lets get some shorts for this too! the first one should be the into since
+  thats by far the best, then maybe the found her scene, then not sure what else"
+- 001-eleven-days/short.py written (from History Smalls 008): `python3 short.py <1|2|3> [sheet]`. None of the three says her name.
+  1 "the drive" (89.8 s): the whole cold open, no added hook. 2 "the staircase" (83.4 s): new hook audio/hook_short2.mp3 ("A famous
+  woman had vanished, and thousands of people were searching the English hills for her body. The newspapers suspected her husband,
+  Archie.") + s12. 3 "breakfast" (71.9 s), my suggestion: hook audio/hook_short3.mp3 ("In December 1926, thousands of people were
+  searching the English hills for a missing woman's body. Two hundred miles away, she was staying in a hotel under another name.")
+  + s06a from "After dinners" + s06b. Hooks: Bill, same settings; transcripts match. All about -15.7 LUFS.
+- Checked on 24 stills each. Short 1's bedside shot panned off the girl; fixed with a Shorts-only focus (SFOC in short.py).
+- Sent to Nick for approval. Not posted or scheduled. Waiting for: approval, publish time, titles.
