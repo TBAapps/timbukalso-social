@@ -700,3 +700,9 @@
 - Also Dec 14: answered what click-through and view duration to look for on video 1 (waiting for his screenshots after a day or
   two of data).
 - Next: title and thumbnail for 002.
+- Dec 14, 1:55 pm: Nick changed the structure again: "hmm I think we need to go about this a different way. We need to tell his
+  story as if thats all that is happening then suddenly, boom, 'Hey are you x my uncle from akron?' and then we go back to the
+  whole story in akron and can jump back and forth from there." Layout v3 written (twist-layout.md): part one is Fritz of Omaha
+  only; the niece at about 40%; part two is Akron from the start, cut against Omaha in 1965; the facts that do not fit an
+  accident come last. Open questions for him: cold open (the flagpole, my pick, or the stranger at the bar), then title and
+  thumbnail, which must not give away that he was a missing man.
