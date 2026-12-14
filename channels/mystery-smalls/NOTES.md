@@ -657,3 +657,7 @@
 - 11:08 pm: Nick on the 002 research: "ok give me the full breakdown so I can see how it goes then i'll have you give me the
   twist layout". Gate 2 done: `002-two-lives/baseline.md` (26 steps, plain order, disputed points marked). Given in chat.
   Next: his notes, then the twist layout.
+- 11:22 pm: Nick: "hmmm ok whats the twisty way you want to structure it?" Gate 3 PROPOSED: `002-two-lives/twist-layout.md`.
+  Open on the niece's question in Chicago; Fritz's Omaha life first; reveal 1 the fingerprints; Larry's day told short; the
+  doctors; reveal 2 the same day told in full (debts, premium, suitcase, lights, life jacket); then the case against a hoax;
+  end on his death and the name on the stone. Waiting for Nick's verdict.
