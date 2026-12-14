@@ -605,3 +605,12 @@
   12 a real bank heist for the week of Jan 15 (United California Bank 1972 is the lead candidate, unchecked).
   Reserves: Gardner heist (hold for Mar 18), a real Van Gogh theft (hold for Mar 5), Petra Pazsitka (caution), Steven Kubacki.
 - Producer's view on pace: three a week works only with a two-video buffer and one review round per video.
+
+### Dec 13, 6:13 pm: 100 topics
+- Nick: "Ok I like it but let smove the Semple one to a later date. What if you gave me a list of 100 topics to go with? How about the
+  true crime where the boyfriend went over the the girlfriends house after they had been having issues, he stays the night, she gets
+  kidnapped in the night and he gets wrapped up and blindfolded, then he calls the police and they think its him and its a hoax,
+  then it ends up being real and she gets found? What about other true crime stories?"
+- That case is Denise Huskins and Aaron Quinn (Vallejo, March 2015). Put at number 6 in place of McPherson, with care notes.
+- `case-list-100.md` written: the next 11 in order, then 89 more in four groups, each marked checked / from memory / dark / living /
+  no ending. Sent to Nick. Lineup approved in principle ("I like it"); order with Huskins at 6 still to confirm.
