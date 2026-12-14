@@ -627,3 +627,8 @@
   view: usable, with care (recent, private family, no firm ending; an earlier death in the family stays out; online theories that
   name a living man who was never charged stay out). Details the cabin owner has given that dispute the ruling are from memory and
   need the research gate. Offered as a later slot, not in the next 11. Waiting on Nick.
+- 8:55 pm: Nick asked about "lisa eldridge" (no such case found), then confirmed he meant Lisa McBride (Vernon Township, New Jersey,
+  1990). Checked: Robert McCaffrey arrested Apr 10 2026, indicted for murder Jun 18, pleaded not guilty; held until trial; venue
+  change denied; no trial date set. His wife Gayle has been missing since 2012 and he was never indicted in that. Producer's view:
+  HOLD until there is a verdict (pending trial, not convicted, and a second case where he was never charged). Park it and check
+  again after the trial. Told Nick.
