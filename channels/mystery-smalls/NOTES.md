@@ -619,3 +619,11 @@
 - Nick is putting the three Shorts on a new TikTok account for the channel. On my note that the end card points at Twistories:
   "oh yes change them please". `python3 short.py <n> tiktok` now renders a copy whose end card reads "Watch the full story /
   Twistories on YouTube" (files end " TikTok.mp4"). Everything else is identical. All three rendered, end cards viewed, sent.
+
+### Dec 13, 7:51 pm: Joshua Maddux
+- TikTok: Nick posted Short 1 on the new Twistories TikTok account (AI label on, similar-products off): "ok good all done".
+- Nick: "What about the joshua maddux case?" Checked by search: 18, left home in Woodland Park, Colorado, May 8 2008; remains found
+  Aug 2015 in the chimney of an abandoned cabin under a mile away during demolition; coroner Al Born ruled it accidental. Producer's
+  view: usable, with care (recent, private family, no firm ending; an earlier death in the family stays out; online theories that
+  name a living man who was never charged stay out). Details the cabin owner has given that dispute the ruling are from memory and
+  need the research gate. Offered as a later slot, not in the next 11. Waiting on Nick.
