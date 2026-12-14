@@ -661,3 +661,17 @@
   Open on the niece's question in Chicago; Fritz's Omaha life first; reveal 1 the fingerprints; Larry's day told short; the
   doctors; reveal 2 the same day told in full (debts, premium, suitcase, lights, life jacket); then the case against a hoax;
   end on his death and the name on the stone. Waiting for Nick's verdict.
+
+### Dec 13, 11:37 pm: full Christie story for TikTok; Bader opening
+- Nick: "hmm should it be the reveal ending or should the intro be the stormy water boat scene where we tell it like a movie saying
+  some people say he fell overboard while other say he took one oar and jumped in purposfully....? before that, can you give me a
+  condensed full christy tiktok video? Like same twisty story but condensed into whatever I can put on tiktok, with the full ending
+  too. shorten all of the details and cut out less necessary parts"
+- Built `Twistories 001 full story TikTok.mp4` (5:10, vertical): `001-eleven-days/narration_tiktok.py` (ten chunks k01 to k10, 792
+  words, every sentence taken or shortened from the locked script, same order of twists, name revealed at 4:07), new Bill
+  recordings in audio/k*.mp3 + .json, built by `python3 short.py full` with the existing drawings (table TSHOTS in short.py).
+  Transcripts of all ten chunks match; -15.5 LUFS, peak -1.1 dB; a still every 3 s viewed. End card: "The full 22 minute
+  version: Twistories on YouTube". Music now loops for videos over 4.5 minutes (the track is 300 s).
+- Fixed in short.py: a slip from the TikTok edit that would have broken the non-TikTok render (ENDLINE referred to itself).
+- Bader opening: answered in chat. My view: open on the boat in the storm as a film scene (his idea), but do not say the
+  two theories there; keep the suitcase, lights and premium for the late turn. Layout to be rewritten once he confirms.
