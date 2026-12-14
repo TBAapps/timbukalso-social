@@ -36,3 +36,5 @@ Words: "lost in the storm?" with the question mark, because that is what was bel
 Invented for the thumbnail: the capsized boat (the real boat was found the right way up) and the sinking figure (nobody saw
 what happened). The figure is a flat silhouette, nothing graphic.
 Waiting on Nick.
+
+THUMBNAIL CHOSEN (Nick, 2:28 pm Dec 14): 5, "love the snorkel one". Final: thumbnails/thumb-5-snorkel-1920x1080.jpg (raw PNG beside it).

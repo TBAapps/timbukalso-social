@@ -711,3 +711,7 @@
   sketches in 002-two-lives/thumbnails/ (3 rejected by me: its words are untrue). Waiting on Nick.
 - Dec 14, 2:26 pm: TITLE for 002 chosen by Nick: "The Man Who Vanished Into the Storm". Thumbnail: he asked for a view from under
   the water (words quoted in 002-two-lives/title-thumbnail.md). Two sketches made (thumb-4, thumb-5) and sent. Waiting.
+- Dec 14, 2:28 pm: THUMBNAIL for 002 chosen by Nick: 5, "love the snorkel one" (thumbnails/thumb-5-snorkel-1920x1080.jpg).
+  Gate 5 started: `002-two-lives/script.md` DRAFT 1, 15 sections, about 2,400 words. Research second pass: most sources name the
+  Roundtable Bar, one names Ross's Steak House, so the script does not name the bar; flagpole given as "more than two weeks".
+  Unsourced lines were cut before he saw it; the rest are listed at the bottom of the script. Sent for his notes.
