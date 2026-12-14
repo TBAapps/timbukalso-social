@@ -4,6 +4,7 @@
 3 = she reads about herself at breakfast (new spoken hook, then the end of s06a and s06b).
 Layout: handwritten heading at the top, the drawing in a wide window that pans across it, word captions under it (kept above the Shorts buttons).
 python3 short.py <1|2|3>          render that Short
+python3 short.py <1|2|3> tiktok   same Short with the end card pointing to YouTube
 python3 short.py <1|2|3> sheet    contact sheet of frames to /tmp/short.jpg"""
 import json, os, subprocess, sys
 import numpy as np, cv2
@@ -26,6 +27,9 @@ SHORTS = {
 }
 NAME = next((a for a in sys.argv[1:] if a in SHORTS), '1')
 HOOK, HSENT, HIMG, HEAD, SEGS, OUT = SHORTS[NAME]
+TIKTOK = 'tiktok' in sys.argv                                                # TikTok copy: the end card points to YouTube
+ENDLINE = 'Twistories on YouTube' if TIKTOK else ENDLINE
+if TIKTOK: OUT = OUT.replace('.mp4', ' TikTok.mp4')
 dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 ease = lambda t: 0.0 if t <= 0 else 1.0 if t >= 1 else t * t * (3 - 2 * t)
 
@@ -126,7 +130,7 @@ def frame(t):
             if c0 - 0.05 <= t < c1: put(f, s, WY0 + WH + 105, 78, GRAPH, ease((t - c0 + 0.05) / 0.12)); break
     else:
         a = ease((t - VOEND - 0.6) / 0.4)
-        put(f, 'Watch the full story', WY0 + WH + 80, 80, GRAPH, a); put(f, 'on Twistories', WY0 + WH + 175, 80, RED, ease((t - VOEND - 1.1) / 0.4))
+        put(f, 'Watch the full story', WY0 + WH + 80, 80, GRAPH, a); put(f, ENDLINE, WY0 + WH + 175, 80, RED, ease((t - VOEND - 1.1) / 0.4))
     if t < 0.35: f = cv2.addWeighted(BASE, 1 - t / 0.35, f, t / 0.35, 0)
     if t > END - 0.6: k = max(0.0, (END - t) / 0.6); f = cv2.addWeighted(BASE, 1 - k, f, k, 0)
     return f

@@ -614,3 +614,8 @@
 - That case is Denise Huskins and Aaron Quinn (Vallejo, March 2015). Put at number 6 in place of McPherson, with care notes.
 - `case-list-100.md` written: the next 11 in order, then 89 more in four groups, each marked checked / from memory / dark / living /
   no ending. Sent to Nick. Lineup approved in principle ("I like it"); order with Huskins at 6 still to confirm.
+
+### Dec 13, 6:47 pm: TikTok copies
+- Nick is putting the three Shorts on a new TikTok account for the channel. On my note that the end card points at Twistories:
+  "oh yes change them please". `python3 short.py <n> tiktok` now renders a copy whose end card reads "Watch the full story /
+  Twistories on YouTube" (files end " TikTok.mp4"). Everything else is identical. All three rendered, end cards viewed, sent.
