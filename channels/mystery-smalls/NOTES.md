@@ -647,3 +647,10 @@
 - case-list-100.md now has three more sections (nameless people and open cases, the woods, wild true stories): 43 more ideas.
   START-HERE lists the lanes. Proposed mix per month: about half crime and disappearance, a quarter woods, a quarter wild stories.
 - Open question for Nick: wild stories with no crime (cures, survivals) on Twistories or History Smalls?
+
+### Dec 13, 9:25 pm: lineup reworked, video 2 started
+- Nick: "I love all of these! really good! yes rework them in and then lets start the process of the next video"
+- New order for videos 2 to 12 is at the bottom of case-list-100.md (6 crime/disappearance/heist, 1 nameless, 2 woods, 2 wild).
+- VIDEO 2 = Lawrence Bader. Folder `002-two-lives/`. Gate 1 done: `research.md` (five sources read through summaries; the 1965
+  Life article could not be opened; disagreements listed). Waiting for Nick's notes, then the baseline.
+- Still open: where historical wild stories go (Twistories or History Smalls); folder and skill rename; Twistories music.

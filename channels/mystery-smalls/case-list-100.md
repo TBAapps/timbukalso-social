@@ -200,3 +200,21 @@ suicide, and cases that would point at a living person who was never charged.
 | Violet Jessop | Aboard the Olympic, the Titanic and the Britannic when each one hit trouble | Overlaps History Smalls |
 | James Harrison | His blood saved more than two million babies | Gentle |
 | Poon Lim, 1942 | 133 days alone on a raft | From memory |
+
+# The next 11, reworked with the new lanes (Dec 13, 9:25 pm; replaces the order at the top)
+| Video | Case | Lane |
+|---|---|---|
+| 2 | Lawrence Bader, 1957 | Disappearance |
+| 3 | "Peter Bergmann", Sligo, 2009 | Nameless |
+| 4 | Lizzie Borden, 1892 | True crime |
+| 5 | The North Pond Hermit | Woods |
+| 6 | Harrison Okene, 2013 | Wild true story |
+| 7 | Denise Huskins and Aaron Quinn, 2015 | True crime |
+| 8 | Theft of the Mona Lisa, 1911 | Heist |
+| 9 | Geraldine Largay, 2013 | Woods |
+| 10 | Doug Lindsay | Wild true story |
+| 11 | John Darwin, the canoe man, 2002 | Faked death |
+| 12 | United California Bank burglary, 1972 (week of Jan 15) | Heist |
+
+Moved to the month after: Somerton Man, Antwerp diamonds, William Moldt, Martin Guerre, Alcatraz, Joshua Maddux, Lisa McBride,
+Ellie Lobel, Bill Ewasko, Tom Patterson.
