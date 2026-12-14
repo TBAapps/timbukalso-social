@@ -24,3 +24,15 @@ Invented in the drawings (thumbnail only): the size of the wave, the flying rod,
 lights, one oar missing, the life jacket left aboard, the bent propeller.
 
 Waiting on Nick.
+
+## Round 2 (Nick, 2:26 pm Dec 14)
+TITLE CHOSEN: A, "The Man Who Vanished Into the Storm" ("Ok yes title 1 is good").
+Thumbnail, his idea: "a bottom-up view from under the water up to the surface, a darkend man body in the water floating down with
+a boat capsized on the surface and then make it look stormy if possible."
+4. Underwater, no Charles: capsized hull and oar on a stormy surface, lightning, light shafts, a plain black silhouette of a man
+   drifting down, words "lost in the storm?". Job 01a2763c-ab71-7540-b464-f01ad8ced5ba. Producer's pick.
+5. The same idea with Charles in a mask and snorkel, pointing. Job 01a2763c-ab70-7d91-84df-3ba6eb85cfeb.
+Words: "lost in the storm?" with the question mark, because that is what was believed and the video questions it.
+Invented for the thumbnail: the capsized boat (the real boat was found the right way up) and the sinking figure (nobody saw
+what happened). The figure is a flat silhouette, nothing graphic.
+Waiting on Nick.

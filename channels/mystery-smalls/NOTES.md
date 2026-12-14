@@ -709,3 +709,5 @@
 - Dec 14, 2:18 pm: Nick on the boat cold open with no date or place on it: "ok thats a good idea lets go with that one".
   LAYOUT v4 APPROVED (twist-layout.md). Gate 4 started: `002-two-lives/title-thumbnail.md`, five titles and three thumbnail
   sketches in 002-two-lives/thumbnails/ (3 rejected by me: its words are untrue). Waiting on Nick.
+- Dec 14, 2:26 pm: TITLE for 002 chosen by Nick: "The Man Who Vanished Into the Storm". Thumbnail: he asked for a view from under
+  the water (words quoted in 002-two-lives/title-thumbnail.md). Two sketches made (thumb-4, thumb-5) and sent. Waiting.
