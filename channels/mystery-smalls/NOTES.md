@@ -593,3 +593,15 @@
 - 2:28 pm: Nick on the three Shorts: "those are great! I'll post them myself". Approved as built. He uploads them himself; nothing goes
   through Buffer for this video. Suggested titles and description given in chat.
 - Still open: Twistories music, upload schedule, handle spelling, folder and skill rename to twistories, script.md sources table.
+
+### Dec 13, 6:07 pm: schedule and next cases
+- Nick: "ok whats our plan for the next 11 stories? well lets see, if I do 3 per week, thats 12 per month and 144 per year?"
+  (Sum corrected in chat: 3 a week is 13 a month, 156 a year.)
+- Community posts strategy given in chat at 5:23 pm (posts reach mostly existing viewers; image posts can show in the Shorts feed;
+  three posts a week: image fact, poll, clue for the next video). Offer open: write week 1 posts and cut square images.
+- PROPOSED lineup for videos 2 to 12, waiting for Nick's OK or swaps (nothing researched to script grade yet):
+  2 Lawrence Bader, 3 Lizzie Borden, 4 John Darwin "canoe man", 5 Mona Lisa 1911, 6 Somerton Man, 7 Aimee Semple McPherson 1926
+  (unchecked), 8 Antwerp diamond heist, 9 William Moldt / Google Earth car, 10 Martin Guerre (unchecked), 11 Alcatraz 1962,
+  12 a real bank heist for the week of Jan 15 (United California Bank 1972 is the lead candidate, unchecked).
+  Reserves: Gardner heist (hold for Mar 18), a real Van Gogh theft (hold for Mar 5), Petra Pazsitka (caution), Steven Kubacki.
+- Producer's view on pace: three a week works only with a two-video buffer and one review round per video.
