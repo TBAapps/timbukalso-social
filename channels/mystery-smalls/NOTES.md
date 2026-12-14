@@ -706,3 +706,6 @@
   only; the niece at about 40%; part two is Akron from the start, cut against Omaha in 1965; the facts that do not fit an
   accident come last. Open questions for him: cold open (the flagpole, my pick, or the stranger at the bar), then title and
   thumbnail, which must not give away that he was a missing man.
+- Dec 14, 2:18 pm: Nick on the boat cold open with no date or place on it: "ok thats a good idea lets go with that one".
+  LAYOUT v4 APPROVED (twist-layout.md). Gate 4 started: `002-two-lives/title-thumbnail.md`, five titles and three thumbnail
+  sketches in 002-two-lives/thumbnails/ (3 rejected by me: its words are untrue). Waiting on Nick.
