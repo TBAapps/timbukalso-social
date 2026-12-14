@@ -679,3 +679,24 @@
   Just remove these parts and then it'll be ready for me to post!" Cut the two lines "On the seat beside her lies her fur coat.
   She has not put it on." and their drawings (o_seat, o_face) by splitting chunk k01 in short.py. Now 5:05. The join was checked
   (frames every 1.5 s, a natural 0.9 s pause). Sent. He posts it himself.
+
+### Dec 14, 1:01 to 1:30 pm: 002 layout decided
+- Nick asked where we left off, then worked through the structure. His words, in order:
+  "hmm is this one to leave info out of or not? Or is it one where we tell the story from his standpoint and then all of the
+  sudden the niece scene happens and then we rewind back to the beginning of it all and give all of the info"
+  "I think we should start the intro with the scene on the lake and tell it from the perspective of the guy, on stormy water
+  accidently falling out and disapearing under the rough water. Tell it like a wild movie scene but keep it to 1 minute max."
+  "Ok I want to push back on that. We can take artisctic liberties with later we explain that what we described is only how some
+  people be;ievie it to be but that other people believe 'x'."
+  "Ok that could work but the jump back to akron kind of gives it away right? so how do we combat that?"
+  and the statement of what story this is, quoted at the top of 002-two-lives/twist-layout.md.
+- DECIDED (layout v2 in twist-layout.md): cold open on the lake with the storm taking him (what everyone believed; corrected in
+  the video at beat 9); he is unnamed on the lake, Fritz in Omaha, and "Larry Bader" is first said by the niece; Omaha and
+  Akron in turn (two Akron cuts); recognition at the halfway mark; then that Wednesday in full, the cost, the case against a
+  hoax, and the end. I had wanted the fall left out of the cold open and the name kept off the lake; he overruled the first and
+  accepted the second.
+- RULE for START-HERE: a dramatised scene of something nobody witnessed is allowed when it shows what the authorities concluded
+  at the time and the video itself says so later.
+- Also Dec 14: answered what click-through and view duration to look for on video 1 (waiting for his screenshots after a day or
+  two of data).
+- Next: title and thumbnail for 002.

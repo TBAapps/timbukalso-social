@@ -48,6 +48,9 @@ working folder is still mystery-smalls). Handle: @WatchTwistories (to be confirm
 ## Story rules that carry over
 - MrBallen structure: 30-second cold open, host shoutout and title card, then the story from the beginning,
   with the key fact held until the end. The title never names the thing held back.
+- Dramatised scenes (Nick, Dec 14): a scene of something nobody witnessed may be shown when it is what the authorities concluded
+  at the time (a man lost in a storm), and the same video later says in plain words that this was the belief, and gives the other
+  reading. Never use it to settle a question the record leaves open, and never put a name or words on screen that are not true.
 - Lanes Nick wants in the plan (Dec 13): open true crime told as where it stands; nameless people (the Sligo man); people who
   vanish in the woods or have strange experiences there; and wild true stories of any kind (a cure, an invention, a survival),
   like the woman with Lyme disease and the bees. Lists for each are at the bottom of case-list-100.md.
