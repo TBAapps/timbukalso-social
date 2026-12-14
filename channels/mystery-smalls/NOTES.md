@@ -654,3 +654,6 @@
 - VIDEO 2 = Lawrence Bader. Folder `002-two-lives/`. Gate 1 done: `research.md` (five sources read through summaries; the 1965
   Life article could not be opened; disagreements listed). Waiting for Nick's notes, then the baseline.
 - Still open: where historical wild stories go (Twistories or History Smalls); folder and skill rename; Twistories music.
+- 11:08 pm: Nick on the 002 research: "ok give me the full breakdown so I can see how it goes then i'll have you give me the
+  twist layout". Gate 2 done: `002-two-lives/baseline.md` (26 steps, plain order, disputed points marked). Given in chat.
+  Next: his notes, then the twist layout.
