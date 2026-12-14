@@ -632,3 +632,7 @@
   change denied; no trial date set. His wife Gayle has been missing since 2012 and he was never indicted in that. Producer's view:
   HOLD until there is a verdict (pending trial, not convicted, and a second case where he was never charged). Park it and check
   again after the trial. Told Nick.
+- 9:01 pm: Nick on holding McBride: "ok but we do not need a clean ending, we just need to explain truthfully where the
+  case/sitaution stands currently upon research. just like every other creator does". RULE CHANGED in START-HERE: open and
+  pending cases are allowed, told as where things stand, with attribution and the research date. McBride is no longer on hold;
+  it and Maddux are added to the bottom of case-list-100.md, not yet slotted.

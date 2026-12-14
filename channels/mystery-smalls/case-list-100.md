@@ -137,3 +137,7 @@ suicide, and cases that would point at a living person who was never charged.
 - Denise Huskins was sexually assaulted while she was held. The video says so in one plain sentence and never shows or dwells on it.
 - Channel rules apply in full: neither of them is drawn as a likeness, neither speaks in invented words, only their own published words are quoted.
 - The man convicted is Matthew Muller. The police officers who called it a hoax are named only as far as the record names them.
+
+## Added by Nick, Dec 13 (not yet slotted)
+- Joshua Maddux, 2008 to 2015 (Woodland Park, Colorado). Found in a cabin chimney under a mile from home; ruled accidental; disputed. Care: recent, private family.
+- Lisa McBride, 1990 (Vernon Township, New Jersey). Man charged in 2026 after DNA taken in his missing wife's case; pleaded not guilty; awaiting trial. Tell it as an open case, with the rules in START-HERE.

@@ -48,7 +48,9 @@ working folder is still mystery-smalls). Handle: @WatchTwistories (to be confirm
 ## Story rules that carry over
 - MrBallen structure: 30-second cold open, host shoutout and title card, then the story from the beginning,
   with the key fact held until the end. The title never names the thing held back.
-- Choose a case for its ending. No payoff, no video.
+- Choose a case for its ending or its open question. Nick, Dec 13: "we do not need a clean ending, we just need to explain
+  truthfully where the case/sitaution stands currently upon research. just like every other creator does". An unsolved or
+  still-open case is fine; the video ends on exactly where things stand on the research date, and says that date.
 - Small invented physical details are allowed if too minor to matter. Never invent quotes, numbers, dates, names.
 - No narrator asides that tease what is being held back. Big moments get a scene. Build feeling for the people
   before the loss.
@@ -64,8 +66,13 @@ working folder is still mystery-smalls). Handle: @WatchTwistories (to be confirm
   simulates deceased minors or victims describing their deaths. Real people are drawn as generic cartoon faces.
 - Keep it non-graphic: no gore in art, title or thumbnail. Coverage of deaths with little or no violence shown
   can earn ads; mass shootings and terrorist attacks are excluded; a focus on child abuse is not fully monetised.
-- Living people never charged are not presented as guilty. Prefer solved cases, old cases, heists, cons,
-  disappearances and mysteries. Tone down the silliness when a real victim is involved.
+- Living people never charged are not presented as guilty.
+- Cases still in court are allowed (Nick, Dec 13). How to tell them: say what the person is charged with and that they deny it;
+  attribute every claim ("prosecutors say", "the indictment alleges", "his lawyer argued"); never say in the narrator's own voice
+  that he did it; give the defence's main point; where someone was investigated and not indicted, say exactly that; state the
+  research date on screen or in the close; put "as of <date>" in the description and update the description and a pinned comment
+  when there is a verdict. Check the court status again on the day of the render.
+- Solved cases, old cases, heists, cons, disappearances and mysteries are all in scope. Tone down the silliness when a real victim is involved.
 - The channel must not look like a template farm: original script, original art, a real host.
 - Test the voice early on the most violent passage; the voice model can refuse content.
 - AI-use question on upload: No, as on History Smalls; the description discloses the AI voice and drawings.
