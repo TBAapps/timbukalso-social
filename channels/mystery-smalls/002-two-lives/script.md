@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 1 (Dec 14 2026). Waiting for Nick's notes.
+# Twistories 002: script, DRAFT 2 (Dec 14 2026, 3:45 pm: Nick's notes on draft 1). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -11,29 +11,31 @@ About 2,450 words: roughly 16 to 17 minutes.
 
 ## 1. COLD OPEN
 
-A lake so wide that you cannot see the other side.
+A man sits alone in a small wooden boat, one hand on the motor, his eyes looking up cautiously toward the darkening sky. It was clear blue just an hour ago. Now he can see ominous, dark grey storm clouds forming quickly, and looking angrier every second.
 
-A man sits alone in a small wooden boat, one hand on the motor, watching the sky. It was blue an hour ago. Now the far end of it is the colour of slate, and it is coming toward him.
+He sits on a lake so wide that he cannot see any shoreline from where he is. But in the distance, he sees a Coast Guard boat heading his way. He hears them cut their motor as they pull up beside him. A crewman shouts across that there is a big storm heading right this way, and he had better head in now.
 
-A Coast Guard boat swings in close. A crewman cups his hands and shouts across the water. There is a storm on the way. He needs to head in.
+The man thanks them for the heads up, and their boat takes off back toward shore.
 
-The man lifts a hand, to show he has heard. The Coast Guard boat turns for the harbour.
+The man does not follow.
 
-He does not follow it.
+In just minutes the water starts to get choppier, and the wind starts whipping all around the boat. Then the rain, with no warning, starts to pour down all at once.
 
-The wind arrives first. Then the rain, all at once, so hard that the shore disappears. The waves begin to come from two directions. The little boat climbs one, drops off the back of it, and climbs the next.
+The man grips both sides of the boat now, as the waves toss him around like a rag doll. He gets himself steadied, and starts trying to work his way back to safety.
 
-He is gripping both sides now. A wave breaks over the bow and fills the bottom of the boat to his ankles. He turns to look for the shore, and the next one hits him side-on.
+Then a big wave breaks over the bow, and fills the bottom of the boat with a few inches of water. He looks behind him, to make sure he hasn't lost anything out of the boat. And another wave crashes into the side, knocks him off balance, and causes the boat to roll.
 
-The boat rolls. He goes over the side.
+He tumbles into the dark, angry water below. He reaches up, hoping to find anything to get his hand on.
 
-For a moment one hand holds the edge. Then the water closes over him, and there is only the storm.
+There is nothing there for him.
 
-By morning the lake is flat and grey. The boat is lying on a beach, five miles away. There is nobody in it.
+The storm rages.
+
+The next morning, the lake is calm and cool. The boat is lying washed up on a beach, miles away. There is nobody in it.
 
 ## 2. CHANNEL SHOUTOUT
 
-But before we get to the rest of the story, welcome to Twistories! My name is Charles, and I'm the guy behind the channel. It may be brand new, but this is THE best channel for true stories of crime, mystery and strange disappearances, told with all of the twists and turns. If that puts the cheese on your cracker, like, subscribe and hit that bell so you don't miss any of these twistories. Tell me in the comments which case I should take on next. I can't express how much I appreciate you joining me here. Now, let's twist and shout!
+But before we get to the rest of the story, welcome to Twistories! My name is Charles, and I'm the guy behind the channel. It may be brand new, but this is THE best channel for true stories of crime, mystery and strange disappearances, told with all of the twists and turns. If that butters your toast, like, subscribe and hit that bell so you don't miss any of these twistories. Tell me in the comments which case I should take on next. I can't express how much I appreciate you joining me here. Now, let's twist and shout!
 
 TITLE CARD
 
@@ -41,15 +43,17 @@ TITLE CARD
 
 Omaha, Nebraska. May, 1957.
 
-A man nobody in town had ever seen before walked into a bar, set down a suitcase, and asked if they needed anybody behind the counter.
+A bartender pulled out his white rag and wiped down a spot along the bar top. A few customers had just left, and he had only a handful of regulars keeping him company.
 
-He said his name was John Johnson, but everybody called him Fritz.
+He heard the door creak as it swung open, and looked up to see a man walk in. He had never seen this man before. Nobody in the bar had.
 
-He was about thirty, quick with a joke, and in no hurry to talk about himself. When people asked, he told them he had grown up in an orphanage in Boston. He had done fourteen years in the Navy, he said, and they had let him go with a bad back. He had no family. He had no home town to speak of. He had a suitcase.
+The man walked slowly over to the bar and set down the one thing he was carrying: a suitcase. He introduced himself. His name was John Johnson, he said, but everybody called him Fritz. He was looking for work, and he wondered if they had any openings.
 
-He got the job.
+The mysterious man did get the job.
 
-Within a few weeks, people were coming to that bar to see the new bartender. Fritz remembered what you drank. He remembered your wife's name. He could keep six conversations going at once and make each person feel that theirs was the one he cared about.
+Fritz was about thirty, quick with a joke, and in no hurry to talk about himself. When the regulars asked, he told them he had grown up in an orphanage in Boston. He had done fourteen years in the Navy, he said, and they had let him go with a bad back. He had no family. He had no home town to speak of. He had a suitcase.
+
+Within a few weeks, people were coming to that bar just to see the new man behind it. Fritz remembered what you drank. He remembered your wife's name. He could keep six conversations going at once, and make each person feel that theirs was the one he cared about.
 
 ## 4. FRITZ
 
@@ -221,15 +225,23 @@ Tell me in the comments what you think happened out on that water. If you liked 
 
 # Notes for Nick (not narrated)
 
-## Section 2
-Your shoutout, word for word, with one change: the silly phrase is now "If that puts the cheese on your cracker". Swap in any
-phrase you like.
+## Draft 2: what changed (Nick's notes, 3:40 pm)
+- Section 1 is now Nick's wording, with three changes: no year (he wrote "It is 1957."; the approved layout keeps the cold open
+  undated so it is not tied to "May 1957" in section 3); the crewman's shout is reported, not quoted (channel rule: no invented
+  dialogue); spelling and a few commas.
+- The boat: a 14-foot motorboat that also carried oars (sources: outboard motor, bent propeller, one oar missing when found).
+  "One hand on the motor" stays.
+- How the boat was found: sources say only that it was found the next morning about five miles away (Perkins Beach, Lakewood,
+  in one). Nobody records who found it, so the cold open keeps Nick's line.
+- Section 2: "If that butters your toast".
+- Section 3 opens with Nick's scene from the bartender's side, put into the past tense like the rest of the video; the
+  stranger's words are reported, not quoted, for the same rule.
+- Sections 4 to 15: unchanged from draft 1.
 
 ## Where I need your eye
-1. Section 1 shows him go into the water. Section 8 owns it ("Nobody saw it"). Is that plain enough for you?
-2. Sections 3 to 6 are the part with no mystery in it. It is about four and a half minutes. Does it move fast enough?
-3. Section 12 is the turn. I told it flat, one fact at a time, with the suitcase on a line by itself.
-4. The close asks for comments (as video 1's did at the very end). No call to action anywhere in the middle.
+1. The year in the cold open: in or out?
+2. Reported speech in sections 1 and 3: keep the rule, or use your quoted lines?
+3. Sections 4 to 6 still run about four minutes with no mystery in them. Fast enough?
 
 ## Facts to re-check before this is locked (all from page summaries so far)
 - Every quote: the niece's question, "physical shock", "Maybe I will, and maybe I won't", "I just wish it wasn't true",
@@ -248,10 +260,11 @@ phrase you like.
   age when they met; the month the fourth child was born; a hospital as the place he died.
 
 ## Invented details (too small to matter if wrong)
-Section 1: the sky's colours; the crewman cupping his hands; the man lifting a hand; waves from two directions; water to his
-ankles; one hand on the edge. (The storm, the two warnings, the boat found five miles away the next morning are sourced. His
+Section 1 (Nick's): the sky; the crewman's words; the man thanking them; trying to head back; inches of water; looking
+behind him; reaching up. (The storm, the two warnings, the boat found five miles away the next morning are sourced. His
 going over the side is what was concluded, and section 8 says so.)
-Section 3: "about thirty, quick with a joke"; remembering drinks and names; six conversations.
+Section 3: the bartender, his rag, the regulars, the creaking door (Nick's); "about thirty, quick with a joke"; remembering
+drinks and names; six conversations.
 Section 4: "long and black, bought second-hand"; "loudly"; eating and sleeping on the pole; waving at the traffic.
 Section 5: "grinning into the camera"; "a job half the city would have swapped for".
 Section 6: "he made jokes about it".

@@ -715,3 +715,18 @@
   Gate 5 started: `002-two-lives/script.md` DRAFT 1, 15 sections, about 2,400 words. Research second pass: most sources name the
   Roundtable Bar, one names Ross's Steak House, so the script does not name the bar; flagpole given as "more than two weeks".
   Unsourced lines were cut before he saw it; the rest are listed at the bottom of the script. Sent for his notes.
+
+### Dec 14, 3:40 pm: Nick's notes on 002 script draft 1
+- "Is the boat he used a motor boat or a row boat? he had 2 oars right? if its a row boat, then change the wording in the intro
+  from motior to oars." (Answer: a motorboat that carried oars.)
+- He rewrote the cold open himself (his full text is section 1 of script.md draft 2, lightly corrected) and asked "(how was the
+  boat found? lets tell that here too maybe? or we can do it the way you have it.)"
+- "the saying for this one can be 'if that butters your toast'"
+- He wrote a new opening for part 3 from the bartender's side (white rag, a few regulars, the door creaks, the stranger sets
+  down a suitcase and asks for work), then: "The mysterious man did get the job..... then adjust the story there. Can you rewrite
+  it all based on my notes?"
+- DRAFT 2 written. Two things I did differently from his text and flagged to him: left the year out of the cold open (his line
+  was "It is 1957."; layout v4 keeps it undated) and turned the two spoken lines into reported speech (no invented dialogue).
+  Waiting for his answer on both.
+- Style note for future scripts: Nick writes scenes from inside one person's senses (what he sees, hears, grips), with plain
+  strong words ("angrier every second", "like a rag doll"). Write film scenes that way from the first draft.
