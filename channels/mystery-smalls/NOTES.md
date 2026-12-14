@@ -636,3 +636,14 @@
   case/sitaution stands currently upon research. just like every other creator does". RULE CHANGED in START-HERE: open and
   pending cases are allowed, told as where things stand, with attribution and the research date. McBride is no longer on hold;
   it and Maddux are added to the bottom of case-list-100.md, not yet slotted.
+
+### Dec 13, 9:13 pm: more lanes
+- Nick: "ok good, lets make sure stories like these are in our plans. I also love stories about the guy in I think ireland who died
+  in the ocean and didn't have a name or any info, and I love stories about people who disappear in the woods or have weird
+  experiences in the woods. Also a beloved mr ballen story is the story about a lady who has lime disease and was dying, then got
+  stung by a swarm of bees and got cured, so if there are any wild stories like that, could literally be about anthing, an
+  invention, a cure anything, those are good too"
+- The Ireland man is "Peter Bergmann" (Sligo, June 2009; still unidentified). The bees story is Ellie Lobel.
+- case-list-100.md now has three more sections (nameless people and open cases, the woods, wild true stories): 43 more ideas.
+  START-HERE lists the lanes. Proposed mix per month: about half crime and disappearance, a quarter woods, a quarter wild stories.
+- Open question for Nick: wild stories with no crime (cures, survivals) on Twistories or History Smalls?

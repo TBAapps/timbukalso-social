@@ -141,3 +141,62 @@ suicide, and cases that would point at a living person who was never charged.
 ## Added by Nick, Dec 13 (not yet slotted)
 - Joshua Maddux, 2008 to 2015 (Woodland Park, Colorado). Found in a cabin chimney under a mile from home; ruled accidental; disputed. Care: recent, private family.
 - Lisa McBride, 1990 (Vernon Township, New Jersey). Man charged in 2026 after DNA taken in his missing wife's case; pleaded not guilty; awaiting trial. Tell it as an open case, with the rules in START-HERE.
+
+# More lanes Nick asked for (Dec 13, 9:13 pm)
+
+"Checked" = looked up Dec 13. The rest is from memory and goes through research like everything else.
+
+## A. Nameless people and open cases
+| Case | The hook | Notes |
+|---|---|---|
+| "Peter Bergmann", Sligo, Ireland, 2009 | A man checked into a hotel under a false name, cut the labels from his clothes, posted letters nobody has traced, and was found on a beach | Checked. Still unidentified; police ruled out foul play. Told as who was he, not how he died |
+| Joshua Maddux, Colorado, 2008 to 2015 | Missing seven years; found in a cabin chimney under a mile from home | Checked. Ruled accidental, disputed. Recent, private family |
+| Lisa McBride, New Jersey, 1990 | Unsolved 36 years, then a charge through DNA taken in the suspect's missing wife's case | Checked. Awaiting trial: tell as an open case |
+| The Isdal Woman, Norway, 1970 | Found in a valley with every label removed and a suitcase of disguises at the station | Dark. Never identified |
+| Jerome of Sandy Cove, 1863 | A man with no legs and no words was left on a Nova Scotia beach and never said who he was | Old, gentle |
+| The Lead Masks case, Brazil, 1966 | Two men on a hilltop in suits and lead eye-masks, with a note about waiting for a signal | No ending |
+| "Mostly Harmless", 2018 | A hiker everyone on the trail remembered and nobody could name; the internet identified him two years later | Care: how he died |
+| Benjaman Kyle, 2004 | Found alive behind a restaurant with no memory; it took eleven years to find his name | Living |
+
+## B. Lost in the woods, and strange things in the woods
+| Case | The hook | Notes |
+|---|---|---|
+| The North Pond Hermit, Maine | A man walked into the woods in 1986 and spoke to one person in 27 years | Living. Not a tragedy |
+| Geraldine Largay, 2013 | Stepped off the Appalachian Trail and was found two years later with a journal, two miles from it | Sad. Her own journal |
+| Kris Kremers and Lisanne Froon, Panama, 2014 | Two hikers, and ninety photos taken in the dark days after they vanished | Dark. Young women (21, 22). No firm ending |
+| Bill Ewasko, Joshua Tree, 2010 | One phone ping sent searchers the wrong way for twelve years | Found 2022 |
+| The Death Valley Germans, 1996 | A tourist family's van in a remote canyon; one searcher found them thirteen years later | Children among them: care |
+| Brandon Swanson, 2008 | On the phone with his father, walking toward lights across the fields, when he said two words and the line went dead | No ending. Living family |
+| Dennis Martin, 1966 | The biggest search in the history of the Great Smoky Mountains | Six-year-old child: check against channel rules first |
+| The Bennington Triangle, 1945 to 1950 | Five people vanished around one Vermont mountain | Much legend to strip out |
+| Dyatlov Pass, 1959 | Nine hikers cut their way out of their own tent | Dark. Crowded on YouTube |
+| Travis Walton, 1975 | A logging crew said they watched a light take their workmate; he walked out five days later | Living. Told as their account |
+| Rendlesham Forest, 1980 | Airmen followed lights into an English wood and wrote it up in a memo | Told as their account |
+| Juliane Koepcke, 1971 | Fell two miles from a plane into the Amazon, still strapped to her seat, and walked out | Survivor. She was 17 |
+| Yossi Ghinsberg, 1981 | Three weeks alone in the Bolivian jungle after his raft went over a waterfall | Survivor |
+| Hiroo Onoda, 1974 | A soldier kept fighting his war in the jungle for 29 years because nobody had told him to stop | Overlaps History Smalls |
+| Yuba County Five, 1978 | Already number 31 | Dark |
+
+## C. Wild true stories (cures, survivals, accidents that changed everything)
+| Case | The hook | Notes |
+|---|---|---|
+| Ellie Lobel and the bees | Dying of Lyme disease, attacked by a swarm, and then she got better | Checked. Her own account; medicine has not confirmed bee venom as a cure: say so plainly. MrBallen has done it |
+| Tom Patterson and the phages, 2016 | A superbug was killing him; his wife found viruses in sewage that eat bacteria | Living. Documented by his doctors |
+| Doug Lindsay | Bedridden for eleven years, he diagnosed himself and invented the surgery that fixed it | Living |
+| Barry Marshall, 1984 | Nobody believed bacteria caused ulcers, so he drank them | Nobel Prize |
+| Werner Forssmann, 1929 | He pushed a tube into his own heart, was sacked for it, and won a Nobel Prize | From memory |
+| Leonid Rogozov, 1961 | The only doctor at an Antarctic base took out his own appendix | From memory |
+| William Coley, 1891 | A surgeon noticed a cancer patient recover after an infection, and started infecting people on purpose | From memory |
+| Timothy Ray Brown, the Berlin patient | The first person cured of HIV, by a transplant meant for something else | From memory |
+| Anna Bagenholm, 1999 | Trapped under ice for 80 minutes, clinically dead, and she went back to work | From memory |
+| Harrison Okene, 2013 | The cook who lived three days in an air pocket in a sunken tugboat until a diver felt a hand | From memory |
+| Vesna Vulovic, 1972 | Fell from a plane at 33,000 feet and lived | From memory |
+| Anatoli Bugorski, 1978 | Put his head in the path of a particle accelerator beam | From memory |
+| Tony Cicoria, 1994 | Struck by lightning in a phone booth; weeks later he could not stop composing music | From memory |
+| Jason Padgett, 2002 | A mugging turned a futon salesman into a man who sees geometry everywhere | Living |
+| Edwin Robinson, 1980 | Blind and nearly deaf after a crash; reported to have recovered both after a lightning strike | Reported at the time; never medically explained |
+| Roy Sullivan | A park ranger struck by lightning seven times | Care: how he died |
+| Tsutomu Yamaguchi, 1945 | In Hiroshima on business, then went home to Nagasaki | Overlaps History Smalls |
+| Violet Jessop | Aboard the Olympic, the Titanic and the Britannic when each one hit trouble | Overlaps History Smalls |
+| James Harrison | His blood saved more than two million babies | Gentle |
+| Poon Lim, 1942 | 133 days alone on a raft | From memory |
