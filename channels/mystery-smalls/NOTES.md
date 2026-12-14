@@ -675,3 +675,7 @@
 - Fixed in short.py: a slip from the TikTok edit that would have broken the non-TikTok render (ENDLINE referred to itself).
 - Bader opening: answered in chat. My view: open on the boat in the storm as a film scene (his idea), but do not say the
   two theories there; keep the suitcase, lights and premium for the late turn. Layout to be rewritten once he confirms.
+- Dec 14, 12:13 am: Nick on the full TikTok cut (two screenshots, the coat on the seat and her face at the wheel): "That's great!
+  Just remove these parts and then it'll be ready for me to post!" Cut the two lines "On the seat beside her lies her fur coat.
+  She has not put it on." and their drawings (o_seat, o_face) by splitting chunk k01 in short.py. Now 5:05. The join was checked
+  (frames every 1.5 s, a natural 0.9 s pause). Sent. He posts it himself.

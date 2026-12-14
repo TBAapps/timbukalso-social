@@ -22,7 +22,7 @@ SHORTS = {
  '2': ("A famous woman had vanished, and thousands of people were searching the English hills for her body. The newspapers suspected her husband, Archie.",
        [(0.0, 6.2), (6.96, 9.9)], [(0.0, 'g_crowd'), (6.7, 'h_archie')], ('Missing for 11 days.', 'Then he saw her.'), [('s12', None, None)],
        'Twistories 001 short 2 the staircase.mp4'),
- 'full': (None, [], [], ('A famous woman', 'vanished for 11 days'), [(f'k{i:02d}', None, None) for i in range(1, 11)],
+ 'full': (None, [], [], ('A famous woman', 'vanished for 11 days'), [('k01', None, 'On the seat beside her'), ('k01', 'The road climbs', None)] + [(f'k{i:02d}', None, None) for i in range(2, 11)],   # Nick, Dec 14: the fur coat lines and their two drawings are cut
           'Twistories 001 full story TikTok.mp4'),
  '3': ("In December 1926, thousands of people were searching the English hills for a missing woman's body. Two hundred miles away, she was staying in a hotel under another name.",
        [(0.0, 6.85), (7.52, 12.0)], [(0.0, 'g_crowd'), (7.25, 't_look')], ('Everyone was', 'looking for her'), [('s06a', 'After dinners', None), ('s06b', None, None)],
