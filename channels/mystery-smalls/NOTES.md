@@ -909,3 +909,6 @@ we can do every year from 1990 to 2012 and have tones of content!"
   My read: about 9 clicks is too few to judge (true rate could be anywhere from about 1% to 5%); check again at 1,000+
   impressions or 48 hours, look at traffic sources and compare with video 1. If it is still under about 3% then, test a second
   thumbnail and consider the title, which is the weaker of the two. Offered to make test thumbnails.
+- Dec 15, 5:38 pm, Nick corrected my read of the 002 numbers (3 of the 11 views are his; 108 impressions since 2 pm with no
+  clicks). He was right. Two replacement thumbnails made and sent (002 thumbs 6 and 7); title change suggested.
+  LESSON for thumbnails: big capitals, big face, one circled thing, high contrast; check every thumbnail at 320 px before sending.

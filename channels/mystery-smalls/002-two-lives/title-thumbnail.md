@@ -39,3 +39,14 @@ what happened). The figure is a flat silhouette, nothing graphic.
 Waiting on Nick.
 
 THUMBNAIL CHOSEN (Nick, 2:28 pm Dec 14): 5, "love the snorkel one". Final: thumbnails/thumb-5-snorkel-1920x1080.jpg (raw PNG beside it).
+
+## After publishing (Dec 15, 5:38 pm): thumbnail not pulling clicks
+Nick: "but I have watched it on a few different channels so I am 3 of the 11, look at how reach has grown but no views since 2pm,
+it was at 207 impressions at 2." So 108 impressions with no clicks; about 8 real views on 315 impressions. Replacements made:
+6. Underwater, bold: same scene as 5 with "WHERE DID HE GO?" in big capitals, Charles twice the size, the silhouette circled in
+   red, much more contrast. Job 01a27c13-112f-7e00-95e4-fe2496ccc22c. thumb-6-underwater-bold-1920x1080.jpg. Producer's pick.
+7. Empty boat at sunrise: the beached boat from the video, empty seat circled, Charles shocked.
+   Job 01a27c13-1130-7682-a044-c3ad7ce51b29. thumb-7-empty-boat-1920x1080.jpg.
+Why 5 was weak at feed size: lower-case words that blend into the teal, a small face, no single thing to look at.
+Words truth check: "where did he go?" gives nothing away and is the video's question.
+Title suggestion to go with it: "He Was Warned Twice. He Took the Boat Out Anyway."
