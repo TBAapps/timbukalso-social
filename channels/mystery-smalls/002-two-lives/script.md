@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 9 (Dec 14 2026, 10:05 pm: Nick's eight line notes; before that Nick's notes on sections 7 to 15, with sections 10 and 11 retold; before that Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
+# Twistories 002: script, LOCKED Dec 14 2026, 10:06 pm (draft 9, approved by Nick: "the rest is good", "yes this is good like this"). Change only on Nick's say.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)

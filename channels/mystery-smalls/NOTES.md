@@ -773,3 +773,5 @@
   him, she said yes"; the divorce line in his words; "not long before the boating incident"; "didn't he say this about coming
   home, not about going?" (sources split; coming-home version restored under his at-least-one-source rule); "before going to the
   lake"; "the rest is good". Done: script DRAFT 9. Next: lock, then voice test of the cold open.
+- Dec 14, 10:04 pm: Nick on the "Maybe I will" passage: "yes this is good like this". With "the rest is good" at 10:01 pm, the
+  script is LOCKED (draft 9). Next: voice test of the cold open (two pieces, 1.1 s gap), then narration, drawings, build.
