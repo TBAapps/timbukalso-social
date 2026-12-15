@@ -1,0 +1,60 @@
+# Twistories 002 posting sheet: The Man Who Vanished Into the Storm
+
+Video file: "Twistories 002 The Man Who Vanished Into the Storm v1.mp4" (19:27). Captions: captions-en.srt (English). Spanish captions are not made yet.
+Category: Entertainment. Made for kids: No. Nick posts it himself.
+
+## Title
+The Man Who Vanished Into the Storm
+
+Nick's pick, Dec 14 ("Ok yes title 1 is good"). It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:54. The title card inside the video says "Into the Storm".
+
+## Thumbnail
+thumbnails/thumb-5-snorkel-1920x1080.jpg (Nick, Dec 14: "love the snorkel one").
+
+## Description
+A man hires a small boat on a clear afternoon. A storm is coming, and he is warned twice. The next morning the boat is found washed up on the rocks, miles away, with nobody in it.
+
+Four days later and eight hundred miles away, a stranger with one suitcase walks into a bar and asks for a job.
+
+This is a true story. Eight years later, at a sports show in Chicago, somebody in the crowd looks at a man with an eye patch and says a name he does not know.
+
+0:00 The storm
+1:21 Welcome to Twistories
+1:58 The stranger
+3:43 Fritz
+5:10 The good years
+5:59 The eye
+6:44 The question
+8:57 The man in the boat
+10:29 The door
+11:15 The wife
+13:01 The bill
+14:23 That Wednesday
+16:16 And yet
+17:40 The end
+18:40 You be the detective
+
+The narration and drawings in this video were made with AI tools. The research and script were written and fact-checked for Twistories. Some small physical details are imagined, and two short spoken lines (the Coast Guard crewman's warning and the stranger asking for work) stand in for exchanges that happened; the names, dates, figures and quotations are from the record.
+
+Sources (these give the ending away):
+United Press International, "The Strange Case of John (Fritz) Johnson", February 10 1965; Mental Floss; Discovery UK; Futility Closet; the Herald and Review (Decatur), 1965; and the Wikipedia article on the case.
+
+## Tags
+true story, strange disappearance, missing man 1957, lake erie, omaha nebraska, 1950s mystery, 1960s mystery, amnesia, two lives, lawrence bader, fritz johnson, larry bader, true crime story, mystery explained, twistories
+
+(Tags are not shown to viewers, so the names are safe there. Keep them out of the title, description and any comment.)
+
+## Mid-roll ad slots
+- 5:10 (start of "The good years")
+- 13:01 (start of "The bill")
+Not between 6:44 and 8:57: that is the reveal.
+
+## End card
+Charles's closing lines end at 19:13. The end card runs 19:14 to 19:27: Charles waving on the left and a hand-drawn "watch next" box on the right. In YouTube Studio add a video element and fit it inside the box; choose video 1 ("The Famous Woman Who Vanished Into the Night").
+
+## Pinned comment
+None (Nick, Dec 12: no call-to-action comment). Charles asks the question out loud at the end.
+
+## Things only Nick can check
+- How Bill sounds. A machine transcript hears "Twistories" as "Twisteries" and "Peika" as "Pica"; listen at 1:25 and 7:16.
+- The music is the same track as video 1.

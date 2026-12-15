@@ -790,3 +790,20 @@
   "Pica". Next: plan.py (shots), cast sheets, master drawings per place, all drawings, camera, render.
   Camera rule for 002 (from Nick's note): one slow move per shot, no quick push-ins; every move aims at the subject; mix of slow
   push-ins and pull-backs.
+
+## Dec 15, about 5:35 am: video 2 art, build and first cut (v1)
+Following Nick's Dec 14, 10:17 pm note: "the pause is good, we are ready to go on the art. Make sure to look at every art peirce and
+correct for a unnatural images. I need you to have a sharp eye for quality assurance. Also make sure any panning or zoom-ins make
+sense on the subject of the scene and zoom-outs can be a good mix-in too. don't make panning or zooming too quick, keep it subtle
+and purposeful. I would like to get this right the first time if possible so do your best and reiterate when you know you need to
+before it comes to me."
+- All 173 drawings made and checked one by one (plus the empty studio). About 45 were thrown out and redrawn before he saw anything:
+  the eye patch on the wrong eye, look-alike extras, lettering on signs and papers, a blank third of a picture, a pay phone and
+  strangers in Mary Lou's hall, land across Lake Erie, a modern wall unit in a 1957 hospital, a cheque that read as a letter.
+  The patch side is judged only from enlarged face crops (002-two-lives/BUILD-NOTES.md has every reject and the lesson from it).
+- Camera for 002: one slow move per shot, 1.2% of the picture a second, aimed at a focus point set by eye for every drawing; about
+  a quarter of the shots open outward. No quick push-ins. Very short shots are joined by straight cuts.
+- v1 rendered: 19:27, -15.7 LUFS. English captions and the posting sheet (002-two-lives/youtube-post.md) are written.
+- Sent to Nick in chat. Waiting for his notes.
+- Still to do for 002: Spanish captions, Shorts, TikTok copies. For Nick to judge: Bill's read ("Twistories" is heard by a machine
+  transcript as "Twisteries").

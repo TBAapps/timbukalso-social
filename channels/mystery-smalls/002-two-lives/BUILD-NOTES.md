@@ -127,3 +127,8 @@
   came calling"; d_room reused at "He was still in that hospital". Shots under 2.3 s are joined by straight cuts (the quick
   "He lost Nancy / his job / his home" list). l_akron now starts at "in Akron, Ohio" so the Larry Bader name tag stays up.
   Next: render, contact sheets of the render, loudness, transcript of the mix, captions, posting sheet.
+- Dec 15, 5:35 am: RENDERED v1: "Twistories 002 The Man Who Vanished Into the Storm v1.mp4", 19:27 (1166.6 s), 1920x1080, 334 MB,
+  -15.7 LUFS. Checked on five contact sheets cut from the finished file (one frame every 5 s): right drawings in the right order,
+  tags readable, title and end card in place. captions-en.srt (277 captions) and youtube-post.md written. Sent to Nick in chat.
+  Not done: Spanish captions; a machine transcript of the final mix (the 18 voice pieces were each transcribed and matched the
+  script before the build); Shorts.
