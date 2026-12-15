@@ -12,11 +12,11 @@ REF = {'A1': R2 + 'cast-a1.png', 'A2': R2 + 'cast-a2.png', 'B1': R2 + 'cast-b1.p
        'HEARSE': R2 + 'hearse.png', 'STUDIO': R2 + 'studio.png', 'SHOW': R2 + 'show.png', 'HOSP': R2 + 'hosp.png', 'CGB': R2 + 'cgboat.png',
        'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
 MAN = 'the cast-sheet man'
-PATCH = 'moustache, black eye patch on the right-hand side of the picture'
+PATCH = 'moustache, black eye patch over his own left eye as on the cast sheet'
 TOK = {'LK': ('A1', MAN + ' (clean-shaven, tan zip jacket)'), 'FS': ('A1', MAN + ' (clean-shaven, grey suit and tie)'),
        'FB': ('A1', MAN + ' as the bartender (clean-shaven, black waistcoat, bow tie, rolled white sleeves)'), 'LA': ('A1', MAN + ' (clean-shaven)'),
-       'FM': ('A2', MAN + ' (moustache, no eye patch, brown checked jacket, red tie)'), 'FP': ('A2', MAN + ' (' + PATCH + ', grey jacket, blue tie)'),
-       'FA': ('A2', MAN + ' (' + PATCH + ', green polo shirt, tan trousers)'), 'FH': ('A2', MAN + ' (' + PATCH + ', pale blue striped pyjamas)'),
+       'FM': ('A2', MAN + ' (moustache, no eye patch, brown checked jacket, red tie)'), 'FMX': ('A2', MAN + ' (moustache, no eye patch)'), 'FP': ('A2', MAN + ' (' + PATCH + ', grey jacket, blue tie)'),
+       'FPX': ('A2', MAN + ' (' + PATCH + ')'), 'FA': ('A2', MAN + ' (' + PATCH + ', green polo shirt, tan trousers)'), 'FH': ('A2', MAN + ' (' + PATCH + ', pale blue striped pyjamas)'),
        'FW': ('A2', MAN + ' as a bartender (' + PATCH + ', black waistcoat, bow tie, rolled white sleeves)'),
        'ML1': ('B1', 'the blonde woman in the yellow dress'), 'ML2': ('B1', 'the blonde woman in the navy dress'),
        'NA': ('B1', 'the dark-haired woman in the red dress'), 'SU': ('B1', 'the young woman in the teal coat and headband'),

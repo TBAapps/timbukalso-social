@@ -50,3 +50,14 @@
   clearly different from the cast-sheet man." LESSON: describe extras (bald, old, bearded...) or the model reuses his face.
   Redo list for the next batch: o_morning b_regulars b_door b_walk b_orphan b_name b_joke b_six f_back.
 - Dec 15, 12:15 am: batch 4 submitted (redos o_morning b_regulars b_door b_walk b_name b_joke b_orphan b_six f_back + f_fish f_archery f_champ f_radio f_pole f_cars f_wave; the three archery/fish shots now put him in a plain white shirt, not bartender clothes). Next to submit: f_month onward.
+- Dec 15, 12:25 am: batch 4 viewed. Good: o_morning b_regulars b_door b_walk b_joke b_orphan b_six f_back f_fish f_archery
+  f_champ f_radio f_pole f_cars. Rejected: b_name again (a second bar counter appeared in the middle of the room), f_wave (the
+  platform was drawn one storey up, not at the top of the pole). Both scenes reworded in plan.py.
+- Dec 15, 12:30 am: batch 5 being submitted: b_name f_wave (redos) f_month f_down g_wedding g_nancy g_girl g_baby g_red g_smile g_living g_house e_doctor e_hospital e_patch e_bow. New token FMX = the man with moustache, clothes said in the scene. Next to submit after this: e_yard onward.
+- Dec 15, 12:40 am: PATCH wording is now 'black eye patch over his own left eye as on the cast sheet' (the picture-side wording breaks in profile). New token FPX = moustache + patch, clothes said in the scene (overcoat, shirt sleeves). CHECK THE PATCH SIDE IN EVERY DRAWING: his own left eye.
+- Dec 15, 12:50 am: batch 5 viewed. Good: b_name f_wave f_month f_down g_nancy g_girl g_baby g_red g_smile g_living e_doctor
+  e_hospital (e_patch not back yet). Rejected: g_wedding (a blonde woman in a yellow dress, i.e. Mary Lou from the cast sheet, was
+  drawn among the guests at his second wedding), g_house (he was walking away from the house, so it read as leaving), e_bow (a
+  grandmother and a boy were invented in the doorway). Object-only scenes in plan.py now end "no people at all".
+  LESSON: when cast sheet B1 is a reference, say that the other women on it are NOT present.
+- Dec 15, 1:00 am: batch 6 submitted (redos g_wedding g_house e_bow + e_patch e_yard e_train q_hall q_stand q_man q_face q_back q_suzanne q_notice q_close q_walkup q_pardon). Next to submit: q_uncle onward. 60 drawings are done and accepted so far; 113 to go including this batch.
