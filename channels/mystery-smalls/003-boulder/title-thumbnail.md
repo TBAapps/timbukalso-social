@@ -28,3 +28,18 @@ about his own house, not a finding.
 Invented in the drawings: both houses are generic, not the real ones; the figure at the window is a plain silhouette.
 
 Waiting on Nick.
+
+## Round 2 (Nick, 3:57 pm Dec 15)
+Nick: "I agree that A is better, but if there is any know issues with titles getting cut off, the biggest click driving point of
+the title in A is the very last part. So I think maybe C is better? Then I think the text in the thumbnail should say \"JonBenet
+Connection?\" And then I like the strategy of image 1 but I think we need to increase the drive to click on it"
+TITLE leaning C: "You Know JonBenet Ramsey. Do You Know About the Second Case?" (name in the first 24 characters). Alternative
+offered with the name first and the hook before any cut-off: "JonBenet Ramsey: The Second Boulder Break-In".
+Thumbnail words now "JONBENET CONNECTION?" (no accent, as Nick wrote it). Both are edits of sketch 1:
+4. Unknown-man card: the two houses tagged DEC 1996 and SEPT 1997, red strings meeting at a pinned black silhouette with a red
+   question mark, circled; Charles shocked, hand on cap. Job 01a27bb6-a41a-7831-8771-08ba3ee2189c. Producer's pick.
+5. Two lit windows: both houses at night, a black figure in each lit window, both circled, string between them; Charles with a
+   magnifying glass. Job 01a27bb6-a419-74f0-894c-bc3c0b1a11f0. Flaw: the magnifying glass is not over a house.
+Truth check: both drawings SUGGEST one unknown man behind both cases; that is a theory, not a finding, so the question mark must
+stay and the video has to say plainly that police ruled the link out in 2000.
+Waiting on Nick.
