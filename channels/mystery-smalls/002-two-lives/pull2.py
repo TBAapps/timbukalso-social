@@ -22,6 +22,7 @@ for r in sorted(rows, key=lambda r: r.get('sent_at') or r.get('created_at') or '
     if sc < 0.93: continue
     out = r.get('json_output') or r.get('output') or {}
     url = (out.get('images') or [{}])[0].get('url') or ((r.get('media') or [{}])[0].get('url') if r.get('media') else None)
+    if url and 'fal.media' not in url: url = None
     if not url: fail.append((n, r.get('status_code'), str(out)[:100])); continue
     subprocess.run(['curl', '-s', '-o', f'art/{n}.png', url], check=True)
     open('art/jobs.txt', 'a').write(f"{n} {r.get('request_id')}\n"); got.append(n); need.pop(n)

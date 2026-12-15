@@ -83,3 +83,13 @@
   l_akron l_navy l_college l_wedding l_cookware l_family l_archer l_court l_search. New tokens: JETTYX, KITX, BEACHX (=
   art/ref/beach.png, a copy of o_beached), HOUSEX (= art/ref/house.png, a copy of g_house), ML1X (Mary Lou 1957, clothes said in
   the scene). Next to submit once the masters are pushed: l_kitchen l_door l_livery l_prop onward.
+- Dec 15, 2:25 am: batch 9 viewed. Accepted q_notice, q_pardon, q_stay (patch side confirmed by enlarged crops; q_stay had to be
+  fetched by request id because pull2 did not match it), l_akron l_navy l_college l_wedding l_cookware l_family l_archer l_court
+  l_search. Masters jetty.png and kitchen.png saved and pushed. plan: m_baby now ML1X in a white hospital nightgown (not the yellow
+  dress in a hospital bed); l_prop now aground at BEACHX. Batch 10 submitted: l_kitchen l_door l_livery l_prop d_lawyer d_room
+  d_team d_test d_report d_blank d_shock d_door m_house m_shore m_baby m_window.
+- Dec 15, 2:45 am: batch 10 viewed. Accepted l_kitchen l_door l_livery l_prop d_room d_team d_report d_blank d_shock d_door m_house
+  m_window. Rejected: d_lawyer (patch on his right eye when he faces right; lettered book spines), m_shore (land across the lake:
+  must be open water to the horizon), m_baby (modern wall unit and monitors), d_test (model returned no image). All four reworded
+  in plan.py (patch man placed on the right, turned left). pull2 now skips failed jobs. sheet.py makes contact sheets by name.
+  Batch 11 submitted: those four plus m_court m_cheque m_ring m_life m_date m_call m_paper m_church m_no m_dress m_reporter m_kids.
