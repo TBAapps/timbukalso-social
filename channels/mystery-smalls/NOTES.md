@@ -893,3 +893,5 @@ we can do every year from 1990 to 2012 and have tones of content!"
 - Dec 15, 3:57 pm, Nick on 003 title and thumbnail (quoted in 003-boulder/title-thumbnail.md): title leaning C; thumbnail words
   "JonBenet Connection?"; keep sketch 1's idea but make it more clickable. Thumbnail rule confirmed again: he wants the strong
   reaction, even on a serious subject. Sketches 4 and 5 sent. Waiting.
+- Dec 15, 4:03 pm, Nick on 003 thumbnail: "I like that first one but no hand on head". Thumb 6 made (sketch 4 minus the hand) and
+  sent at upload size. Title C still to confirm. Next: research gate for 003.

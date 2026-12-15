@@ -43,3 +43,9 @@ Thumbnail words now "JONBENET CONNECTION?" (no accent, as Nick wrote it). Both a
 Truth check: both drawings SUGGEST one unknown man behind both cases; that is a theory, not a finding, so the question mark must
 stay and the video has to say plainly that police ruled the link out in 2000.
 Waiting on Nick.
+
+## Round 3 (Nick, 4:03 pm Dec 15)
+Nick: "I like that first one but no hand on head".
+6. Sketch 4 with the raised hand and arm removed; nothing else changed. Job 01a27bbb-4796-7a92-87c1-985b0144f8ed.
+   Files: thumbnails/thumb-6-connection-1920x1080.jpg (660 KB, upload size) and thumb-6-connection-raw.png.
+THUMBNAIL: 6, pending Nick's final yes. TITLE: still to confirm (leaning C).
