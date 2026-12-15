@@ -836,3 +836,5 @@ Nick: "Ok that all looks good except one last consistency issue. At the beginnin
 different spots back and forth ... Make sure he stay in the middle seat always ... in one scene were he is in the storm he
 suddenly appears between the seats sitting on just air. So let's get those aligned and then we are good to go".
 v4 sent with those four shots redrawn. Next once he signs off: Spanish captions, Shorts, TikTok copies.
+- Dec 15, 11:23 am, Nick: "can you give me both captions and the post doc?" Sent captions-en.srt, captions-es.srt and youtube-post.md
+  (chapters re-timed to v4; Spanish title "El hombre que desapareció en la tormenta"). Next: Shorts and TikTok copies when he asks.

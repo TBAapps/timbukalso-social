@@ -1,12 +1,12 @@
 # Twistories 002 posting sheet: The Man Who Vanished Into the Storm
 
-Video file: "Twistories 002 The Man Who Vanished Into the Storm v4.mp4" (19:32). Captions: captions-en.srt (English). Spanish captions are not made yet.
+Video file: "Twistories 002 The Man Who Vanished Into the Storm v4.mp4" (19:32). Captions: captions-en.srt (English), captions-es.srt (Spanish).
 Category: Entertainment. Made for kids: No. Nick posts it himself.
 
 ## Title
 The Man Who Vanished Into the Storm
 
-Nick's pick, Dec 14 ("Ok yes title 1 is good"). It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:54. The title card inside the video says "Into the Storm".
+Nick's pick, Dec 14 ("Ok yes title 1 is good"). It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:56. The title card inside the video says "Into the Storm".
 
 ## Thumbnail
 thumbnails/thumb-5-snorkel-1920x1080.jpg (Nick, Dec 14: "love the snorkel one").
@@ -20,19 +20,19 @@ This is a true story. Eight years later, at a sports show in Chicago, somebody i
 
 0:00 The storm
 1:21 Welcome to Twistories
-1:58 The stranger
-3:43 Fritz
-5:10 The good years
-5:59 The eye
-6:44 The question
-8:57 The man in the boat
-10:29 The door
-11:15 The wife
-13:01 The bill
-14:23 That Wednesday
-16:16 And yet
-17:40 The end
-18:40 You be the detective
+1:59 The stranger
+3:44 Fritz
+5:11 The good years
+6:01 The eye
+6:45 The question
+9:00 The man in the boat
+10:32 The door
+11:17 The wife
+13:03 The bill
+14:25 That Wednesday
+16:18 And yet
+17:45 The end
+18:45 You be the detective
 
 The narration and drawings in this video were made with AI tools. The research and script were written and fact-checked for Twistories. Some small physical details are imagined, and two short spoken lines (the Coast Guard crewman's warning and the stranger asking for work) stand in for exchanges that happened; the names, dates, figures and quotations are from the record.
 
@@ -45,16 +45,29 @@ true story, strange disappearance, missing man 1957, lake erie, omaha nebraska, 
 (Tags are not shown to viewers, so the names are safe there. Keep them out of the title, description and any comment.)
 
 ## Mid-roll ad slots
-- 5:10 (start of "The good years")
-- 13:01 (start of "The bill")
-Not between 6:44 and 8:57: that is the reveal.
+- 5:11 (start of "The good years")
+- 13:03 (start of "The bill")
+Not between 6:45 and 9:00: that is the reveal.
 
 ## End card
-Charles's closing lines end at 19:13. The end card runs 19:14 to 19:27: Charles waving on the left and a hand-drawn "watch next" box on the right. In YouTube Studio add a video element and fit it inside the box; choose video 1 ("The Famous Woman Who Vanished Into the Night").
+Charles's closing lines end at 19:19. The end card runs 19:20 to 19:32: Charles waving on the left and a hand-drawn "watch next" box on the right. In YouTube Studio add a video element and fit it inside the box; choose video 1 ("The Famous Woman Who Vanished Into the Night").
 
 ## Pinned comment
 None (Nick, Dec 12: no call-to-action comment). Charles asks the question out loud at the end.
 
+## Spanish (Subtitles > Add language > Spanish; upload captions-es.srt)
+Title: El hombre que desapareció en la tormenta
+
+Description:
+Un hombre alquila un pequeño bote en una tarde despejada. Viene una tormenta, y se lo advierten dos veces. A la mañana siguiente encuentran el bote varado en las rocas, a kilómetros de allí, sin nadie adentro.
+
+Cuatro días después, a mil trescientos kilómetros, un desconocido con una sola maleta entra a un bar y pide trabajo.
+
+Es una historia real. Ocho años más tarde, en una feria deportiva en Chicago, alguien entre el público mira a un hombre con un parche en el ojo y dice un nombre que él no conoce.
+
+La narración y los dibujos de este video se hicieron con herramientas de IA. La investigación y el guion fueron escritos y verificados para Twistories.
+
 ## Things only Nick can check
-- How Bill sounds. A machine transcript hears "Twistories" as "Twisteries" and "Peika" as "Pica"; listen at 1:25 and 7:16.
+- How Bill sounds. A machine transcript hears "Twistories" as "Twisteries" and "Peika" as "Pica"; listen at 1:24 and 7:16.
+- The Spanish captions and the Spanish title and description are my translation (neutral Latin American Spanish); no Spanish speaker has read them.
 - The music is the same track as video 1.
