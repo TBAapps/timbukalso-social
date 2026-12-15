@@ -775,3 +775,7 @@
   lake"; "the rest is good". Done: script DRAFT 9. Next: lock, then voice test of the cold open.
 - Dec 14, 10:04 pm: Nick on the "Maybe I will" passage: "yes this is good like this". With "the rest is good" at 10:01 pm, the
   script is LOCKED (draft 9). Next: voice test of the cold open (two pieces, 1.1 s gap), then narration, drawings, build.
+- Dec 14, 10:10 pm: voice test of the cold open made (Bill, stability 0.35): 002-two-lives/audio/s01a.mp3 (69.6 s) and s01b.mp3
+  (9.6 s), with timestamps. Transcripts match the script word for word. Joined with a 1.1 s gap: 80 s. Sent to Nick as "Twistories
+  002 cold open voice test.mp3" (no music; not kept in the repo). Waiting for his ear on the voice and the pause before recording
+  the rest.
