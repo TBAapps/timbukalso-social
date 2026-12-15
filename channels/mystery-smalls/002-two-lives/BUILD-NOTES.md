@@ -116,3 +116,6 @@
   z_alone z_bed z_leaves z_cemetery z_stone. Rejected: y_split and z_town (both drew him facing right with the patch on the near,
   wrong, eye). Reworded: y_split both men face the left edge; z_town he is seen only from behind. parlour.png = z_room.
   video.py and shots.py created for 002 (one slow move per shot, no punch-in; `ends a b` shows first and last frame of each shot).
+- Dec 15, 4:15 am: accepted y_split (v2: both men face right; enlarged crop shows the patch on his far, LEFT eye, which is right. I
+  wrongly mirrored it from a thumbnail reading and put it back: never judge or "fix" the patch without the enlarged crop), z_town
+  (v2, seen from behind), z_youngest, z_talk, c_two. porch.png = z_town. Only z_hope left.
