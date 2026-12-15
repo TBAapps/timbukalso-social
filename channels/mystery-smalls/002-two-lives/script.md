@@ -214,11 +214,7 @@ Before he left the house that Wednesday, when Mary Lou asked him to come straigh
 
 That Wednesday, before going to the lake, he stopped in Cleveland. He cashed a cheque for four hundred dollars, and he paid some bills. One of them was the premium on that life insurance.
 
-At the boat house, the owner told him there were storm warnings out. But Larry rented the boat anyway. He asked for one with lights, even though it would not be dark for hours. At half past four, he pushed off.
-
-And he walked down to the water carrying one thing.
-
-A suitcase.
+At the boat house, the owner told him there were storm warnings out. But Larry rented the boat anyway. He asked for one with lights, even though it would not be dark for hours. And he walked down to the water carrying one thing. A suitcase. At half past four, he pushed off.
 
 Out on the lake, the Coast Guard warned him a second time.
 
