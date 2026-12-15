@@ -109,3 +109,10 @@
   lamp; two extra men). Reworded. New references: lawyer.png (left half of d_lawyer), board.png (= w_board); parlour.png and
   porch.png to be made from z_room and z_town once accepted (tokens LAWX, BOARDX, PARLX, PORCHX). Closing scenes reworded so the
   patch man sits on the right turned left.
+- Dec 15, 3:45 am: batch 14 submitted: w_cleveland (v2) w_lights (v2) w_map w_board2 w_away y_split y_sold y_same y_lawyer z_town
+  z_room z_alone z_bed z_leaves z_cemetery z_stone. Left after that: z_youngest z_talk (need parlour.png from z_room), z_hope
+  (needs porch.png from z_town), c_two.
+- Dec 15, 4:00 am: batch 14 viewed. Accepted w_cleveland (v2) w_lights (v2) w_map w_board2 w_away y_sold y_same y_lawyer z_room
+  z_alone z_bed z_leaves z_cemetery z_stone. Rejected: y_split and z_town (both drew him facing right with the patch on the near,
+  wrong, eye). Reworded: y_split both men face the left edge; z_town he is seen only from behind. parlour.png = z_room.
+  video.py and shots.py created for 002 (one slow move per shot, no punch-in; `ends a b` shows first and last frame of each shot).

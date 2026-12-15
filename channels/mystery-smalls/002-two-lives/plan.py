@@ -215,7 +215,7 @@ PLAN = [
 ('s13', 'show his face to anybody', 'g_living', '', [], {'move': 'out'}),
 ('s13', 'And think about the bow', 'e_bow', '', [], {'move': 'in'}),
 ('s13', 'Larry Bader was an archer', 'l_archer', '', [], {'move': 'out'}),
-('s13', 'archery is the first thing', 'y_split', 'a picture split down the middle by a pencil line: in the left half LA in a checked shirt drawing a longbow aimed toward the left of the picture, in the right half FA drawing a longbow in exactly the same pose, also aimed toward the left of the picture, so we see the side of his face with the eye patch', [], {'move': 'in'}),
+('s13', 'archery is the first thing', 'y_split', 'a picture split down the middle by a pencil line: both men stand facing the LEFT edge of the picture, each holding his longbow out toward the left edge and drawing the string back toward the right, the arrowheads pointing left; in the left half LA in a checked shirt, in the right half FA in exactly the same pose; we see the left side of each man\'s face', [], {'move': 'in'}),
 ('s13', 'Fritz took it up', 'f_champ', '', [], {'move': 'in'}),
 ('s13', 'It was archery that put', 'q_stand', '', [], {'move': 'out'}),
 ('s13', 'When the brothers asked', 'q_stay', '', [], {'move': 'out'}),
@@ -229,7 +229,7 @@ PLAN = [
 ('s13', 'His own lawyer had another', 'y_lawyer', 'LAWX standing on courthouse steps speaking to three reporters with notebooks, one finger tapping the side of his own head, nobody else from the references', [], {'move': 'in'}),
 ('s13', 'the tumour, or the operation', 'e_hospital', '', [], {'move': 'in'}),
 # ---- 14 the end
-('s14', 'In August 1965', 'z_town', 'a small quiet American town street in high summer 1965: leafy trees, a white clapboard building with a porch, a parked car, FP in his grey jacket walking up the path toward the door', ['August 1965@August 1965'], {'pos': 'bl', 'size': 60, 'move': 'in'}),
+('s14', 'In August 1965', 'z_town', 'a small quiet American town street in high summer 1965: leafy trees, a parked car, a white clapboard building with a porch; FP seen only from behind, walking away from us up the front path toward the porch door, hat in his hand, we do not see his face at all', ['August 1965@August 1965'], {'pos': 'bl', 'size': 60, 'move': 'in'}),
 ('s14', 'walked into a room', 'z_room', 'a plain sunlit parlour: ML2 sitting on a sofa with four children of about seven to thirteen beside her, all looking toward an open door where FP stands with his hat in his hands', [], {'move': 'in'}),
 ('s14', 'The youngest had never', 'z_youngest', 'in PARLX: a boy of about seven standing half behind the arm of the sofa on the left of the picture looking up with shy curiosity at FP, who has crouched down a little to his height on the right of the picture, turned toward the left of the picture to face the boy', [], {'move': 'in'}),
 ('s14', 'By every account', 'z_talk', 'in PARLX: ML2 on the sofa on the left of the picture with the four children of about seven to thirteen, FP sitting in an armchair on the right of the picture, turned toward the left of the picture to face them, leaning forward with his hat on his knee, all talking quietly, a tea tray between them', [], {'move': 'out'}),
