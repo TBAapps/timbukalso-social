@@ -904,3 +904,8 @@ we can do every year from 1990 to 2012 and have tones of content!"
   break-in; the palm print that "ruled out" the link was the second girl's own father's; police only looked at the link in
   May 2000 after a newspaper story. Flag for Nick: one unverified report says the 1997 intruder wore a baseball cap backwards,
   which is Charles's look on our thumbnail. Waiting on his view of the storyboard.
+- Dec 15, 5:35 pm, Nick sent Studio reach stats for 002 about six hours after publishing (published about 11:35 am): 315
+  impressions, 11 views, CTR 2.9%, unique viewers not processed yet. Nick: "looks like maybe the thumbnail isn't working".
+  My read: about 9 clicks is too few to judge (true rate could be anywhere from about 1% to 5%); check again at 1,000+
+  impressions or 48 hours, look at traffic sources and compare with video 1. If it is still under about 3% then, test a second
+  thumbnail and consider the title, which is the weaker of the two. Offered to make test thumbnails.
