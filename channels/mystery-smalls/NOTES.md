@@ -859,3 +859,13 @@ we can do every year from 1990 to 2012 and have tones of content!"
   Points raised: these are recent cases with living families, so the true crime care rules bite harder; many famous 1990s cases
   centre on children and are out under our rules; "Top 3" ranks tragedies, so suggested "3 cold cases from 1990" style titles;
   each story still needs its own turn. Proposed a pilot year before committing to the run. Waiting for Nick's pick.
+- Dec 15, 2:58 pm, Nick: "why are child cases off limits? because they cannot be monetized? plenty of creators do them, but of
+  course we cannot be reckless. And yes I think we should do our planning around looking at the top 6 and then pick from there. We
+  can look at google search trends and youtube video views trends ffrom creators who have done these cases/situations all ready.
+  And we should try to add in little known details or lesserknown information if possible so viewers can learn that they can come
+  to us to hear more about it in different ways and learn new things"
+  - CORRECTION to my earlier reply: child cases are NOT blanket off limits. The rule is about a video centred on child ABUSE
+    (YouTube still limits ads on that after its Jan 2026 loosening; checked Dec 15). A missing child or a child victim told
+    without abuse detail is allowed, judged case by case; one abuse-centred story can limit ads on a whole three-story video.
+  - SERIES PLANNING METHOD (Nick): for each year, shortlist the top 6 by demand (YouTube views on existing videos of the case,
+    search interest), Nick picks 3. Each story should carry lesser-known, sourced details so viewers learn something new from us.
