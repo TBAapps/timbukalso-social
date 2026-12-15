@@ -874,3 +874,10 @@ we can do every year from 1990 to 2012 and have tones of content!"
   can jump around ... be careful to not elimate a story for not having any turns, we can write any story in a way that gives it twists."
   - RULES from this: child cases are in, told without abuse detail. Never drop a candidate for lacking a twist.
   - Draft plan written to SERIES-PLAN.md (2004, 2006, 1998, 1996, 1995, 1992). View-count analysis still to do per video.
+- Dec 15, 3:23 pm, Nick: "oooo can we do jonbenet and then the other one that was a breakin kidnapping in the same general area?
+  was that all in 1996?" Checked: he means the "Amy" case. Sept 14 1997 (not 1996), Boulder, about two miles from the Ramsey
+  house; an intruder hid in the home and attacked a girl from JonBenet's dance studio; her mother interrupted him; never caught.
+  It was an assault, not a kidnapping. Sources differ on her age (12 or 14). Boulder police said in 2000 they had ruled out a
+  link; John Ramsey still argues for one. Suggested one standalone video (JonBenet, with the 1997 break-in as the turn) instead
+  of a year video. Flagged: both victims are children and the second crime is a sexual assault, so ads may be limited even with
+  no detail. Waiting for Nick's call.
