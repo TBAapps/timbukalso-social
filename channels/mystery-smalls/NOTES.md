@@ -736,3 +736,8 @@
   living named people or family, and real quotes stay exact. Script DRAFT 3 has his two lines back. The skill's own text still
   has the old wording (line 30-31); a change to it has been put to Nick as a review card.
   Still waiting on: the year in the cold open; his notes on sections 4 to 15.
+- Dec 14, 8:17 pm: Nick: "the first open item is fine as is" (the cold open stays undated) and "go ahead and rewrite anything you
+  need to of section 4-15 to better mirror the updates to the start of the story". Script DRAFT 4: sections 4 to 7 rewritten as
+  scenes from inside the room; 8 to 14 keep the documentary voice and echo the opening (white rag, "carrying one thing", the door
+  creaking). No new facts, no new invented spoken lines. About 2,800 words, 18 to 19 minutes. Sent for notes.
+  Before lock: re-read every real quote at its source (the 1965 Life article still unread).
