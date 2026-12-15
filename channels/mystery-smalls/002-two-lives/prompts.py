@@ -12,7 +12,7 @@ REF = {'A1': R2 + 'cast-a1.png', 'A2': R2 + 'cast-a2.png', 'B1': R2 + 'cast-b1.p
        'HEARSE': R2 + 'hearse.png', 'STUDIO': R2 + 'studio.png', 'SHOW': R2 + 'show.png', 'HOSP': R2 + 'hosp.png',
        'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
 MAN = 'the man from the cast sheet'
-PATCH = 'his thin moustache and the black eye patch over his left eye'
+PATCH = 'thin moustache, black eye patch over his own left eye, which is the eye on the right-hand side of the picture when he faces us'
 TOK = {'LK': ('A1', MAN + ' (clean-shaven, tan zip jacket, white shirt, dark grey trousers)'),
        'FS': ('A1', MAN + ' (clean-shaven, grey suit, white shirt, narrow dark tie)'),
        'FB': ('A1', MAN + ' as a bartender (clean-shaven, white shirt with rolled sleeves, black waistcoat, black bow tie)'),
