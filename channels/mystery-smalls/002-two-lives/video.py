@@ -144,7 +144,7 @@ def build():
     for i, s in enumerate(S):
         d = s.end - s.t; fx, fy = s.o.get('focus', (0.5, 0.47)); kind = s.o.get('move', 'in')
         zw = s.o.get('wide', 1.02)                                   # the open end of the move: almost the whole drawing
-        zt = s.o.get('zoom', zw + min(0.045 + 0.011 * d, 0.15))      # the close end: about 1% of the picture a second, never more than 15% in all
+        zt = s.o.get('zoom', zw + min(0.012 * d, 0.15))              # the close end: 1.2% of the picture a second, never more than 15% in all
         wide = (0.5 + (fx - 0.5) * 0.3, 0.5 + (fy - 0.5) * 0.3, zw); tight = (fx, fy, zt)
         if kind == 'in': s.va, s.vb = wide, tight
         elif kind == 'out': s.va, s.vb = tight, wide
@@ -152,12 +152,15 @@ def build():
             dx = min(0.006 * d, 0.05) * (1 if kind == 'left' else -1); z = s.o.get('zoom', 1.12)
             s.va = (fx + dx, fy, z); s.vb = (fx - dx, fy, z)
         else: s.va = s.vb = (0.5, 0.5, 1.09)                         # still (end card, title)
-        s.trans = ('wipe', 'slide', 'wipe', 'fade')[i % 4] if i else 'fade'
+        s.trans = s.o.get('trans', ('wipe', 'slide', 'wipe', 'fade')[i % 4] if i else 'fade')
+    for a, b in zip(S, S[1:]):                                       # a very short shot (a quick list of things) is joined by straight cuts, not wipes
+        if a.end - a.t < 2.3 and a.k not in ('title', 'end'): a.trans = 'cut'; b.trans = 'cut'
+    for s in S: s.lead = 0.0 if s.trans == 'cut' else 0.42
 
 
 def view(s, t):
     """(centre x, centre y, zoom) of the camera on a shot's drawing at time t: one steady move from the shot's first frame to its last"""
-    return lerp3(s.va, s.vb, (t - s.t + 0.42) / max(s.end - s.t + 0.42, 0.1))
+    return lerp3(s.va, s.vb, (t - s.t + s.lead) / max(s.end - s.t + s.lead, 0.1))
 
 
 def lerp3(a, b, p):
@@ -206,9 +209,9 @@ class Renderer:
                 cv2.polylines(f, [np.round((self.wnpts[:n] + (dx, dy)) * 8).astype(np.int32)], False, GRAPH, 4, cv2.LINE_AA, 3)
 
     def frame(self, t):
-        i = max(j for j, s in enumerate(S) if s.t - 0.42 <= t) if t >= S[0].t - 0.42 else 0
+        i = max(j for j, s in enumerate(S) if s.t - s.lead <= t) if t >= S[0].t - 0.42 else 0
         s = S[i]; tr0 = s.t - 0.42; p = (t - tr0) / 0.42
-        if i and p < 1:                                             # in a transition from the previous shot
+        if i and p < 1 and s.lead:                                             # in a transition from the previous shot
             o = S[i - 1]; A = self.shot_frame(o, t); B = self.shot_frame(s, t); e = ease(p)
             for tg in o.tags: tg.draw(A, t, 1 - min(1, p * 2.5))
             if s.trans == 'slide':

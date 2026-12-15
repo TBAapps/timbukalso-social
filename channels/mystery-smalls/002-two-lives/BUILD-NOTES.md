@@ -119,3 +119,11 @@
 - Dec 15, 4:15 am: accepted y_split (v2: both men face right; enlarged crop shows the patch on his far, LEFT eye, which is right. I
   wrongly mirrored it from a thumbnail reading and put it back: never judge or "fix" the patch without the enlarged crop), z_town
   (v2, seen from behind), z_youngest, z_talk, c_two. porch.png = z_town. Only z_hope left.
+- Dec 15, 4:50 am: ALL ART DONE (173 plan drawings + g_studio, a copy of the empty studio master). z_hope accepted; m_cheque redone
+  (v1 read as a handwritten letter; v2 is a proper green cheque with blank lines).
+  Camera: FOCUS set for every drawing from gridded sheets (focus_sheets.py). `video.py ends a b` sheets viewed for all 227 shots:
+  every move is one slow drift toward (in) or away from (out) the subject, 1.2% of the picture a second.
+  Long shots split: f_radio and m_church get a straight cut to a closer view half-way (CUTIN); g_studio added at "Then television
+  came calling"; d_room reused at "He was still in that hospital". Shots under 2.3 s are joined by straight cuts (the quick
+  "He lost Nancy / his job / his home" list). l_akron now starts at "in Akron, Ohio" so the Larry Bader name tag stays up.
+  Next: render, contact sheets of the render, loudness, transcript of the mix, captions, posting sheet.
