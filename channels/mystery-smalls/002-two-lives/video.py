@@ -28,7 +28,7 @@ RED = (48, 44, 196)                # BGR: the red of the string on the Twistorie
 GAP = 0.55                         # default pause between voice chunks
 TITLE = 3.4                        # title card, shown in the pause after the channel shoutout
 PAUSE = {'s01a': 1.1,             # Nick, Dec 14: the pause before "The next morning" is twice the usual gap, not 2.5 seconds
-         's01b': 1.0, 's02': TITLE + 0.9, 's03': 1.1, 's04': 1.1, 's05': 1.1, 's06': 1.2, 's07b': 1.4, 's08': 1.1, 's09': 1.1, 's10': 1.2, 's11': 1.2,
+         's01b': 1.0, 's02': TITLE + 0.9, 's03': 1.1, 's04a': 0.8, 's04b': 1.1, 's05': 1.1, 's06': 1.2, 's07b': 1.4, 's08': 1.1, 's09': 1.1, 's10': 1.2, 's11': 1.2,
          's12b': 1.1, 's13': 1.4, 's14': 1.5}
 ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
 
@@ -282,7 +282,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'Twistories 002 The Man Who Vanished Into the Storm v1.mp4'
+OUT = 'Twistories 002 The Man Who Vanished Into the Storm v2.mp4'
 
 
 def render(n=2):

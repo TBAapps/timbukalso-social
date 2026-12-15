@@ -132,3 +132,15 @@
   tags readable, title and end card in place. captions-en.srt (277 captions) and youtube-post.md written. Sent to Nick in chat.
   Not done: Spanish captions; a machine transcript of the final mix (the 18 voice pieces were each transcribed and matched the
   script before the build); Shorts.
+- Dec 15, v2 after Nick's notes on v1 (12:43 am): "too many different boat scenes that show him sitting in to many different
+  directions"; "All of the bar scenes are very very very inconsistent. The bar is in different places, the people are in different
+  places"; more pause before the radio part; f_cars "shows two flag poles"; "bow" said like a ship's bow; "twisteries"; a customer
+  "missing most of his head" at 14:06; "He can't push off in the boat and then walk down to it after".
+  Fixes: every storm boat drawing is now an EDIT of o_rain (same side view, motor at the left); o_eyes is an edit of o_thanks;
+  l_prop an edit of o_beached; o_nobody and w_lights mirrored. Every 1957 bar drawing is an EDIT of one bar picture (b_regulars:
+  bald bartender in an apron, two regulars on stools 3 and 4) so the room, seats and people stay put; the camera frames the part
+  that matters (WIDE in shots.py). b_debonair dropped (b_hi reused). n_barman and y_same are one 1965 bar. f_cars redrawn from the
+  platform (shoes, no pole). Voice: s06 s07a s13 re-recorded with "bow" spelled "beau" for Bill (timing text put back to "bow");
+  s02 re-recorded as "Twist Stories" (Bill turns "Twistories" into "Twisteries" however it is spelled); s12a re-recorded with the
+  suitcase before "he pushed off". s04 split at "In 1959" (s04a/s04b) with a 0.8 s pause.
+  LESSON: for a run of shots in one place, make ONE picture and edit it for each shot. Separate generations from a master drift.

@@ -1,6 +1,6 @@
 # Twistories 002 posting sheet: The Man Who Vanished Into the Storm
 
-Video file: "Twistories 002 The Man Who Vanished Into the Storm v1.mp4" (19:27). Captions: captions-en.srt (English). Spanish captions are not made yet.
+Video file: "Twistories 002 The Man Who Vanished Into the Storm v2.mp4" (19:32). Captions: captions-en.srt (English). Spanish captions are not made yet.
 Category: Entertainment. Made for kids: No. Nick posts it himself.
 
 ## Title

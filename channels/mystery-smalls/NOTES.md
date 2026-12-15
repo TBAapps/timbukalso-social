@@ -807,3 +807,18 @@ before it comes to me."
 - Sent to Nick in chat. Waiting for his notes.
 - Still to do for 002: Spanish captions, Shorts, TikTok copies. For Nick to judge: Bill's read ("Twistories" is heard by a machine
   transcript as "Twisteries").
+
+## Dec 15, 12:43 am: Nick's notes on video 2 v1, and v2
+Nick: "There are too many different boat scenes that show him sitting in to many different directions. It creates too many small
+unnatural inconsistencies, so I think we either need to tighten up the consistencies in them all or use less and also be more
+consistent and natural". "All of the bar scenes are very very very inconsistent. The bar is in different places, the people are in
+different places, just needs to be way way way batter." "There is not a long enough pause between the background and the news radio
+please. Need an another .5-1sec breath there". "The art at 4:54 of the flag pole looking done vertically, shows two flag poles
+instead of 1". "At 6:53 the audio says bow like a ship not bow like for archery ... the voice says twisteries instead of twistories
+twice in the channel shoutout. And yes it says pika." "One of the guys sitting at the end of the bar at 14:06 is missing most of
+his head". "At 15:36 you said 'he pushed off' but then you said he walked down to the water with just a suitcase ... He can't push
+off in the boat and then walk down to it after". "Wrong bow/bow pronunciation at 16:46 too".
+v2 (19:32, -15.8 LUFS) sent: all of these changed (details in 002-two-lives/BUILD-NOTES.md). Not fixed: "Peika" (Nick confirmed
+it says pika but did not ask for a change; the family's own pronunciation is not known).
+RULE added: a run of shots in one place is ONE picture edited per shot, never separate drawings. Spell words for Bill by sound
+when he gets them wrong ("beau" for an archery bow, "Twist Stories" for Twistories) and keep the real spelling in captions.
