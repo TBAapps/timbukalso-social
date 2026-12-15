@@ -850,3 +850,12 @@ and toks, do not pan fast, pan slower than the last video please".
 - He posts them himself. Waiting for his notes.
 - Dec 15, 12:23 pm, Nick: "The text at the top of the first short should say \"Never stay out in a storm\" The rest of teh shorts
   are good." Short 1 and its TikTok copy re-rendered with that heading and sent. Shorts 2, 3 and the condensed cut approved as built.
+
+## Dec 15, 2:33 pm: Nick's series idea (not yet decided)
+Nick: "now I have an idea for us to do that could be like 1 video per week. maybe even 2 depending on how it goes! We could do a
+\"Top 3 cold cases of 1990\" and \"Top 3 Mysterious Disappearances of 1997\" just for examples and then we just do different years.
+we can do every year from 1990 to 2012 and have tones of content!"
+- My reply: the format works and is buildable weekly (three stories of about six minutes = one normal video's worth of art).
+  Points raised: these are recent cases with living families, so the true crime care rules bite harder; many famous 1990s cases
+  centre on children and are out under our rules; "Top 3" ranks tragedies, so suggested "3 cold cases from 1990" style titles;
+  each story still needs its own turn. Proposed a pilot year before committing to the run. Waiting for Nick's pick.
