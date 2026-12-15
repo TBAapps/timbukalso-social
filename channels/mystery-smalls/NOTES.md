@@ -869,3 +869,8 @@ we can do every year from 1990 to 2012 and have tones of content!"
     without abuse detail is allowed, judged case by case; one abuse-centred story can limit ads on a whole three-story video.
   - SERIES PLANNING METHOD (Nick): for each year, shortlist the top 6 by demand (YouTube views on existing videos of the case,
     search interest), Nick picks 3. Each story should carry lesser-known, sourced details so viewers learn something new from us.
+- Dec 15, 3:18 pm, Nick: "I don't see how we would have any issues with just working around the abuse details. There is no need to
+  explain the abuse to tell the stories.. Ok lets plan out the next 6 video ideas. We do not need to go in any order of years, we
+  can jump around ... be careful to not elimate a story for not having any turns, we can write any story in a way that gives it twists."
+  - RULES from this: child cases are in, told without abuse detail. Never drop a candidate for lacking a twist.
+  - Draft plan written to SERIES-PLAN.md (2004, 2006, 1998, 1996, 1995, 1992). View-count analysis still to do per video.
