@@ -1,6 +1,6 @@
 # 009: The Most Unbelievable Coincidence In US History
 
-SCRIPT, DRAFT 2 (Dec 13 2026, 1:40 pm): adds the Christmas giveaway and its two hidden surprises. For Nick's review. Narrator and host: Charles (Bill voice).
+SCRIPT, DRAFT 3 (Dec 14 2026, 8:40 pm): scenes rewritten from inside one person's senses, a station and train thread through the late sections, one short invented line from an unnamed conductor (Twistories lessons). Christmas giveaway as in draft 2. For Nick's review. Narrator and host: Charles (Bill voice).
 About 2,450 spoken words, roughly 16 minutes with the shoutout and title card (Rudolph: 2,880 words ran 18:47).
 Thumbnail: thumb-5-saved-no-charles ("SAVED HIS LIFE"; Nick, Dec 13: no Charles reaction face on History Smalls thumbnails for now; test it on Twistories first). Title (47 characters): The Most Unbelievable Coincidence In US History.
 Layout: twist-layout.md (Nick's Christie model: movie-style scenes in present tense from one person's eyes,
@@ -17,17 +17,23 @@ Held back:
 
 Jersey City, New Jersey. Sometime in the middle of the Civil War. It is almost midnight.
 
-The railway platform is packed. Gas lamps hiss overhead, and steam drifts low across the boards. A night train for Washington stands waiting, and a crowd of tired passengers is shoving toward the door of the sleeping car, where the conductor stands on the platform, selling berths for the night.
+A young man of about twenty stands on a crowded railway platform, with a long night ahead of him. Gas lamps hiss above his head. Steam drifts low across the boards and curls around his boots.
 
-Somewhere in that crush is a young man of about twenty. He is polite. He steps back to let the others go first. And the crowd pushes him back, and back, until he is pressed flat against the side of the car.
+A night train for Washington stands waiting. At the door of the sleeping car, the conductor is selling berths for the night, calling out over the noise. "Sleeping car for Washington! Berths for the night!"
 
-Then, without any warning, the train begins to move.
+The crowd surges toward him. Elbows. Bags. Shoulders. The young man is polite. He steps back to let a lady go first, then the man behind her, then another. And the crowd keeps pushing, and pushing, until his back is pressed flat against the cold side of the car.
 
-The car lurches forward and twists him right off his feet. The platform is built level with the floor of the car, and between its edge and the side of the car there is a narrow, dark gap. He drops straight down into it, feet first. His hat is gone. His legs hang down into the dark, beside the turning wheels. He cannot climb out. There is nothing he can do.
+Then he feels it. A jolt, right through his spine.
+
+The train is moving.
+
+The car lurches forward and twists him clean off his feet. The platform is built level with the floor of the car, and between its edge and the side of the car there is a narrow, dark gap. He drops straight down into it, feet first. His hat tumbles away into the dark. His legs dangle below him, right beside the big iron wheels as they begin to turn. He claws at the edge of the boards. He cannot climb out.
+
+There is nothing he can do.
 
 And then a hand grabs him by the coat collar. Hard. And with one strong pull, he is hauled up out of the gap and back onto the platform.
 
-He gets to his feet, shaking, and turns around to thank the stranger who saved him.
+He scrambles to his feet, shaking, and turns around to thank the stranger who saved him.
 
 And he knows that face.
 
@@ -49,7 +55,13 @@ He was born in 1843, in a small house in Illinois. His father was a country lawy
 
 Years later, Robert wrote that during his childhood and early youth, his father was almost constantly away from home.
 
-He was a quiet boy, short and serious, more like his mother than his father. When he was sixteen, he went east to take the entrance exams for Harvard. There were sixteen subjects. He failed fifteen of them. So he spent a year at a hard school in New Hampshire, catching up. He worked, and he passed, and in 1860 he walked into Harvard College.
+He was a quiet boy, short and serious, more like his mother than his father. And in 1859, when he was sixteen, he went east on his own, to try to get into Harvard.
+
+Picture him in the exam room. A long wooden table. Papers in front of him, one for every subject. Sixteen subjects in all. He dips his pen, and starts.
+
+He failed fifteen of them.
+
+So he spent a year at a hard school in New Hampshire, catching up. He worked, and he passed, and in 1860 he walked into Harvard College.
 
 And that same year, back home, his father's career took off in a way nobody could have predicted.
 
@@ -83,7 +95,11 @@ MID-ROLL AD BREAK HERE.
 
 The actor had been born on a farm in Maryland in 1833. His father was an actor too, a brilliant, wild man, one of the greatest stage stars of his day, and a heavy drinker.
 
-When the boy was still in his early teens, he was taken out of school and sent on tour with his father, to keep him out of the taverns and get him onto the stage on time. He sat backstage night after night, and learned every play by heart. And one night in New York, when he was seventeen, his father refused to go on, and the boy went on in his place.
+When the boy was still in his early teens, he was taken out of school and sent on tour with his father, to keep him out of the taverns and get him onto the stage on time. Night after night he sat in the wings, in the dust and the candle smoke, and learned every play by heart.
+
+Then one night in New York, when he was seventeen, the house was full, the curtain was about to go up, and his father refused to go on. When the boy asked him what they were supposed to do, his father told him: "Go act it yourself."
+
+So the boy pulled on his father's costume. It was far too big for him. He walked out into the light anyway, and played the part himself.
 
 By the time the war began, he was the greatest tragic actor in the country. Critics called him the Prince of Players. In New York he ran his own theater, the Winter Garden, on Broadway.
 
@@ -119,7 +135,7 @@ That officer was Colonel Adam Badeau. And it just so happened that Adam Badeau w
 
 So Badeau wrote to him.
 
-Picture the actor in New York, opening that letter. A friend sending his compliments. Well done, it said, on what you did at Jersey City. And by the way, do you know whose life you saved?
+Picture the actor in New York. He breaks the seal, unfolds the page, and reads. A friend sending his compliments. Well done, it said, on what you did at Jersey City. And by the way, do you know whose life you saved?
 
 The young man he had pulled up by the collar, the one he had never thought about again, was the President's son.
 
@@ -145,7 +161,7 @@ So his parents go without him, and Robert goes upstairs in the White House, and 
 
 Inside, all is calm. Outside, all is bright. Only the night before, the city put candles in nearly every window to celebrate the end of the war.
 
-Sometime late that night, there are voices. Doors. Someone is shaking him awake.
+Sometime late that night, there are voices on the stairs. Doors banging. A lamp in his face, and someone shaking him by the shoulder.
 
 His father has been shot.
 
@@ -185,9 +201,11 @@ But that was not the end of Robert Lincoln's strange luck.
 
 ## 11. THE SHADOW (documentary)
 
-In 1881, Robert Lincoln was the Secretary of War. On the morning of the second of July, he went to a train station in Washington to meet the new President, James Garfield, who was leaving on a trip.
+In 1881, Robert Lincoln was the Secretary of War. On the morning of the second of July, he went to a railway station in Washington to see off the new President, James Garfield, who was leaving on a trip.
 
-He was about forty feet away, walking toward him, when a man stepped up behind the President and shot him twice.
+Another station. Another crowd. Steam on the platform.
+
+He was about forty feet away, walking toward the President, when a man stepped up behind the President and shot him twice.
 
 Robert was at his side, by his own count, in fifteen seconds. He sent for a doctor, and sent for soldiers. Garfield died eleven weeks later. The next day, Robert told a reporter: How many hours of sorrow I have passed in this town.
 
@@ -201,7 +219,7 @@ You may have heard that Robert Lincoln was there at three presidential assassina
 
 Edwin Booth lived to be fifty-nine. He died in New York on the seventh of June, 1893, in a small apartment at the top of a club for actors that he had founded himself.
 
-His funeral was held on the morning of Friday, the ninth of June, at a little church in New York. His coffin was carried out of the church to a train that would take him to Boston to be buried.
+His funeral was held on the morning of Friday, the ninth of June, at a little church in New York. His coffin was carried out of the church and taken to the railway station. One more platform. One more train, waiting to carry Edwin Booth home to Boston, to be buried.
 
 And at almost the same hour, two hundred miles away in Washington, inside a building that had been turned into government offices, a brick pillar in the basement gave way, and three floors came crashing down, one on top of another. Twenty-two clerks were killed.
 
@@ -247,6 +265,7 @@ In the cold open the falling hat already shows the holly, so viewers know what t
 | Petersen house, diagonal on the bed, Robert comforted his mother | NPS; John Hay via werehistory.org; diagonal: CHECK |
 | Booth born 1833 Maryland; father Junius Brutus Booth; first wife Mary Devlin died 1863 | Wikipedia; EBSCO |
 | Taken out of school to mind his father on tour; learned the plays backstage; went on as Richard III in New York in 1851 when his father refused | History.com; Commonplace; Encyclopedia.com; The Chiseler |
+| 1851: his father told him "Go act it yourself"; Edwin went on in costumes made for his father ("swimming in the cloaks tailored for his father") | Drew University Richard III exhibition (omeka.drew.edu); Salt Lake Herald, 1893 (Utah Digital Newspapers) |
 | Winter Garden manager from 1862 | HistoryNet |
 | Julius Caesar Nov 25 1864, Winter Garden, Edwin Brutus, John Wilkes Mark Antony, Junius Cassius, mother in a box, Shakespeare statue fund, about 2,000 people, only joint appearance | Wikipedia (Winter Garden); IBDB; History News Network; American Heritage |
 | "Darling of the South" | American Heritage |
@@ -264,10 +283,15 @@ In the cold open the falling hat already shows the holly, so viewers know what t
 | Ford's Theatre collapse June 9 1893, 9:30 am, 22 killed; same hour as the funeral | NPS; Wikipedia; American Heritage |
 
 ## Small details added for the picture (unverifiable, too minor to matter)
-- Gas lamps hissing, steam across the boards (lighting is plausible for 1863-64; not documented).
-- His hat falling; "shaking" as he stands.
-- Edwin opening Badeau's letter in New York (where he read it is not recorded).
-- Voices and doors waking Robert (he said only that many people came to him with the news).
+- Gas lamps hissing, steam across the boards and around his boots (lighting is plausible for 1863-64; not documented).
+- The conductor's call: "Sleeping car for Washington! Berths for the night!" Invented words for an unnamed minor figure; the selling of berths at the car door is Robert's own account. Allowed under the rule Nick set on Dec 14 for Twistories ("We are allowed to take artistic liberty for small details like what I had for quotes").
+- Letting "a lady" and others go first (Robert's account says only that he was polite and stepped back); the jolt through his spine; clawing at the edge of the boards.
+- His hat tumbling into the dark (the Christmas giveaway hat); "shaking" as he stands.
+- The Harvard exam room: a long wooden table, one paper per subject (the room is not described anywhere; the sixteen subjects are sourced, their names are left out).
+- Edwin at seventeen: the dust and candle smoke in the wings.
+- Edwin breaking the seal on Badeau's letter.
+- Voices on the stairs, doors banging, the lamp in Robert's face (he said only that people came to him with the news).
+- "Steam on the platform" at the Garfield station; "one more platform" for Edwin's coffin (the body did go by train from New York to Boston).
 
 ## Points to confirm before the build
 - Lincoln laid diagonally across the bed at the Petersen house (widely stated; confirm).
