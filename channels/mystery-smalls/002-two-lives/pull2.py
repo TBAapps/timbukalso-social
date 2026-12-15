@@ -12,10 +12,12 @@ import difflib
 def norm(x): return ' '.join(x.lower().split())
 need = {n: norm(prompts.request(n)['input']['prompt']) for n in prompts.needed() if not os.path.exists(f'art/{n}.png')}
 KEY = norm(prompts.WRAP)[:60]; KEYZ = norm(prompts.WRAPZ)[:60]
+DONE = open('art/jobs.txt').read() if os.path.exists('art/jobs.txt') else ''
 got = []; fail = []
 for r in sorted(rows, key=lambda r: r.get('sent_at') or r.get('created_at') or ''):
     p = norm((r.get('json_input') or r.get('input') or {}).get('prompt', ''))
     if not (p.startswith(KEY) or p.startswith(KEYZ)) or not need: continue          # only this video's prompts
+    if r.get('request_id') in DONE: continue                                         # already downloaded once (kept or rejected)
     sc, n = max((difflib.SequenceMatcher(None, p, q).ratio(), n) for n, q in need.items())
     if sc < 0.93: continue
     out = r.get('json_output') or r.get('output') or {}

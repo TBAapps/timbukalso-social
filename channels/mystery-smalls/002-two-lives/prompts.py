@@ -26,7 +26,7 @@ TOK = {'LK': ('A1', MAN + ' (clean-shaven, tan zip jacket)'), 'FS': ('A1', MAN +
        'HEARSEX': ('HEARSE', 'the black hearse from the reference'), 'STUDIOX': ('STUDIO', 'the TV studio from the reference'),
        'SHOWX': ('SHOW', 'the archery stand from the reference'), 'HOSPX': ('HOSP', 'the hospital room from the reference'),
        'CZ': ('Z', 'the exact man from the reference sheet (blue hoodie, white cap worn backwards)')}
-WRAP = 'Same pencil cartoon style as the references, cream paper, full frame, no border, 1950s-60s America, natural poses, no letters or numbers anywhere. '
+WRAP = 'Same pencil cartoon style as the references, cream paper, full frame, no border, 1950s-60s America, natural poses, no letters or numbers anywhere. Only the people the scene names appear; extras look clearly different from the cast-sheet man. '
 WRAPZ = 'Same pencil cartoon style as the reference sheet, one figure only, plain cream background, full frame, no border, no text. '
 
 

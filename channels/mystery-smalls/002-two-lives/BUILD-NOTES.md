@@ -35,3 +35,18 @@
   o_wind (blank sky), o_rain (trees close behind, blue jeans). Fix: new master art/ref/cgboat.png (job
   01a277fa-e122-7080-bdc8-73fa573bb5a1), token CGBX; those scenes now say dark storm sky / open water / no land.
   LESSON: always say the sky and that there is no land in outdoor lake scenes; the model leaves backgrounds blank otherwise.
+- Dec 14, 11:35 pm: batch 2 submitted (redos o_cg o_along o_thanks o_wind o_rain + o_empty o_morning o_beached o_nobody ch_toast b_street b_rag b_regulars b_door b_walk b_case). Next to submit: b_hi onward.
+- Dec 14, 11:45 pm: batch 3 submitted (b_hi b_name b_job b_betty b_debonair b_joke b_orphan b_navy b_suitcase b_crowd b_six f_city f_hearse f_grin f_back f_licence). Batches 2 and 3 not yet pulled or viewed. Next to submit: f_fish onward.
+- Dec 14, 11:55 pm: batch 2 and part of batch 3 viewed. Good: o_cg o_along o_thanks o_wind o_rain (redos), o_empty o_beached
+  o_nobody ch_toast b_street b_rag b_case b_hi b_betty b_crowd. Rejected and scenes fixed in plan.py: o_morning (a fishing couple
+  was invented: now "no people at all"), b_door (the man in the doorway wore a hat; he is bare-headed everywhere else), b_walk (a
+  young bartender in a bow tie stood behind the bar, facing us, looking like Fritz: now "nobody behind the bar"), b_orphan (1950s
+  cars in a 1930s memory), b_regulars (night in the windows; every other bar shot has sunset). The s03 bartender, when seen from
+  behind, is a brown-haired man in a white shirt (b_hi). LESSON: say "no people" for empty landscapes; say who is NOT in a shot.
+  Still to pull from batch 3: b_name b_job b_debonair b_joke b_navy b_suitcase b_six f_city f_hearse f_grin f_back f_licence.
+- Dec 15, 12:05 am: rest of batch 3 viewed. Good: b_debonair b_navy b_job b_suitcase f_city f_grin f_hearse f_licence.
+  Rejected: b_name (a second Fritz was drawn as the bartender), b_joke and b_six (the customers were clones of him), f_back (a
+  couple was drawn lounging in the hearse). WRAP in prompts.py now ends "Only the people the scene names appear; extras look
+  clearly different from the cast-sheet man." LESSON: describe extras (bald, old, bearded...) or the model reuses his face.
+  Redo list for the next batch: o_morning b_regulars b_door b_walk b_orphan b_name b_joke b_six f_back.
+- Dec 15, 12:15 am: batch 4 submitted (redos o_morning b_regulars b_door b_walk b_name b_joke b_orphan b_six f_back + f_fish f_archery f_champ f_radio f_pole f_cars f_wave; the three archery/fish shots now put him in a plain white shirt, not bartender clothes). Next to submit: f_month onward.
