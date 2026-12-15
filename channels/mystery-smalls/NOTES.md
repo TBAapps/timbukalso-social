@@ -768,3 +768,8 @@
   to tell a story"; "in cleveland when? before or after the accident?"; gas line "from the motor?"; section 13 "written in a very
   confusing way"; four exact wording changes; "The rest is good". Done: script DRAFT 8. Re-read UPI 1965 for the brothers: they met
   him at the show; "Why sure"; boat owner: "Gas lines do not accidentally become disconnected."
+- Dec 14, 10:01 pm: Nick: "oooo yes go with decked out insted of upgraded"; brothers "looking at there dead brother? if not dead
+  then missing?"; "The fingerprinter were a match to Larry Bader"; "she met a man, they dated for a while and he asked her to marry
+  him, she said yes"; the divorce line in his words; "not long before the boating incident"; "didn't he say this about coming
+  home, not about going?" (sources split; coming-home version restored under his at-least-one-source rule); "before going to the
+  lake"; "the rest is good". Done: script DRAFT 9. Next: lock, then voice test of the cold open.

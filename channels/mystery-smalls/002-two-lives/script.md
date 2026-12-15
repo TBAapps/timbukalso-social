@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 8 (Dec 14 2026, 9:35 pm: Nick's notes on sections 7 to 15, with sections 10 and 11 retold; before that Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
+# Twistories 002: script, DRAFT 9 (Dec 14 2026, 10:05 pm: Nick's eight line notes; before that Nick's notes on sections 7 to 15, with sections 10 and 11 retold; before that Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -64,7 +64,7 @@ Omaha had never met anybody quite like him.
 
 One afternoon the regulars heard an engine outside, and went to the window. Parked at the kerb was a hearse. A real one, long and black. And climbing out from behind the wheel, grinning, was Fritz.
 
-He had bought it second-hand. He had upgraded the back, where the coffin was meant to go, with pillows, a coffee bar, and an incense burner. And when the city asked him what on earth it was for, he had it licensed as a hunting vehicle.
+He had bought it second-hand. He had decked out the back, where the coffin was meant to go, with pillows, a coffee bar, and an incense burner. And when the city asked him what on earth it was for, he had it licensed as a hunting vehicle.
 
 He kept Siamese fighting fish, and he played classical music, loudly. And he took up archery, he said, to strengthen his back. Five weeks later, he won the Nebraska state championship.
 
@@ -122,7 +122,7 @@ Fritz laughed. He told her she had the wrong man. His name was Johnson, and he h
 
 She did not laugh. She found a telephone, and called her family in Akron, Ohio.
 
-Two of Larry Bader's brothers got on a plane to Chicago. They went straight to the show, and found Fritz right there on the floor. For a long moment they just looked at him. Then they told him what they saw. They were looking at their brother.
+Two of Larry Bader's brothers got on a plane to Chicago. They went straight to the show, and found Fritz right there on the floor. For a long moment they just looked at him. Then they told him what they saw. They were looking at their dead brother.
 
 Fritz looked from one face to the other, but all he saw was two strangers. He told them he had never set foot in Akron in his life.
 
@@ -134,7 +134,7 @@ So he went down to a Chicago police station. An officer took his hand, pressed e
 
 Then the answer came back.
 
-The fingerprints were the same.
+The fingerprints were a match for Larry Bader.
 
 ## 8. LARRY
 
@@ -144,7 +144,7 @@ He was born Lawrence Bader in Akron, Ohio, in December 1926, the son of a dentis
 
 They were married in 1952. By the spring of 1957, Larry was thirty years old, a salesman of kitchen cookware, with three small children and a fourth on the way. He liked a beer, he liked to fish, and he was very good with a bow and arrow: good enough to win a tournament that drew archers from three states.
 
-On Wednesday the fifteenth of May, 1957, he told Mary Lou that he had business to see to in Cleveland. And afterwards, he might go out on the lake and fish.
+On Wednesday the fifteenth of May, 1957, he told Mary Lou that he had business to see to in Cleveland. And afterwards, he might go out on the lake and fish. She asked him to come straight home.
 
 That afternoon, he rented a small motorboat on the edge of Lake Erie.
 
@@ -172,13 +172,13 @@ Go back to that May of 1957. When Larry's boat washed up empty, Mary Lou Bader w
 
 For three years she waited, with no body and no word. Then, in 1960, a court declared her husband dead. His life insurance paid her almost forty thousand dollars, which is more than four hundred thousand in today's money. And every month, Social Security sent her a widow's cheque.
 
-She took off her wedding ring. And slowly, year by year, she built a life again. The children grew. She met someone. He asked her to marry him, and she said yes.
+She took off her wedding ring. And slowly, year by year, she built a life again. The children grew. She met a man. They dated for a while, and he asked her to marry him. She said yes.
 
 And then, in February 1965, the news reached her.
 
 Larry was alive. He was living in Nebraska, under another name. He had another wife, and he had other children.
 
-Now, Mary Lou was Catholic. In the eyes of her church she was not a widow any more. She was a married woman with a living husband, and she would not divorce him.
+Now, Mary Lou was Catholic. In the eyes of her church she was not a widow any more. She was a married woman with a living husband. In order to marry her new fiancé, she would have to divorce the husband who was now alive. But she would not get the divorce.
 
 So the wedding was off.
 
@@ -206,11 +206,13 @@ And now that there was a living man to ask questions about, people went back to 
 
 In May 1957, Larry Bader was deep in debt: about twenty thousand dollars, by most accounts, at a time when he earned ten thousand a year. And he had not paid his income taxes in five years.
 
-He had almost forty thousand dollars of life insurance. Not long before that Wednesday, he had raised the amount it would pay if he died in an accident.
+He had almost forty thousand dollars of life insurance. Not long before the boating incident, he had raised the amount it would pay if he died in an accident.
 
-When he told Mary Lou that he might go fishing, he had put it like this. "Maybe I will," he said. "Maybe I won't."
+Before he left the house that Wednesday, when Mary Lou asked him to come straight home, he had answered her.
 
-That Wednesday, before he ever went near the water, he stopped in Cleveland. He cashed a cheque for four hundred dollars, and he paid some bills. One of them was the premium on that life insurance.
+"Maybe I will," he said, "and maybe I won't."
+
+That Wednesday, before going to the lake, he stopped in Cleveland. He cashed a cheque for four hundred dollars, and he paid some bills. One of them was the premium on that life insurance.
 
 At the boat house, the owner told him there were storm warnings out. But Larry rented the boat anyway. He asked for one with lights, even though it would not be dark for hours. At half past four, he pushed off.
 
@@ -286,6 +288,15 @@ Tell me in the comments what you think happened out on that water. If you liked 
 - Section 3 opens with Nick's scene from the bartender's side, put into the past tense like the rest of the video; the
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
+
+## Draft 9 (Nick, 10:01 pm: "the rest is good")
+- "decked out" for the hearse. "They were looking at their dead brother." "The fingerprints were a match for Larry Bader."
+- "She met a man. They dated for a while, and he asked her to marry him. She said yes." (the dating is a small invented detail)
+- The divorce line, in his wording, lightly tidied. "Not long before the boating incident". "before going to the lake".
+- "Maybe I will, and maybe I won't": Nick: "didn't he say this about coming home, not about going?" The sources split. The UPI
+  story (Feb 1965) has it said about going fishing. The Life-derived retellings (Mental Floss, Wikipedia and others) have it as his
+  answer when she asked him to come straight home. Under Nick's 8:30 pm rule (in at least one source is enough) the coming-home
+  version is back, with "She asked him to come straight home" restored in section 8.
 
 ## Draft 8 (Nick, 9:25 pm: "The rest is good")
 - Brothers: "this feels rushed, add more detail and context here... did they come to the event? or was it a different room?"
