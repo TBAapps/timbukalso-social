@@ -57,7 +57,12 @@ working folder is still mystery-smalls). Handle: @WatchTwistories (to be confirm
 - Choose a case for its ending or its open question. Nick, Dec 13: "we do not need a clean ending, we just need to explain
   truthfully where the case/sitaution stands currently upon research. just like every other creator does". An unsolved or
   still-open case is fine; the video ends on exactly where things stand on the research date, and says that date.
-- Small invented physical details are allowed if too minor to matter. Never invent quotes, numbers, dates, names.
+- Small invented details are allowed if too minor to matter, and since Dec 14 that includes short spoken lines (Nick: "get
+  rid of that channel rule then. We are allowed to take artistic liberty for small details like what I had for quotes."). An
+  invented line is allowed when: the exchange really happened and its substance is on the record (a storm warning, a man asking
+  for a job); the speaker is a minor or unnamed figure; and nothing in the story turns on the exact words. Still never invented:
+  anything said by a victim, a suspect, a living named person or a family member about the case; any line the story's question
+  rests on; numbers, dates, names. Real quotes stay word for word. Every invented line is listed at the bottom of the script.
 - No narrator asides that tease what is being held back. Big moments get a scene. Build feeling for the people
   before the loss.
 - Target 12 to 20 minutes, longer only if it stays gripping.

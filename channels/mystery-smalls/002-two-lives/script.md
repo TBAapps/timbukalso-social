@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 2 (Dec 14 2026, 3:45 pm: Nick's notes on draft 1). Waiting for Nick.
+# Twistories 002: script, DRAFT 3 (Dec 14 2026, 8:20 pm: Nick's two spoken lines restored). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -13,7 +13,9 @@ About 2,450 words: roughly 16 to 17 minutes.
 
 A man sits alone in a small wooden boat, one hand on the motor, his eyes looking up cautiously toward the darkening sky. It was clear blue just an hour ago. Now he can see ominous, dark grey storm clouds forming quickly, and looking angrier every second.
 
-He sits on a lake so wide that he cannot see any shoreline from where he is. But in the distance, he sees a Coast Guard boat heading his way. He hears them cut their motor as they pull up beside him. A crewman shouts across that there is a big storm heading right this way, and he had better head in now.
+He sits on a lake so wide that he cannot see any shoreline from where he is. But in the distance, he sees a Coast Guard boat heading his way. He hears them cut their motor as they approach his boat.
+
+"There is a big storm heading right this way," the crewman shouts to the man. "You better head in now."
 
 The man thanks them for the heads up, and their boat takes off back toward shore.
 
@@ -47,7 +49,11 @@ A bartender pulled out his white rag and wiped down a spot along the bar top. A 
 
 He heard the door creak as it swung open, and looked up to see a man walk in. He had never seen this man before. Nobody in the bar had.
 
-The man walked slowly over to the bar and set down the one thing he was carrying: a suitcase. He introduced himself. His name was John Johnson, he said, but everybody called him Fritz. He was looking for work, and he wondered if they had any openings.
+The man walked slowly over to the bar and set down the one thing he was carrying: a suitcase. 
+
+"Hi, my name is Fritz," he said. "I was wondering if you have any job openings. I'm looking for work."
+
+His full name, he explained, was John Johnson. But everybody called him Fritz.
 
 The mysterious man did get the job.
 
@@ -238,10 +244,13 @@ Tell me in the comments what you think happened out on that water. If you liked 
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
 
+## Draft 3 (Nick, 8:15 pm)
+The crewman's line in section 1 and the stranger's line in section 3 are spoken again, in Nick's words. The rule against
+invented dialogue is replaced (see START-HERE.md).
+
 ## Where I need your eye
-1. The year in the cold open: in or out?
-2. Reported speech in sections 1 and 3: keep the rule, or use your quoted lines?
-3. Sections 4 to 6 still run about four minutes with no mystery in them. Fast enough?
+1. The year in the cold open: in or out? (Still out in this draft.)
+2. Sections 4 to 6 still run about four minutes with no mystery in them. Fast enough?
 
 ## Facts to re-check before this is locked (all from page summaries so far)
 - Every quote: the niece's question, "physical shock", "Maybe I will, and maybe I won't", "I just wish it wasn't true",
@@ -260,7 +269,10 @@ Tell me in the comments what you think happened out on that water. If you liked 
   age when they met; the month the fourth child was born; a hospital as the place he died.
 
 ## Invented details (too small to matter if wrong)
-Section 1 (Nick's): the sky; the crewman's words; the man thanking them; trying to head back; inches of water; looking
+INVENTED SPOKEN LINES: section 1, the crewman ("There is a big storm heading right this way. You better head in now."); section 3,
+the stranger ("Hi, my name is Fritz. I was wondering if you have any job openings. I'm looking for work."). Both stand for
+exchanges that happened; the words are ours.
+Section 1 (Nick's): the sky; the man thanking them; trying to head back; inches of water; looking
 behind him; reaching up. (The storm, the two warnings, the boat found five miles away the next morning are sourced. His
 going over the side is what was concluded, and section 8 says so.)
 Section 3: the bartender, his rag, the regulars, the creaking door (Nick's); "about thirty, quick with a joke"; remembering

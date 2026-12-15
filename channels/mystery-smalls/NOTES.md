@@ -730,3 +730,9 @@
   Waiting for his answer on both.
 - Style note for future scripts: Nick writes scenes from inside one person's senses (what he sees, hears, grips), with plain
   strong words ("angrier every second", "like a rag doll"). Write film scenes that way from the first draft.
+- Dec 14, 8:15 pm: Nick on the reported speech: "ok get rid of that channel rule then. We are allowed to take artistic liberty for
+  small details like what I had for quotes." RULE CHANGED in START-HERE.md: short invented spoken lines are allowed for small
+  exchanges that really happened, from minor or unnamed figures, where nothing turns on the words; never for victims, suspects,
+  living named people or family, and real quotes stay exact. Script DRAFT 3 has his two lines back. The skill's own text still
+  has the old wording (line 30-31); a change to it has been put to Nick as a review card.
+  Still waiting on: the year in the cold open; his notes on sections 4 to 15.
