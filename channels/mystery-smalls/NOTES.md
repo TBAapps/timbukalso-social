@@ -895,3 +895,6 @@ we can do every year from 1990 to 2012 and have tones of content!"
   reaction, even on a serious subject. Sketches 4 and 5 sent. Waiting.
 - Dec 15, 4:03 pm, Nick on 003 thumbnail: "I like that first one but no hand on head". Thumb 6 made (sketch 4 minus the hand) and
   sent at upload size. Title C still to confirm. Next: research gate for 003.
+- Dec 15, 4:37 pm, Nick: "Ok this is good. so how will we structure this one?" Thumbnail 6 approved; title C taken as agreed.
+  Twist layout draft 1 written to 003-boulder/twist-layout.md (provisional: research gate not done yet). Hook: cold open on the
+  1997 night with no names, then "this is not the case you are thinking of". Waiting on his view of the structure.

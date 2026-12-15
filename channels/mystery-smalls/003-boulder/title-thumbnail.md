@@ -49,3 +49,5 @@ Nick: "I like that first one but no hand on head".
 6. Sketch 4 with the raised hand and arm removed; nothing else changed. Job 01a27bbb-4796-7a92-87c1-985b0144f8ed.
    Files: thumbnails/thumb-6-connection-1920x1080.jpg (660 KB, upload size) and thumb-6-connection-raw.png.
 THUMBNAIL: 6, pending Nick's final yes. TITLE: still to confirm (leaning C).
+
+FINAL (Nick, 4:37 pm Dec 15: "Ok this is good."): thumbnail 6. Title taken as C unless he says otherwise.
