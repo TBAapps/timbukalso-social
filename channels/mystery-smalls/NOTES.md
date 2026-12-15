@@ -760,3 +760,11 @@
   he got it upgraded or uodated, or something, not fitted."; "Four years earlier, he had walked into new town with nothing but a
   suitcase."; remove "and had not moved since."; "He was looking at the face" gets "behind the bow". All four done: script DRAFT 7.
   Next: Nick's approval to lock, then the voice test of the cold open.
+- Dec 14, 9:25 pm: Nick's long notes on sections 7 to 15 (full list with his words at the bottom of script.md under "Draft 8"):
+  brothers scene "feels rushed... did they come to the event? or was it a different room?"; fingerprints passage "feels messy";
+  "make this conversational. so add in 'but' between the sentences. Go through it all and make it more conversational where
+  needed like this too"; the two doctors' findings "mean the same thing"; add the modern-day equivalent of the insurance; "what
+  hospital? did I miss something?"; sections 10 and 11 "all of this feels like its being rushed and more of a lecture than trying
+  to tell a story"; "in cleveland when? before or after the accident?"; gas line "from the motor?"; section 13 "written in a very
+  confusing way"; four exact wording changes; "The rest is good". Done: script DRAFT 8. Re-read UPI 1965 for the brothers: they met
+  him at the show; "Why sure"; boat owner: "Gas lines do not accidentally become disconnected."

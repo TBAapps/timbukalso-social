@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 7 (Dec 14 2026, 8:46 pm: Nick's four line notes on sections 4 to 6; Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
+# Twistories 002: script, DRAFT 8 (Dec 14 2026, 9:35 pm: Nick's notes on sections 7 to 15, with sections 10 and 11 retold; before that Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -54,7 +54,7 @@ The mysterious man did get the job.
 
 One of the bartenders there, Betty Augustine, never forgot her first look at him. He was, she said, "fascinating, debonair, well-dressed and not broke."
 
-Fritz was about thirty, quick with a joke, and in no hurry to talk about himself. When the regulars asked, he told them he had grown up in an orphanage in Boston. He had done thirteen years in the Navy, he said, and they had let him go with a bad back. He had no family. He had no home town to speak of. He had a suitcase.
+Fritz was about thirty, quick with a joke, and in no hurry to talk about himself. When the regulars asked, he told them he had grown up in an orphanage in Boston. He had done thirteen years in the Navy, he said, and they had let him go with a bad back. He had no family, and no home town to speak of. All he had was a suitcase.
 
 Within a few weeks, people were coming to that bar just to see the new man behind it. Fritz remembered what you drank. He remembered your wife's name. He could keep six conversations going at once, and make each person feel that theirs was the one he cared about.
 
@@ -66,7 +66,7 @@ One afternoon the regulars heard an engine outside, and went to the window. Park
 
 He had bought it second-hand. He had upgraded the back, where the coffin was meant to go, with pillows, a coffee bar, and an incense burner. And when the city asked him what on earth it was for, he had it licensed as a hunting vehicle.
 
-He kept Siamese fighting fish. He played classical music, loudly. And he took up archery, he said, to strengthen his back. Five weeks later, he won the Nebraska state championship.
+He kept Siamese fighting fish, and he played classical music, loudly. And he took up archery, he said, to strengthen his back. Five weeks later, he won the Nebraska state championship.
 
 In 1959 a local radio station, KBON, decided a man like that was wasted behind a bar, and gave him a microphone.
 
@@ -86,7 +86,7 @@ Her name was Nancy. She was twenty years old, a photographer's model, with a lit
 
 Then television came calling. Channel 7, KETV, made him its sports director.
 
-Now, every evening, the lights came up in a studio, a red light blinked on above a camera, and Fritz looked straight down the lens and smiled into thousands of living rooms. He had a wife. He had two children. He had a house, and a job that half the city would have swapped for.
+Now, every evening, the lights came up in a studio, a red light blinked on above a camera, and Fritz looked straight down the lens and smiled into thousands of living rooms. He had a wife, two children, a house, and a job that half the city would have swapped for.
 
 Four years earlier, he had walked into a new town with nothing but a suitcase.
 
@@ -96,7 +96,7 @@ In 1964, doctors found a tumour behind Fritz's left eye.
 
 It was cancer. They operated, and to get all of it, they had to take the eye.
 
-A few weeks later the red light blinked on again, and there he was, back in his chair, wearing a black patch. He made jokes about it. Omaha loved him more than ever.
+A few weeks later the red light blinked on again, and there he was, back in his chair, wearing a black patch. He made jokes about it, and Omaha loved him more than ever.
 
 And he still had the bow. He stood in his yard, drew the string back to his cheek, and found that losing an eye had not ruined his aim.
 
@@ -122,11 +122,15 @@ Fritz laughed. He told her she had the wrong man. His name was Johnson, and he h
 
 She did not laugh. She found a telephone, and called her family in Akron, Ohio.
 
-Two men got on a plane. When they walked into the room, they said they were his brothers. Fritz looked from one face to the other, and saw two strangers.
+Two of Larry Bader's brothers got on a plane to Chicago. They went straight to the show, and found Fritz right there on the floor. For a long moment they just looked at him. Then they told him what they saw. They were looking at their brother.
 
-But they would not let it go. So Fritz offered them a way to settle it. He had been in the Navy. So, they told him, had Larry Bader. And the Navy kept fingerprints.
+Fritz looked from one face to the other, but all he saw was two strangers. He told them he had never set foot in Akron in his life.
 
-He went down to a Chicago police station. An officer took his hand, pressed each finger into the ink, and rolled it across a card. Fritz wiped his hands, and went back to his hotel. The card went to the FBI.
+But the brothers were not going home on his word, and there was one way to settle it for good. Larry Bader had served in the Navy, which meant the Navy still had his fingerprints on file. So would Fritz let the police take his?
+
+"Why sure," he said.
+
+So he went down to a Chicago police station. An officer took his hand, pressed each finger into the ink, and rolled it across a card. Fritz wiped his hands, and went back to his hotel. The card went to the FBI.
 
 Then the answer came back.
 
@@ -138,7 +142,7 @@ So who was Larry Bader?
 
 He was born Lawrence Bader in Akron, Ohio, in December 1926, the son of a dentist. He spent two years in the Navy at the end of the war. He tried college for one semester, and there he met a girl called Mary Lou.
 
-They were married in 1952. By the spring of 1957, Larry was thirty years old, a salesman of kitchen cookware, with three small children and a fourth on the way. He liked a beer. He liked to fish. And he was very good with a bow and arrow: good enough to win a tournament that drew archers from three states.
+They were married in 1952. By the spring of 1957, Larry was thirty years old, a salesman of kitchen cookware, with three small children and a fourth on the way. He liked a beer, he liked to fish, and he was very good with a bow and arrow: good enough to win a tournament that drew archers from three states.
 
 On Wednesday the fifteenth of May, 1957, he told Mary Lou that he had business to see to in Cleveland. And afterwards, he might go out on the lake and fish.
 
@@ -148,15 +152,13 @@ The storm you saw at the beginning of this video was that storm. And what you sa
 
 Nobody saw it.
 
-What they had was a boat, washed up on the rocks at a beach the next morning, with a bent propeller and one oar gone. The Coast Guard said that nobody who went overboard in water like that could have lived. They searched that lake for two months. They never found him.
+What they had was a boat, washed up on the rocks at a beach the next morning, with a bent propeller and one oar gone. The Coast Guard said that nobody who went overboard in water like that could have lived. They searched that lake for two months, but they never found him.
 
 ## 9. THE DOOR
 
 Back in Omaha, Fritz hired a lawyer, and checked into a hospital. And for ten days, a team of doctors tried to get to the truth.
 
-They questioned him. They tested him. They watched him. And at the end of it, they reported that they could find no sign that he remembered a single day of Larry Bader's life.
-
-They could find no sign, either, that he was pretending.
+They questioned him. They tested him. They watched him. And at the end of it, they reported that he was not faking. As far as they could tell, he truly did not remember a single day of Larry Bader's life.
 
 Fritz himself described the moment the fingerprints came back.
 
@@ -166,15 +168,19 @@ Fritz himself described the moment the fingerprints came back.
 
 In Akron, another door had just been thrown open.
 
-When Larry disappeared, Mary Lou Bader was four months pregnant. She had the baby without him. She took off her wedding ring, and she raised four children by herself. In 1960, with no body and no word, a court declared her husband dead. His life insurance paid her almost forty thousand dollars. And every month, Social Security sent her a widow's cheque.
+Go back to that May of 1957. When Larry's boat washed up empty, Mary Lou Bader was four months pregnant, with three small children at home. A few months later, she had the baby without him.
 
-Slowly, she built a life again. She met someone. He asked her to marry him, and she said yes.
+For three years she waited, with no body and no word. Then, in 1960, a court declared her husband dead. His life insurance paid her almost forty thousand dollars, which is more than four hundred thousand in today's money. And every month, Social Security sent her a widow's cheque.
 
-Then one day the news reached her. Larry was alive. He was living in Nebraska, under another name, with another wife.
+She took off her wedding ring. And slowly, year by year, she built a life again. The children grew. She met someone. He asked her to marry him, and she said yes.
 
-Mary Lou was Catholic. In the eyes of her church, she now had a living husband, and she would not divorce him.
+And then, in February 1965, the news reached her.
 
-The wedding was off.
+Larry was alive. He was living in Nebraska, under another name. He had another wife, and he had other children.
+
+Now, Mary Lou was Catholic. In the eyes of her church she was not a widow any more. She was a married woman with a living husband, and she would not divorce him.
+
+So the wedding was off.
 
 She told her local newspaper that the news had hit her "like shellshock."
 
@@ -182,17 +188,17 @@ She told her local newspaper that the news had hit her "like shellshock."
 
 ## 11. THE BILL
 
-In Omaha, everything Fritz had built came apart in a matter of weeks.
+And in Omaha, the life Fritz had built was coming apart, one piece at a time.
 
-He had been married to Mary Lou the whole time. So in law, his marriage to Nancy had never existed. From his hospital bed, he announced that he and Nancy would have to live apart.
+Nancy went first. Fritz had been married to Mary Lou the whole time, which meant that in law, his marriage to Nancy had never existed. He was still in that hospital, in the middle of those ten days of tests, when he announced from his room that he and Nancy would have to live apart.
 
-The red light above the camera blinked on without him. The television station had let him go.
+When he walked out of the hospital, there was no job to go back to. The television station had let him go. That evening the red light blinked on above the camera, just like always, but it was somebody else smiling into it.
 
-The insurance company wanted its money back. So did Social Security.
+Then came the money. The insurance company wanted its forty thousand dollars back. Social Security wanted its money back too.
 
-And Fritz Johnson, who had once lived on top of a flagpole for a city that adored him, picked up a white rag, and went back to wiping down a bar.
+So Fritz did the one thing he knew he could always do. The man who had once lived on top of a flagpole, for a city that adored him, picked up a white rag, and went back to wiping down a bar top.
 
-He earned a hundred dollars a week. He sent fifty of it to Mary Lou, for the children, and twenty to Nancy. He lived on the rest, in a single room at the YMCA.
+He earned a hundred dollars a week. Every week he sent fifty of it to Mary Lou, for the children, and twenty to Nancy. And he lived on the thirty that was left, in a single room at the YMCA.
 
 ## 12. THAT WEDNESDAY
 
@@ -204,9 +210,9 @@ He had almost forty thousand dollars of life insurance. Not long before that Wed
 
 When he told Mary Lou that he might go fishing, he had put it like this. "Maybe I will," he said. "Maybe I won't."
 
-In Cleveland, he cashed a cheque for four hundred dollars. He paid some bills. One of them was the premium on that life insurance.
+That Wednesday, before he ever went near the water, he stopped in Cleveland. He cashed a cheque for four hundred dollars, and he paid some bills. One of them was the premium on that life insurance.
 
-At the boat house, the owner told him there were storm warnings out. Larry rented the boat anyway. He asked for one with lights, though it would not be dark for hours. At half past four, he pushed off.
+At the boat house, the owner told him there were storm warnings out. But Larry rented the boat anyway. He asked for one with lights, even though it would not be dark for hours. At half past four, he pushed off.
 
 And he walked down to the water carrying one thing.
 
@@ -214,23 +220,25 @@ A suitcase.
 
 Out on the lake, the Coast Guard warned him a second time.
 
-And in the boat on the rocks the next morning, still on board, was the life jacket. When the owner looked the boat over, he noticed something else. The gas line had been disconnected.
+And in the boat on the rocks the next morning, still on board, was the life jacket. When the owner looked the boat over, he noticed something else. The line that fed gas to the motor had been disconnected.
+
+"Gas lines," he said, "do not accidentally become disconnected."
 
 Four days later, eight hundred miles away, a bartender in Omaha heard a door creak, and looked up. And the stranger standing there was well-dressed, and not broke.
 
 ## 13. AND YET
 
-It looks like a plan. A man who is drowning in debt, with a life insurance policy, walks away, and lets a lake take the blame.
+Everything leading up to the accident looks like it was being planned. A man who is drowning in debt, with a life insurance policy, walks away, and lets a lake take the blame.
 
-But look at what he did next.
+But here is the problem with that. Look at what he did next.
 
 A man who is hiding does not go on the radio. He does not climb a flagpole in the middle of a city and wave at the cars. He does not sit under bright lights every evening and show his face to anybody who owns a television.
 
-He kept the bow. Of everything in Larry Bader's life, the one thing Fritz Johnson held on to was the one thing that put him in front of a crowd in Chicago.
+And think about the bow. Larry Bader was an archer. If you were hiding from your old life, archery is the first thing you would give up. Fritz took it up in front of everybody, and won a state championship. It was archery that put him in front of that crowd in Chicago.
 
-When his own brothers stood in front of him, he was the one who held out his hands for the ink.
+When the brothers asked for his fingerprints, he did not run, and he did not stall. He said, "Why sure."
 
-And when it had cost him his wife, his children, his job and his home, when there was nothing left to protect, he still said the same thing.
+And then there is what happened afterwards. He lost Nancy. He lost his job. He lost his home. By then he had nothing left to protect, and no reason left to lie. But he still told everybody the same thing.
 
 He did not remember.
 
@@ -246,7 +254,7 @@ By every account, it was quiet, and it was kind. Afterwards, Mary Lou said: "I a
 
 He never did. Or if he did, he never told a soul.
 
-The following year, the cancer came back. On the sixteenth of September, 1966, he died in Omaha. He was thirty-nine years old. It was nineteen months since a young woman had walked up to him at a trade show.
+The following year, the cancer came back. On the sixteenth of September, 1966, he died in Omaha. He was thirty-nine years old. It was nineteen months since a young woman had walked up to him at a trade show and revealed who he really was.
 
 His body was taken home to Akron, and buried in the Bader family plot.
 
@@ -254,11 +262,11 @@ The name on the stone is Lawrence Joseph Bader.
 
 ## 15. CLOSE
 
-So which was it?
+So what actually happened?
 
 A man who walked away from his whole life, and was so good at it that he fooled a team of doctors until the day he died? Or a man who really did go into that lake as one person, and come out of it as another?
 
-Only one person ever knew. And maybe not even him.
+Only one person ever knew, and to be honest, maybe he didn't even know either.
 
 Tell me in the comments what you think happened out on that water. If you liked this one, subscribe and turn on notifications so you can catch the next Twistory. I'm Charles. See you in the next one!
 
@@ -278,6 +286,24 @@ Tell me in the comments what you think happened out on that water. If you liked 
 - Section 3 opens with Nick's scene from the bartender's side, put into the past tense like the rest of the video; the
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
+
+## Draft 8 (Nick, 9:25 pm: "The rest is good")
+- Brothers: "this feels rushed, add more detail and context here... did they come to the event? or was it a different room?"
+  The 1965 UPI story says they met him at the show itself, he said he had never been in Akron, and when asked for his
+  fingerprints he said "Why sure" (real quote, now used in sections 7 and 13). Fingerprint passage rewritten ("this feels messy").
+- "They searched that lake for two months, but they never found him", and a pass through the whole script joining short
+  sentences the same way ("make it more conversational where needed").
+- The doctors: the two findings were "the same" to him, so it is now one statement: not faking, truly did not remember.
+- Insurance: "more than four hundred thousand in today's money" ($40,000 in 1960 is about eleven times that now).
+- "what hospital? did I miss something?": section 11 now points back to the hospital and the ten days of tests in section 9.
+- Sections 10 and 11 "rushed and more of a lecture": retold in order, from her side and then his, with joining lines.
+- The $400: "That Wednesday, before he ever went near the water, he stopped in Cleveland."
+- Gas line: "The line that fed gas to the motor", plus the boat owner's real words: "Gas lines do not accidentally become
+  disconnected." (UPI 1965. UPI says "the gas line on his boat"; "to the motor" is my plain description.)
+- Section 13 "very confusing": rewritten as three plain points (the bow, the fingerprints, nothing left to protect).
+- His wording for: "Everything leading up to the accident looks like it was being planned", "and revealed who he really was",
+  "So what actually happened?", "Only one person ever knew, and to be honest, maybe he didn't even know either."
+- Small invented details added: the brothers "looked at him for a long moment"; "That evening... somebody else smiling into it".
 
 ## Draft 7 (Nick, 8:44 pm)
 - "He had fitted out the back": "say in not out and also change it to say somthing like he got it upgraded or uodated, or
