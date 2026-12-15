@@ -72,3 +72,14 @@
   and the patch reference shows only the correct eye. Scenes at the show now say "at SHOWX" / "indoors".
   PATCH CHECK: after every pull, enlarge his face in each patch drawing; the patch must be on the right-hand side of the picture
   when he faces us (his own left eye).
+- Dec 15, 1:40 am: batch 8 submitted, all redos with the one-person references: e_patch q_stand q_face q_back q_suzanne q_notice q_close q_walkup q_pardon q_uncle q_laugh q_wrong q_stare q_stay q_sure l_photo. Not yet pulled. Next to submit after this: l_akron onward (66 drawings left after this batch).
+- Dec 15, 1:55 am: batch 8 viewed with faces enlarged (faces.py name:x:y ...). With one-person references the patch came out on
+  the correct eye in all but one. Good: l_photo q_sure q_stare q_wrong q_laugh q_uncle q_close q_walkup q_face q_suzanne e_patch
+  q_stand q_back. Rejected: q_pardon (he faced right, so the patch showed on the wrong eye: now he stands on the right facing
+  left), q_notice (the niece was already up on the platform before the shot where she walks up to him). q_stay has not come back.
+  NOTE: read the patch side from an enlarged crop, never from the contact sheet; at sheet size it is easy to misjudge.
+- Dec 15, 2:05 am: batch 9 submitted: masters jetty (01a27810-b9f5-74b2-83a0-4469209b4456) and kitchen
+  (01a27810-b9f5-7a73-ad32-fd52cbbd6bd2) to be saved as art/ref/jetty.png and kitchen.png; redos q_notice q_pardon q_stay; and
+  l_akron l_navy l_college l_wedding l_cookware l_family l_archer l_court l_search. New tokens: JETTYX, KITX, BEACHX (=
+  art/ref/beach.png, a copy of o_beached), HOUSEX (= art/ref/house.png, a copy of g_house), ML1X (Mary Lou 1957, clothes said in
+  the scene). Next to submit once the masters are pushed: l_kitchen l_door l_livery l_prop onward.

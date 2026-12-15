@@ -10,7 +10,7 @@ RAW = 'https://raw.githubusercontent.com/TBAapps/timbukalso-social/main/channels
 R2 = RAW + 'mystery-smalls/002-two-lives/art/ref/'
 REF = {'A1': R2 + 'cast-a1.png', 'A2': R2 + 'cast-a2.png', 'B1': R2 + 'cast-b1.png', 'B2': R2 + 'cast-b2.png', 'BAR': R2 + 'bar.png', 'BOAT': R2 + 'boat.png',
        'HEARSE': R2 + 'hearse.png', 'STUDIO': R2 + 'studio.png', 'SHOW': R2 + 'show.png', 'HOSP': R2 + 'hosp.png', 'CGB': R2 + 'cgboat.png',
-       'MF': R2 + 'man-face.png', 'MJ': R2 + 'man-jacket.png', 'MS': R2 + 'man-suit.png', 'MB': R2 + 'man-barman.png', 'MPF': R2 + 'man-patch-face.png',
+       'JET': R2 + 'jetty.png', 'KIT': R2 + 'kitchen.png', 'BEA': R2 + 'beach.png', 'HOU': R2 + 'house.png', 'MF': R2 + 'man-face.png', 'MJ': R2 + 'man-jacket.png', 'MS': R2 + 'man-suit.png', 'MB': R2 + 'man-barman.png', 'MPF': R2 + 'man-patch-face.png',
        'MC': R2 + 'man-checked.png', 'MG': R2 + 'man-grey.png', 'MP': R2 + 'man-polo.png', 'ML57': R2 + 'marylou57.png', 'ML65': R2 + 'marylou65.png', 'NAN': R2 + 'nancy.png', 'SUZ': R2 + 'suzanne.png', 'AKR': R2 + 'akron.png',
        'BRO': R2 + 'brothers.png', 'BET': R2 + 'betty.png', 'OWN': R2 + 'owner.png', 'CRW': R2 + 'crew.png',
        'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
@@ -22,6 +22,8 @@ TOK = {'LK': ('MJ', MAN + ' (clean-shaven, tan zip jacket)'), 'FS': ('MS', MAN +
        'FP': ('MG', MAN + ' (' + PATCH + ', grey jacket, blue tie)'), 'FPX': ('MPF', MAN + ' (' + PATCH + ')'),
        'FA': ('MP', MAN + ' (' + PATCH + ', green polo shirt, tan trousers)'), 'FH': ('MPF', MAN + ' (' + PATCH + ', pale blue striped pyjamas)'),
        'FW': ('MPF', MAN + ' as a bartender (' + PATCH + ', black waistcoat, bow tie, rolled white sleeves)'),
+       'ML1X': ('ML57', 'the blonde woman from her reference'), 'JETTYX': ('JET', 'the boat-hire jetty from the reference'), 'KITX': ('KIT', 'the kitchen from the reference'),
+       'BEACHX': ('BEA', 'the rocky beach from the reference'), 'HOUSEX': ('HOU', 'the suburban house from the reference'),
        'ML1': ('ML57', 'the blonde woman in the yellow dress from her reference'), 'ML2': ('ML65', 'the blonde woman in the navy dress from her reference'),
        'NA': ('NAN', 'the dark-haired woman in the red dress from her reference'), 'SU': ('SUZ', 'the young woman in the teal coat and headband from her reference'),
        'AK': ('AKR', 'the stocky man in the brown coat, hat and round glasses from his reference'), 'BR': ('BRO', 'the two brothers in dark overcoats and grey hats from their reference'),

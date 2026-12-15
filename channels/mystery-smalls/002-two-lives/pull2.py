@@ -14,7 +14,7 @@ need = {n: norm(prompts.request(n)['input']['prompt']) for n in prompts.needed()
 KEY = norm(prompts.WRAP)[:60]; KEYZ = norm(prompts.WRAPZ)[:60]
 DONE = open('art/jobs.txt').read() if os.path.exists('art/jobs.txt') else ''
 got = []; fail = []
-for r in sorted(rows, key=lambda r: r.get('sent_at') or r.get('created_at') or ''):
+for r in sorted(rows, key=lambda r: r.get('sent_at') or r.get('created_at') or '', reverse=True):   # newest first, so a redo wins over an older try
     p = norm((r.get('json_input') or r.get('input') or {}).get('prompt', ''))
     if not (p.startswith(KEY) or p.startswith(KEYZ)) or not need: continue          # only this video's prompts
     if r.get('request_id') in DONE: continue                                         # already downloaded once (kept or rejected)
