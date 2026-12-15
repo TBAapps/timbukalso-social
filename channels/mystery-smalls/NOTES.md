@@ -756,3 +756,7 @@
 - Dec 14, 8:31 pm: Nick: "how long is a normal pause in the story? ... Just make the pause 2x the usual gap, not 2.5 seconds".
   Usual gap between voice pieces is 0.55 s (video.py GAP); section changes in video 1 were 0.9 to 1.5 s. Cold open pause before
   "The next morning" is now 1.1 s.
+- Dec 14, 8:44 pm: Nick's script notes: "'He had fitted out the back' - say in not out and also change it to say somthing like
+  he got it upgraded or uodated, or something, not fitted."; "Four years earlier, he had walked into new town with nothing but a
+  suitcase."; remove "and had not moved since."; "He was looking at the face" gets "behind the bow". All four done: script DRAFT 7.
+  Next: Nick's approval to lock, then the voice test of the cold open.

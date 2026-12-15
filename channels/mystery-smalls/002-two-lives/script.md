@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 6 (Dec 14 2026, 8:35 pm: Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
+# Twistories 002: script, DRAFT 7 (Dec 14 2026, 8:46 pm: Nick's four line notes on sections 4 to 6; Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -64,7 +64,7 @@ Omaha had never met anybody quite like him.
 
 One afternoon the regulars heard an engine outside, and went to the window. Parked at the kerb was a hearse. A real one, long and black. And climbing out from behind the wheel, grinning, was Fritz.
 
-He had bought it second-hand. He had fitted out the back, where the coffin was meant to go, with pillows, a coffee bar, and an incense burner. And when the city asked him what on earth it was for, he had it licensed as a hunting vehicle.
+He had bought it second-hand. He had upgraded the back, where the coffin was meant to go, with pillows, a coffee bar, and an incense burner. And when the city asked him what on earth it was for, he had it licensed as a hunting vehicle.
 
 He kept Siamese fighting fish. He played classical music, loudly. And he took up archery, he said, to strengthen his back. Five weeks later, he won the Nebraska state championship.
 
@@ -88,7 +88,7 @@ Then television came calling. Channel 7, KETV, made him its sports director.
 
 Now, every evening, the lights came up in a studio, a red light blinked on above a camera, and Fritz looked straight down the lens and smiled into thousands of living rooms. He had a wife. He had two children. He had a house, and a job that half the city would have swapped for.
 
-Four years earlier, he had walked into town with one suitcase.
+Four years earlier, he had walked into a new town with nothing but a suitcase.
 
 ## 6. THE EYE
 
@@ -108,7 +108,7 @@ Chicago. The second of February, 1965.
 
 Fritz stood on the show floor with a bow in his hand and a small crowd around him, doing what he did best.
 
-At the edge of that crowd, one man had stopped to watch, and had not moved since. He was not looking at the bow. He was looking at the face. After a while, he walked away.
+At the edge of that crowd, one man had stopped to watch. He was not looking at the bow. He was looking at the face behind the bow. After a while, he walked away.
 
 When he came back, he had a young woman with him. She was twenty-one. Her name was Suzanne Peika.
 
@@ -278,6 +278,13 @@ Tell me in the comments what you think happened out on that water. If you liked 
 - Section 3 opens with Nick's scene from the bartender's side, put into the past tense like the rest of the video; the
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
+
+## Draft 7 (Nick, 8:44 pm)
+- "He had fitted out the back": "say in not out and also change it to say somthing like he got it upgraded or uodated, or
+  something, not fitted." Now: "He had upgraded the back".
+- "Four years earlier, he had walked into a new town with nothing but a suitcase." (his wording, with "a" added).
+- Removed "and had not moved since."
+- "He was looking at the face behind the bow."
 
 ## Sourcing decision (Nick, 8:30 pm)
 "the suitcase and niece and lights are fine as we have them, they are in at least one source so we ar egood". So these three stay
