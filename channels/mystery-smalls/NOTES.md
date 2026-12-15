@@ -779,3 +779,14 @@
   (9.6 s), with timestamps. Transcripts match the script word for word. Joined with a 1.1 s gap: 80 s. Sent to Nick as "Twistories
   002 cold open voice test.mp3" (no music; not kept in the repo). Waiting for his ear on the voice and the pause before recording
   the rest.
+- Dec 14, 10:17 pm: Nick: "the pause is good, we are ready to go on the art. Make sure to look at every art peirce and correct for
+  a unnatural images. I need you to have a sharp eye for quality assurance. Also make sure any panning or zoom-ins make sense on
+  the subject of the scene and zoom-outs can be a good mix-in too. don't make panning or zooming too quick, keep it subtle and
+  purposeful. I would like to get this right the first time if possible so do your best and reiterate when you know you need to
+  before it comes to me."
+  Done so far: 002-two-lives/narration.py (18 voice pieces), audio/*.mp3 + .json (Bill, 0.35; job ids in audio/jobs.txt), total
+  voice 1131 s = 18.85 min. check_audio.py: all texts match; two "silent word" flags (s04, s07a) are timing drift, the words are
+  there in the transcripts. Transcripts (wizper) match the script for all 18; "Twistories" is heard as "Twisteries", "Peika" as
+  "Pica". Next: plan.py (shots), cast sheets, master drawings per place, all drawings, camera, render.
+  Camera rule for 002 (from Nick's note): one slow move per shot, no quick push-ins; every move aims at the subject; mix of slow
+  push-ins and pull-backs.
