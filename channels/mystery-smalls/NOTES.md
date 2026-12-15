@@ -881,3 +881,8 @@ we can do every year from 1990 to 2012 and have tones of content!"
   link; John Ramsey still argues for one. Suggested one standalone video (JonBenet, with the 1997 break-in as the turn) instead
   of a year video. Flagged: both victims are children and the second crime is a sexual assault, so ads may be limited even with
   no detail. Waiting for Nick's call.
+- Dec 15, 3:26 pm, Nick: "Ok yes we can do this one and tbh I am not monetized so the ad issues don't worry me, but could youtube
+  reduce the reach for its subject?" DECISION: the JonBenet video (with the 1997 Boulder break-in as the turn) is approved as a
+  standalone video. The channel is not monetized, so ad limits don't matter for now. Reach answer given: the thing that cuts
+  reach is an age restriction (signed-out and under-18 viewers can't watch), so keep title, thumbnail and narration free of
+  graphic or sexual description; mark "Not made for kids". Next: research gate for this video.
