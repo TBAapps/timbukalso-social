@@ -118,3 +118,28 @@ After
 
 ## Next
 Nick's notes on this, then the chronological baseline.
+
+## Second pass, Dec 14: UPI, February 10 1965 (read through a page summary)
+upi.com/Archives/1965/02/10/The-Strange-Case-of-John-Fritz-Johnson/3111570208794/  [UPI]
+Written the week of the identification. Where it differs from later retellings, prefer it.
+- May 15 1957; he was 30; wife "Marylou" four months pregnant; three children; home in West Hills; $17,000 mortgage; income
+  $10,000 a year; had not paid income taxes in five years; almost $40,000 life insurance, accidental-death cover recently raised.
+- Cleveland: to see about bad cheques he had been left with in his kitchen appliance business. "Maybe I will, maybe I won't" was
+  about going fishing.
+- Rocky River livery, proprietor Lawrence E. Cotleur, storm warnings, shoved off 4:30 pm. Storm about three hours later. Boat
+  found next morning on the rocks at Perkins Beach. Coast Guard: nobody could have survived. Cotleur found the gas line disconnected.
+- Declared dead by an Akron court in 1960; insurers paid; Social Security reduced because of the tax problem. She took off her ring.
+- Four days later: the Roundtable Bar, 19th and Harney, Omaha. Bartender Betty Augustine: "fascinating, debonair, well-dressed
+  and not broke."
+- Hearse with coffee bar, pillow, incense burner, licensed by the city as a "hunting vehicle". Flagpole "one solid month".
+  Archery "to strengthen his back muscles"; Nebraska state champion five weeks later. Boston orphanage; 13 years in the Navy.
+  Siamese fighting fish; a programme called "Good News of the Day".
+- 1961: married Nancy Zimmer, 20, divorced, a photographer's model; adopted her daughter; a son about 1963.
+- A Nebraska archery firm sent him to a sports show at McCormick Place, Chicago. A man from Akron saw him and called Bader's
+  brothers, who flew in. He said he had never been in Akron. Chicago police sent his prints to the FBI; they matched Navy prints.
+- Lawyer: a head tumour had recently been removed and his memory might be affected. In hospital for tests. Announced he and Nancy
+  would live apart for now.
+- Mary Lou: married in the Catholic church; her attorney said she "wants a father for these kids"; to the Akron Beacon Journal:
+  it hit her "like shellshock", "I haven't been able to think clearly since then."
+- Not in it: the suitcase, the lights, a second Coast Guard warning, the niece, the eye, the station names.
+Still unread: Life, March 5 1965 (Google Books refuses the fetch).

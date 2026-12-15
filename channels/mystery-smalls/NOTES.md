@@ -741,3 +741,7 @@
   scenes from inside the room; 8 to 14 keep the documentary voice and echo the opening (white rag, "carrying one thing", the door
   creaking). No new facts, no new invented spoken lines. About 2,800 words, 18 to 19 minutes. Sent for notes.
   Before lock: re-read every real quote at its source (the 1965 Life article still unread).
+- Dec 14, 8:20 pm: Nick: "ok yes take a look at that. also, how long is the intro as it is written now?" Answer: 300 words, about
+  1 minute 50 at Bill's measured pace (160 words a minute); his target was one minute. A 1:10 cut offered in chat.
+  Quote check: Life still unreadable, but found the UPI wire story of Feb 10 1965 and corrected the script against it (DRAFT 5;
+  list at the bottom of script.md and in research.md). The suitcase is still not confirmed in a 1965 source.
