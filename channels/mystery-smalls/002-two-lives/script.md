@@ -279,6 +279,11 @@ Tell me in the comments what you think happened out on that water. If you liked 
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
 
+## Sourcing decision (Nick, 8:30 pm)
+"the suitcase and niece and lights are fine as we have them, they are in at least one source so we ar egood". So these three stay
+as written, with no "by several accounts" hedge. They rest on the Life article as retold by Mental Floss, Discovery UK,
+Futility Closet and others (two or more each), not on the 1965 UPI story.
+
 ## Draft 6 (Nick, 8:28 pm)
 Nick took the shorter cold open and changed two lines: "Just as he twists his body around, another wave crashes into the side",
 and "He tumbles into the raging chaos of water." He also asked for "a good pause before the 'The next morning...' part. So that

@@ -750,3 +750,6 @@
   water."; "make sure there is a good pause before the 'The next morning...' part. So that we have a good separation of story
   there". Script is DRAFT 6: shorter cold open in, both lines changed, pause written as a split in the recording with a 2.5 s gap
   set in the build (video.py PAUSE). Next: his notes or approval on the rest of the script, and the suitcase source.
+- Dec 14, 8:30 pm: Nick: "the suitcase and niece and lights are fine as we have them, they are in at least one source so we ar
+  egood". Decision: those three stay as written, no hedge. Script draft 6 has no open sourcing items left. Next: Nick's approval to
+  lock the script, then the build (voice test first).
