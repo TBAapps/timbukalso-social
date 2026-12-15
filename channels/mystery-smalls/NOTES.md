@@ -838,3 +838,5 @@ suddenly appears between the seats sitting on just air. So let's get those align
 v4 sent with those four shots redrawn. Next once he signs off: Spanish captions, Shorts, TikTok copies.
 - Dec 15, 11:23 am, Nick: "can you give me both captions and the post doc?" Sent captions-en.srt, captions-es.srt and youtube-post.md
   (chapters re-timed to v4; Spanish title "El hombre que desapareció en la tormenta"). Next: Shorts and TikTok copies when he asks.
+- Dec 15, 11:32 am, Nick on the title: "ok since we used vanished in the last one I'm going to say Missing Man In The Storm".
+  Title is now "Missing Man In The Storm" (Spanish: "El hombre perdido en la tormenta"). File name and title card unchanged.

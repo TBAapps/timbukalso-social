@@ -27,6 +27,7 @@ Waiting on Nick.
 
 ## Round 2 (Nick, 2:26 pm Dec 14)
 TITLE CHOSEN: A, "The Man Who Vanished Into the Storm" ("Ok yes title 1 is good").
+TITLE CHANGED Dec 15 (Nick): "Missing Man In The Storm" ("since we used vanished in the last one"). The title card in the video ("Into the Storm") stays.
 Thumbnail, his idea: "a bottom-up view from under the water up to the surface, a darkend man body in the water floating down with
 a boat capsized on the surface and then make it look stormy if possible."
 4. Underwater, no Charles: capsized hull and oar on a stormy surface, lightning, light shafts, a plain black silhouette of a man

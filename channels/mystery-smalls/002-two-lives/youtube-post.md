@@ -1,12 +1,12 @@
-# Twistories 002 posting sheet: The Man Who Vanished Into the Storm
+# Twistories 002 posting sheet: Missing Man In The Storm
 
 Video file: "Twistories 002 The Man Who Vanished Into the Storm v4.mp4" (19:32). Captions: captions-en.srt (English), captions-es.srt (Spanish).
 Category: Entertainment. Made for kids: No. Nick posts it himself.
 
 ## Title
-The Man Who Vanished Into the Storm
+Missing Man In The Storm
 
-Nick's pick, Dec 14 ("Ok yes title 1 is good"). It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:56. The title card inside the video says "Into the Storm".
+Nick's pick, Dec 15 ("since we used vanished in the last one I'm going to say Missing Man In The Storm"); it replaces "The Man Who Vanished Into the Storm", which is still the name of the video file. It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:56. The title card inside the video says "Into the Storm".
 
 ## Thumbnail
 thumbnails/thumb-5-snorkel-1920x1080.jpg (Nick, Dec 14: "love the snorkel one").
@@ -56,7 +56,7 @@ Charles's closing lines end at 19:19. The end card runs 19:20 to 19:32: Charles 
 None (Nick, Dec 12: no call-to-action comment). Charles asks the question out loud at the end.
 
 ## Spanish (Subtitles > Add language > Spanish; upload captions-es.srt)
-Title: El hombre que desapareció en la tormenta
+Title: El hombre perdido en la tormenta
 
 Description:
 Un hombre alquila un pequeño bote en una tarde despejada. Viene una tormenta, y se lo advierten dos veces. A la mañana siguiente encuentran el bote varado en las rocas, a kilómetros de allí, sin nadie adentro.
