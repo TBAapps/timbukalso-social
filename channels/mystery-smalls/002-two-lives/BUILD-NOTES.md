@@ -93,3 +93,19 @@
   must be open water to the horizon), m_baby (modern wall unit and monitors), d_test (model returned no image). All four reworded
   in plan.py (patch man placed on the right, turned left). pull2 now skips failed jobs. sheet.py makes contact sheets by name.
   Batch 11 submitted: those four plus m_court m_cheque m_ring m_life m_date m_call m_paper m_church m_no m_dress m_reporter m_kids.
+- Dec 15, 3:00 am: batch 11 viewed. Accepted d_lawyer (v2) d_test (v2) m_shore (v2) m_baby (v2) m_court m_cheque m_ring m_life
+  m_date m_church m_no m_reporter m_kids. Rejected: m_call (pay phone and strangers in her hall), m_paper (printed "Daily News"
+  lettering), m_dress (left third of the picture blank). All three reworded in plan.py. Batch 12 submitted: those three plus n_frame
+  n_nancy n_apart n_out n_fired n_other n_letters n_insure n_barman n_post n_ymca w_board w_bills.
+- Dec 15, 3:15 am: batch 12 viewed (all patch faces checked on crops: correct). Accepted m_call (v2) m_paper (v2) m_dress (v2)
+  n_frame n_nancy n_apart n_out n_fired n_other n_barman n_post n_ymca w_bills. Rejected: n_letters (the word "official" readable
+  on an envelope), n_insure (one insurance man looked like the cast-sheet man), w_board (a stray portrait of an old man, scribble
+  signature). Reworded in plan.py. w_board2 must be drawn from the accepted w_board as its reference so the board matches.
+- Lesson: search_request_history must be called with limit 40 so the reply is saved to a file; with limit 18 it came back inline
+  (very heavy). Batch 13 (n_letters n_insure w_board w_tax w_policy w_maybe w_cleveland w_cash w_owner w_lights w_push w_walk
+  w_case w_jacket w_gas w_owner2) was downloaded by hand from that reply.
+- Dec 15, 3:35 am: batch 13 viewed. Accepted n_letters (v2) n_insure (v2) w_board (v2) w_tax w_policy w_maybe w_cash w_owner w_push
+  w_walk w_case w_jacket w_gas w_owner2. Rejected: w_cleveland (lettered newspaper stand), w_lights (hand on the motor, not the
+  lamp; two extra men). Reworded. New references: lawyer.png (left half of d_lawyer), board.png (= w_board); parlour.png and
+  porch.png to be made from z_room and z_town once accepted (tokens LAWX, BOARDX, PARLX, PORCHX). Closing scenes reworded so the
+  patch man sits on the right turned left.

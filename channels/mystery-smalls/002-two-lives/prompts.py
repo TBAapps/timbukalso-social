@@ -13,6 +13,7 @@ REF = {'A1': R2 + 'cast-a1.png', 'A2': R2 + 'cast-a2.png', 'B1': R2 + 'cast-b1.p
        'JET': R2 + 'jetty.png', 'KIT': R2 + 'kitchen.png', 'BEA': R2 + 'beach.png', 'HOU': R2 + 'house.png', 'MF': R2 + 'man-face.png', 'MJ': R2 + 'man-jacket.png', 'MS': R2 + 'man-suit.png', 'MB': R2 + 'man-barman.png', 'MPF': R2 + 'man-patch-face.png',
        'MC': R2 + 'man-checked.png', 'MG': R2 + 'man-grey.png', 'MP': R2 + 'man-polo.png', 'ML57': R2 + 'marylou57.png', 'ML65': R2 + 'marylou65.png', 'NAN': R2 + 'nancy.png', 'SUZ': R2 + 'suzanne.png', 'AKR': R2 + 'akron.png',
        'BRO': R2 + 'brothers.png', 'BET': R2 + 'betty.png', 'OWN': R2 + 'owner.png', 'CRW': R2 + 'crew.png',
+       'LAW': R2 + 'lawyer.png', 'PAR': R2 + 'parlour.png', 'POR': R2 + 'porch.png', 'BRD': R2 + 'board.png',
        'Z': RAW + 'small-histories/brand/charles/charles-pose-sheet-B-clean.png'}
 MAN = 'the cast-sheet man'
 PATCH = 'moustache, black eye patch on the same eye as in his reference'
@@ -31,6 +32,8 @@ TOK = {'LK': ('MJ', MAN + ' (clean-shaven, tan zip jacket)'), 'FS': ('MS', MAN +
        'CGBX': ('CGB', 'the white Coast Guard patrol boat from the reference'), 'BARX': ('BAR', 'the bar from the bar reference'), 'BOATX': ('BOAT', 'the wooden motorboat from the boat reference'),
        'HEARSEX': ('HEARSE', 'the black hearse from the reference'), 'STUDIOX': ('STUDIO', 'the TV studio from the reference'),
        'SHOWX': ('SHOW', 'the archery stand from the reference'), 'HOSPX': ('HOSP', 'the hospital room from the reference'),
+       'LAWX': ('LAW', 'the heavy-set lawyer in the three-piece suit from his reference'), 'PARLX': ('PAR', 'the sunlit parlour from the reference'),
+       'PORCHX': ('POR', 'the white clapboard building with the porch from the reference'), 'BOARDX': ('BRD', 'the cork board from the reference'),
        'CZ': ('Z', 'the exact man from the reference sheet (blue hoodie, white cap worn backwards)')}
 WRAP = 'Same pencil cartoon style as the references, cream paper, full frame, no border, 1950s-60s America, natural poses, no letters or numbers anywhere. Only the people the scene names appear; extras look clearly different from the cast-sheet man. '
 WRAPZ = 'Same pencil cartoon style as the reference sheet, one figure only, plain cream background, full frame, no border, no text. '
