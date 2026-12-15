@@ -61,3 +61,14 @@
   grandmother and a boy were invented in the doorway). Object-only scenes in plan.py now end "no people at all".
   LESSON: when cast sheet B1 is a reference, say that the other women on it are NOT present.
 - Dec 15, 1:00 am: batch 6 submitted (redos g_wedding g_house e_bow + e_patch e_yard e_train q_hall q_stand q_man q_face q_back q_suzanne q_notice q_close q_walkup q_pardon). Next to submit: q_uncle onward. 60 drawings are done and accepted so far; 113 to go including this batch.
+- Dec 15, 1:10 am: batch 7 submitted (q_uncle q_laugh q_wrong q_phone q_plane q_stare q_brothers q_strangers q_stay q_navyfile q_sure q_station q_ink q_fbi q_match l_photo). Batches 6 and 7 not yet pulled or viewed. Next to submit: l_akron onward.
+- Dec 15, 1:30 am: batches 6 and 7 viewed, faces enlarged to check the patch. Good: g_wedding g_house e_bow e_yard e_train q_hall
+  q_man q_phone q_plane q_brothers q_strangers q_navyfile q_ink q_station q_fbi q_match. Rejected (15): q_face q_close q_wrong
+  (drawn outdoors, not at the show), q_uncle q_sure (outdoors + a Mary Lou look-alike behind), q_notice q_walkup q_pardon q_laugh
+  (Mary Lou and Nancy look-alikes in the crowd: the whole cast sheet was the reference), q_suzanne q_back (squiggle writing on
+  signs), l_photo (a whole family in a living room), e_patch q_stand q_stare (patch on the wrong eye).
+  FIX: references are now ONE PERSON PER IMAGE (art/ref/marylou57, marylou65, nancy, suzanne, akron, brothers, betty, owner,
+  crew, man-face, man-jacket, man-suit, man-barman, man-patch-face, man-checked, man-grey, man-polo), so nobody else can leak in
+  and the patch reference shows only the correct eye. Scenes at the show now say "at SHOWX" / "indoors".
+  PATCH CHECK: after every pull, enlarge his face in each patch drawing; the patch must be on the right-hand side of the picture
+  when he faces us (his own left eye).
