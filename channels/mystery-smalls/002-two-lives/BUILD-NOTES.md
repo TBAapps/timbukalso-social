@@ -156,3 +156,11 @@
 - Dec 15: captions-es.srt made (es_text.py = one Spanish line per narrated sentence, captions_es.py times them to the English voice;
   335 cues, lines rebalanced when over 42 characters). youtube-post.md: chapter times, ad slots and end card redone from the v4
   timings (voice ends 19:19, end card 19:20 to 19:32); Spanish title and description added.
+- Dec 15, Shorts and TikTok: short.py (from 001) + narration_tiktok.py. `python3 short.py <1|2|3|full> [tiktok|sheet]`.
+  1 "the storm" 85 s = s01a + s01b, no hook. 2 "the question" 89 s = hook_short2 + s07a from "At the edge of that crowd".
+  3 "that Wednesday" 108 s = hook_short3 + s12a from "In May 1957" + s12b up to the gas line. Each has a " TikTok.mp4" copy
+  (end card "Twistories on YouTube"). full = "Twistories 002 full story TikTok.mp4", 5:43, 12 new chunks k01-k12 (868 words,
+  every sentence taken or shortened from the locked script; recorded "Twist Stories", timing text patched to "Twistories").
+  Camera: the window sits on each drawing's focus and drifts at 9 px a second at most (PAN); no sweeps. SFOC = Shorts-only
+  focus points; SFIT shows o_beached at 90% so the whole boat fits. Checks: wizper transcripts of all 14 new recordings match;
+  one frame per shot viewed for the condensed cut, 24 frames for each Short, stills from the finished files; -15.4 to -16.0 LUFS.

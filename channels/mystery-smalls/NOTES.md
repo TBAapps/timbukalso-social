@@ -840,3 +840,11 @@ v4 sent with those four shots redrawn. Next once he signs off: Spanish captions,
   (chapters re-timed to v4; Spanish title "El hombre que desapareció en la tormenta"). Next: Shorts and TikTok copies when he asks.
 - Dec 15, 11:32 am, Nick on the title: "ok since we used vanished in the last one I'm going to say Missing Man In The Storm".
   Title is now "Missing Man In The Storm" (Spanish: "El hombre perdido en la tormenta"). File name and title card unchanged.
+
+## Dec 15, 11:36 am: Shorts and TikToks for video 2
+Nick: "ok great! can you make 3 shorts and 3 tiktoks?" then "then make a condensed tik tok of the full story. but in these shorts
+and toks, do not pan fast, pan slower than the last video please".
+- RULE for Shorts and TikToks from now on: slow camera. The window stays on the subject and only drifts; no sweeps across a drawing.
+- Built and sent: three Shorts (the storm / the question / that Wednesday), a TikTok copy of each, and the condensed full story
+  for TikTok (5:43). Shorts 2 and 3 say the name Larry Bader; Short 2 shows he was found alive (flagged to Nick).
+- He posts them himself. Waiting for his notes.
