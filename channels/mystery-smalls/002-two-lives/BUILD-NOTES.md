@@ -144,3 +144,10 @@
   s02 re-recorded as "Twist Stories" (Bill turns "Twistories" into "Twisteries" however it is spelled); s12a re-recorded with the
   suitcase before "he pushed off". s04 split at "In 1959" (s04a/s04b) with a 0.8 s pause.
   LESSON: for a run of shots in one place, make ONE picture and edit it for each shot. Separate generations from a master drift.
+- Dec 15, v3 after Nick's notes on v2 (1:46 am): two intro shots had him on a side bench that is in no other drawing; the two
+  empty-boat drawings did not match; three legs in g_girl; a boat near the end with its front cut off; a hidden "Waldo".
+  Fixes: o_eyes and o_thanks are now edits of o_rain (same seat, same view). The top-down o_nobody and the close w_jacket are
+  dropped: those shots are straight cuts to a closer view of the ONE o_beached drawing (cutin tuples in plan.py). l_prop is an
+  edit of o_beached with the whole boat in frame. w_case mirrored (motor on the left). g_girl legs fixed. Easter egg: Charles
+  (Nick's own host; Waldo is someone else's character) hidden by the jukebox in b_crowd.
+  Note: check sheets must be made with `video.py ends`; my one-off inline renderer gave wrong frames.

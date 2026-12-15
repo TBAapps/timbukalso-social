@@ -822,3 +822,11 @@ v2 (19:32, -15.8 LUFS) sent: all of these changed (details in 002-two-lives/BUIL
 it says pika but did not ask for a change; the family's own pronunciation is not known).
 RULE added: a run of shots in one place is ONE picture edited per shot, never separate drawings. Spell words for Bill by sound
 when he gets them wrong ("beau" for an archery bow, "Twist Stories" for Twistories) and keep the real spelling in captions.
+
+## Dec 15, 1:46 am: Nick's notes on video 2 v2, and v3
+Nick: "There are 2 shots of the boat in the intro where he is sitting on a side bench that inst there in any other images."
+"The empty boat next morning has 2 boat art scenes that are not consistent in its placement." "Is there any way we can add a
+'where's Waldo' Wildo character as an Easter egg in one of the bar scenes or is that not allowed?" "He has 3 legs when he's
+bending down with his adopted daughter." "A boat scene at the end has the front end cut off".
+v3 sent with all of these changed. Easter egg is Charles hidden in the packed-bar crowd (not Waldo, who is a protected character).
+Idea to keep if Nick likes it: hide Charles once in every video.
