@@ -22,7 +22,7 @@ WY0, WH = 400, 980                                                            # 
 # name: (hook line or None, [(sentence start, end) in the hook recording], [(time, hook drawing)], heading (2 lines),
 #        [(voice chunk, first phrase or None, phrase it stops before or None)], output file)
 SHORTS = {
- '1': (None, [], ('A storm was coming.', 'He stayed out.'), [('s01a', None, None), ('s01b', None, None)], 'Twistories 002 short 1 the storm.mp4'),
+ '1': (None, [], ('Never stay out', 'in a storm'), [('s01a', None, None), ('s01b', None, None)], 'Twistories 002 short 1 the storm.mp4'),
  '2': (HOOKS['2'], [('In 1965', 'e_patch'), ('was giving an archery', 'q_stand')], ('A stranger asked him', 'one question'),
        [('s07a', 'At the edge of that crowd', None)], 'Twistories 002 short 2 the question.mp4'),
  '3': (HOOKS['3'], [('A man rented', 'o_boat'), ('The next morning', 'o_beached'), ('Years later', 'w_board')], ('The boat was empty.', 'Then they looked closer.'),

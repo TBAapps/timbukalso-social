@@ -848,3 +848,5 @@ and toks, do not pan fast, pan slower than the last video please".
 - Built and sent: three Shorts (the storm / the question / that Wednesday), a TikTok copy of each, and the condensed full story
   for TikTok (5:43). Shorts 2 and 3 say the name Larry Bader; Short 2 shows he was found alive (flagged to Nick).
 - He posts them himself. Waiting for his notes.
+- Dec 15, 12:23 pm, Nick: "The text at the top of the first short should say \"Never stay out in a storm\" The rest of teh shorts
+  are good." Short 1 and its TikTok copy re-rendered with that heading and sent. Shorts 2, 3 and the condensed cut approved as built.
