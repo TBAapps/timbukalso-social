@@ -753,3 +753,6 @@
 - Dec 14, 8:30 pm: Nick: "the suitcase and niece and lights are fine as we have them, they are in at least one source so we ar
   egood". Decision: those three stay as written, no hedge. Script draft 6 has no open sourcing items left. Next: Nick's approval to
   lock the script, then the build (voice test first).
+- Dec 14, 8:31 pm: Nick: "how long is a normal pause in the story? ... Just make the pause 2x the usual gap, not 2.5 seconds".
+  Usual gap between voice pieces is 0.55 s (video.py GAP); section changes in video 1 were 0.9 to 1.5 s. Cold open pause before
+  "The next morning" is now 1.1 s.

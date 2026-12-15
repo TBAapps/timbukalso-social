@@ -25,7 +25,7 @@ A big wave breaks over the bow. He looks behind him, to make sure he hasn't lost
 
 He tumbles into the raging chaos of water. He reaches up, hoping to find anything to get his hand on. There is nothing there for him.
 
-[LONG PAUSE: about 2.5 seconds of music only. The voice is recorded as two separate pieces, split here, so the gap is set in the build and not left to Bill.]
+[PAUSE: 1.1 seconds of music only, twice the usual 0.55 second gap between voice pieces (Nick, 8:31 pm). The voice is recorded as two separate pieces, split here, so the gap is set in the build and not left to Bill.]
 
 The next morning, the lake is calm and cool. The boat is lying washed up on a beach, miles away. There is nobody in it.
 
@@ -287,7 +287,7 @@ Futility Closet and others (two or more each), not on the 1965 UPI story.
 ## Draft 6 (Nick, 8:28 pm)
 Nick took the shorter cold open and changed two lines: "Just as he twists his body around, another wave crashes into the side",
 and "He tumbles into the raging chaos of water." He also asked for "a good pause before the 'The next morning...' part. So that
-we have a good separation of story there". Done as a split in the recording with a 2.5 second gap set in the build.
+we have a good separation of story there". Done as a split in the recording with the gap set in the build. Nick, 8:31 pm: "Just make the pause 2x the usual gap, not 2.5 seconds", so 1.1 seconds (usual gap 0.55).
 
 ## Draft 5: corrections from a 1965 source
 Found and read (through a page summary): UPI, "The Strange Case of John Fritz Johnson", February 10 1965, written the week it
