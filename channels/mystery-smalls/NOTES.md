@@ -886,3 +886,7 @@ we can do every year from 1990 to 2012 and have tones of content!"
   standalone video. The channel is not monetized, so ad limits don't matter for now. Reach answer given: the thing that cuts
   reach is an age restriction (signed-out and under-18 viewers can't watch), so keep title, thumbnail and narration free of
   graphic or sexual description; mark "Not made for kids". Next: research gate for this video.
+- Dec 15, 3:51 pm, Nick: "Ok yes lets do this asap since the show just cam eout and its all over the social medias. Lets look at a
+  title and then a thumbnail." (his two title ideas are quoted in 003-boulder/title-thumbnail.md). The show: Netflix's scripted
+  series "The Murder of JonBenet Ramsey", released Dec 10 2026. Folder 003-boulder started; title and thumbnail done BEFORE
+  research this time, at his request. Five titles and three thumbnail sketches sent. Waiting on his pick; research gate next.
