@@ -1,4 +1,4 @@
-# Twistories 002: script, DRAFT 5 (Dec 14 2026, 8:45 pm: corrected against the UPI wire story of February 10 1965). Waiting for Nick.
+# Twistories 002: script, DRAFT 6 (Dec 14 2026, 8:35 pm: Nick's shorter cold open with his two wording changes and the long pause; draft 5 corrections from the 1965 UPI story kept). Waiting for Nick.
 
 Title: The Man Who Vanished Into the Storm
 Thumbnail: 5 snorkel (thumbnails/thumb-5-snorkel-1920x1080.jpg)
@@ -11,29 +11,24 @@ About 2,800 words of narration: roughly 18 to 19 minutes. The cold open stays un
 
 ## 1. COLD OPEN
 
-A man sits alone in a small wooden boat, one hand on the motor, his eyes looking up cautiously toward the darkening sky. It was clear blue just an hour ago. Now he can see ominous, dark grey storm clouds forming quickly, and looking angrier every second.
+A man sits alone in a small wooden boat, one hand on the motor, his eyes on the darkening sky. It was clear blue just an hour ago. Now dark grey storm clouds are forming quickly, and looking angrier every second.
 
-He sits on a lake so wide that he cannot see any shoreline from where he is. But in the distance, he sees a Coast Guard boat heading his way. He hears them cut their motor as they approach his boat.
+In the distance, a Coast Guard boat is heading his way. They cut their motor as they approach.
 
-"There is a big storm heading right this way," the crewman shouts to the man. "You better head in now."
+"There is a big storm heading right this way," the crewman shouts. "You better head in now."
 
-The man thanks them for the heads up, and their boat takes off back toward shore.
+The man thanks them, and their boat takes off back toward shore. The man does not follow.
 
-The man does not follow.
+In just minutes the wind is whipping all around the boat. Then the rain pours down all at once. He grips both sides, as the waves toss him around like a rag doll.
 
-In just minutes the water starts to get choppier, and the wind starts whipping all around the boat. Then the rain, with no warning, starts to pour down all at once.
+A big wave breaks over the bow. He looks behind him, to make sure he hasn't lost anything out of the boat. Just as he twists his body around, another wave crashes into the side, and the boat rolls.
 
-The man grips both sides of the boat now, as the waves toss him around like a rag doll. He gets himself steadied, and starts trying to work his way back to safety.
+He tumbles into the raging chaos of water. He reaches up, hoping to find anything to get his hand on. There is nothing there for him.
 
-Then a big wave breaks over the bow, and fills the bottom of the boat with a few inches of water. He looks behind him, to make sure he hasn't lost anything out of the boat. And another wave crashes into the side, knocks him off balance, and causes the boat to roll.
-
-He tumbles into the dark, angry water below. He reaches up, hoping to find anything to get his hand on.
-
-There is nothing there for him.
-
-The storm rages.
+[LONG PAUSE: about 2.5 seconds of music only. The voice is recorded as two separate pieces, split here, so the gap is set in the build and not left to Bill.]
 
 The next morning, the lake is calm and cool. The boat is lying washed up on a beach, miles away. There is nobody in it.
+
 
 ## 2. CHANNEL SHOUTOUT
 
@@ -283,6 +278,11 @@ Tell me in the comments what you think happened out on that water. If you liked 
 - Section 3 opens with Nick's scene from the bartender's side, put into the past tense like the rest of the video; the
   stranger's words are reported, not quoted, for the same rule.
 - Sections 4 to 15: unchanged from draft 1.
+
+## Draft 6 (Nick, 8:28 pm)
+Nick took the shorter cold open and changed two lines: "Just as he twists his body around, another wave crashes into the side",
+and "He tumbles into the raging chaos of water." He also asked for "a good pause before the 'The next morning...' part. So that
+we have a good separation of story there". Done as a split in the recording with a 2.5 second gap set in the build.
 
 ## Draft 5: corrections from a 1965 source
 Found and read (through a page summary): UPI, "The Strange Case of John Fritz Johnson", February 10 1965, written the week it

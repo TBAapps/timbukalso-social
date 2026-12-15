@@ -745,3 +745,8 @@
   1 minute 50 at Bill's measured pace (160 words a minute); his target was one minute. A 1:10 cut offered in chat.
   Quote check: Life still unreadable, but found the UPI wire story of Feb 10 1965 and corrected the script against it (DRAFT 5;
   list at the bottom of script.md and in research.md). The suitcase is still not confirmed in a 1965 source.
+- Dec 14, 8:28 pm: Nick on the cold open (he is working from the shorter cut): "the boat. And another" becomes "...the boat. Just
+  as he twists his body around, another..."; "He tumbles into the dark, angry water." becomes "He tumbles into the raging choas of
+  water."; "make sure there is a good pause before the 'The next morning...' part. So that we have a good separation of story
+  there". Script is DRAFT 6: shorter cold open in, both lines changed, pause written as a split in the recording with a 2.5 s gap
+  set in the build (video.py PAUSE). Next: his notes or approval on the rest of the script, and the suitcase source.
