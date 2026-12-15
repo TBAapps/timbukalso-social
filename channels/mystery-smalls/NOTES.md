@@ -898,3 +898,9 @@ we can do every year from 1990 to 2012 and have tones of content!"
 - Dec 15, 4:37 pm, Nick: "Ok this is good. so how will we structure this one?" Thumbnail 6 approved; title C taken as agreed.
   Twist layout draft 1 written to 003-boulder/twist-layout.md (provisional: research gate not done yet). Hook: cold open on the
   1997 night with no names, then "this is not the case you are thinking of". Waiting on his view of the structure.
+- Dec 15, 4:53 pm, Nick: "Ok do some research, find as much little know details as possible to add in here, and then give me the
+  story board idea". Research pass 1 done (003-boulder/research.md, nine sources, three could not be opened) and storyboard idea
+  draft 1 written (003-boulder/storyboard.md). Best finds: the Ramseys had moved to Atlanta three months before the second
+  break-in; the palm print that "ruled out" the link was the second girl's own father's; police only looked at the link in
+  May 2000 after a newspaper story. Flag for Nick: one unverified report says the 1997 intruder wore a baseball cap backwards,
+  which is Charles's look on our thumbnail. Waiting on his view of the storyboard.
