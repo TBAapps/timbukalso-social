@@ -5,8 +5,8 @@ CUTIN = for a long shot split in two on the same drawing: the second half is a s
 MOVE = a change of move for a shot (in / out / left / right) made after looking at the drawing."""
 from plan import PLAN
 FOCUS = {
- 'o_boat': (.44, .48), 'o_eyes': (0.42, 0.42), 'o_sky': (.55, .40), 'o_cg': (.62, .50), 'o_along': (.60, .50), 'o_shout': (.50, .35), 'o_thanks': (0.45, 0.40),
- 'o_stay': (.48, .78), 'o_wind': (.40, .45), 'o_rain': (.42, .45), 'o_grip': (0.42, 0.45), 'o_bow': (0.50, 0.50), 'o_behind': (0.35, 0.42), 'o_roll': (0.62, 0.45),
+ 'o_boat': (0.26, 0.56), 'o_eyes': (0.42, 0.42), 'o_sky': (.55, .40), 'o_cg': (.62, .50), 'o_along': (0.40, 0.55), 'o_shout': (.50, .35), 'o_thanks': (0.45, 0.40),
+ 'o_stay': (0.50, 0.72), 'o_wind': (0.42, 0.45), 'o_rain': (.42, .45), 'o_grip': (0.42, 0.45), 'o_bow': (0.50, 0.50), 'o_behind': (0.35, 0.42), 'o_roll': (0.62, 0.45),
  'o_water': (.72, .35), 'o_hand': (.52, .40), 'o_empty': (.50, .55), 'o_morning': (.60, .55), 'o_beached': (0.48, 0.52), 'o_nobody': (0.50, 0.50),
  'ch_board': (.50, .45), 'title_card': (.50, .50), 'b_street': (.62, .50), 'b_rag': (.55, .55), 'b_regulars': (0.38, 0.42), 'b_door': (0.66, 0.42),
  'b_walk': (0.80, 0.40), 'b_case': (.42, .65), 'b_hi': (0.38, 0.52), 'b_name': (0.25, 0.50), 'b_job': (0.33, 0.45), 'b_betty': (0.24, 0.42), 'b_debonair': (.63, .45),

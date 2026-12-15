@@ -151,3 +151,5 @@
   edit of o_beached with the whole boat in frame. w_case mirrored (motor on the left). g_girl legs fixed. Easter egg: Charles
   (Nick's own host; Waldo is someone else's character) hidden by the jukebox in b_crowd.
   Note: check sheets must be made with `video.py ends`; my one-off inline renderer gave wrong frames.
+- Dec 15, v4 after Nick's note on v3 (10:53 am): he must sit on the MIDDLE seat in every boat shot; in the wind shot he sat on
+  air between the seats. o_boat and o_wind are now edits of o_rain; o_along and o_stay edited to move him to the middle seat.

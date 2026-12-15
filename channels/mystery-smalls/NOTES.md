@@ -830,3 +830,9 @@ Nick: "There are 2 shots of the boat in the intro where he is sitting on a side 
 bending down with his adopted daughter." "A boat scene at the end has the front end cut off".
 v3 sent with all of these changed. Easter egg is Charles hidden in the packed-bar crowd (not Waldo, who is a protected character).
 Idea to keep if Nick likes it: hide Charles once in every video.
+
+## Dec 15, 10:53 am: Nick on video 2 v3, and v4
+Nick: "Ok that all looks good except one last consistency issue. At the beginning, he is in the boat and the art places him in 2
+different spots back and forth ... Make sure he stay in the middle seat always ... in one scene were he is in the storm he
+suddenly appears between the seats sitting on just air. So let's get those aligned and then we are good to go".
+v4 sent with those four shots redrawn. Next once he signs off: Spanish captions, Shorts, TikTok copies.
