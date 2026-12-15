@@ -20,3 +20,18 @@
 
 ## Log
 - Dec 14, 10:45 pm: voice done; plan written; cast-a1, cast-b1, cast-b2 drawn (jobs 01a277f3-6c6e-7aa3-a32f-d84ffb645750, 01a277f3-6c6e-7840-b67b-ade7a9bf57b4, 01a277f3-6c6e-7063-89a8-9638a725b6a2). Submitted: cast-a2 (01a277f4-ebe6-7140-afc8-e35e98d8b194), cast-b1 redo with a younger 1965 Mary Lou (01a277f4-ec42-7c10-9f82-3eb4e5ca8899), masters bar (01a277f4-ec3d-7270-b638-7723834a08c4), boat (01a277f4-ec41-7043-9fc8-ed84b1c85b1c), hearse (01a277f4-ec3c-7351-be0b-6050b0d46537), studio (01a277f4-ec3f-7e40-a3a7-7c8071ec9546), show (01a277f4-ec43-79e1-9e80-105bdb940219), hosp (01a277f4-ec45-7310-90a0-ae30e59fe80f).
+- Dec 14, 11:10 pm: cast-a2 redrawn (01a277f6-d113-7a60-95d0-fd8ad6b300e7; patch now on the correct side; first try rejected:
+  patch on the wrong eye and two outfits merged). cast-b1 replaced by the redo. All masters viewed and good. Plan trimmed to 223
+  shots / 173 drawings. prompts.py shortened (each fal submit echoes every prompt back, which is heavy: keep prompts short).
+  HOW TO FETCH NOW: do not use wait_for_jobs for drawings (the result is long). Call fal search_request_history with
+  endpoint_ids ["google/nano-banana-2.1/edit"], limit 100, include_payloads true: the result is saved to a file; then
+  `python3 pull2.py <file>` downloads every finished drawing whose prompt matches a missing drawing of this video and writes
+  /tmp/art_sheet_<n>.jpg (6 per sheet). To submit: `python3 prompts.py batch 16` lists names and requests (they are typed into
+  fal submit_jobs by hand; pull2 tolerates tiny wording differences).
+  Batch 1 submitted (o_boat o_eyes o_sky o_cg o_along o_shout o_thanks o_stay o_wind o_rain o_grip o_bow o_behind o_roll o_water
+  o_hand). Next to submit: o_empty onward (`python3 prompts.py missing` shows what has no file yet).
+- Dec 14, 11:25 pm: batch 1 viewed. Good: o_boat o_eyes o_sky o_stay o_shout o_grip o_bow o_behind o_roll o_water o_hand.
+  Rejected (in art/rejected/): o_thanks, o_along, o_cg (three different Coast Guard boats, pale blank skies, a wooded shore),
+  o_wind (blank sky), o_rain (trees close behind, blue jeans). Fix: new master art/ref/cgboat.png (job
+  01a277fa-e122-7080-bdc8-73fa573bb5a1), token CGBX; those scenes now say dark storm sky / open water / no land.
+  LESSON: always say the sky and that there is no land in outdoor lake scenes; the model leaves backgrounds blank otherwise.
