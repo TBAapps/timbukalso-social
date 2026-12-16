@@ -912,3 +912,7 @@ we can do every year from 1990 to 2012 and have tones of content!"
 - Dec 15, 5:38 pm, Nick corrected my read of the 002 numbers (3 of the 11 views are his; 108 impressions since 2 pm with no
   clicks). He was right. Two replacement thumbnails made and sent (002 thumbs 6 and 7); title change suggested.
   LESSON for thumbnails: big capitals, big face, one circled thing, high contrast; check every thumbnail at 320 px before sending.
+- Dec 15, 5:59 pm, Nick: "Ok good enough to move forward" (storyboard accepted; cap detail left out; go to script).
+  Research pass 2 (CNN 2016, A&E key figures, A&E DNA piece Dec 9 2026, People quote) and SCRIPT DRAFT 1 written:
+  003-boulder/script.md, about 1,950 words, 12 to 13 minutes, no invented spoken lines, one real quote. Shoutout made shorter
+  and plainer for this subject. Still unread: Daily Camera 1997, full Sun interview. Sent to Nick for notes.
