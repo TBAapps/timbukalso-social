@@ -524,7 +524,7 @@
         "Cosmonaut",
         "Cosmic Power"
       ],
-      "used": null
+      "used": "2026-12-17"
     },
     {
       "id": 30,
@@ -542,7 +542,7 @@
         "Zero Explanation",
         "Golden Roller"
       ],
-      "used": null
+      "used": "2026-12-17"
     },
     {
       "id": 31,
@@ -560,7 +560,7 @@
         "Careful Wander",
         "New State"
       ],
-      "used": null
+      "used": "2026-12-18"
     },
     {
       "id": 32,
@@ -578,7 +578,7 @@
         "Second Chance",
         "Instrumental"
       ],
-      "used": null
+      "used": "2026-12-18"
     },
     {
       "id": 33,
@@ -596,7 +596,7 @@
         "Precious Pearl",
         "White Walls"
       ],
-      "used": null
+      "used": "2026-12-19"
     },
     {
       "id": 34,
@@ -614,7 +614,7 @@
         "Full Throttle",
         "Fickle Hustler"
       ],
-      "used": null
+      "used": "2026-12-19"
     },
     {
       "id": 35,
@@ -1831,6 +1831,78 @@
       "Stubborn Nomad",
       "Rusty Bike",
       "Raising Chaos"
+    ],
+    "44": [
+      "Dapper Vortex",
+      "Logical Thinking",
+      "Hocus Pocus",
+      "Windswept Cascade",
+      "Johnny Skedaddle",
+      "Punk Rocker"
+    ],
+    "45": [
+      "Golden Race",
+      "Campfire Story",
+      "Zero Explanation",
+      "Time Stopper",
+      "Cornelius",
+      "Hummingbird"
+    ],
+    "46": [
+      "Techno Bug",
+      "Funny Language",
+      "Susie Q",
+      "Touchdown",
+      "Root Cause",
+      "Scarlet Echo"
+    ],
+    "47": [
+      "Scarlet Echo",
+      "Getting Lost",
+      "Shining Moment",
+      "Stalemate",
+      "Dusty Trail",
+      "Forensic Evidence"
+    ],
+    "48": [
+      "Winter Magic",
+      "Extremespeed",
+      "Punk Rocker",
+      "Blue Ocean",
+      "Barn Burner",
+      "Copper Bullet"
+    ],
+    "49": [
+      "Feeling Fresh",
+      "Raising Chaos",
+      "Bold Talisman",
+      "Coconut Delight",
+      "Golden Roller",
+      "Conquest"
+    ],
+    "50": [
+      "Hoof Arted",
+      "Lazy Days",
+      "Face The Music",
+      "Howdy Neighbor",
+      "Rainy Sunday",
+      "Roman Brother"
+    ],
+    "51": [
+      "Junior Ranger",
+      "First Fiddle",
+      "Zamboni Ride",
+      "Dictionary Definition",
+      "Campfire Story",
+      "Swept Away"
+    ],
+    "52": [
+      "Far And Away",
+      "Professor Dan",
+      "Shark Attack",
+      "Funny Business",
+      "Morning Coffee",
+      "Battered Jubilee"
     ]
   }
 }

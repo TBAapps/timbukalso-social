@@ -449,10 +449,11 @@ def render_tier(topic, ranks, writer, show_names=True, lines=None):
     def art_path(n):  # "Auroral Platypal" / "Underworld Skimeow" use that form's art (Nick, Dec 6)
         if n.startswith('Auroral '): return 'auroral/A_' + n[8:]
         if n.startswith('Underworld '): return 'underworld/UW_' + n[11:]
+        if n.startswith('Christmas '): return 'Holidays/Christmas/game/' + n[10:].lower() + '-christmas'  # Nick, Dec 12
         return n
     art = {n: fit_art(load_clean(art_path(n)), 380) for _, n in items}
     small = {n: fit_art(load_clean(art_path(n)), SLOT - 16) for _, n in items}
-    label = lambda n: n if show_names else 'this one'
+    label = lambda n: (n[10:] if n.startswith('Christmas ') else n) if show_names else 'this one'  # plain names (Nick, Dec 12)
     pools = {}
     def pick(key, opts):  # no repeated line until every option has been used
         if not pools.get(key):
