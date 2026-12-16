@@ -963,3 +963,15 @@ counts winners, big channels skew it, and the publisher sells a tool. Use as dir
 CONSEQUENCES proposed to Nick: 003's title (11 words, "You", a question) and thumbnail words ("JONBENET CONNECTION?") go
 against it; my Dec 15 suggestion to put 1957 in the Bader title was wrong by this data; the year series should not carry
 "Top 3" or the year in the title, and can run 40 to 60 min. Waiting on his picks.
+
+## Dec 16, 4:08 pm: Nick asks if being 100% computer generated holds him back, and whether to voice it himself
+Nick: "do you think I get held back for being 100% computer generated? should I voice it myself? is there anything I should
+do differently?"
+Looked up where YouTube stands (Dec 2026): YouTube's help page says an AI label does not limit a video's audience. The July 16
+2026 "inauthentic content" clarification is about monetization of templated, mass-produced videos, not a ban on AI. But The
+Next Web (June 15 2026) and others report ranking now leans toward channels with a visible human, and faceless channels get
+caught either way. Retention figures for AI voices come from tool sellers' blogs, weak evidence.
+PRODUCER'S ADVICE given: yes, Nick should narrate. Test it on 003 (script not locked, nothing recorded yet): he records the
+cold open first, I time the pictures to his recording with a transcript. Keep the drawings. Compare average view duration
+against videos 1 and 2. Also: real person on the About page, real replies to comments. Waiting on his answer. Still waiting
+on: 003 title and thumbnail picks, script draft 2 notes.
