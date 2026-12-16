@@ -948,3 +948,18 @@ screen, hook line first, whole story with its ending in 60 to 75 s, captions ove
   script-draft1.md): about 2,850 words, 18 minutes, no invented speech, three short real quotes. New sourced details worked
   in: the letter's first line; John handing over the notepads himself; the friend who opened the basement door that morning
   without the light; the name plaque in Amy's dark room; "locking him in" (worded as the father's belief). Sent to Nick.
+
+## Dec 16, 2:48 pm: the 1of10 "Outlier Report 2026" (X article by richard_yts; Nick sent 20 screenshots, link itself unreadable)
+Study of 105,509 outlier videos (videos that beat their own channel's norm), Jan 1 to Nov 23 2026. It is correlation, it only
+counts winners, big channels skew it, and the publisher sells a tool. Use as direction, not law. What bears on Twistories:
+- Length: true crime and mystery did best at 45 to 60 min; 6 to 8 min is the worst length overall; past 20 min no penalty.
+- Titles: true crime best at 6 to 7 words. Statements beat questions (question mark -14%). Second person ("you") is the worst
+  point of view. A year in the title -19%, a number -11%. Ellipsis +21%. Negative tone +20%.
+- Thumbnails: a face makes no difference in true crime (0%). Shocked faces beat serious by 60% overall. No text beats text; if
+  text, ONE word (+42% over a phrase), questions do worst, text at the top, and it should say something the title does not.
+  Black, white or red lettering. Blur +30%, circle +4%, arrow +1%. Dark/black thumbnails rank last by main colour; cyan first.
+- Upload: 10 am to noon UTC (4 to 6 am Central) slightly ahead; likely who uploads then, not the hour.
+- Niches: History has the strongest breakouts; "Stories and Fiction" fell, blamed on a flood of AI-made story channels.
+CONSEQUENCES proposed to Nick: 003's title (11 words, "You", a question) and thumbnail words ("JONBENET CONNECTION?") go
+against it; my Dec 15 suggestion to put 1957 in the Bader title was wrong by this data; the year series should not carry
+"Top 3" or the year in the title, and can run 40 to 60 min. Waiting on his picks.
