@@ -928,3 +928,13 @@ drawing; theirs tell a whole famous story in about a minute, ours are teasers fo
 85 to 108 s. Proposed: Nick sends watch-time stats for our TikToks; I rebuild ONE (the storm) TikTok-native as a test: full
 screen, hook line first, whole story with its ending in 60 to 75 s, captions over the picture, a new picture every 2 to 3 s
 (cuts, not pans). Waiting on his answer. 003 script draft 1 is also still waiting for his notes.
+- Dec 15, 8:41 pm, Nick: "Ok I need to really figure out how to get reach and views on both youtube and tik tok. I only have 4 subs
+  on yt and its all my channels. I only have 52 and 12 views on yt. I only am getting a max of 100 views per video on tiktok
+  organically right now". GROWTH PLAN proposed (waiting for his yes):
+  1. Ride demand: get 003 (JonBenet) out by about Dec 19-20, ahead of the Dec 26 anniversary, while the Netflix series is new.
+  2. Short videos become complete one-minute stories in full-screen format, not teasers; three from 003 on the trending subject.
+  3. Test cut of the storm in that format, unpromoted, to compare.
+  4. Check every title and thumbnail at feed size; put the searched name first in titles.
+  5. Nick sends numbers after each post (YouTube: click rate, traffic sources, average view duration, 30-second retention;
+     Shorts: stayed-to-watch %; TikTok: average watch time, full-watch %), and we change one thing at a time.
+  Not doing: buying views or subscribers, sub-for-sub.
