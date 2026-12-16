@@ -938,3 +938,7 @@ screen, hook line first, whole story with its ending in 60 to 75 s, captions ove
   5. Nick sends numbers after each post (YouTube: click rate, traffic sources, average view duration, 30-second retention;
      Shorts: stayed-to-watch %; TikTok: average watch time, full-watch %), and we change one thing at a time.
   Not doing: buying views or subscribers, sub-for-sub.
+- Dec 15, 8:43 pm, Nick: "ok maybe we get to 10 videos on youtube and then see where we are. I just don't know how to make it go
+  better." DECISION: checkpoint at 10 long videos. Until then: keep making them, change one thing per video, keep a scoreboard
+  (click rate, average view duration, views at 48 hours, subs gained) so video 10 is a real comparison. Next step unchanged:
+  his notes on 003 script draft 1.
