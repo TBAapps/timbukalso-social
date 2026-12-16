@@ -916,3 +916,15 @@ we can do every year from 1990 to 2012 and have tones of content!"
   Research pass 2 (CNN 2016, A&E key figures, A&E DNA piece Dec 9 2026, People quote) and SCRIPT DRAFT 1 written:
   003-boulder/script.md, about 1,950 words, 12 to 13 minutes, no invented spoken lines, one real quote. Shoutout made shorter
   and plainer for this subject. Still unread: Daily Camera 1997, full Sun interview. Sent to Nick for notes.
+
+## Dec 15, 8:25 pm: TikTok comparison
+Nick sent screenshots of TikTok account aianimated101 (743 followers, 4,532 likes, every post 8.8K to 44K views; glossy
+full-screen 3D pictures, one caption word at a time, famous events) next to ours (54 followers, 101 likes; posts at 40 to 184
+views, the one promoted post at 3,942). Nick: "How is this account getting so much on tiktok while I'm barely getting anything
+except the one post I promoted?? Is it all promoted posts from them?"
+My read: can't tell promotion from a screenshot, but even views on every post with a 2% like rate looks more like a format
+that works than like ads. Differences: theirs fill the screen and move, ours sit in a paper frame with a heading and a still
+drawing; theirs tell a whole famous story in about a minute, ours are teasers for YouTube about lesser-known cases; ours are
+85 to 108 s. Proposed: Nick sends watch-time stats for our TikToks; I rebuild ONE (the storm) TikTok-native as a test: full
+screen, hook line first, whole story with its ending in 60 to 75 s, captions over the picture, a new picture every 2 to 3 s
+(cuts, not pans). Waiting on his answer. 003 script draft 1 is also still waiting for his notes.
