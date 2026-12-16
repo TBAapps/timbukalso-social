@@ -942,3 +942,9 @@ screen, hook line first, whole story with its ending in 60 to 75 s, captions ove
   better." DECISION: checkpoint at 10 long videos. Until then: keep making them, change one thing per video, keep a scoreboard
   (click rate, average view duration, views at 48 hours, subs gained) so video 10 is a real comparison. Next step unchanged:
   his notes on 003 script draft 1.
+- Dec 15, 8:52 pm, Nick on 003 script draft 1: "ok rewrite it all in a much more storytelling way. you already know what I mean.
+  PLease give this your best work". LESSON (same as 001: "We are telling a story. We are not lecturing"): draft 1 reported the
+  case in summary and lists; never send a first draft like that again. Draft 2 written as scenes (script.md; draft 1 kept as
+  script-draft1.md): about 2,850 words, 18 minutes, no invented speech, three short real quotes. New sourced details worked
+  in: the letter's first line; John handing over the notepads himself; the friend who opened the basement door that morning
+  without the light; the name plaque in Amy's dark room; "locking him in" (worded as the father's belief). Sent to Nick.
