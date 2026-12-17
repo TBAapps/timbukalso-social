@@ -975,3 +975,15 @@ PRODUCER'S ADVICE given: yes, Nick should narrate. Test it on 003 (script not lo
 cold open first, I time the pictures to his recording with a transcript. Keep the drawings. Compare average view duration
 against videos 1 and 2. Also: real person on the About page, real replies to comments. Waiting on his answer. Still waiting
 on: 003 title and thumbnail picks, script draft 2 notes.
+
+## Dec 16, 11:05 pm: Nick asks "Why cant we do animation like this?" (screen recording of an X post, cartoon boy moving through comic panels)
+The post's own reply says it was made with Kling 4.5, 45 seconds. Kling 4.5 Preview came out Dec 14 2026 and is on our fal
+account: kling/v4.5-preview/image-to-video, 3 to 45 s per clip, 1080p, $0.197 per second (Kling 4.0 $0.157, 4.0 Flash $0.094).
+TEST MADE: our own storm boat drawing (002 art/o_boat.png) animated for 8 s, about $1.60, fal job
+01a28265-16c8-7d02-b1ae-b8d9dd9f9868. Checked on a 12-frame sheet and enlarged crops: drawing style held, clouds roll in, water
+roughens, man turns his head to the storm, he stays on the middle seat, no extra objects. Sound stripped (no sound effects rule).
+Sent to Nick as "Twistories motion test storm boat.mp4" (not kept in repo).
+ANSWER GIVEN: we can; stills were my method, not a limit. Costs for a full 18 min video about $215 a single pass, more like
+$400 to $650 with retakes. Real risks: the model invents motion, so every clip must be checked against the facts; people can
+drift between clips; checking takes far longer than stills. PROPOSED for 003: animate from our own approved drawings (drawing
+first, then motion), start with the cold open and the key scenes, stills with slow moves for the rest. Waiting on Nick.
