@@ -994,3 +994,21 @@ DECISION: 003 (JonBenet) stays stills with slow moves, no Kling animation. Kling
 to reach for on a later video if Nick asks; I have not compared it against other video models.
 STILL WAITING ON NICK for 003: notes on script draft 2, title pick, thumbnail changes, and whether he records the cold open
 in his own voice as a test.
+
+## Dec 16, 11:18 to 11:39 pm: 003 goes long, and Nick sets the structure
+Nick (11:18): "What if you rewrite it to be in the 35-45min range? How would that go? How would we structure that? How would we
+make that intruigine?" I proposed a 40 min scene-by-scene telling of the Ramsey case with the second house as the payoff.
+Nick (11:39), his direction: "everyone knows the Jonbenet case from the Netflix show, so no one cares about rehearing the
+story, what we do is we explain the story but say if you already know it and don't want to hear it again, jump to x minute.
+Then we can still tell it generally. But we need to add small lesser known details, we need to explain all of the theory's and
+possibilities and maybe why they could be debunked. Then we need to tell the full story of the second case because people
+don't know about it and we need to really show how it tires to Jonbenet and how it plays into it debunks theories and also how
+it may actually not tie to Jonbenet"
+SO: my hour-by-hour Ramsey plan is dropped. New layout proposed (about 40 min): cold open at the second house; Charles with
+the shoutout and a plain "jump to X:XX" line (time filled in at lock, plus a chapter); the Ramsey story told generally with
+lesser-known details; the theories, each with what points to it and what cuts against it; the second case in full; what the
+second case does to each theory; why it may not be connected; where both stand; you be the detective.
+CARE POINTS told to Nick: theories about living family members are told as who claimed what, with the 2008 DA letter and the
+lawsuit result, never as our claim; no abuse detail; the second case can only be as full as its sources, so research pass 3
+comes first (Daily Camera Sept 1997, full father interview, and a source for every theory detail).
+Waiting on Nick to approve this layout.
