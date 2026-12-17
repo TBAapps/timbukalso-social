@@ -987,3 +987,10 @@ ANSWER GIVEN: we can; stills were my method, not a limit. Costs for a full 18 mi
 $400 to $650 with retakes. Real risks: the model invents motion, so every clip must be checked against the facts; people can
 drift between clips; checking takes far longer than stills. PROPOSED for 003: animate from our own approved drawings (drawing
 first, then motion), start with the cold open and the key scenes, stills with slow moves for the rest. Waiting on Nick.
+
+## Dec 16, 11:14 pm: Nick's decision on animation
+Nick: "Ok yes we don't want to use it for this, but it seems like the best animation option out right now"
+DECISION: 003 (JonBenet) stays stills with slow moves, no Kling animation. Kling 4.5 Preview is noted as the animation option
+to reach for on a later video if Nick asks; I have not compared it against other video models.
+STILL WAITING ON NICK for 003: notes on script draft 2, title pick, thumbnail changes, and whether he records the cold open
+in his own voice as a test.
