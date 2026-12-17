@@ -25,6 +25,9 @@ girl..."), not as a separate fact the narrator states.
 9. Cold open in the present tense; the rest of the video in the past tense.
 10. Never force a section to a length. Let it land where it is natural (cold open anywhere from 50 to 90 seconds).
 
+11. Natural spoken grammar beats correct grammar: "Her and her mom", not "She and her mom" (Nick: "that is how most people
+    would naturally say it even if it's grammatically wrong"). Do not correct his wording for grammar.
+
 ## Still in force
 "We are telling a story. We are not lecturing." No narrator teasing asides. No mid-video comment CTA. Real quotes word for
 word; no invented words for a victim, suspect, family member or living named person. Invented small details listed at the

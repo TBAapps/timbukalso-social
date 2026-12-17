@@ -1052,3 +1052,17 @@ DONE: channels/mystery-smalls/STYLE.md written: ten pointers drawn from his 002 
 and the 002 script before writing any script.
 ASKED NICK: his version leaves the dance studio out of the opening; is it held back as a reveal for the second-case section?
 NEXT: research pass 3, then the Ramsey section in this style as the next sample before the whole draft.
+
+## Dec 17, 12:32 am: Nick's answers, and research pass 3 done
+Nick: "Keep it as her and her mom since that is how most people would naturally say it even if it's grammatically wrong. And
+yes the dance studio just didn't fit her but will come later still. And you can change it to families who where in close
+proximity to the Ramseys if you need to but yes so research"
+DONE: "Her and her mom" restored; STYLE.md pointer 11 added (natural spoken grammar beats correct grammar; do not correct his
+wording). Opening now reads "families who were in close proximity to the Ramseys" because no source says the families knew
+each other. Dance studio held for the second-case section.
+RESEARCH PASS 3 written into 003-boulder/research.md: sources S16 to S25; new second-case details from the Daily Mail's Dec
+2026 interview with the father (business trip, alarm, about four hours, mace from the bedside drawer, the mother's
+description, the quilt, no sketch, Dance West's balcony and its owner never contacted, detectives Arndt and Trujillo on both
+cases); each theory with what points to it and what cuts against it; Dec 8 2026 police and DA statement.
+STILL UNREAD: Daily Camera originals; the Sun's "apartment above the neighbour's garage" piece (snippet only, unverified).
+NEXT: write the long draft in the STYLE.md voice. Asked Nick: whole draft at once, or the Ramsey and theories parts first.

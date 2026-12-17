@@ -67,3 +67,82 @@ the full U.S. Sun interview, the acandyrose.com archive page. Details known only
 Read the Daily Camera originals (1997 and May 2000) and the full Sun interview; settle age and time by attributing both;
 confirm the Dance West detail's first source; check whether any 2024-26 reporting adds to the 1997 case; get exact wording
 of the Aug 1 2000 police update.
+
+# Research pass 3 (Dec 17 2026, after Nick set the long structure)
+
+New sources:
+S16 Deseret News, Mar 20 2000, "Did an intruder kill JonBenet? Detective says the evidence doesn't point to parents"
+S17 CBS News, "Searching: The Stun Gun Theory" and "Searching: The Detective"
+S18 ABC News, "Det. Says Ramsey Photos Indicate Intruder"; CNN Larry King Live transcripts May 28 2001 (Smit) and Apr 28 2001
+    (Thomas with the Ramseys)
+S19 Deseret/AP, Apr 9 2000, "Mom wrote ransom note, ex-officer says"; Fox News interview with Steve Thomas
+S20 NPR, Jan 4 2019, and AP via Insurance Journal, Jan 8 2019: Burke Ramsey's CBS lawsuit settled
+S21 Biography.com on Burke Ramsey; Rolling Stone recaps of the 2016 CBS series; Burke Ramsey's complaint (Scribd summary)
+S22 Daily Mail (Luke Kenton), Dec 2026, as republished by NewsFinale Dec 8 2026; AOL/Soap Central summary of his interview
+S23 The U.S. Sun, Jan 2023 ("secret lair"), SEARCH SNIPPET ONLY: the relay page is gone. Treat as unverified until read.
+S24 Dec 2026 status: Boulder police and DA joint statement Dec 8 2026 (via Forbes Dec 14, IBTimes Dec 11, Fox Nov 2026)
+S25 A&E, Dec 9 2026, on the ransom note; Oxygen on the timeline of Dec 23 to 26 1996
+Still NOT read: the Daily Camera originals (Sept 16 1997, May 2000); the Daily Mail and Sun pieces first-hand.
+S22 and S23 are tabloids relaying the father: everything from them is told as "her father says".
+
+## The second case: new details
+- Her father was away on business (S22); he had left a day before (AOL summary of S22). S3 says out of the country.
+- The alarm was set at 11 pm. Her father believes it never sounded, so the man was already inside. (S22)
+- About four hours after that the man came into her bedroom, so about 3 am. (S22) This backs "a few hours later".
+- Her mother heard muffled sounds down the hall, took mace from her bedside drawer and went to look. (S22)
+- He left by a second-floor window after her mother confronted him. (S22, S1, S2)
+- He wore a mask and was dressed all in black. Her mother described a white man in his twenties, about 5 ft 7, blond, with an
+  angular face and a prominent jaw, who smelled strongly of cigarette smoke. (S22: this now sources the unverified line in
+  pass 1.)
+- Police believed they found a handprint inside, later found cigarette butts outside, and took a quilt. Her father says he was
+  never told what the quilt showed. (S22)
+- Her father says police would not make a composite sketch or show photos of local offenders, and the family saw photos only
+  after someone from the DA's office stepped in. He says officers revealed his daughter's identity at her school. (S22)
+- Detectives Linda Arndt and Thomas Trujillo worked on both cases; Arndt came off the Ramsey case in May 1997. (S22)
+- Dance West was on Pearl Street and had an observation balcony over the dance floor. Its owner, Lee Klinger, said in August
+  2000 that investigators had never contacted him. It closed in 2001. (S22) Her father thinks the man first saw her there.
+- A neighbour to the east told police two months later that someone had been living in a seldom-used apartment above their
+  garage. (S23, snippet only: UNVERIFIED)
+- Her father says he found about four other incidents in police reports and crime notices. (S22)
+- John Ramsey, 2022: "this second case fits." (S22)
+- Her father says Boulder police have not contacted him in almost 30 years. Police did not answer the Daily Mail. (S22)
+- Age: 14 in S22, 12 in the Sun pieces. Gap: S22 says about eight months; exactly it is 8 months and 19 days, "nearly nine".
+- NO source says the two families knew each other. Opening now says "in close proximity to the Ramseys" (Nick's wording).
+- CARE: every source calls this an assault. We say she was attacked in her bed and leave it there.
+
+## The theories: what points to each and what cuts against it
+INTRUDER (Lou Smit, hired by the DA Mar 1997, resigned Sept 1998):
+- For: basement window found open, debris in the window well disturbed, leaves and foam packing peanuts from the well found
+  inside, one pellet in the room where she was found, 60 feet away; a Hi-Tec boot print near her from a brand no family
+  member owned; a suitcase under the window with a mark like a shoe print; a metal bat outside with fibres matching the
+  basement carpet; two pairs of small marks he read as a stun gun; cord and tape that matched nothing in the house, with the
+  rest of the cord and the broken paintbrush end never found; unknown male DNA. (S16) He climbed through the window himself
+  to show it could be done. (S18, Rolling Stone)
+- Against: an unbroken spider web across part of the window (S16); police say the suitcase mark is not a shoe print (S16);
+  Dr Werner Spitz says the marks were not burns and came from something else, and the body was never exhumed to settle it
+  (S17); four fibres on the tape matched a coat Patsy Ramsey wore that night (S16).
+PATSY RAMSEY (Detective Steve Thomas, resigned Aug 1998, wrote a book):
+- For: the note was written on her pad with a pen from the house, and the pen was put back (S25); a practice draft (S25);
+  of 73 people whose writing was checked, she alone could not be ruled out, by his account (ABC via S19); the $118,000.
+- Against: the Colorado Bureau of Investigation result on her was inconclusive, not a match (Oxygen); Smit: similar writing
+  proves little (S17); the unknown male DNA; the DA's July 2008 letter clearing the family (S7). She died in 2006.
+BURKE RAMSEY, aged 9 (James Kolar's 2012 book; the CBS series of Sept 2016):
+- Claimed: a bowl of pineapple with his and Patsy's fingerprints, and a blow with a heavy object. (S21)
+- Against: police (1998) and the DA (1999, and a sworn statement in 2000) said he was not a suspect (S21); the 2008 DA letter;
+  he sued CBS for $750 million in Dec 2016 and the case was settled in Jan 2019, terms not disclosed (S20).
+- CARE: he is alive and has won settlements. We report that the claim was made on television, what the authorities had said,
+  and how the lawsuit ended. Nothing more. No behaviour claims from the book.
+OTHERS: John Mark Karr confessed in 2006 and DNA ruled him out (S7). 1999 grand jury voted to indict the parents; the DA did
+not sign; secret until 2013 (S7, S9).
+
+## Ramsey case: lesser-known details now sourced
+- The pen was returned to its usual place. (S25)
+- The note said to expect a call between 8 and 10 am; no call came. (Oxygen)
+- The 911 call was at 5:52 am. (Oxygen)
+- The family got home about 10 pm from a Christmas party. (Oxygen, citing Vanity Fair)
+- Smit kept working the case unpaid until he died in 2010, and his family carries on his list of leads. (S11, GMA)
+
+## Where it stands, December 2026
+- Dec 8 2026: Chief Steve Redfearn and DA Michael Dougherty issued a joint statement; evidence is being retested, and they are
+  consulting labs about genetic genealogy, warning that small, mixed samples could be used up. (S24)
+- Police have not said whether the renewed work covers the second case. (S22)
