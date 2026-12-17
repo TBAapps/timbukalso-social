@@ -1043,3 +1043,12 @@ Nick's own cold open (section 1). Present tense in the cold open, past tense aft
 see, full written sentences, tension that builds, end on an image. Not clipped fragments (draft 1) and not chatty gossip
 (draft 2). READ 002-two-lives/script.md BEFORE WRITING ANY SCRIPT SECTION.
 DONE: 003-boulder/opening-long-draft3.md, about 215 words. Waiting on Nick.
+
+## Dec 17, 12:29 am: Nick rewrites the 003 cold open himself and sets the style
+Nick: "Ok better but let me adjust some things and I need you to take these writing style pointers to write the rest of it and
+future stories better ok?" followed by his own cold open (saved word for word, lightly cleaned, as
+003-boulder/opening-long-draft4-nick.md).
+DONE: channels/mystery-smalls/STYLE.md written: ten pointers drawn from his 002 and 003 cold opens. STANDING: read STYLE.md
+and the 002 script before writing any script.
+ASKED NICK: his version leaves the dance studio out of the opening; is it held back as a reveal for the second-case section?
+NEXT: research pass 3, then the Ramsey section in this style as the next sample before the whole draft.
