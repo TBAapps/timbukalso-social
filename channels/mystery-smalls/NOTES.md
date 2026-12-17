@@ -1012,3 +1012,16 @@ CARE POINTS told to Nick: theories about living family members are told as who c
 lawsuit result, never as our claim; no abuse detail; the second case can only be as full as its sources, so research pass 3
 comes first (Daily Camera Sept 1997, full father interview, and a source for every theory detail).
 Waiting on Nick to approve this layout.
+
+## Dec 16, 11:51 pm: Nick on the opening of the long 003
+Nick: "Ok let's start with a quick disclaimer about it being a sensitive topic. So like 5 seconds in that maybe? Then let's fit
+the cold open i to 60 sec if possible, we can come back to it in more detail later, just need to grab the attention. It needs
+to be something that calls out the connection between the two girls in the first 10sec and then moves to that September
+night. ... we just have to really hammer home the connection because our title and thumbnail are going to hinge on that so
+rule 1 of the storyrighting is clearly assure the viewer that what they assumed from the title and thumbnail is truly what
+they are going to be getting."
+NEW STANDING RULE (Nick's "rule 1 of the story writing"): the first seconds of every video must confirm that the viewer is
+getting what the title and thumbnail promised.
+DONE: 003-boulder/opening-long-draft1.md, a 5 second disclaimer and a 150 word cold open; the connection (same dance studio,
+two miles, nine months) is in the first two sentences. Nick's layout taken as approved. NEXT: his notes on the opening, then
+research pass 3, then the full long draft.
