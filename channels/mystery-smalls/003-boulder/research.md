@@ -146,3 +146,53 @@ not sign; secret until 2013 (S7, S9).
 - Dec 8 2026: Chief Steve Redfearn and DA Michael Dougherty issued a joint statement; evidence is being retested, and they are
   consulting labs about genetic genealogy, warning that small, mixed samples could be used up. (S24)
 - Police have not said whether the renewed work covers the second case. (S22)
+
+# Research pass 3b (Dec 17 2026, 12:39 am: Nick asked about the spider web, the room, other ideas, and what else there is on the second girl)
+
+More sources: S26 Westword long pieces on the morning of Dec 26 and on the investigation; S27 A&E "case evidence" (Dec 2026);
+S28 Rolling Stone recap of the 2016 CBS series part two; S29 Denver Post Dec 26 2016 ("myths", "suspects cleared");
+S30 AOL/People and The Tab (Dec 14 2026) suspect round-ups; S31 The U.S. Sun Nov 16 2022 (mirror snippet); S32 Fox News Nov
+2022 (John Ramsey's letter to the governor); acandyrose index page snippet (Daily Camera Sept 16 1997 headline and first line).
+
+## The basement window and the spider web
+- Detectives said they found an undisturbed spider web across part of the window, and an entomologist told them it had been
+  there for some time. (S16) It can be seen in the police video of the scene. (Westword on Kolar's book)
+- The 2016 CBS team pointed to a cobweb in the corner of the window and had someone climb through a full-size copy. (S28)
+- A web had also formed on the grate over the window well. (Bustle, citing a newspaper)
+- John Ramsey said he had broken that window himself months earlier when he was locked out. (S27, Romper)
+- Smit's side: plants had been growing under the grate, which he read as the grate having been lifted (Rolling Stone on the
+  A&E special); a scuff mark on the wall under the window (S18); and he climbed in and out himself on film.
+
+## The room she was found in
+- A small windowless storage room in the basement that the family called the wine cellar. (S26, Oxygen)
+- The door was held shut by a wooden latch at the top of the frame. Officer Rick French, first on the scene, came to it and
+  walked away without opening it; he said later he was looking for the way a kidnapper got out, and a door latched from the
+  house side could not be it. (Wikipedia summary; Crime+Investigation UK)
+- Family friend Fleet White opened that door early in the morning, could not find the light switch, and did not go in. (S26)
+- About 1 pm John Ramsey, a few steps ahead of White, opened the door and turned on the light. (S26, S27)
+- A private investigator hired by the family's lawyers said it took him ten minutes of walking around just to find the room.
+  (S26)
+- In that room: one foam packing pellet from the window well, 60 feet from the window (S16); a Hi-Tec print in the mould on
+  the floor (S27); a palm print on the door (S27). She was wrapped in a white blanket. (CBS)
+- The handle on the cord came from the middle of a broken paintbrush; another piece was in Patsy's paint tray in the basement
+  (S27); the end piece was never found (S16).
+
+## Other people looked at (all cleared)
+- Bill McReynolds, a retired professor who played Santa at the Ramseys' party on Dec 23; named by the Ramseys; never charged;
+  died 2002. (S30, Oxygen)
+- Michael Helgoth, an electrician who died in Feb 1997; owned Hi-Tec boots and a stun gun; his DNA did not match. (S30, S1)
+- Gary Oliva: DNA did not match. (S30) LIVING. Chris Wolf: sued the Ramseys after they named him; dismissed 2003. LIVING.
+- John Mark Karr: false confession 2006, DNA did not match. (S7)
+- Denver Post 2016: authorities say McReynolds, Helgoth and Oliva were carefully investigated and have not been suspects for
+  years; all five people the Ramseys named in their book were cleared. (S29)
+- PLAN: name the two who have died and Karr; cover the rest as "others the family named", without names.
+
+## The second girl: what exists beyond that night
+- About her as a person, very little, and that is deliberate: her family has kept her name out for 29 years. We add nothing
+  that could identify her (no street, no father's occupation).
+- She took dance lessons at Dance West on Pearl Street (S31, S22); the 1997 Daily Camera wording is that she "had performed"
+  there. The Sun says both girls had performed at public events in Boulder. (S31)
+- Her father's long fight is the rest of the story: he hired investigator Pete Peterson, who worked it for about a year and
+  a half and went public in Sept 1999; a newspaper raised the link in May 2000; police looked and closed it in Sept 2000; CBS
+  told it in 2004; he spoke again in 2022 and Dec 2026; John Ramsey raised it in his 2022 letter to the governor (S32); he says
+  police have not contacted him in almost 30 years. (S22)

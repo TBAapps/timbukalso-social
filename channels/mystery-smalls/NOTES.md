@@ -1066,3 +1066,12 @@ description, the quilt, no sketch, Dance West's balcony and its owner never cont
 cases); each theory with what points to it and what cuts against it; Dec 8 2026 police and DA statement.
 STILL UNREAD: Daily Camera originals; the Sun's "apartment above the neighbour's garage" piece (snippet only, unverified).
 NEXT: write the long draft in the STYLE.md voice. Asked Nick: whole draft at once, or the Ramsey and theories parts first.
+
+## Dec 17, 12:39 am: Nick's four questions, research pass 3b
+Nick: "Ok good, what about spider webs in the basement window that here untouched? What about the details about the room she
+was found in? What about any other ideas? Is there anything else about this new girl or only that night quickly and then
+investigation after it?"
+DONE: pass 3b written into 003-boulder/research.md (spider web both sides; the wine cellar room: the wooden latch, the
+officer who walked away, the friend who could not find the light switch; other people looked at and cleared; what exists on
+the second girl). ANSWER GIVEN: little exists on her as a person, on purpose; the second-case part is the night told slowly
+plus her father's 29-year fight. Proposed telling that part through her father. Waiting on Nick, then the long draft.
