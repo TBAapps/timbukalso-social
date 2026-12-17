@@ -1025,3 +1025,11 @@ getting what the title and thumbnail promised.
 DONE: 003-boulder/opening-long-draft1.md, a 5 second disclaimer and a 150 word cold open; the connection (same dance studio,
 two miles, nine months) is in the first two sentences. Nick's layout taken as approved. NEXT: his notes on the opening, then
 research pass 3, then the full long draft.
+
+## Dec 16, 11:56 pm: Nick on the opening draft 1
+Nick: "Ok yes but tbh it's poorly written. Just honestly not good storytelling. There is not conversation to it. This has no
+feeling of someone sitting around a campfire or a tea time lounge telling this story. Don't force it to 60 sec, let's just say
+we try to get to anywhere from 50-90 seconds, wherever it lands in a natrual fulfilling way"
+LESSON (standing): the voice is a person telling a story out loud, campfire or tea-time lounge. Flowing spoken sentences
+joined with "so", "now", "and", not clipped written fragments. Never force a section to a time; let it land where it is
+natural. DONE: 003-boulder/opening-long-draft2.md, about 190 words, past tense. Waiting on Nick.
