@@ -1075,3 +1075,22 @@ DONE: pass 3b written into 003-boulder/research.md (spider web both sides; the w
 officer who walked away, the friend who could not find the light switch; other people looked at and cleared; what exists on
 the second girl). ANSWER GIVEN: little exists on her as a person, on purpose; the second-case part is the night told slowly
 plus her father's 29-year fight. Proposed telling that part through her father. Waiting on Nick, then the long draft.
+
+## Dec 17, 12:49 am: Nick asks for the whole long draft, in an explaining voice
+Nick: "Do we know if the spider webs stayed as they were even after smit tested going through? Hmm I think we can just tell
+the whole story after the intro in more of an explaining way instead of a movie way. But still keep good storytelling quality
+to it. Do not worry about time on this video. I don't care how long it is, I want quality info, good context and explanation.
+Don't be too flat and quick with details but also don't pad anything just to make it longer, keep everything natural feeling.
+Go ahead and write it and I'll read it tomorrow"
+STANDING for 003 (and a pointer for later long videos): after the cold open, Charles EXPLAINS the story in his own voice
+rather than staging it as scenes; warm, clear, in order, with context; no length target, no padding.
+SPIDER WEB: no reliable source says whether the web survived Smit's climb. Said so in the script and in the notes to Nick.
+DONE: 003-boulder/script-long-draft1.md. About 5,950 words, 38 to 40 minutes. 0 disclaimer, 1 Nick's cold open, 2 Charles and
+the skip line, 3 Christmas 1996, 4 the letter, 5 her mother (Steve Thomas), 6 her brother (handled as claim, official
+statements, settlement), 7 a stranger (Lou Smit, with the spider web and the rest of the case against), 8 other names,
+9 what officials decided, 10 back to September, 11 the second house, 12 what happened next and Dance West, 13 how it fits and
+what it would do to each theory, 14 why it may not fit and the palm print, 15 where both stand, 16 you be the detective.
+Five real quotes, one per source, none invented. Sources, invented details and open items are at the bottom of the file.
+Sent to Nick as "Twistories 003 long script draft 1.md". script.md (the 18 minute draft 2) is kept unchanged.
+NEXT: Nick's notes on the long draft. Still open with him: title and thumbnail in light of the outlier report; whether he
+records the narration himself; shoutout wording.
