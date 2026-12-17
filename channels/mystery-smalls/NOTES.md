@@ -1033,3 +1033,13 @@ we try to get to anywhere from 50-90 seconds, wherever it lands in a natrual ful
 LESSON (standing): the voice is a person telling a story out loud, campfire or tea-time lounge. Flowing spoken sentences
 joined with "so", "now", "and", not clipped written fragments. Never force a section to a time; let it land where it is
 natural. DONE: 003-boulder/opening-long-draft2.md, about 190 words, past tense. Waiting on Nick.
+
+## Dec 17, 12:00 am: Nick on opening draft 2
+Nick: "Ok no, I feel lik maybe you have lost all of the style from the last video? It's not storytelling like this draft. It's
+not gossiping. It's storytelling. I'm sorry for making you pivot more away from the style. Look at what I wrote for the intro
+of the last video. And apply that here"
+LESSON (standing, replaces the "so / now / and" note from 11:56 pm): the style model is the locked 002 script, above all
+Nick's own cold open (section 1). Present tense in the cold open, past tense after. One scene, a person doing things you can
+see, full written sentences, tension that builds, end on an image. Not clipped fragments (draft 1) and not chatty gossip
+(draft 2). READ 002-two-lives/script.md BEFORE WRITING ANY SCRIPT SECTION.
+DONE: 003-boulder/opening-long-draft3.md, about 215 words. Waiting on Nick.
