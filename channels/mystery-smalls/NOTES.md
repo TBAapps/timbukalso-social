@@ -1094,3 +1094,22 @@ Five real quotes, one per source, none invented. Sources, invented details and o
 Sent to Nick as "Twistories 003 long script draft 1.md". script.md (the 18 minute draft 2) is kept unchanged.
 NEXT: Nick's notes on the long draft. Still open with him: title and thumbnail in light of the outlier report; whether he
 records the narration himself; shoutout wording.
+
+## Dec 18, 1:33 am: Nick's notes on the long draft, sections 1 to 9 (he stopped at "Back to September")
+Nick: "Let's change 'movies while her dad is away, out of the country on a trip' to say 'movies while her dad is on a trip
+out of the country.'" / "Let's change 'This is the home of true stories of crime, mystery and strange disappearances, told
+with all of the twists and turns.' To say 'This is the very best channel for stories of true crime, mysteries and strange
+disappearances, told with all of the twists and turns.'" / on the Christmas dinner at the Whites': "is this true? Or were
+they at a Christmas party? I thought there were more people and a Santa impersonator? At least that's what the show made it
+seem like" / "also add in how much this would be in today's dollar equivalent" / "We need more context around what the bowl
+of pineapple is and what it means" / on the spider web lines: "Make this ... more clear about what 'it' you are talking
+about. People may get confused about thinking 'it' is the spider web not the window" / "Ok I'm stoping at the Back to
+September section because I'm sleepy. So fix all of what I shared so far and then I'll read it and give notes in the morning"
+DONE: 003-boulder/script-long-draft2.md with all six applied (list at the bottom of the file). Checked: the dinner at the
+Whites' on Dec 25 is right; the Santa party was Dec 23 at the Ramseys' own house; script now says so. $118,000 is about
+$250,000 today. Pineapple explained in section 5 with what gets in the way. About 6,300 words, 40 to 42 minutes.
+STANDING (shoutout wording from now on): "This is the very best channel for stories of true crime, mysteries and strange
+disappearances, told with all of the twists and turns."
+LESSON: when the story touches something a popular show has just depicted differently, say outright what really happened
+and when; and never leave an "it" that could point at two things.
+NEXT: Nick reads sections 10 to 16 and gives notes.
