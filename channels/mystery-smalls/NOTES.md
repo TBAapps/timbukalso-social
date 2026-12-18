@@ -1113,3 +1113,24 @@ disappearances, told with all of the twists and turns."
 LESSON: when the story touches something a popular show has just depicted differently, say outright what really happened
 and when; and never leave an "it" that could point at two things.
 NEXT: Nick reads sections 10 to 16 and gives notes.
+
+## Dec 18, 11:11 am to 12:50 pm: push fixed; Nick's last script notes; LONG SCRIPT APPROVED
+Push to GitHub had been refused (403) because Nick's GitHub connection was switched to the TortiPlaza account; he switched it
+back to tbaapps and the push went through at 11:20 am. If a push is refused again, ask him which account is connected.
+Nick (12:50 pm): "'Her father was away on a business trip, out of the country. So...' I thought we didnt know if it was
+business or not?" / on the name plaque: "need to add the context of why this comment matters. I can tell its because it
+means that the attacker my not have known her and just happened to learn her name by the plaque but it was dark so he may not
+have seen the plaque and truely knew her, but other people wont connect all of those dots on thei rown." / on the four other
+incidents: "I might have missed the 4 other cases here, did you talk about them earlier? if not, then we need to talk about
+them with better context and not allude to them as if we did already mention them" / last line of section 15: "lets write
+this in a way that is clearer and easier to understand. like police have not said wheter any of the new dna testing can be
+done on the evidemce from his daughters case at all" / "then its good"
+DONE: 003-boulder/script-long-draft3.md = APPROVED long script, about 6,600 words, 42 to 44 minutes. Business trip kept
+(sourced in pass 3, Daily Mail Dec 2026) and Nick told. Plaque explained. Four incidents given a proper first mention and a
+clear return. Last line reworded.
+LESSONS (standing): spell out why a detail matters, do not leave the viewer to connect the dots; when something is brought
+back later, re-introduce it in a few words, never "those" for a thing mentioned once in passing; plain wording over neat
+wording.
+NEXT GATE: narration. Open with Nick before recording: (1) does he narrate it himself or do we use Bill; (2) title and
+thumbnail in light of the outlier report; (3) shoutout is now his "very best channel" line. Then storyboard for about 43
+minutes of drawings (stills with slow moves), build, Shorts. Anniversary is Dec 26.
