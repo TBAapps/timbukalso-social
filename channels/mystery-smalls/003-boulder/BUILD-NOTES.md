@@ -62,3 +62,10 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
   0.98 s before it; any shot over 12 s is cut at a sentence start to a closer view of the same drawing; music loops; parts + join.
   Cards made in code: title_card ("The Second House / a true story"), card_note (the disclaimer), a_plaque_dark.
 - Voice: m0 (s00, s01, s02) re-recorded with "John Benay" and "nine fifty-five", split and checked (text matches).
+- Dec 18, about 5 pm: v1 RENDERED. "Twistories 003 The Second House v1.mp4": 38:07 (2287.3 s), 667 MB, 1080p30, -15.8 LUFS, peak -0.9 dB.
+  284 shots from 190 drawings, average shot 8.0 s. Section 5 (the theories) starts at exactly 9:55.0. Render: 8 parts, two at a time
+  in the background (`for i in 0 1 2 3; do python3 video.py part $i 8 _part$i.mp4; done` and the same for 4 to 7), about 50 minutes,
+  then `python3 video.py join 8`. Checked: one frame from every shot on contact sheets (fixed: disclaimer card cut off, "r:" showing
+  in three notes, a fraction sign the font draws badly, notes covering the officer's face in a_desc), frames at every part join,
+  the new opening recording transcribed (matches; the name comes back as "JonBenet").
+  Not checkable by me: how Bill says "JonBenét" (I cannot hear). Title and thumbnail are still to do (Nick: after the video).

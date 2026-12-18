@@ -1143,3 +1143,5 @@ after the video is down"
 - Voice recorded (20 chunks, 37.5 min). All 172 new drawings made; each one looked at enlarged; about 30 fixed or redrawn
   (lettering, a child's face showing, wrong counts, a look-alike face). Details and the working method: 003-boulder/BUILD-NOTES.md.
 - Next: render, check contact sheets, loudness and the 9:55 jump time, send v1 to Nick.
+- Dec 18, about 5 pm: video 3 v1 rendered and sent to Nick (38:07, "The Second House" on the title card; the jump time 9:55 is exact).
+  Waiting for his notes. After that: title and thumbnail, then captions, post text, Shorts and TikToks when he asks.
