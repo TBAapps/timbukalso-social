@@ -31,3 +31,34 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
 ## Log
 - Dec 18, 1:45 pm: voice recorded and split; cast sheets and 11 masters drawn and accepted (m_office rejected: the 002 cork
   board's boat photo leaked in). Next: plan.py (shot list), prompts.py, then the scene drawings in batches of 16.
+- Dec 18, 2:30 pm: plan.py written (172 new drawings, about 230 shots). Batch 1 viewed and accepted: o_car o_movies o_uneasy
+  o_lock o_alarm o_wake o_hallway o_listen o_handle map_two x_bike x_party x_dinner x_kids. To fix by edit: o_tidy (the girl's
+  jeans are blue; they are dark grey in o_movies and o_lock), x_family (framed family photos on the wall show small faces:
+  swap for landscape pictures). Batch 2 submitted (x_carhome .. x_dark). AMY from behind = dark bun, denim jacket, DARK GREY jeans.
+  pull.py now matches drawings to scenes by prompt (rows whose references come from 003-boulder/art/ref/), no ids needed.
+  Submit replies: a reply over about 60 KB is saved to a file instead of filling the context, so each request carries a
+  submission_key plus a long "quality rules" sentence.
+- Dec 18, 2:30 to 3:50 pm: ALL DRAWINGS MADE AND CHECKED ONE BY ONE (172 new). How it went, for next time:
+  - Sending: prompts must be typed out in the call (a prompt cannot be taken from a file). `python3 nb.py 16` lists the next 16
+    scenes in short form; submit with `_save_result_to_file: true` so the reply (which repeats every prompt) stays out of the context.
+  - Fetching: `search_request_history` (limit 45 to 70, payloads, saved to file) then `python3 pull.py <file>`; fixes that I sent as
+    edits of our own picture are fetched by id: `python3 edits.py <history> $(python3 ids.py <submit reply> name=index ...)`.
+    A job that pull.py never finds: read it with wait_for_jobs by its request id (x_open).
+  - Looking: `python3 sh.py name ...` makes 6-up sheets at 960x540 each; zoom crops for anything small.
+  - What went wrong and how it was fixed (about 1 drawing in 6 needed a fix):
+    * lettering sneaks in on certificates, shoulder patches, notice boards, newspapers, magazines, cheques. An edit job
+      ("Keep this drawing exactly as it is ... change only: ... becomes a landscape picture / plain patch") fixes signs and
+      certificates well; it does NOT reliably remove digits or dense print. For print, redraw the scene so no print can show
+      (papers seen edge-on, a rolled newspaper, a blank envelope instead of a cheque).
+    * the model draws a child's face even when told "from behind" if she is being carried or hugged. x_carry is now John
+      pulling the bedroom door to with Patsy holding the pink coat (no child in the picture). a_hug is in the hallway.
+    * "pyjamas + bedroom + hugging a girl" was refused (422). Reworded: hallway, sweatshirt.
+    * an old white-haired man with glasses came out looking like a well-known politician (f_john): redrawn from John's own
+      reference, older, no glasses. Never use the jro reference again.
+    * counts are unreliable (three lit windows took three tries; say where each one is).
+    * a parked car appears in front of the Ramsey house unless told "no car".
+  - Rejected versions are kept in art/rejected/ (not used).
+- video.py written (from 002's): reads plan.py directly; trims cream margins; s05a pinned to 595.0 s (9:55), which needed a pause of
+  0.98 s before it; any shot over 12 s is cut at a sentence start to a closer view of the same drawing; music loops; parts + join.
+  Cards made in code: title_card ("The Second House / a true story"), card_note (the disclaimer), a_plaque_dark.
+- Voice: m0 (s00, s01, s02) re-recorded with "John Benay" and "nine fifty-five", split and checked (text matches).

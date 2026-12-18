@@ -7,7 +7,6 @@ os.chdir(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, '.')
 from narration import SECTIONS
 TEXT = dict(SECTIONS); MERGE = json.load(open('tts/merge.json')); os.makedirs('audio/raw', exist_ok=True)
 BACK = [('John Benay', 'JonBenét'), ('Twist Stories', 'Twistories'), ('Twist Story', 'Twistory')]
-TIMEWORDS = os.environ.get('TIMEWORDS', 'the nine minute mark')
 
 def flat(name):
     raw = json.load(open(f'audio/raw/{name}.json'))
@@ -42,17 +41,16 @@ for f in sorted(os.listdir('audio')):                      # a new recording (a 
 for name in sorted({f.split('.')[0] for f in os.listdir('audio/raw')}):
     ch, st, en = flat(name); parts = MERGE.get(name, [name]); pos = 0
     want = ' '.join(open(f'tts/{k}.txt', encoding='utf-8').read() for k in parts)
-    if name == 'm0': want = want.replace('[TIME]', TIMEWORDS)
     if ch.strip() != want.strip(): print('!! TIMED TEXT DIFFERS FROM WHAT WAS SENT', name, len(ch), len(want))
     lead = len(ch) - len(ch.lstrip()); dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'audio/raw/{name}.mp3']))
     cuts = [0.0]; idx = [lead]
     for k in parts[:-1]:
-        L = len(open(f'tts/{k}.txt', encoding='utf-8').read().replace('[TIME]', TIMEWORDS) if name == 'm0' else open(f'tts/{k}.txt', encoding='utf-8').read())
+        L = len(open(f'tts/{k}.txt', encoding='utf-8').read())
         e = idx[-1] + L; cuts.append(quiet(name, en[e - 1] - 0.03, st[e + 1] + 0.12)); idx.append(e + 1)
     cuts.append(dur); idx.append(len(ch) + 1)
     for j, k in enumerate(parts):
         a, b = idx[j], idx[j + 1] - 1; t0, t1 = cuts[j], cuts[j + 1]
-        c, s, e = back(ch[a:b], [x - t0 for x in st[a:b]], [x - t0 for x in en[a:b]], [(TIMEWORDS, '[TIME]')] if k == 's02' and os.environ.get('KEEPTIME') else [])
+        c, s, e = back(ch[a:b], [x - t0 for x in st[a:b]], [x - t0 for x in en[a:b]])
         if len(parts) > 1:
             subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'audio/raw/{name}.mp3', '-ss', f'{t0:.3f}', '-to', f'{t1:.3f}', '-c:a', 'libmp3lame', '-b:a', '192k', f'audio/{k}.mp3'], check=True)
         json.dump([{'characters': list(c), 'character_start_times_seconds': s, 'character_end_times_seconds': e}], open(f'audio/{k}.json', 'w'))

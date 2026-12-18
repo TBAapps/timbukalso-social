@@ -1134,3 +1134,12 @@ wording.
 NEXT GATE: narration. Open with Nick before recording: (1) does he narrate it himself or do we use Bill; (2) title and
 thumbnail in light of the outlier report; (3) shoutout is now his "very best channel" line. Then storyboard for about 43
 minutes of drawings (stills with slow moves), build, Shorts. Anniversary is Dec 26.
+
+## Dec 18, 12:58 pm to 3:50 pm: building video 3
+Nick, 12:58 pm: "do it as bill still, go ahead and create the video and then I'll watch and send notes. Make sure you do the art well,
+no abnormal unnatural imagery, I need you to ensure all art is free of issues and errors. We will look at optimizing the thumbnail
+after the video is down"
+- So: Bill narrates, still drawings with slow moves (no Kling animation), thumbnail and title work waits until the video is done.
+- Voice recorded (20 chunks, 37.5 min). All 172 new drawings made; each one looked at enlarged; about 30 fixed or redrawn
+  (lettering, a child's face showing, wrong counts, a look-alike face). Details and the working method: 003-boulder/BUILD-NOTES.md.
+- Next: render, check contact sheets, loudness and the 9:55 jump time, send v1 to Nick.
