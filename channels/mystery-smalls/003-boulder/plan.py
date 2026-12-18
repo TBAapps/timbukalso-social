@@ -73,7 +73,7 @@ PLAN = [
 # ---- 4 the letter
 ('s04', 'From that moment on', 'l_house', 'RHX on a grey winter day with two police cars at the kerb and many footprints trampled in the snow up to the front door, RF standing guard', [], {'move': 'out'}),
 ('s04', 'By the time anybody', 'x_hall', '', [], {'move': 'in'}),
-('s04', 'But the bigger part', 'l_pages', "three handwritten pages covered in wavy scribble lines laid side by side on a detective's desk under a lamp, a magnifying glass resting on them", ['2½ pages@about two and a half'], {'move': 'in', 'pos': 'tr'}),
+('s04', 'But the bigger part', 'l_pages', "three handwritten pages covered in wavy scribble lines laid side by side on a detective's desk under a lamp, a magnifying glass resting on them", ['two and a half pages@about two and a half'], {'move': 'in', 'pos': 'tr'}),
 ('s04', 'when the police asked', 'l_pads', 'JR handing two white notepads to RF in KTX', [], {'move': 'in'}),
 ('s04', 'had been written on pages', 'l_torn', 'close: a white notepad on a kitchen counter with ragged stubs along its top where several pages were torn out, a black felt-tip pen beside it', ["Patsy's notepad"], {'move': 'in', 'pos': 'tr'}),
 ('s04', 'The pen that was used', 'l_pen', 'close: a mug full of pens and pencils on a kitchen counter beside a wall telephone, a hand dropping a black felt-tip pen back into it', [], {'move': 'in'}),
@@ -98,7 +98,7 @@ PLAN = [
 ('s05a', 'the handle on the cord', 't_brush', "a wooden artist's box of paint tubes and brushes on a basement shelf, with one paintbrush snapped in two lying on top", [], {'move': 'in'}),
 ('s05a', 'And then there is the pineapple', 'p_bowl', 'close: a white bowl of pineapple chunks in milk with a big spoon standing in it, on a wooden kitchen table beside a drinking glass, morning light', [], {'move': 'in'}),
 ('s05a', 'When the coroner examined', 'p_coroner', 'a doctor in a white coat sitting at a desk writing a report, a simple medical chart of the stomach on the wall behind, no patient in the room', [], {'move': 'in'}),
-('s05a', 'Going by how far', 'p_clock', 'a round kitchen wall clock with plain tick marks showing about midnight, above a dark kitchen doorway', ['about 1½ to 2 hours|before she died'], {'move': 'in', 'pos': 'bl'}),
+('s05a', 'Going by how far', 'p_clock', 'a round kitchen wall clock with plain tick marks showing about midnight, above a dark kitchen doorway', ['an hour and a half to 2 hours|before she died'], {'move': 'in', 'pos': 'bl'}),
 ('s05a', 'Downstairs, the police', 'p_photo', 'a police photographer with a 1990s camera and flash photographing the bowl of pineapple on the table in KTX', [], {'move': 'in'}),
 ('s05a', 'and the fingerprints on that bowl', 'p_prints', 'close: a brush dusting a white bowl with black fingerprint powder, two fingerprint cards with inked prints lying beside it', ['Patsy and Burke'], {'move': 'in', 'pos': 'tr'}),
 ('s05a', 'Here is why that matters', 'p_patsy', 'PR sitting across an interview table from ST and LA, shaking her head, a photograph of a bowl on the table between them', [], {'move': 'in'}),
@@ -215,7 +215,7 @@ PLAN = [
 ('s11', 'got to a window on the second', 'a_window', 'an upstairs landing at night: SHADOW climbing out through an open sash window with the curtains blowing, AMN behind him with a small spray can raised', [], {'move': 'in'}),
 ('s11', 'Amy was alive', 'a_hug', 'HLX with the ceiling light now on: AMN standing and holding her teenage daughter close in relief; the daughter is seen only from behind (dark hair in a dancer\'s bun, a big grey sweatshirt and tracksuit trousers) and is nearly as tall as her mother', [], {'move': 'in'}),
 ('s11', 'Nothing in the house', 'a_desc', 'a living room at dawn: AMN wrapped in a blanket on the sofa describing someone with her hands to RF, who writes in a notebook', [], {'move': 'in'}),
-('s11', 'a white man, probably', 'a_desc', '', ['white man, twenties', 'about 5 ft 7, blond', 'r:smelled of cigarette smoke@he smelled strongly'], dict(C, move='out', pos='tr', size=56)),
+('s11', 'a white man, probably', 'a_desc', '', ['white man, twenties', 'about 5 ft 7, blond', 'r:smelled of cigarette smoke@he smelled strongly'], dict(C, move='out', pos='bl', size=56)),
 ('s11', 'Her father said later', 'a_ghost', 'an open upstairs sash window at dawn with the curtains moving and an empty garden below, nobody there', [], {'move': 'in'}),
 # ---- 12 what happened next
 ('s12', 'The police came', 'k_dust', "a police technician dusting the wooden frame of a girl's bed for fingerprints in BDX in daylight, a detective in a suit watching", [], {'move': 'in'}),

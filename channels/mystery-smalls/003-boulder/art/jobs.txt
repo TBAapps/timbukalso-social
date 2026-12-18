@@ -209,3 +209,6 @@ board_x 01a28aa6-0b7f-7fc1-9b08-8770dcb2b444
 f_windows 01a28aa6-0b7c-7f51-bf1c-94a5efb4941e
 f_reports 01a28aa6-0b42-75c3-a32d-4fd12e35d401
 f_two 01a28aa6-0b3f-7291-85ce-a091e4f8a3ac
+d_papers 01a28aaa-259b-7410-9302-6954e551465c
+a_hug 01a28aaa-258f-75b0-9985-5c2626df962f
+f_john 01a28aaa-258e-74a0-9ba5-dfd3475eeac3

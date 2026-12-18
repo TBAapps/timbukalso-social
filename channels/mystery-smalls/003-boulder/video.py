@@ -133,8 +133,13 @@ def build():
         elif k == 'end': s.t = ENDPAGE
         else: s.t = max(0.0, q(k, cue) - 0.25) if n else 0.0
         s.tags = []
-        for j, lab in enumerate(labels):
-            text, _, c = lab.partition('@'); red = text.startswith('r:'); text = text[2:] if red else text
+        labs = []
+        for lab in labels:                                           # 'plain line|r:red line@cue' = two notes, the red one written at the cue
+            text, _, c = lab.partition('@')
+            if '|r:' in text: a1, a2 = text.split('|r:', 1); labs += [(a1, ''), ('r:' + a2, c)]
+            else: labs.append((text, c))
+        for j, (text, c) in enumerate(labs):
+            red = text.startswith('r:'); text = text[2:] if red else text
             tt = (q(k, c) + 0.05) if c else s.t + 0.55 + 0.5 * j
             s.tags.append(Tag(text, tt, o.get('size', 68), red))
         if s.tags: place(s.tags, o.get('pos', 'bl'))
@@ -194,7 +199,7 @@ def trim(a):
     def first(v, m):
         for i in range(m):
             if v[i] > 0.86: return i + 3
-        return m
+        return 0                                                    # no drawn edge found on this side (a figure on bare paper): leave it
     y0 = first(rows, my); y1 = h - first(rows[::-1], my); x0 = first(cols, mx); x1 = w - first(cols[::-1], mx)
     cw, ch = x1 - x0, y1 - y0
     if cw * 9 > ch * 16: nw = ch * 16 // 9; x0 += (cw - nw) // 2; x1 = x0 + nw
