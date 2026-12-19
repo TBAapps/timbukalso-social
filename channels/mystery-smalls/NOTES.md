@@ -1195,3 +1195,5 @@ Channel callout."
 the basement room door in the officer rick scene is not the correct direction as the rest of the updated door scenes. same as the fleet white scene next, nor the scene prior to the officier in it
 after those fixes its good. send me the images first to approve then you can finishe the video with the new art"
 - Drawings: o_movies; the closed cellar door in m_base, x_french, x_fleet (knob must be on the right: the open door is hinged left).
+- Dec 19, 12:01 am: Nick on the round 3 redos: "ok looks good". Swapping them in and rendering v3 (final cut).
+- Dec 19, 12:15 am: v3 rendered and sent (37:22, 406 MB; only parts 0 and 1 re-rendered: o_movies, m_base, x_french, x_fleet swapped in; frames at the joins checked). Next, when Nick says: title and thumbnail, then captions, post text, Shorts and TikToks.
