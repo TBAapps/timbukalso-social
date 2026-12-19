@@ -69,3 +69,10 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
   in three notes, a fraction sign the font draws badly, notes covering the officer's face in a_desc), frames at every part join,
   the new opening recording transcribed (matches; the name comes back as "JonBenet").
   Not checkable by me: how Bill says "JonBenét" (I cannot hear). Title and thumbnail are still to do (Nick: after the video).
+- Dec 18, 10 pm: REDOS after Nick's v1 notes (his words are in NOTES.md). 24 drawings redone, waiting for his OK in art/redo/
+  (NOT yet in art/ or in the video). New masters, each scene built from them by an "add this person / change this" edit so every
+  view of a place matches: m_stair (carpeted spiral stair, pages on a low step), the cellar door open (door hinged left, swung in),
+  m_window (bare concrete room, one small two-pane window, right pane broken, blue suitcase under it), s_well (concrete window
+  well against the brick wall, two-pane window, grate). get.py fetches a redo by its place in the submit reply; links in art/redo_jobs.txt.
+  x_bike is dropped if Nick takes the new Christmas lines. Script changes proposed to him (not recorded yet): disclaimer wording,
+  jump line, Christmas party lines, the plaque lines back to the short form, s01 into s02 with no pause.

@@ -1145,3 +1145,31 @@ after the video is down"
 - Next: render, check contact sheets, loudness and the 9:55 jump time, send v1 to Nick.
 - Dec 18, about 5 pm: video 3 v1 rendered and sent to Nick (38:07, "The Second House" on the title card; the jump time 9:55 is exact).
   Waiting for his notes. After that: title and thumbnail, then captions, post text, Shorts and TikToks when he asks.
+
+## Dec 18, 7:55 pm and 9:53 pm: Nick's notes on video 3 v1 (his words)
+"Hmm I think the Disclaimer needs to be more traditional. We can just have it say, this story contains senestive topics and information, viewer discretion is advised.
+Lets make the gap between the cliffhanger "and.." and the channel shoutout start be a lot shorter and a lot more natural. It should be as if its all in the same sentence, not a part transition.
+for the part where you say, "if you have already finished the searies..." cut that part out so that it just says "If you are already very familiar with the case.... jump to 'time'..."
+The scene with jonbenet riding her bike is off. It shows here riding on a sidewalk with drivways on either side connecting to the sidewalk as if its a street. needs to be fine tuned to look right.
+the transition between the bike scene and the next scene feels super weird. no one is picturing a christmas party because we just said she was on a bike with here dad that day. So we need to add in the christmas part detail more naturally, not force it in. So we can say that bike part but maybe its not even necessary at all? Maybe we could say something like, after throwing a christams party at their house with a lot of friends and even a santa clause, they all went over for a quieter christmas dinner at their friends excetera
+The stairs in the patsy finding the ransome letter scene is really bad, not naturally drawn. we need that better even if it needs to be from a different perspective. It should probably be her up higher on the stairs coming down towards the letter on the lower steps. then the next scene with just the notes on the stairs have the incorrect stairs. then the next scene of patsy holding up the note has more than 3 pages which is not right again
+the scene at 5:09 shows everyone smiling and happy but everyone should be weery and worried
+the scene at 6:25 looks really bad. the door opens in an extremely unnatural way. Its like its hovering at a higher level than the man and its like its an optical illusion. It is similar to how the scene looks in the intro when the mom has her hand on the door of her daughters room but I didn't call that out because its not an egregious issue with that one. This one is very very bad because the door is opened.
+oh also the scene at 3:30, the dinner scene, the couples are on wrong sides, John and Patsy are not sitting togetehr. That needs to chnage.
+also, the phone cord at 4:41 is bad, it has too many phones and cords. why didn'y uou catch that it has 2 phones. i need you to catch things like this please
+scene at 7:51 ia the same happy people scene that needs changed
+the stairs at 10:14 are the same wrong stairs that need to be corrected, and dinner scene at 12:04 too
+the room scene at 16:38 is too full of things. it should be empty with a smaller single window. then the window well in the next scene needs to be a normal home basement window well next to the house not a brick well.
+the basement floor scene at 16:52 should not have a window, it the ground in a basement. and then at 17:00 it says one peanut was found in the room, not multiple and the scene at 17:00 shows one outside the room not far away in the same room
+ok now on to part 2 ... room scene at 00:19 is the same that needs correcting before
+scene at 00:26, was the web inside or outside? and why is the window opening to grass and not a window well? why is it opening at all instead of being broken?
+7:24, you took the plaque rewrite way way way too far and are making it way bigger than it needs to be. write it the exact way you had it before except add in just a few words for the additional context.
+then just tighten up the scenes that i didn't call out that are reused versions of ones I had called out in different spots. I think its best to redo the art, let me see the redo's then once they are good, put them into the video. Also I kind of wonder if we should rewrite the into to be better"
+- Which drawings these are: 3:30 and 12:04 x_dinner; bike x_bike; stairs x_stairs, m_stair, t_stage (10:14); pages x_read; 4:41 x_call;
+  5:09 and 7:51 x_hall; 6:25 x_dark (and o_handle, milder); 16:38 and part 2 0:19 m_window (also w_climb, w_video, s_suitcase come
+  from it); s_well; 16:52 s_floor; 17:00 s_peanut; part 2 0:26 w_web; part 2 7:24 the plaque lines in s11.
+- Process he asked for: redo the art, SHOW HIM THE REDOS, and only when they are good put them into the video.
+- LESSON (he had to point these out; the standing rule is that I catch them): my check was "is anything broken or lettered". It must
+  also be, for every drawing at full size: count the things that should be one (phones, cords, windows, pages, peanuts); does every
+  door, stair and window work as a real one would; are the right people next to each other; do the faces match the mood of the line
+  being spoken; does the picture show what the sentence says (inside or outside, one or many, in the room or in the corridor).
