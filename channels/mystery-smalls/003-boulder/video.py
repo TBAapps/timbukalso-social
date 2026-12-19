@@ -26,7 +26,7 @@ JUMP = 575.0                       # 9:35, where section 5 (the theories) must s
 PAUSE = {'s00': 1.0, 's01': 0.0,   # s01 runs straight into Charles ("the handle... but before we get"), as one sentence
          's02': TITLE + 0.9, 's03a': 0.8, 's03b': 1.2, 's04': 1.2, 's05a': 0.8, 's05b': 1.2, 's06': 1.2, 's07a': 0.8, 's07b': 1.2, 's08': 1.2, 's09': 1.4,
          's10': 0.9, 's11': 1.2, 's12': 1.2, 's13': 1.2, 's14': 1.3, 's15': 1.3}
-ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
+ENDCARD = 12.3657                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
 
 # ---- narration timing: where each voice chunk sits on the clock
 CLIPS = [k for k, _ in SECTIONS]
@@ -323,7 +323,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'Twistories 003 JonBenet And The Other Boulder Girl Case v4.mp4'
+OUT = 'Twistories 003 JonBenet And The Other Boulder Girl Case v5.mp4'
 
 
 def join(n):

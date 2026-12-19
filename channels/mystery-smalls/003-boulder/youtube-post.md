@@ -1,12 +1,12 @@
 # Twistories 003 posting sheet: JonBenet And The Other Boulder Girl Case
 
-Video file: "Twistories 003 JonBenet And The Other Boulder Girl Case v4.mp4" (37:22). Captions: captions-en.srt (English), captions-es.srt (Spanish).
+Video file: "Twistories 003 JonBenet And The Other Boulder Girl Case v5.mp4" (37:22). Captions: captions-en.srt (English), captions-es.srt (Spanish).
 Category: Entertainment. Made for kids: No. Nick posts it himself.
 
 ## Title
 JonBenet And The Other Boulder Girl Case
 
-Nick's title, Dec 19. The title card inside the video now says the same thing (v4; v3 said "The Second House"). Do not add "connected" or "linked" to the title as a statement: Boulder police said in 2000 that the cases were not linked, so it stays a question everywhere.
+Nick's title, Dec 19. The title card inside the video says the same thing. Do not add "connected" or "linked" to the title as a statement: Boulder police said in 2000 that the cases were not linked, so it stays a question everywhere.
 
 ## Thumbnail
 Two approved (Nick, Dec 19). Upload both with Test & Compare in YouTube Studio and let it pick by watch time:
@@ -24,9 +24,9 @@ Already know the JonBenet case well? Jump to 9:35 for the theories, or 23:52 for
 
 0:00 September 1997
 1:34 Welcome to Twistories
-2:34 Christmas 1996
-5:08 The door in the basement
-7:19 The letter
+2:32 Christmas 1996
+5:07 The door in the basement
+7:18 The letter
 9:35 Theory one: her mother
 13:47 Theory two: her brother
 15:40 Theory three: a stranger
@@ -56,7 +56,7 @@ jonbenet ramsey, jonbenet, jonbenet ramsey case, boulder colorado, true crime, u
 - 15:40 (start of "a stranger")
 - 23:52 (back to September)
 - 29:26 (how the two cases fit)
-Not between 24:23 and 27:16: that is the night in the second house. Not between 5:08 and 7:19 either: that is when she is found.
+Not between 24:23 and 27:16: that is the night in the second house. Not between 5:07 and 7:18 either: that is when she is found.
 
 ## End card
 Charles's closing lines end at 37:09. The end card runs 37:10 to 37:22: Charles waving on the left and a hand-drawn "watch next" box on the right. In YouTube Studio add a video element and fit it inside the box; choose video 2 ("Missing Man In The Storm").
@@ -82,7 +82,7 @@ Nadie ha sido acusado en ninguno de los dos casos. La niña del segundo caso nun
 La narración y los dibujos de este video se hicieron con herramientas de IA. La investigación y el guion fueron escritos y verificados para Twistories.
 
 ## Things only Nick can check
-- How Bill says "JonBenét" (first at 0:12) and "Twistories" (1:37). A machine transcript can't judge a name.
+- How Bill says "JonBenét" (first at 0:12). "Twistories" (1:37) and "the next Twistory" (37:05) were re-recorded for v5 as one word; give both a listen.
 - "Amy was alive" at about 26:46: the transcript heard "Amy" oddly there. Listen once.
 - The Spanish captions and the Spanish title and description are my translation (neutral Latin American Spanish); no Spanish speaker has read them. Distances are given in kilometres and metres in Spanish.
 - The music is the same track as videos 1 and 2.

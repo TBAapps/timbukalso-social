@@ -1221,3 +1221,9 @@ after those fixes its good. send me the images first to approve then you can fin
 Nick: "ok good, yes give me both thumbnails now, the post doc and the 2 langauge captions". Earlier (12:19 am): "ok video looks good to go, but yes probably need a new title card."
 Done: title card inside the video changed to "JonBenet And The Other Boulder Girl Case / a true story"; part 0 re-rendered and joined as v4 (same length 37:22, 405.9 MB, nothing else changed). captions-en.srt (544 cues) and captions-es.srt (581 cues, my translation in es_text.py) written and checked (no overlaps). youtube-post.md written (title, both thumbnails for Test & Compare, description with chapters, tags, mid-rolls, end card, Spanish, things only Nick can check). Sent: v4 video, thumbnails 15 and 16, post doc, both caption files.
 Next: Nick uploads. Then, when he asks: Shorts and TikToks for 003.
+
+### Dec 19, 1:04 am: Nick on the v4 kit
+Nick: "ok yeah its all good except how it say twistories, it says twist stories instead of twistories"
+Cause: for video 3 the voice text spelled the name "Twist Stories" (two words); video 2 spelled it "Twistories" and he was happy with that. RULE: voice text spells it "Twistories" / "Twistory", one word, always.
+Done: re-recorded the opening take (disclaimer + cold open + Charles, one take so the run-on stays) and Charles's closing lines with the one-word spelling. Bill now says the name in 0.72 s with no gap (was 1.04 s with a gap). v5 rendered: same length 37:22, theories still at 9:35.0; chapters before that moved 1 to 2 seconds (2:32, 5:07, 7:18). Captions and posting sheet rebuilt and re-sent with v5.
+Next: Nick listens at 1:37 and 37:05, then uploads.

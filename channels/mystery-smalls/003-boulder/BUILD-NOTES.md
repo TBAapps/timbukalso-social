@@ -6,7 +6,7 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
 
 - Script: script-long-draft3.md (APPROVED). narration.py = 20 voice chunks s00..s16 (built by script from the draft).
 - VOICE: Bill, eleven-v4, stability 0.35, timestamps. Text sent to the voice is tts/<chunk>.txt: "JonBenét" is spelled
-  "John Benay" (tested: the transcript comes back "JonBenet"; "JonBenét"/"JonBenay" came back "Jean Benet"), "Twistories" is
+  "John Benay" (tested: the transcript comes back "JonBenet"; "JonBenét"/"JonBenay" came back "Jean Benet"), "Twistories" is spelled as it is, ONE word (Nick, Dec 19: "Twist Stories" sounded like two words). Was:
   "Twist Stories". Long texts are sent as files: text = "sha256:<hash>:<absolute path>" (needs 2,000+ characters), so short
   chunks are MERGED for recording (tts/merge.json: m0 = s00+s01+s02, m1 = s05b+s06, m2 = s08+s09, m3 = s10+s15+s16) and
   split_audio.py cuts them at the quietest point between parts and restores the script spellings in the timings.
@@ -94,3 +94,7 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
 
 ## Dec 19, 1:05 am: v4 (title card only) and packaging
 art/title_card.png now reads the chosen title. Only _part0 re-rendered; join gives "Twistories 003 JonBenet And The Other Boulder Girl Case v4.mp4", 2242.43 s, same timings as v3 (9:35 jump unchanged). captions.py / captions_es.py / es_text.py added; youtube-post.md added.
+
+## Dec 19, 1:50 am: v5 (channel name said as one word)
+tts/m0.txt, s02.txt, s16.txt now spell "Twistories" / "Twistory" (m3.txt left as recorded; s16 was re-recorded ALONE and copied over audio/s16.* AFTER split_audio.py, which would otherwise re-cut s16 from the old m3 take: redo that copy if split_audio.py is run again; the new take is job 01a28d1d-f7a5-7e50-90b1-c24e3b70a30e). New m0 job 01a28d1d-f76c-7962-bda8-2f1701cafd32. Old clips in audio/old_v4/. ENDCARD = 12.3657 so END stays 2242.43 and parts 3 to 6 could be reused; parts 0, 1, 2, 7 re-rendered. -15.9 LUFS. Transcript check: text matches; the transcriber writes the name "Twist Stories"/"Twistery" either way, so only Nick's ear can judge it.
+Do not wait on renders with `ps | grep "video.py part"` inside the same command that mentions video.py: it matches itself. Use pgrep -f "^python3 video.py part".
