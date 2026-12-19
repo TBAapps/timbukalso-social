@@ -47,3 +47,7 @@ s_enter 01a28c8e-bc5a-7111-a0fa-6fc44290fddc https://v3b.fal.media/files/b/0ab70
 w_web 01a28c8e-bc96-7a11-ba89-77a7ae4bfc52 https://v3b.fal.media/files/b/0ab700c9/EiYiP19gql811E40CodpV_GIPLdQhk.png
 grateA 01a28c90-55a9-7601-85d1-09f840c92e7d https://v3b.fal.media/files/b/0ab700d3/zv-dryha_53aBosg5Kg00_Kd6VK9pP.png
 grateB 01a28c90-5605-7c02-b282-92af191a7b66 https://v3b.fal.media/files/b/0ab700d3/k1UWpXyjwMmUaMloPYvID_xyFZVPNi.png
+m_base 01a28cd9-ec05-77b1-8935-a295ffcafcd9 https://v3b.fal.media/files/b/0ab702b6/dlJdfeMiHg4joEEbVE0-g_ZChy9YO3.png
+o_movies 01a28cd9-ec05-75d1-8263-6408dac019cb https://v3b.fal.media/files/b/0ab702b6/Bk7ZvLV32q0tVJl_wZYbi_iLIrRPpS.png
+x_french 01a28cdb-15d3-7ee1-a719-db4571e44c76 https://v3b.fal.media/files/b/0ab702bd/fY55mQjUFP7MZb0nlvokC_NJyeZbcj.png
+x_fleet 01a28cdb-15d3-7f62-b2a3-4cf7ee49ee51 https://v3b.fal.media/files/b/0ab702bd/D5wcy4JVERMOSsyMkvI6Q_zyMnCH0O.png

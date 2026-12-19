@@ -1189,3 +1189,9 @@ ok so the reason i am considering an intro rewrite is because the first 3 senten
 Channel callout."
 - Used as written (only capitals, "months", spelling of "potentially"). Then v2: all script changes re-recorded, approved redo art in.
 - Dec 19, about 12:10 am: v2 rendered and sent to Nick as one file (37:22, 406 MB, -15.9 LUFS, jump time 9:35 exact). Waiting for his notes; then title and thumbnail.
+
+## Dec 18, 11:49 pm: Nick on v2 (his words)
+"the movie theater parking lot is bad and needs to be redone so it doesnt look like a sidewalk squishing in parked cars. and the mom wouldn't be carrying popcorn if they haven't been inside th etheater yet
+the basement room door in the officer rick scene is not the correct direction as the rest of the updated door scenes. same as the fleet white scene next, nor the scene prior to the officier in it
+after those fixes its good. send me the images first to approve then you can finishe the video with the new art"
+- Drawings: o_movies; the closed cellar door in m_base, x_french, x_fleet (knob must be on the right: the open door is hinged left).
