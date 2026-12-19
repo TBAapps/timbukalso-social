@@ -74,7 +74,8 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 - Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
 
 ## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only)
-DOS DAILY LINEUP from Sun Dec 6 (Nick, Dec 3): 3 races + 2 rankings a day, Central time:
+DOS DAILY LINEUP from Sun Dec 6 (Nick, Dec 3): 3 races + 2 rankings a day, Central time.
+**RACES ARE DOS YOUTUBE ONLY (Nick, Dec 19): TikTok kept flagging them. The DOS TikTok gets the two rankings a day and no races.**
 11:00 AM Race 1 · 1:00 PM ranking · 3:00 PM Race 2 · 6:00 PM ranking · 8:00 PM Race 3.
 ```
 python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
