@@ -1173,3 +1173,12 @@ then just tighten up the scenes that i didn't call out that are reused versions 
   also be, for every drawing at full size: count the things that should be one (phones, cords, windows, pages, peanuts); does every
   door, stair and window work as a real one would; are the right people next to each other; do the faces match the mood of the line
   being spoken; does the picture show what the sentence says (inside or outside, one or many, in the room or in the corridor).
+
+## Dec 18, 10:22 pm: Nick on the redos (his words)
+"fleet opening the room door is not consistent with how it opens in all other scenes.
+the window grate looks too small to fit over the window well and the window also is not consistent with the window style from the inside view, and the image with the dad holding the grate it is even smaller its so inconsistent.
+the guy in the window'd head and neck are not normal. its like his head is detatched.
+my guess is the web was on the outside not inside
+ok so the reason i am considering an intro rewrite is because the first 3 sentences have no hook to them. like they are just story setting, not hook -> hook -> hook. it doesn't capture attention immediately"
+- Check to add: when one place appears in several drawings, compare them side by side (which way a door swings, the size of a
+  thing against what it must fit, the same window from inside and outside).

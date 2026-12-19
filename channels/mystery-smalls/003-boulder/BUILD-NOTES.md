@@ -76,3 +76,10 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
   well against the brick wall, two-pane window, grate). get.py fetches a redo by its place in the submit reply; links in art/redo_jobs.txt.
   x_bike is dropped if Nick takes the new Christmas lines. Script changes proposed to him (not recorded yet): disclaimer wording,
   jump line, Christmas party lines, the plaque lines back to the short form, s01 into s02 with no pause.
+- Dec 18, 10:40 pm: redo round 2 after Nick's notes on the redos. x_dark redrawn from the door master with "do not move the door"
+  (it had flipped the hinge side). Window well master is now well3 (art/redo/s_well.png): two-pane window FLUSH in the wall, broken
+  pane on the left seen from outside (right from inside), grate the size of the well. w_grate, w_john, s_enter, w_web all made from it.
+  The edit model would not move the grate onto the well ("put it on top" left it on the grass); asking for a fresh drawing of the
+  well "CLOSED, grate like a lid, nothing on the grass" worked. w_web is now outside the window (Nick's guess; sources do not say).
+  w_climb: a man half through the window never came out right (detached head, then a headless back); it is now Smit standing
+  inside just after climbing in, being filmed. Still waiting for Nick's OK; nothing is in art/ or the video yet.
