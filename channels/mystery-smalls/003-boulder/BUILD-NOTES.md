@@ -83,3 +83,9 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
   well "CLOSED, grate like a lid, nothing on the grass" worked. w_web is now outside the window (Nick's guess; sources do not say).
   w_climb: a man half through the window never came out right (detached head, then a headless back); it is now Smit standing
   inside just after climbing in, being filmed. Still waiting for Nick's OK; nothing is in art/ or the video yet.
+- Dec 18, 11 pm: v2 IN RENDER. Script changes recorded (m0 = s00+s01+s02 with Nick's new cold open, new disclaimer, new jump line;
+  s03a Christmas lines; s11 plaque line), split, text checked, transcripts match. s01 runs into s02 with no added pause
+  (PAUSE s01 = 0; they are one take, 0.08 s apart). Theories section pinned at 9:35.0 (JUMP = 575; natural start was 577.1, so the
+  three pauses before it are each about 0.5 s shorter). Approved redo art copied from art/redo/ into art/ (v1 versions kept as
+  art/rejected/v1_*). x_bike and a_watch shots removed with their lines. Encode now maxrate 1250k, preset medium, so the whole
+  video fits in one file under 400 MB. To listen for: "Amy was alive" in s11 (the transcript heard "Aini").

@@ -2,7 +2,7 @@
 at the subject, wipes/slides/fades between shots, handwritten notes on paper tags). Changed for this video:
   - shots come straight from plan.py (PLAN: chunk, cue, drawing, scene, notes, options);
   - drawings that came back with a cream margin round them are trimmed to the drawn area before use (Renderer.img);
-  - the pause before section 5 (chunk s05a) is set so that it starts at exactly 9:55.0, the time Charles tells people to jump to;
+  - the pause before section 5 (chunk s05a) is set so that it starts at exactly 9:35.0, the time Charles tells people to jump to;
   - the music loops for the whole length; render runs in parts that can be started one by one (render_part / join).
 Usage:  python3 video.py check | sheet [t ...] | ends a b | part i n out | join n"""
 import json, math, os, subprocess, sys
@@ -22,8 +22,9 @@ GRAPH = (66, 62, 62)               # BGR graphite
 RED = (48, 44, 196)                # BGR: the red of the string on the Twistories cork board
 GAP = 0.55                         # default pause between voice chunks
 TITLE = 3.4                        # title card, shown in the pause after the channel shoutout
-JUMP = 595.0                       # 9:55, where section 5 (the theories) must start
-PAUSE = {'s00': 1.0, 's01': 1.3, 's02': TITLE + 0.9, 's03a': 0.8, 's03b': 1.2, 's04': 1.2, 's05a': 0.8, 's05b': 1.2, 's06': 1.2, 's07a': 0.8, 's07b': 1.2, 's08': 1.2, 's09': 1.4,
+JUMP = 575.0                       # 9:35, where section 5 (the theories) must start
+PAUSE = {'s00': 1.0, 's01': 0.0,   # s01 runs straight into Charles ("the handle... but before we get"), as one sentence
+         's02': TITLE + 0.9, 's03a': 0.8, 's03b': 1.2, 's04': 1.2, 's05a': 0.8, 's05b': 1.2, 's06': 1.2, 's07a': 0.8, 's07b': 1.2, 's08': 1.2, 's09': 1.4,
          's10': 0.9, 's11': 1.2, 's12': 1.2, 's13': 1.2, 's14': 1.3, 's15': 1.3}
 ENDCARD = 12.0                     # silent end card after Charles's closing lines (room for YouTube's end-screen tiles)
 
@@ -42,7 +43,7 @@ OFF = {}; _t = 0.6
 for k in CLIPS:
     if k == 's05a':                 # stretch or shrink the pauses before it so that it lands on JUMP
         d = JUMP - _t; before = CLIPS[:CLIPS.index(k)]
-        assert -2.0 < d < 6.0, ('cannot pin the jump time', _t)
+        assert -2.4 < d < 6.0, ('cannot pin the jump time', _t)
         for b in before[3:]: OFF[b] += d * (before.index(b) - 2) / (len(before) - 2)
         _t = JUMP
     OFF[k] = _t; _t += DUR[k] + PAUSE.get(k, GAP)
@@ -305,8 +306,8 @@ def ends(a, b, out='/tmp/ends'):
 
 def part(i, n, out):
     R = Renderer(); N = int(END * FPS); f0, f1 = N * i // n, N * (i + 1) // n
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '22', '-maxrate', '2150k', '-bufsize', '4300k',
-                          '-preset', 'faster', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '22', '-maxrate', '1250k', '-bufsize', '2500k',
+                          '-preset', 'medium', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     for k in range(f0, f1): p.stdin.write(R.frame(k / FPS).tobytes())
     p.stdin.close(); p.wait()
 
@@ -322,7 +323,7 @@ def audio(out):
     subprocess.run(['ffmpeg', '-v', 'error', '-y'] + ins + ['-filter_complex', ';'.join(filt), '-map', '[a]', '-t', f'{END:.2f}', '-c:a', 'aac', '-b:a', '192k', out], check=True)
 
 
-OUT = 'Twistories 003 The Second House v1.mp4'
+OUT = 'Twistories 003 The Second House v2.mp4'
 
 
 def join(n):
