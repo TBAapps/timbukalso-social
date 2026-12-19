@@ -1227,3 +1227,9 @@ Nick: "ok yeah its all good except how it say twistories, it says twist stories 
 Cause: for video 3 the voice text spelled the name "Twist Stories" (two words); video 2 spelled it "Twistories" and he was happy with that. RULE: voice text spells it "Twistories" / "Twistory", one word, always.
 Done: re-recorded the opening take (disclaimer + cold open + Charles, one take so the run-on stays) and Charles's closing lines with the one-word spelling. Bill now says the name in 0.72 s with no gap (was 1.04 s with a gap). v5 rendered: same length 37:22, theories still at 9:35.0; chapters before that moved 1 to 2 seconds (2:32, 5:07, 7:18). Captions and posting sheet rebuilt and re-sent with v5.
 Next: Nick listens at 1:37 and 37:05, then uploads.
+
+### Dec 19, 1:57 am: Shorts and TikToks for video 3
+Nick (v5 uploaded): "ok its set, now we need as many shorts as we can get out of it for yt and tiktok"
+Done: 003-boulder/short.py (from 002's; same approved layout and slow camera). Nine Shorts cut straight from the long video's narration and drawings, no new recording, each with a TikTok copy; all viewed on contact sheets; -16.2 LUFS. List, titles, posting order and settings in 003-boulder/shorts-post.md. In Short 5 the police-station door shot is framed right of the door so the six-pointed star on the glass is out of view (it is in the long video at about 15:45: flagged to Nick).
+Proposed and waiting for his OK: five more Shorts that each need one new spoken hook line from Bill (lines in shorts-post.md).
+Not made: the theory about Burke; anything of the night in the second house beyond the cold open.
