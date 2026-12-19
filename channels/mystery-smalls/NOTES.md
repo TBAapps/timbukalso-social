@@ -1251,3 +1251,10 @@ Done: 003-boulder/tiktok-post.md (settings for every post, a caption and hashtag
 ### Dec 19, 1:08 pm: YouTube Shorts post kit
 Nick: "oh also you havent given me the shorts posting details, they are different than tiktok posting details"
 Done: 003-boulder/youtube-shorts-post.md (settings, title + description + hashtags for each of the ten, tags, pacing). RULE: every batch of Shorts ships with two post kits, one for YouTube Shorts and one for TikTok, without being asked.
+
+### Dec 19, 2:32 pm: VIDEO 4 started
+Nick (video 3 and its Shorts all posted): "ok all set! now on to the next topic and video!"
+Searched for timely hooks: Netflix "The Body at the Mansion" (Rebecca Zahau, Spreckels Mansion 2011) premieres Jan 6 2027.
+Asked Nick story and format. His picks: STORY = Spreckels Mansion 2011; FORMAT = one case, long (same shape as video 3).
+Folder `004-mansion/`. Gate 1 pass 1 done: `research.md` (13 source groups, disagreements listed, care rules, seven things
+still to check). Target: public by Jan 4 or 5. Next: Nick's notes on the research, then finish the open checks and the baseline.
