@@ -70,3 +70,8 @@ inside the house, which is what the 1997 case is. Neither girl is drawn. Files t
 13. Charles centre screen, shocked, in front of a cork board: Ramsey-style Tudor house left, the second house right, one silhouette card above his head tied to both by red string. No words.
 14. The two houses side by side at night, a black silhouette of a man running from the Tudor house to the other one, CONNECTED? at the top. The runner is only lightly blurred; more blur can be added.
 Files thumbnails/thumb-13, thumb-14 at upload size. Waiting on Nick.
+
+## Round 7 (Dec 19, 12:46 am; Nick's changes quoted in NOTES.md)
+15. Thumbnail 13 with about a third of the small notes removed.
+16. Half of each house at the edges, a wide middle with a road winding off through the town (snow on the left turning to autumn on the right), the man sneaking between them, set back, blurred more in code. CONNECTED? at the top.
+Files thumbnails/thumb-15, thumb-16 at upload size. Waiting on Nick.
