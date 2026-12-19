@@ -1247,3 +1247,7 @@ Done: sent the ten TikTok copies. Video 3 and its Shorts are finished on my side
 ### Dec 19, 12:56 pm: TikTok post kit
 Nick: "can you also give me the descriptions, hashtags and anything else I need for the tiktok posts?"
 Done: 003-boulder/tiktok-post.md (settings for every post, a caption and hashtags for each of the ten, order, pacing, wording to keep out). Sent.
+
+### Dec 19, 1:08 pm: YouTube Shorts post kit
+Nick: "oh also you havent given me the shorts posting details, they are different than tiktok posting details"
+Done: 003-boulder/youtube-shorts-post.md (settings, title + description + hashtags for each of the ten, tags, pacing). RULE: every batch of Shorts ships with two post kits, one for YouTube Shorts and one for TikTok, without being asked.
