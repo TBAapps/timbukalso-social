@@ -16,18 +16,20 @@ ART = HERE + 'art/'; FONT = HERE + '../../fonts/ArchitectsDaughter.ttf'
 W, H, FPS = 1080, 1920, 30
 PAPER = (240, 243, 248); GRAPH = (66, 62, 62); RED = (48, 44, 196)             # BGR
 WY0, WH = 400, 980                                                            # drawing window: top and height (full width)
-HOOKS = {}     # name: spoken hook line (none recorded yet)
+HOOKS = {'10': 'A retired detective named Lou Smit believed a stranger got into the Ramsey house through a basement window. The Boulder police had a problem with that.',
+         '11': 'In 1997, a girl was attacked in her own bedroom, two miles from the JonBenét Ramsey house. Reporters call her Amy. Three years later, the Boulder police ran one test to see if the two cases were linked.'}   # spoken hooks (voice text spells the name "John Benay"); q_what = Nick's closing line for Short 4
 # name: (hook line or None, [(phrase in the hook, drawing)], heading (2 lines), [(voice chunk, first phrase or None, phrase it stops before or None)], output file)
 SHORTS = {
  '1': (None, [], ('Nine months after JonBenet,', 'two miles away'), [('s01', None, None)], 'Twistories 003 short 1 the other house.mp4'),
- '2': (None, [], ('JonBenet case:', 'the door nobody opened'), [('s03b', 'The first police officer', 'And she was dead')], 'Twistories 003 short 2 the door.mp4'),
  '3': (None, [], ('JonBenet case:', 'the ransom letter'), [('s04', 'Most ransom notes', 'So put yourself')], 'Twistories 003 short 3 the letter.mp4'),
- '4': (None, [], ('JonBenet case:', 'the bowl of pineapple'), [('s05a', 'When the coroner examined', None), ('s05b', 'And a six-year-old slipping', 'No witness')], 'Twistories 003 short 4 the pineapple.mp4'),
+ '4': (None, [], ('JonBenet case:', 'the bowl of pineapple'), [('s05a', 'When the coroner examined', None), ('s05b', 'And a six-year-old slipping', 'No witness'), ('q_what', None, None)], 'Twistories 003 short 4 the pineapple.mp4'),
  '5': (None, [], ('JonBenet case:', 'the open basement window'), [('s07a', 'In March of 1997', 'Then there was the room itself')], 'Twistories 003 short 5 the window.mp4'),
  '6': (None, [], ('JonBenet case:', 'the secret grand jury vote'), [('s09', None, None)], 'Twistories 003 short 6 the grand jury.mp4'),
  '7': (None, [], ('JonBenet case:', 'the other names'), [('s08', None, None)], 'Twistories 003 short 7 the other names.mp4'),
  '8': (None, [], ('JonBenet and the', 'other Boulder girl'), [('s13', 'Both families lived', 'That is what Lou Smit'), ('s16', 'Was there one man', 'Tell me in the comments')], 'Twistories 003 short 8 two nights.mp4'),
  '9': (None, [], ('JonBenet case:', 'where it stands today'), [('s15', 'The Boulder police say', "In Amy's case")], 'Twistories 003 short 9 where it stands.mp4'),
+ '10': (True, [('A retired', 's_smit'), ('through a basement', 'm_window')], ('JonBenet case:', 'the spider web'), [('s07b', 'Start with that window', 'The police also said')], 'Twistories 003 short 10 the spider web.mp4'),
+ '11': (True, [('In 1997', 'm_ahouse'), ('Three years later', 'd_chief')], ('Were the two cases linked?', 'The palm print test'), [('s14', 'The police had a palm print', 'Chief Beckner said')], 'Twistories 003 short 11 the palm print.mp4'),
 }
 GAPS = {}                                                                     # pause after a chunk (default 0.4)
 PAN = 9.0                                                                     # most the window may drift, in pixels a second

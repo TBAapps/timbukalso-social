@@ -1233,3 +1233,9 @@ Nick (v5 uploaded): "ok its set, now we need as many shorts as we can get out of
 Done: 003-boulder/short.py (from 002's; same approved layout and slow camera). Nine Shorts cut straight from the long video's narration and drawings, no new recording, each with a TikTok copy; all viewed on contact sheets; -16.2 LUFS. List, titles, posting order and settings in 003-boulder/shorts-post.md. In Short 5 the police-station door shot is framed right of the door so the six-pointed star on the glass is out of view (it is in the long video at about 15:45: flagged to Nick).
 Proposed and waiting for his OK: five more Shorts that each need one new spoken hook line from Bill (lines in shorts-post.md).
 Not made: the theory about Burke; anything of the night in the second house beyond the cold open.
+
+### Dec 19, 12:40 pm: Nick on the Shorts
+Nick: "I think I'll not use short 2. for short 4 end it by saying, "But what actually happened?". the rest are good, so thats 8. The spider web would be good, the palmprint would be good. they don't have to be 1 minute long if they cant be, i want them to feel natural"
+Nick (12:41 pm): "can you give me all yt shorts, then I'll prompt you again and you give me all the tik tok versions? once you are all done with the updates"
+Done: Short 2 dropped (files in 003-boulder/unused/). Short 4 now ends with Bill saying "But what actually happened?" (audio/q_what), after the innocent-explanation sentence. New Shorts 10 (spider web, 1:32) and 11 (palm print, 1:08), each with one recorded hook line (audio/hook_short10, hook_short11; lines in shorts-post.md). In 11 the hook shows the chief at his desk, not d_station (that drawing has a six-pointed star on the building). All ten YouTube Shorts sent; TikTok copies are rendered and wait for his next prompt.
+RULE: Shorts run as long as feels natural; no forcing to one minute.
