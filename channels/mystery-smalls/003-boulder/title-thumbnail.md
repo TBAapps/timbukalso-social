@@ -65,3 +65,8 @@ a statement; bright cyan; 2 to 3 elements; shocked face; something hidden.
 12. INSIDE: one dark house, a blurred figure in the one lit window, circled; shocked Charles.
 Truth check: 10 and 11 suggest one man behind both cases (a theory; police ruled a link out in 2000), 12 only says a man was
 inside the house, which is what the 1997 case is. Neither girl is drawn. Files thumbnails/thumb-10, 11, 12 at upload size.
+
+## Round 6 (Dec 19, 12:39 am): Nick's two ideas (quoted in NOTES.md)
+13. Charles centre screen, shocked, in front of a cork board: Ramsey-style Tudor house left, the second house right, one silhouette card above his head tied to both by red string. No words.
+14. The two houses side by side at night, a black silhouette of a man running from the Tudor house to the other one, CONNECTED? at the top. The runner is only lightly blurred; more blur can be added.
+Files thumbnails/thumb-13, thumb-14 at upload size. Waiting on Nick.

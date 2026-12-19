@@ -1209,3 +1209,7 @@ after those fixes its good. send me the images first to approve then you can fin
 - Web research added (vidIQ, growthos, thumbmagic, Dec 2026 searches): 2 to 3 elements at most, one focal point, subject 40 to 60%
   of the frame, design for phones, thumbnail says what the title does not, keep a recognisable channel look, and use YouTube's
   Test & Compare (up to three thumbnails; the winner is picked by share of watch time, not clicks).
+
+## Dec 19, 12:36 and 12:39 am: Nick on the blank-slate thumbnails, and his two ideas (his words)
+"hmm tbh im not sure any of them are good enough"
+"What if its like charles sitting center screen like some creaters do, then behidn him is a cork board with lots of clues and strings and 2 case areas on either side of charles and 1 guy silohuette connected to both sides? And a second one, what about the 2 houses next to each other and a silohuette of a man running from one to the other in between them and make him blurred out? and for this one do a "Connected?" text at the top"
