@@ -1239,3 +1239,7 @@ Nick: "I think I'll not use short 2. for short 4 end it by saying, "But what act
 Nick (12:41 pm): "can you give me all yt shorts, then I'll prompt you again and you give me all the tik tok versions? once you are all done with the updates"
 Done: Short 2 dropped (files in 003-boulder/unused/). Short 4 now ends with Bill saying "But what actually happened?" (audio/q_what), after the innocent-explanation sentence. New Shorts 10 (spider web, 1:32) and 11 (palm print, 1:08), each with one recorded hook line (audio/hook_short10, hook_short11; lines in shorts-post.md). In 11 the hook shows the chief at his desk, not d_station (that drawing has a six-pointed star on the building). All ten YouTube Shorts sent; TikTok copies are rendered and wait for his next prompt.
 RULE: Shorts run as long as feels natural; no forcing to one minute.
+
+### Dec 19, 12:54 pm: Nick on the ten Shorts
+Nick: "ok looks good"
+Done: sent the ten TikTok copies. Video 3 and its Shorts are finished on my side; Nick posts them. Open: the six-pointed star on two drawings in the long video (s_smit door about 15:47, d_station building): Nick has not said to change it.
