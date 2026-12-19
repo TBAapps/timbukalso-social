@@ -1201,3 +1201,11 @@ after those fixes its good. send me the images first to approve then you can fin
 ## Dec 19, 12:23 am: title and thumbnail words for 003 (Nick's words)
 "Ok so what about, JonBenet And The Other Boulder Girl Case. And yes lets just put "Connection?" as the tumbnail text at the top. what thumbnail design should we do?"
 - TITLE (his): "JonBenet And The Other Boulder Girl Case". THUMBNAIL TEXT: "Connection?" at the top. Design: open, sketches being made.
+
+## Dec 19, 12:27 and 12:30 am: thumbnails from a blank slate (Nick's words)
+"ok but what thumbnails do best?"
+"Hmm use the guidance of performance and recreate 3 thumbnail ideas from scratch for this. Give me your 3 best possible thumbnails for this one, don't carry anything into it from what we have tried already, just start over from a blank slate knowing the story, knowing that the #1 thumbnail rule is aligning with the title and first 30 seconds of the video, then add in the success research we have gathred and anything else you can find for research online and make 3 of your best'"
+- STANDING (his): the #1 thumbnail rule is that it lines up with the title and the first 30 seconds of the video.
+- Web research added (vidIQ, growthos, thumbmagic, Dec 2026 searches): 2 to 3 elements at most, one focal point, subject 40 to 60%
+  of the frame, design for phones, thumbnail says what the title does not, keep a recognisable channel look, and use YouTube's
+  Test & Compare (up to three thumbnails; the winner is picked by share of watch time, not clicks).

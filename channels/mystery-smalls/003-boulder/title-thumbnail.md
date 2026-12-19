@@ -56,3 +56,12 @@ FINAL (Nick, 4:37 pm Dec 15: "Ok this is good."): thumbnail 6. Title taken as C 
 Sketches, all with the one word CONNECTION? at the top and shocked Charles: 7 the board simplified (edit of 6), 8 two houses on
 a teal night joined by red string with the unknown-man silhouette in the middle (producer's pick: fewest parts, brightest,
 reads best at 320 px), 9 the town map with two pins, a dashed line and "2 MILES". Waiting on Nick.
+
+## Round 5 (Dec 19, 12:30 am): three from a blank slate (Nick's instruction is quoted in NOTES.md)
+Built on: line up with the title ("JonBenet And The Other Boulder Girl Case") and the first 30 seconds; one word at the top,
+a statement; bright cyan; 2 to 3 elements; shocked face; something hidden.
+10. AGAIN: two bedroom doors (pink bow on one knob, ballet shoes on the other), one man's shadow across both, shocked Charles.
+11. BOTH: tap shoes and pointe shoes on a dance floor, each circled in red and joined, a man's shadow over both. No people.
+12. INSIDE: one dark house, a blurred figure in the one lit window, circled; shocked Charles.
+Truth check: 10 and 11 suggest one man behind both cases (a theory; police ruled a link out in 2000), 12 only says a man was
+inside the house, which is what the 1997 case is. Neither girl is drawn. Files thumbnails/thumb-10, 11, 12 at upload size.
