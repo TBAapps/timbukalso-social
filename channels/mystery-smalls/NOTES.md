@@ -1243,3 +1243,7 @@ RULE: Shorts run as long as feels natural; no forcing to one minute.
 ### Dec 19, 12:54 pm: Nick on the ten Shorts
 Nick: "ok looks good"
 Done: sent the ten TikTok copies. Video 3 and its Shorts are finished on my side; Nick posts them. Open: the six-pointed star on two drawings in the long video (s_smit door about 15:47, d_station building): Nick has not said to change it.
+
+### Dec 19, 12:56 pm: TikTok post kit
+Nick: "can you also give me the descriptions, hashtags and anything else I need for the tiktok posts?"
+Done: 003-boulder/tiktok-post.md (settings for every post, a caption and hashtags for each of the ten, order, pacing, wording to keep out). Sent.
