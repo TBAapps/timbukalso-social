@@ -51,3 +51,6 @@ m_base 01a28cd9-ec05-77b1-8935-a295ffcafcd9 https://v3b.fal.media/files/b/0ab702
 o_movies 01a28cd9-ec05-75d1-8263-6408dac019cb https://v3b.fal.media/files/b/0ab702b6/Bk7ZvLV32q0tVJl_wZYbi_iLIrRPpS.png
 x_french 01a28cdb-15d3-7ee1-a719-db4571e44c76 https://v3b.fal.media/files/b/0ab702bd/fY55mQjUFP7MZb0nlvokC_NJyeZbcj.png
 x_fleet 01a28cdb-15d3-7f62-b2a3-4cf7ee49ee51 https://v3b.fal.media/files/b/0ab702bd/D5wcy4JVERMOSsyMkvI6Q_zyMnCH0O.png
+thA 01a28cf8-d1aa-71e2-a89e-a72aed6ca681 https://v3b.fal.media/files/b/0ab70380/M0VwZqvnzDyO9zl6zglWt_DaeebKEL.png
+thB 01a28cf8-d1e2-7013-873d-2baa49d07eb5 https://v3b.fal.media/files/b/0ab70380/FDV9D6bSmm4DtlmUj6IOP_78F8FdUk.png
+thC 01a28cf8-d1e0-72c1-bf6a-5d3231a3c703 https://v3b.fal.media/files/b/0ab70380/EUBX6uNi3NRgxg4P-eMUP_9EMX8I21.png

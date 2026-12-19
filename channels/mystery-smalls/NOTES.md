@@ -1197,3 +1197,7 @@ after those fixes its good. send me the images first to approve then you can fin
 - Drawings: o_movies; the closed cellar door in m_base, x_french, x_fleet (knob must be on the right: the open door is hinged left).
 - Dec 19, 12:01 am: Nick on the round 3 redos: "ok looks good". Swapping them in and rendering v3 (final cut).
 - Dec 19, 12:15 am: v3 rendered and sent (37:22, 406 MB; only parts 0 and 1 re-rendered: o_movies, m_base, x_french, x_fleet swapped in; frames at the joins checked). Next, when Nick says: title and thumbnail, then captions, post text, Shorts and TikToks.
+
+## Dec 19, 12:23 am: title and thumbnail words for 003 (Nick's words)
+"Ok so what about, JonBenet And The Other Boulder Girl Case. And yes lets just put "Connection?" as the tumbnail text at the top. what thumbnail design should we do?"
+- TITLE (his): "JonBenet And The Other Boulder Girl Case". THUMBNAIL TEXT: "Connection?" at the top. Design: open, sketches being made.

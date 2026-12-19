@@ -51,3 +51,8 @@ Nick: "I like that first one but no hand on head".
 THUMBNAIL: 6, pending Nick's final yes. TITLE: still to confirm (leaning C).
 
 FINAL (Nick, 4:37 pm Dec 15: "Ok this is good."): thumbnail 6. Title taken as C unless he says otherwise.
+
+## Round 4 (Dec 19, 12:23 am): title "JonBenet And The Other Boulder Girl Case" (Nick's), thumbnail text "Connection?" at the top
+Sketches, all with the one word CONNECTION? at the top and shocked Charles: 7 the board simplified (edit of 6), 8 two houses on
+a teal night joined by red string with the unknown-man silhouette in the middle (producer's pick: fewest parts, brightest,
+reads best at 320 px), 9 the town map with two pins, a dashed line and "2 MILES". Waiting on Nick.
