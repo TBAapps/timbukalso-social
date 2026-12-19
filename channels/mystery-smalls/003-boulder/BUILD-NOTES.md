@@ -89,3 +89,4 @@ optimizing the thumbnail after the video is down". So: Bill narrates, still draw
   three pauses before it are each about 0.5 s shorter). Approved redo art copied from art/redo/ into art/ (v1 versions kept as
   art/rejected/v1_*). x_bike and a_watch shots removed with their lines. Encode now maxrate 1250k, preset medium, so the whole
   video fits in one file under 400 MB. To listen for: "Amy was alive" in s11 (the transcript heard "Aini").
+- Dec 19, about 12:10 am: v2 rendered and sent to Nick as one file (37:22, 406 MB, -15.9 LUFS, jump time 9:35 exact). Waiting for his notes; then title and thumbnail.
