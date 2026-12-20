@@ -1262,3 +1262,8 @@ still to check). Target: public by Jan 4 or 5. Next: Nick's notes on the researc
 ### Dec 19, 10:44 pm: Nick: no organic views; second growth research
 Nick: "I'm getting no views unless I pay for them so we need to do some deep research. What are the best faceless youtube channels that you can find. Then what do they do that we dont?"
 Done: `GROWTH-RESEARCH-2.md` (channels, seven gaps, paid promotion, what I can't see). Asked Nick for his YouTube Studio numbers per video (impressions, CTR, average view duration, first-minute retention, traffic sources) and put four changes to him for video 4: a fixed series format, feeling/payoff titles, a real-photo thumbnail test, and his own voice as Charles. Video 4 research stays parked until he answers.
+
+### Dec 19, 11:00 pm: Nick on the research
+Nick: "ok we need an intro video for sure. and we probably need to add in more variety to our videos. watch the latest cold case redemption video and look at all of the variety of visuals they use"
+Nick (11:01 pm): "but it just doesn't make any sense at all. their first video got likr 58k or 85k views. 5 months ago. How? it doesn't make any sense"
+Done: watched the video through the built-in browser (44 frames); findings added to GROWTH-RESEARCH-2.md; two frame sheets sent. Answered the "how" with what can and can't be known. Asked which "intro video" he means (channel trailer or an in-video bumper) and whether real photos and documents may be mixed with the drawings.

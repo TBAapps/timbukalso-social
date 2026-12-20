@@ -62,3 +62,21 @@ click-through and retention are known.
 Our own numbers. Need from YouTube Studio, per video: impressions, click-through rate, average view duration, the retention
 graph's first 60 seconds, and traffic sources. That says whether the problem is no impressions (topic / channel too new),
 no clicks (title / thumbnail) or no watching (the video).
+
+## Dec 19, 11 pm: watched Cold Case Redemption's latest video (built-in browser, 44 sampled frames)
+Video: "FLORIDA 1983 Cold Case Solved After 37 Years — The Wrong Man Sat on Death Row", 47:08, 85K views, 2 weeks old.
+Channel: joined Jun 26 2026, 62 videos, 49.2K subs, 5.19M views. Describes itself as "hour-long documentaries", "new
+feature-length case every week". Titles all STATE YEAR Cold Case Solved After N Years — twist. Thumbnails: real photo of the
+victim, red "UNSOLVED-1983" header, two white-on-red lines.
+First videos (counts as of today, five months on): 85K, 85K, 193K, 109K, 156K, 22K, 169K, 127K, 114K, 313K, 33K, 25K, 39K...
+Recent (3 weeks old): 85K, 20K, 115K, 20K, 7.9K, 11K, 14K, 42K, 5.6K. So it swings 5K to 300K video to video.
+VISUALS, sampled every 6 s for the first 2:30 and every ~2 min after: a different picture at every single 6-second sample.
+Kinds seen: real location photo (courthouse); black-and-white stock (jury chairs, cell bunk, jail bars); portrait cut-out
+with a name card on dark texture; archive photo with a paper label ("ELECTRIC CHAIR"); typewriter quote building word by word
+on a black grid; courtroom sketch; scanned documents (death warrant, ledger, case file, evidence boxes); newspaper page;
+red-tinted photo with one big word spelling itself out ("EXC..."); evidence close-ups with a red circle drawn on (fingerprint);
+two framed photos side by side with year labels; date card over footage ("AUGUST 4 2022"); street photo with a caption;
+press-conference news photos; stock objects (calendar pages, gavel, DNA printout); a text card listing facts ("Autopsy
+Findings"); real photo of the exonerated man with name and arrow. Brand bumper at about 2:25 ("Cold Case Redemption: cases
+like this") after a 2-minute cold open.
+Ours by comparison: one kind of picture (sketch drawings), held up to 12 s, with handwritten notes.
