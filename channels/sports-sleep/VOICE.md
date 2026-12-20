@@ -9,15 +9,15 @@ Nick approved the **cloned voice** ("Seam test 4": one consistent man, joins smo
   (MiniMax deletes a cloned voice not used within 7 days of cloning; it was used on Dec 20 2026, which keeps it.)
 - Speak with `fal-ai/minimax/speech-02-hd`:
   `{"text": ..., "output_format": "url", "language_boost": "English",
-    "voice_setting": {"voice_id": <ID above>, "speed": 0.85, "english_normalization": true}}`
-- Pace: use speed 0.85 (changed Dec 20 2026; 0.90 measured 141 wpm, too fast). At 0.85 the intro ran 130 wpm and long story
-  pieces 115-127 wpm including the paragraph pauses (video 001 averaged about 121).
+    "voice_setting": {"voice_id": <ID above>, "speed": 1.0, "english_normalization": true}}`
+- Pace: use speed 1.0 (Nick, Dec 20 2026: 0.85 sounded too slow for a finished video; of test clips at 0.90/0.95/1.00 he
+  picked 1.00 "for sure"). At 1.0 with 0.8 s paragraph pauses, video 001 ran 134-153 wpm, about 144 on average.
 - Pitch: median about 86-89 Hz across every piece of video 001 (deep, steady).
 
 ## Building a long narration
 - Up to 5,000 characters per piece (about 5 minutes). A 2.5-3 hour video = about 25-35 pieces.
 - Split only at natural breaks (new section or paragraph), never mid-paragraph.
-- Paragraph pauses: replace each blank line with ` <#1.2#> ` (MiniMax pause marker, 1.2 s, not spoken; checked with whisper).
+- Paragraph pauses: replace each blank line with ` <#0.8#> ` (MiniMax pause marker, 0.8 s, not spoken; 1.2 s felt too slow).
 - Join with 1.0 s of silence (pieces already carry about 0.2-0.4 s of silence at each end).
 - Join check (Nick heard a "skipped record" when a piece started higher than the last one ended):
   measure median pitch of the last 4 s of each piece and the first 4 s of the next; if the next starts more than about 5 Hz higher,

@@ -2,17 +2,11 @@
 
 [art a00: a quiet wood-panelled sports lounge at night, seen from beside a big leather armchair. A stone fireplace with a low warm fire, an old brown leather American football (pointed oval shape, laces) resting on the wooden mantel beside a small brass lamp, framed pencil sketches of old stadiums on the walls, a wool blanket over the arm of the chair, a side table with a steaming mug. Rain on a dark window. Warm firelight, deep soft shadows. Nobody in the room.]
 
-Come on in. Get comfortable.
+Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-There's a chair by the fire with your name on it, and a blanket over the arm if you want it. The fire's been going a while now, so the room is warm, and the logs have settled down into that low orange glow that makes everything feel a little slower. Outside it's cold and dark, and there's nowhere you need to be.
+This video is all about the story of the Super Bowl. How it all began, back when there were two football leagues that couldn't stand each other, and then every single Super Bowl, one at a time, all sixty of them, up to the most recent one.
 
-Tonight we're going to tell the whole story of the Super Bowl. All of it, from the very beginning. We'll start back before there was any such thing, when there were two football leagues that couldn't stand each other, and we'll follow how they came together, how the first big game was played in a stadium that wasn't even full, and how it slowly grew into the biggest night in American sports. And then we'll walk through every single Super Bowl, one at a time, in order. The famous ones, the forgotten ones, the blowouts and the heartbreakers. Sixty of them, all the way up to the most recent one.
-
-You don't need to follow along. You don't need to remember any of it. If you drift off somewhere in the nineteen seventies, that's fine. The games will keep going on without you, the way they always have.
-
-This is Sports Stories for Sleep. If you'd like to come back and sit by the fire again some other night, you're always welcome here.
-
-Alright. Let's settle in.
+So get comfortable, and let's settle in.
 
 [the crackle fades out here]
 

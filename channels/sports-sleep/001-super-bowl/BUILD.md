@@ -1,7 +1,13 @@
 # 001 The Story of the Super Bowl: build notes (Dec 20 2026)
 
 ## Narration
-- 31 pieces (voice_pieces.json, split by split_voice.py), speed 0.85, ` <#1.2#> ` paragraph pauses. Total about 2 h 46 min.
+- Version 2 (Dec 20 evening): new short intro in Nick's words, speed 1.0, ` <#0.8#> ` pauses, "Forty-Niners" spelled out in all TTS
+  text. 31 pieces, total about 2 h 19 min. Pieces 20 and 29 remade for high starting pitch. First version (speed 0.85, 1.2 s
+  pauses, 2 h 46 min) was judged too slow; its files are in /home/claude/sports-sleep/001-voice-v1.
+- Fire sound (v2): ElevenLabs sound-effects v3, 30 s loop clips tiled: "Fire sound 2" (cozy fire) under the intro at -33 LUFS,
+  "Fire sound 3" (low embers) under the ending at -35 LUFS. Nick: the self-made crackle was "absolutely terrible".
+- Timing (align.py): per piece, paragraph pauses come from either the longest pauses or the pauses nearest each paragraph
+  start found in the whisper transcript, whichever gives steadier reading speed.
 - Audio files live outside the repo in /home/claude/sports-sleep/001-voice/pNN.mp3; fal URLs are in voice_urls.json.
 - Transcript check (fal-ai/whisper, /home/claude/sports-sleep/diff_tx.py) found real misreads, all fixed by remaking the piece:
   - "St. Louis" was read "Street Louis" (pieces 2 and 18): write **Saint Louis** in every script from now on.
