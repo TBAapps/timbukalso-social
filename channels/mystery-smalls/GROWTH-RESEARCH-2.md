@@ -93,3 +93,13 @@ READING: YouTube is showing the videos (about 2K impressions each in a week). Pe
 YouTube's own "half of all channels are between 2 and 10%". So the first failure is title + thumbnail. Retention is also weak
 but is mixed with paid click-throughs, so it can't be judged until it is split by traffic source. Video 3's numbers are six
 views in eleven hours and mean nothing yet; its 33 impressions is a slower start than video 1 had.
+
+## Traffic-source split (Nick's screenshots, Dec 19, 11:29 pm)
+Video 1: Suggested 47 views, 5.2 h, 2,150 impressions (2.2% CTR; 6.6 min a view = 30% of the video). External 42 views,
+0.3 h (26 s a view). Browse 35 views, 0.4 h, 108 impressions (41 s a view). Direct 12, channel pages 3.
+Video 2: Browse 90 views, 1.8 h, 431 impressions (72 s a view; the day 2 to 3.5 spike). External 36 views, 0.2 h (20 s a
+view). Suggested 20 views, 1.6 h, 1,241 impressions (1.6% CTR; 4.8 min a view = 25%). Direct 6.
+Video 3 (11 hours): browse 2, search 2, channel pages 1; 33 impressions.
+READING: viewers YouTube sent from Suggested, who chose the video, watched 25 to 30% of it; the paid/external viewers watched
+20 to 26 seconds and are what drags the averages to 14 to 16%. The video holds the people who pick it; too few pick it
+(about 2% of suggested impressions). The browse views are short and don't match their impression counts; cause not known.

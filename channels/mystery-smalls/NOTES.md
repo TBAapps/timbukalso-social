@@ -1273,3 +1273,6 @@ Nick (11:10): "hmm so we should copy the look of an already popular channel? yes
 Nick (11:24): "I don't think we necessarily need solved videos, but the stories we pick need to be able to be written in a way that has a twist and reveal. but all stories can be written that way." And: "on the first 2 videos the quick spike in views comes from paid traffic from tiktok promotions on the videos posted there. so its people that have to click through."
 DECISIONS (Nick): real photos, real video and documents may be mixed with the drawings. Stories do not have to be solved; they must be writable with a twist and a reveal.
 Numbers logged in GROWTH-RESEARCH-2.md. Reading: click-through 1.4 to 1.6% is the first problem (packaging). Proposed: re-title and re-thumbnail videos 1 to 3 in the new style as a cheap test before video 4; stop paid TikTok click-throughs to the long videos; look at retention split by traffic source.
+
+### Dec 19, 11:29 pm: Nick sent the traffic-source tables
+Reading logged in GROWTH-RESEARCH-2.md: Suggested viewers watch 25 to 30% (6.6 and 4.8 minutes); External (paid TikTok click-throughs) watch 20 to 26 seconds. Packaging is the bottleneck. Proposed twist titles for videos 1 and 2 (two versions each: name hidden as the videos were built, or named) and asked for a go on real-photo thumbnails.
