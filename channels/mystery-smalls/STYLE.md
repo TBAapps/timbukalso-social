@@ -32,3 +32,6 @@ girl..."), not as a separate fact the narrator states.
 "We are telling a story. We are not lecturing." No narrator teasing asides. No mid-video comment CTA. Real quotes word for
 word; no invented words for a victim, suspect, family member or living named person. Invented small details listed at the
 bottom of the script.
+
+## See also
+PLAYBOOK.md (Dec 20 2026): case gate, title and thumbnail rules, the first 60 seconds, segment structure, the two-reveal rule.

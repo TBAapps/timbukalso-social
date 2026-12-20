@@ -1417,3 +1417,9 @@ CORRECTION to VIEWS-MODEL.md section 7: I wrote that the first batch of impressi
 Nick: "ok and is there any other youtube experts or employees or former emplyees who have done interviews and explained views? Mr Beast has explained his knowledge a lot but i feel like i can't apply his ideas well with my style of content"
 Done: section 8 added to VIEWS-MODEL.md: Todd Beaupre (Creator Insider, Sept 1 2026), Rene Ritchie and Kyle Monahan (Nov 24 2026), Cristos Goodrow, the 2016 Google paper; outside YouTube: Paddy Galloway, George Blackman, MrBallen. Key point for reach, from Beaupre as reported: a new channel is matched to viewers by TOPIC; if no interested audience appears, impressions stop; videos keep being tested for weeks.
 Offered: to work through the Beaupre and Galloway interviews and Blackman's method and turn them into rules for our scripts and titles.
+
+### Dec 20, 11:56 am: turning the experts into rules
+Nick: "ok yes lets fret out those ideas and how we can impliment them"
+Done: `PLAYBOOK.md` (pointer added at the bottom of STYLE.md). Six parts: case gate (5 tests), title and thumbnail before the script (30 ideas, topic words, twist as fact, 3 versions for A/B, predicted score), first 60 seconds, segment structure (setup, tension, payoff; planted details; TWO reveals per video), the end (hand-off line, playlists by twist class), after publishing (scoreboard to 28 days, retention autopsy, 4 in 5 engine and 1 in 5 experiment).
+Two conflicts put to Nick: (A) expert advice to tease vs his no-teasing rule: proposed keeping his rule; (B) "never give the payoff early" vs the title stating the twist: proposed the two-reveal rule.
+Next proposed: run video 4 (Spreckels) through the playbook as the first full use.
