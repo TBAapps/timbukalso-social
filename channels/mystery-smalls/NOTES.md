@@ -1362,3 +1362,9 @@ Title advice given: video 1 keep "The Famous Woman Who Vanished Into the Night" 
 Status: Nick says all updates are in and live as of about 1:10 am Dec 20 (new thumbnails on videos 1 to 3). NOT yet confirmed by him: exactly which title is on video 2, whether Test & Compare is running on each video or the new thumbnail was set outright, and whether the credit lines were added. Posting sheets not updated until he confirms.
 Baselines to judge against (before the change): video 1 CTR 1.4% overall, 2.2% from Suggested, 2.2K impressions; video 2 CTR 1.6% overall, 1.6% from Suggested, 1.7K impressions; video 3 had 33 impressions.
 Next: read the results once the tests have enough impressions; video 4 (Spreckels) stays parked until Nick says go.
+
+### Dec 20, 1:25 am: credits, video 2 title, and a wrong year on video 1's thumbnail
+Nick: "no I didn't add the credit lines but is it ok with the credit in the thumbnail? I used the \"he drowned in ...\""
+- Video 2 title now live: "He Drowned In 1957. In 1965 He Was On TV Under Another Name" (his words were "the he drowned in ..."; exact wording not confirmed).
+- MY MISTAKE, found while looking up the photographer: the hotel photo is "The Old Swan Hotel - geograph.org.uk - 654959.jpg" by Gordon Hatton, taken January 9 2008, not 2009. The small caption on video 1's thumbnail said "photographed in 2009". Rebuilt both video 1 files with "2008" (thumbnails folder and thumbnail-tools updated) and sent them to Nick to swap in.
+- Credits: the thumbnail captions are not enough. Video 1's caption names no photographer or licence; video 2's map caption is too small to read at feed size. Description lines written into both posting sheets for Nick to paste.

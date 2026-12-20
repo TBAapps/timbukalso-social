@@ -10,7 +10,7 @@ Nick's title, confirmed Dec 13 (replaces "Famous Woman Vanishes, Lives a New Lif
 "The Eleven Days", so a different upload title needs no re-render.
 
 ## Thumbnail
-thumbnails/thumb-13-cliff-edge-1920x1080.jpg (Nick's pick, Dec 12).
+Live since Dec 20 2026: thumbnails/thumb-hybrid-hotel-cork-1920x1080.jpg and thumb-hybrid-hotel-paper-1920x1080.jpg ("1926: MISSING 11 DAYS" / "FOUND HERE"). Before that: thumbnails/thumb-13-cliff-edge-1920x1080.jpg (Nick's pick, Dec 12).
 
 ## Description
 England, December 1926. A car is found in the bushes above a chalk quarry, with its headlights still on and a fur coat on the seat. The woman who was driving it is gone, and she stays gone for eleven days. Thousands of people search the hills for her body, and the newspapers decide her husband knows more than he is saying.
@@ -40,6 +40,8 @@ The narration and drawings in this video were made with AI tools. The research a
 
 Sources (these give the ending away):
 The 1927 Surrey police report on the search and the UK National Archives pages about it; Hansard, House of Commons, 10 February 1927 (the cost of the search); Smithsonian Magazine; National Geographic; History.com; the Yorkshire Post; Countryfile; 1926 press cables; and the Wikipedia article on her life, for the sources it cites. Her own 1928 account is quoted as later reprinted.
+
+Thumbnail photo: "The Old Swan Hotel" by Gordon Hatton, CC BY-SA 2.0, via geograph.org.uk and Wikimedia Commons. Shown in black and white with markings added.
 
 ## Tags
 true story, unsolved mystery, strange disappearance, missing woman 1926, 1920s mystery, agatha christie, agatha christie disappearance, eleven days, harrogate, newlands corner, true crime story, mystery explained, twistories

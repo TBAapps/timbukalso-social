@@ -46,7 +46,7 @@ def build(n, cork):
     if n == 1:
         ph = ImageOps.autocontrast(ImageOps.grayscale(Image.open('src_hotel.jpg').crop((140, 120, 1180, 505))), cutoff=1).point(lambda v: int(255 * (v / 255) ** 0.72)).convert('RGB')
         head(b, '1926: MISSING 11 DAYS', 22, cork)
-        taped(b, ph, (420, 350, 1860, 883), -1.5, 'The hotel, photographed in 2009')
+        taped(b, ph, (420, 350, 1860, 883), -1.5, 'The hotel, photographed in 2008')
         marker_ellipse(b, 1330, 580, 170, 140, w=17, seed=4)
         redbox(b, 'FOUND HERE', (330, 222), 150)
         marker_arrow(b, (960, 440), (1155, 540), w=17)

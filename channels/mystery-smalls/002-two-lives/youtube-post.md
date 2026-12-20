@@ -4,12 +4,14 @@ Video file: "Twistories 002 The Man Who Vanished Into the Storm v4.mp4" (19:32).
 Category: Entertainment. Made for kids: No. Nick posts it himself.
 
 ## Title
-Missing Man In The Storm
+He Drowned In 1957. In 1965 He Was On TV Under Another Name
+
+Live since Dec 20 2026 (Nick: "I used the 'he drowned in ...'"; exact wording to confirm against YouTube). It went up together with the map thumbnail, which already shows that he turns up alive. Before that the title was "Missing Man In The Storm":
 
 Nick's pick, Dec 15 ("since we used vanished in the last one I'm going to say Missing Man In The Storm"); it replaces "The Man Who Vanished Into the Storm", which is still the name of the video file. It must not name him or say that he turns up alive: "Fritz" is first said at 2:34 and "Larry Bader" at 7:33; the fingerprints tie the two together at 8:56. The title card inside the video says "Into the Storm".
 
 ## Thumbnail
-thumbnails/thumb-5-snorkel-1920x1080.jpg (Nick, Dec 14: "love the snorkel one").
+Live since Dec 20 2026: thumbnails/thumb-hybrid-map-cork-1920x1080.jpg and thumb-hybrid-map-paper-1920x1080.jpg ("DEAD IN 1957?"). Before that: thumbnails/thumb-5-snorkel-1920x1080.jpg.
 
 ## Description
 A man hires a small boat on a clear afternoon. A storm is coming, and he is warned twice. The next morning the boat is found washed up on the rocks, miles away, with nobody in it.
@@ -38,6 +40,8 @@ The narration and drawings in this video were made with AI tools. The research a
 
 Sources (these give the ending away):
 United Press International, "The Strange Case of John (Fritz) Johnson", February 10 1965; Mental Floss; Discovery UK; Futility Closet; the Herald and Review (Decatur), 1965; and the Wikipedia article on the case.
+
+Thumbnail map: © OpenStreetMap contributors (openstreetmap.org/copyright).
 
 ## Tags
 true story, strange disappearance, missing man 1957, lake erie, omaha nebraska, 1950s mystery, 1960s mystery, amnesia, two lives, lawrence bader, fritz johnson, larry bader, true crime story, mystery explained, twistories
