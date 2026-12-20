@@ -116,3 +116,36 @@ Probably both. Decide after Investigation A shows what the hits are made of.
 - YouTube Blog, Rene's top five (why the test uses watch time): https://blog.youtube/creator-and-artist-stories/renes-top-five-june-14-2024/
 - What's on Netflix, January 2027 documentaries: https://www.whats-on-netflix.com/coming-soon/new-documentaries-january-2027/
 - Our own numbers and the Cold Case Redemption counts: GROWTH-RESEARCH-2.md
+
+## 7. Reach: where impressions come from (added Dec 20, 11:20 am)
+
+Nick's point: a good click rate on 62 impressions is nothing; 7K views needs about 100K impressions. So reach has to be
+solved first.
+
+What our own numbers show:
+- Video 1 was given 2,150 Suggested impressions while the channel had 4 subscribers. So YouTube does hand a new channel a
+  first batch. It earned 8.7 seconds per impression and the batches stopped.
+- Video 3 (JonBenet) got 33 impressions in its first 11 hours, a smaller first batch than video 1.
+Reading (inference, nobody outside YouTube can see the rule): impressions come in batches. Each batch is a test. Pass it
+and the next batch is bigger. The size of the first batch depends on how many other videos are competing for the same
+viewers and on how the channel's earlier videos did.
+
+YouTube search check, Dec 20 (first page of results, long videos only, rough):
+- "JonBenet Ramsey", this month: 15 long videos on page one, middle one 141K views, new uploads within the last day from
+  Joe Navarro, Brian Entin and The Lore Lodge. Every slot is held by a channel with a track record.
+- "cold case solved", this month: 17 long videos, middle one 86K. A whole cluster of similar videos that viewers binge.
+- "Rebecca Zahau" / "Spreckels Mansion": small channels are already posting ahead of Netflix (The Dark Newsroom 2 days
+  ago, Crime Case Chronicles 5 days ago). Most have almost no views yet.
+- "Lawrence Bader": another channel posted "Declared Dead in 1960. Then His Niece Asked..." 5 days ago.
+- "Agatha Christie disappearance": few long videos, almost no views on any. Low competition and low demand.
+
+Five levers for reach, in order:
+1. Pass the test we are given: seconds per impression (new thumbnails, 50 to 60 minute videos, stronger first 30 seconds).
+2. Sit inside a cluster YouTube already understands, in that cluster's own title language, so it knows whose viewers to
+   test us on.
+3. Pick cases by demand against supply. Score every candidate on YouTube search before making it.
+4. Pull the first viewers ourselves, and make them the right ones: search-shaped titles, Shorts, and true crime
+   communities. Viewers who stay 15 minutes help; viewers who leave in 20 seconds hurt.
+5. Keep the signal clean: no views from Nick's other channels, no paid click-throughs.
+
+Measure per video: impressions at 24 hours, 48 hours and 7 days, split by source.
