@@ -1,0 +1,24 @@
+# 001 The Story of the Super Bowl: build notes (Dec 20 2026)
+
+## Narration
+- 31 pieces (voice_pieces.json, split by split_voice.py), speed 0.85, ` <#1.2#> ` paragraph pauses. Total about 2 h 46 min.
+- Audio files live outside the repo in /home/claude/sports-sleep/001-voice/pNN.mp3; fal URLs are in voice_urls.json.
+- Transcript check (fal-ai/whisper, /home/claude/sports-sleep/diff_tx.py) found real misreads, all fixed by remaking the piece:
+  - "St. Louis" was read "Street Louis" (pieces 2 and 18): write **Saint Louis** in every script from now on.
+  - "1972" in the middle of a sentence was read "one thousand nine hundred seventy-two" (piece 22): **spell every number out**.
+  - "two-three jet chip wasp" was read "two to three" (piece 28): a hyphen between numbers is read as "to"; write "two, three".
+  - "49ers" sometimes came out odd (pieces 15, 29): those pieces now say **Forty-Niners**; use that spelling in the TTS text.
+  - Everything else whisper flagged was its own spelling (numbers, names like Kelce/Kupp).
+- Pitch: pieces 3 and 23 started far higher than any paragraph start (122 and 114 Hz); remade. Every piece now starts at 99 Hz or lower.
+
+## Picture
+- 127 approved drawings, shown still with 2 s soft dissolves at each art cue (align.py -> cue_times.json: cue times come from
+  matching paragraph breaks to the long pauses in each piece, then by characters inside the paragraph).
+- Why still and not a slow zoom: the slow zoom made the file about 6 GB (every frame of pencil texture changes); the chat can
+  only hand over files under 500 MB. Still drawings with a 10-minute keyframe interval come to about 0.25 Mbps.
+- Lounge opening (a00) and ending (e26): fire loops made locally (tools/fire_loop.py): only the flames waver and the
+  firelight breathes; the Kling video was rejected because the whole room drifted and darkened.
+- Crackle: tools/crackle.py (made from filtered noise, -36 LUFS), under the intro (fades out 6 s after "Let's settle in")
+  and back in at the embers scene through a 20 s hold at the end.
+- Build: tools/render.py (one chunk per piece, CRF 22, preset veryfast, tune stillimage), tools/audio.py (AAC 96k mono),
+  then concat the chunks with -c copy and mux.

@@ -95,7 +95,7 @@ The war was fought over players. Every winter, both leagues held a draft and pic
 
 [art a08: a 1965 press conference, a young quarterback in a sport coat seen from behind, flashbulbs going off, a crowd of reporters with notepads]
 
-And then, in January of nineteen sixty-five, the war took a turn. There was a quarterback at the University of Alabama named Joe Namath. He had a strong arm and quick feet and a big easy grin, and both leagues wanted him. The NFL team that drafted him was the St. Louis Cardinals. The AFL team was the New York Jets, which was the new name for the old Titans, and the Jets had a new owner named Sonny Werblin. Werblin came out of show business. He had managed singers and television stars, and he understood something about Namath that the other side didn't. This young man wasn't just a quarterback. He was a star. And New York was the place for a star.
+And then, in January of nineteen sixty-five, the war took a turn. There was a quarterback at the University of Alabama named Joe Namath. He had a strong arm and quick feet and a big easy grin, and both leagues wanted him. The NFL team that drafted him was the Saint Louis Cardinals. The AFL team was the New York Jets, which was the new name for the old Titans, and the Jets had a new owner named Sonny Werblin. Werblin came out of show business. He had managed singers and television stars, and he understood something about Namath that the other side didn't. This young man wasn't just a quarterback. He was a star. And New York was the place for a star.
 
 So the Jets signed Joe Namath for four hundred and twenty-seven thousand dollars, which was more money than any football player had ever been paid. People across the country read that number in the newspaper and couldn't quite believe it. And the NFL understood, maybe for the first time, that this upstart league wasn't going to quietly go away.
 
@@ -729,7 +729,7 @@ A few months later, John Elway retired. His very last game was a Super Bowl win,
 
 The first Super Bowl of the new century, the thirty-fourth, was played in January of two thousand in Atlanta, at the Georgia Dome. The week before the game, an ice storm hit the city. Trees came down, roads froze, and a lot of the parties and events planned for Super Bowl week had to be cancelled. But inside the dome, it was warm.
 
-The game was the St. Louis Rams against the Tennessee Titans. And the Rams' quarterback had one of the most unlikely stories the game has ever seen.
+The game was the Saint Louis Rams against the Tennessee Titans. And the Rams' quarterback had one of the most unlikely stories the game has ever seen.
 
 [art d07: a quiet grocery store at night in Iowa in the 1990s, a young man in an apron seen from behind stacking cans on a shelf under fluorescent lights, a mop bucket nearby]
 
@@ -765,7 +765,7 @@ It was a tender time in the country. Before the game, people held a giant Americ
 
 [art d11: a team in navy blue jerseys running out of a tunnel together all at once, one big group rather than one by one, into bright stadium lights and smoke]
 
-The game was the St. Louis Rams, the team with Kurt Warner and the offense they called the Greatest Show on Turf, against the New England Patriots. The Rams were favored by fourteen points. The Patriots had a coach named Bill Belichick, who had been Bill Parcells' defensive assistant, a quiet, gruff, brilliant man in a hooded sweatshirt. And they had a quarterback named Tom Brady, who was in his second year. Brady had been picked in the sixth round of the draft, the hundred and ninety-ninth player taken. He'd only become the starter early that season, when the Patriots' veteran quarterback, Drew Bledsoe, was badly hurt.
+The game was the Saint Louis Rams, the team with Kurt Warner and the offense they called the Greatest Show on Turf, against the New England Patriots. The Rams were favored by fourteen points. The Patriots had a coach named Bill Belichick, who had been Bill Parcells' defensive assistant, a quiet, gruff, brilliant man in a hooded sweatshirt. And they had a quarterback named Tom Brady, who was in his second year. Brady had been picked in the sixth round of the draft, the hundred and ninety-ninth player taken. He'd only become the starter early that season, when the Patriots' veteran quarterback, Drew Bledsoe, was badly hurt.
 
 Before the game, when it was time for the players to be introduced, the Rams were introduced one by one, the way it's always done. The Patriots asked to come out together, as a team. They all ran out at once. People remembered that.
 
@@ -869,7 +869,7 @@ People call it the Helmet Catch. It was the last catch of David Tyree's NFL care
 
 A few plays later, Eli Manning threw a touchdown pass to Plaxico Burress in the corner of the end zone, with thirty-five seconds left. Giants seventeen, Patriots fourteen. The perfect season was over.
 
-Eli Manning was the most valuable player. And somewhere in Florida, the story goes, a few of the old 1972 Miami Dolphins quietly opened a bottle of champagne. They do that every year, when the last unbeaten team finally loses.
+Eli Manning was the most valuable player. And somewhere in Florida, the story goes, a few of the old nineteen seventy-two Miami Dolphins quietly opened a bottle of champagne. They do that every year, when the last unbeaten team finally loses.
 
 ## Super Bowl Forty-Three
 
@@ -1065,7 +1065,7 @@ And remember Andy Reid? The big, patient coach with the mustache who had lost to
 
 [art e17: a quarterback in red and gold seen from behind, dropping far back and throwing a long, high pass into the night, a receiver in red sprinting deep downfield past defenders in white]
 
-For most of the game, San Francisco's defense had Mahomes stuck. With about seven minutes left, the 49ers led twenty to ten. The Chiefs had third down and fifteen, deep in their own territory. And Reid called a play with a silly name, two-three jet chip wasp, and Mahomes dropped back, way back, and threw the ball as far as he could to his receiver Tyreek Hill. Forty-four yards. And after that, the Chiefs just took off. They scored three touchdowns in the last six and a half minutes.
+For most of the game, San Francisco's defense had Mahomes stuck. With about seven minutes left, the 49ers led twenty to ten. The Chiefs had third down and fifteen, deep in their own territory. And Reid called a play with a silly name, two, three, jet chip wasp, and Mahomes dropped back, way back, and threw the ball as far as he could to his receiver Tyreek Hill. Forty-four yards. And after that, the Chiefs just took off. They scored three touchdowns in the last six and a half minutes.
 
 Kansas City won thirty-one to twenty. Mahomes was most valuable player. Andy Reid finally had his championship.
 
