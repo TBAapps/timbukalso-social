@@ -1378,3 +1378,12 @@ Next: Nick sends Test & Compare screenshots when there are results; read them ag
 Nick: "I don't have any more paid traffic to yt now. the intro/channel trailer we can do tomorrow. before we do video 4 I want is to figure out the best path forward for the goals I want to set up"
 Decisions: no paid traffic to YouTube any more. The intro is a CHANNEL TRAILER, to do Dec 20/21 ("tomorrow"). Video 4 waits until the goals and path are settled.
 His answers to the goal questions: main goal = "all of the above, i'll explain more" (monetized, a monthly income target, subscriber/view targets, a video that takes off unpaid); deadline = "asap"; his time per video = as much as it takes; pace = whatever the goal needs. Waiting for his fuller explanation before proposing a path.
+
+### Dec 20, 2:21 am: the income goal, and the plan
+Nick: "Ok I need this to make money for me. This needs to be a source of income and I need it as soon as possible. So I need a game plan to make this work. I need to generate at least 5k per month starting asap. Like 5k in January. But I'd really like to set a target of 10k asap. So how do we go from no views at all to enough to make 10k in income? I need a deep dive on the yt algorythm. I need a full understanding of what matters, what doesn't, and what needs to be done for the current and future videos in order to achieve the goal."
+GOAL: at least $5K a month as soon as possible, target $10K.
+Done: `INCOME-PLAN.md` (the January answer, the Feb 1 2027 deadline, money math, how the recommendation system works, what it means for our videos, a three-phase plan with 7-day checkpoints and a 10-video test).
+Told him plainly: January income cannot come from YouTube (not in the Partner Program: about 4 subscribers and 12 hours against 1,000 and 4,000; review up to a month; payment the following month).
+NEW FACT that changes the plan: on Feb 1 2027 the Partner Program bar for new channels doubles to 8,000 watch hours. 43 days. Aim to cross 1,000 subscribers + 4,000 hours and apply in January.
+Proposed: 2 long videos a week (35 to 50 minutes) from now, Spreckels public Jan 4 or 5, Shorts from each, channel trailer this week.
+Waiting on Nick: pace (2 or 3 a week), and a go on the plan.
