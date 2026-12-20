@@ -1,21 +1,31 @@
 # Sports sleep channel: narration voice (locked Dec 20 2026)
 
-Nick's pick: "Voice I, option A" (Gemini Charon with shortened pauses), about 132 words a minute.
+Nick approved the **cloned voice** ("Seam test 4": one consistent man, joins smooth).
 
-## How to make it
-- Model: `google/gemini-3.8-flash-tts` (fal), voice `Charon`.
-- style_instructions (use word for word on every piece):
-  "A deep, low, warm American man with no accent, telling a bedtime story. Speak slowly and softly, relaxed and unhurried, with gentle pauses between sentences. Calm, comforting, never dramatic."
-- Text goes in `prompt`. Keep each piece to roughly 120-160 words while testing; the model limit is 8,192 tokens of input, but shorter pieces are easier to redo.
-- Pause trim after generation (voice and pitch untouched):
-  `ffmpeg -i in.wav -af "silenceremove=stop_periods=-1:stop_duration=0.45:stop_threshold=-35dB:stop_silence=0.4" out.wav`
-- Join pieces with 0.8 s of silence between them.
+## The voice
+- Cloned with `fal-ai/minimax/voice-clone` (model speech-02-hd) from the Gemini "Charon" take Nick picked ("Voice I").
+  That reference recording is saved here as `voice-reference-charon.flac`, so the voice can be cloned again if the ID is ever lost.
+- custom voice ID: `voice_01a2927d9e7a720099bfe590ca272e3f_301f5fd48e44da85_876d5a135dd69b5b4516919b34e12235`
+  (MiniMax deletes a cloned voice not used within 7 days of cloning; it was used on Dec 20 2026, which keeps it.)
+- Speak with `fal-ai/minimax/speech-02-hd`:
+  `{"text": ..., "output_format": "url", "language_boost": "English",
+    "voice_setting": {"voice_id": <ID above>, "speed": 0.90, "english_normalization": true}}`
+- Pace: speed 0.95 measured about 139 words a minute; Nick prefers about 132, so use 0.90 (check the first piece of each video).
+- Pitch: median about 80 Hz across pieces (deep, steady).
+
+## Building a long narration
+- Up to 5,000 characters per piece (about 5 minutes). A 2.5-3 hour video = about 25-35 pieces.
+- Split only at natural breaks (new section or paragraph), never mid-paragraph.
+- Join with 1.0 s of silence (pieces already carry about 0.2-0.4 s of silence at each end).
+- Join check (Nick heard a "skipped record" when a piece started higher than the last one ended):
+  measure median pitch of the last 4 s of each piece and the first 4 s of the next; if the next starts more than about 5 Hz higher,
+  make that piece again and keep the closest take. Loudness was already even (about -24.9 LUFS); keep checking it.
+- Also check each piece's words against the script (speech-to-text), as in the History Smalls check_audio.py.
 
 ## Rules
-- No accents (Nick, Dec 20). No pitch shifting, ever (rejected for the cat voice too).
-- The style prompt does not change the pace much; pace is controlled by the pause trim.
-- Pieces drift in pitch from take to take (seam test: 95, 100 and 84 Hz median). Measure each piece's median pitch and redo outliers so a whole video stays in one band; Nick to confirm by ear whether the drift is noticeable.
+- No accents. No pitch shifting, ever.
+- Fire crackle only in the 1-3 minute fireplace-lounge opening, then it fades out (Nick asked for no sound effects competing with the voice; offer the all-night crackle as a test only if he asks).
 
-## Rejected voices (for the record)
-ElevenLabs Brian, Bill, Eric, Roger, Chris, Adam (Adam was the fallback pick), River; George (British accent);
-Gemini Algenib, Gacrux; MiniMax designed "grandfather" and "radio host". Test files: Voice A-M.
+## History of the choice
+- Gemini Charon itself was rejected for long videos: it re-imagines the voice on every request, so pieces sounded like different men (95/100/84 Hz).
+- Rejected: ElevenLabs Brian, Bill, Eric, Roger, Chris, Adam (fallback), River, George (British); Gemini Algenib, Gacrux; MiniMax designed voices.
