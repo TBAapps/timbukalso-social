@@ -1394,3 +1394,10 @@ Working target from this: 3 million views a month.
 Done: `VIEWS-MODEL.md`: the level math; why a few hits carry a month (Cold Case Redemption: top 3 of 22 videos = 38% of views); the one ranking number (seconds watched per impression: ours 8.7 and 4.6 against roughly 54 for a strong video); four levels as a hypothesis; seven investigations (A outlier database, B scoreboard, C retention autopsies, D test before building, E demand calendar, F speed lane on newly solved cases, G drafting behind giant channels).
 Blocked tonight: YouTube's channel feeds refuse this workspace, and the built-in browser is not reachable right now, so the outlier database needs either a YouTube Data API key from Nick or his desktop app open.
 Waiting on Nick: which of those two, so Investigation A can start.
+
+### Dec 20, 11:00 am: "whats the best plan?" and the first outlier database
+Nick: "whats the best plan?"
+His desktop app was reachable again, so Investigation A ran before answering: 343 videos from 9 channels, in `OUTLIER-DATABASE.md`.
+What the data says: Cold Case Redemption is the only channel with a floor (no video under 5.7K, 27% over 100K); copycats of the title template get 40 to 320 views; the twist classes that win are alive/identity (2.6x, 33% over 100K), famous tie-in (33%) and authority-figure killer (22%); 50 to 70 minute videos do far better than 20 to 35; old videos keep growing; Cold Case Solved found its winning format by experiment and then flooded it.
+Plan proposed to Nick: single-case videos of 50 to 60 minutes, built mostly from real photos and documents, title = place/year + the specific twist stated as fact, cases picked from the three winning twist classes; a list video "declared dead, found alive" reusing videos 1 and 2 as the format experiment; Spreckels still Jan 4 or 5; ramp to 3 a week, then 5 to 6; judge on the middle video reaching 10K and no duds, over the first 10.
+Waiting on Nick: yes or no on this plan.
