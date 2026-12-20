@@ -128,7 +128,8 @@ What our own numbers show:
 - Video 3 (JonBenet) got 33 impressions in its first 11 hours, a smaller first batch than video 1.
 Reading (inference, nobody outside YouTube can see the rule): impressions come in batches. Each batch is a test. Pass it
 and the next batch is bigger. The size of the first batch depends on how many other videos are competing for the same
-viewers and on how the channel's earlier videos did.
+viewers. (Corrected Dec 20: I first added "and on how the channel's earlier videos did". YouTube's Creator Liaison said
+on Nov 24 2026 that the system keeps no channel-wide score, so that part is withdrawn.)
 
 YouTube search check, Dec 20 (first page of results, long videos only, rough):
 - "JonBenet Ramsey", this month: 15 long videos on page one, middle one 141K views, new uploads within the last day from
