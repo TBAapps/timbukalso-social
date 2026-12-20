@@ -10,3 +10,11 @@ Thumbnails (001): A trophy on the lounge mantel "EVERY SUPER BOWL / told slowly,
 B trophy by a snowy window "THE WHOLE STORY OF THE SUPER BOWL / for sleep", C hillside bench over a glowing stadium
 "SUPER BOWL HISTORY / to fall asleep to". Dropped: a 1967 Coliseum view that drew soccer goals; a banner with lettered pennants.
 Art sources (fal URLs) in raw_urls.json; lettering script comp.py. Finished files are on Nick's Desktop under History Smalls.
+
+## Nick's picks (Dec 20 2026 evening)
+- Banner: A, the night ballpark and stadium ("the 2 stadium banner is great").
+- Logo: asked for a baseball bat and a football on a pillow under the moon and stars -> logo 5 (edit of logo 1, art r41).
+  The bat's handle runs past the circle on purpose; the circle is centred on the navy disc.
+- Thumbnail (001): the hillside stadium, with the bench replaced by a bed on the hill "like it's a dream" and Z's rising from
+  the sleeper -> "thumb C2 - dreaming on the hillside" (art r42; the other take r43 sent its Z's into the title area).
+  Lettering: SUPER BOWL / HISTORY (gold) / to fall asleep to.
