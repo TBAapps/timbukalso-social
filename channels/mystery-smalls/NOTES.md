@@ -1347,3 +1347,11 @@ Done: three new video 3 examples from the video's own drawings (v3b.py in /home/
 - E the intruder: a_window (the mother and the dark figure at the window) large, figure circled; small real map with the 2-mile circle in the corner; "9 MONTHS AFTER JONBENET" / red "AN INTRUDER IN THE HOUSE".
 - F the watcher: a_watch (figure behind the tree) large, figure circled; small m_rhouse snapshot tagged "JONBENET, 1996"; "THE OTHER BOULDER GIRL" / red "9 MONTHS LATER", "2 MILES AWAY"; Charles on the right.
 My pick told to Nick: E.
+
+### Dec 20, 1:02 am: thumbnails chosen for all three videos
+Nick: "D is good lets go with that. give me all 3 videos thumbnails with 2 versions, one on the cork board and one on the other background"
+Decisions: video 3 = D (two houses joined by a red string, "CONNECTED?"). Video 1 = hotel ("1926: MISSING 11 DAYS" / "FOUND HERE"). Video 2 = map ("DEAD IN 1957?" / "1957: DROWNED" / "1965: ON TV").
+Done: six 1920x1080 files, each video on cork and on paper, sent in chat and saved in each video's thumbnails folder as thumb-hybrid-*-cork / -paper. The code and source pictures that build them are in `thumbnail-tools/` (finals.py builds all six; it expects to run from a folder holding those files).
+Credits to add to descriptions when these go live: video 1 hotel photo (Old Swan Hotel, Harrogate; Wikimedia Commons / geograph, CC BY-SA 2.0); video 2 map (OpenStreetMap contributors). Video 3 uses only our own drawings.
+Reminder: video 2's thumbnail gives away that he turns up alive; it goes up with the new title. Nick runs Test & Compare himself (current vs cork vs paper), video 1 first.
+Still open: titles for videos 1 and 2.
