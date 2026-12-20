@@ -1,0 +1,118 @@
+# Twistories: the 3 million views a month model
+
+Written Dec 20 2026, after Nick said INCOME-PLAN.md was surface level and asked for the math and a real way to work the
+algorithm out. Figures marked (estimate) or (hypothesis) are mine and are there to be tested, not believed.
+
+## 1. The pure math
+
+3,000,000 views a month, if every video landed on one level:
+
+| Average views per video | Videos a month | Videos a week |
+|---|---|---|
+| 10,000 | 300 | 69 |
+| 30,000 | 100 | 23 |
+| 100,000 | 30 | 7 |
+| 300,000 | 10 | 2 to 3 |
+
+Half of that (1.5 million, roughly the $5K level) needs half the videos on each row.
+
+## 2. Two things that make the math real
+
+### Videos do not land on one level. A few hits carry the month.
+The 22 Cold Case Redemption videos we recorded on Dec 19 (thousands of views):
+313, 193, 169, 156, 127, 115, 114, 109, 85, 85, 85, 42, 39, 33, 25, 22, 20, 20, 14, 11, 7.9, 5.6
+
+- Average 81K. Middle video 63K.
+- The top 3 videos made 38% of all the views.
+- The bottom half (11 videos) made 13%.
+
+So the job is not "make every video get 100K". It is "raise how often a hit happens". At that channel's spread, 3 million
+a month takes about 36 videos a month. They make about 10 a month and get about 0.9 million.
+
+One way 20 videos a month reaches 3 million: 10 at 20K, 6 at 100K, 3 at 300K, and 1 at 1.3 million. Without the top four
+videos that month is 0.8 million.
+
+### Old videos keep earning.
+Monthly views = this month's new videos + everything already published.
+On Cold Case Redemption, the videos that were five months old had a middle value of 109K. The ones three weeks old had a
+middle value of 20K. Either videos keep growing about five times over after their first weeks, or the channel's newer
+videos are weaker. We cannot tell which from one snapshot. If it is growth, a library of 60 videos earns a large share of
+the month before anything new is posted, and the number of new videos needed drops a lot. Investigation A below settles it.
+
+## 3. What actually sets a video's level
+
+Views = how many people would want this video (the pool) x how much of that pool YouTube reaches.
+
+Reach comes down to one number. Google's own 2016 paper on the system says ranking is "a simple function of expected watch
+time per impression". YouTube's thumbnail test tool picks its winner the same way, on watch time, because watch time
+contains both the click and the staying. Satisfaction signals were layered on later.
+
+Minutes watched per impression = click rate x minutes watched per view.
+
+Ours, from Suggested (the viewers YouTube chose):
+
+| Video | Click rate | Minutes per view | Seconds earned per impression |
+|---|---|---|---|
+| 1 | 2.2% | 6.6 | 8.7 |
+| 2 | 1.6% | 4.8 | 4.6 |
+| A competitive long video (estimate): | 6% | 15 | 54 |
+
+Every time YouTube gave one of our videos a slot, the slot earned 5 to 9 seconds of viewing. A strong video in the same
+slot earns something like 50. That is why YouTube stopped at about 2,000 impressions. It is a 6 to 10 times gap, and it
+splits into two fixable parts:
+
+- Click rate 2% to 6% = 3 times. (Topic, title, thumbnail.)
+- Minutes per view 6.6 to 15 = 2.3 times. (A 45-minute video held at 33%, instead of a 22-minute one held at 30%.)
+
+The pool is the ceiling. A perfect video on a case nobody is looking for cannot reach 300K. So topic choice sets the
+ceiling and seconds per impression decides how close we get to it.
+
+## 4. The four levels (hypothesis, to be tested by Investigation A)
+
+- 10K: a case with steady search interest and few videos. Reached mostly through search. This is the floor we can build
+  on purpose.
+- 30K: a proven lane, proven title pattern, normal execution. The middle video of the new channels.
+- 100K: a wide pool plus a package that earns top-tier seconds per impression.
+- 300K and up: all of that plus timing: a documentary, a trial, an arrest, a newly solved case, or a giant channel
+  covering the same case that week.
+
+## 5. How we work it out: seven investigations
+
+A. The outlier database. Every video from about ten new channels in our lane, roughly 500 videos: views, age, length,
+   title, topic. Score each video against its own channel's middle value. Then read off what the 5-times outliers share
+   and what the duds share. Also settles the "old videos keep earning" question. Needs either a free YouTube Data API key
+   or the desktop app open so I can read the channel pages. (YouTube blocks the other route I tried tonight.)
+
+B. Our scoreboard. Seconds per impression for every video, split by source, tracked weekly. One number that says whether
+   a change worked.
+
+C. Retention autopsies. Find the exact second viewers leave in each video and turn each drop into a writing rule.
+
+D. Test before building. Three titles and three thumbnails on every upload (YouTube now tests titles too). And Shorts as
+   cheap demand probes: five candidate cases, one 40-second hook each; the case whose Short holds viewers best gets the
+   45-minute video.
+
+E. The demand calendar. Known dates when a case's audience spikes. January so far: Jan 6 "The Body at the Mansion"
+   (our video 4), Jan 14 "Cold Case Files" season 4, Jan 22 "The Great Tinder Revenge" (six women conned by the same man
+   who found each other: a twist story). Publish two to three days before each.
+
+F. The speed lane. When a cold case is solved, interest appears overnight and there are no long videos on it yet. Human
+   channels need weeks. Our pipeline could publish in 48 hours. This is the one place being AI-built is an advantage.
+
+G. Drafting. When a giant channel covers a case and it takes off, be the deeper video YouTube suggests next.
+
+## 6. The capacity question this raises
+
+At the lane's normal spread, 3 million a month is about 36 videos a month. We make about one every three days at best.
+Two ways to close that:
+- Beat the lane's hit rate (A to G are how).
+- Ship more. The channels doing 5 to 7 a week build mostly from real photos and documents, which need far less checking
+  than drawings.
+Probably both. Decide after Investigation A shows what the hits are made of.
+
+## Sources
+- Covington, Adams, Sargin, "Deep Neural Networks for YouTube Recommendations" (Google, 2016): ranking by expected watch time per impression.
+- YouTube Help, A/B test titles and thumbnails: https://support.google.com/youtube/answer/16391400
+- YouTube Blog, Rene's top five (why the test uses watch time): https://blog.youtube/creator-and-artist-stories/renes-top-five-june-14-2024/
+- What's on Netflix, January 2027 documentaries: https://www.whats-on-netflix.com/coming-soon/new-documentaries-january-2027/
+- Our own numbers and the Cold Case Redemption counts: GROWTH-RESEARCH-2.md

@@ -1387,3 +1387,10 @@ Told him plainly: January income cannot come from YouTube (not in the Partner Pr
 NEW FACT that changes the plan: on Feb 1 2027 the Partner Program bar for new channels doubles to 8,000 watch hours. 43 days. Aim to cross 1,000 subscribers + 4,000 hours and apply in January.
 Proposed: 2 long videos a week (35 to 50 minutes) from now, Spreckels public Jan 4 or 5, Shorts from each, channel trailer this week.
 Waiting on Nick: pace (2 or 3 a week), and a go on the plan.
+
+### Dec 20, 3:01 am: Nick wants deeper work than INCOME-PLAN.md
+Nick: "I need better info and research and planning than this. This feels like what I can get as a surface level info stream from anywhere. Let's looks at everything more and better here. First, how do we achieve 3million views per month? It's just pure math. If we get 10k per video we need 'X' videos, if we get 30k it's 'X' if it's 100k it's 'X' if it's 300k it's 'X'. So let do the math. Then we figure out how do we achieve each of those levels? What's the algorithm. What all goes into it. How do we figure it out. There must be a way to figure it out so let's do it. Get smart, get creative, let's do this brainstorm better than anyone has ever done it"
+Working target from this: 3 million views a month.
+Done: `VIEWS-MODEL.md`: the level math; why a few hits carry a month (Cold Case Redemption: top 3 of 22 videos = 38% of views); the one ranking number (seconds watched per impression: ours 8.7 and 4.6 against roughly 54 for a strong video); four levels as a hypothesis; seven investigations (A outlier database, B scoreboard, C retention autopsies, D test before building, E demand calendar, F speed lane on newly solved cases, G drafting behind giant channels).
+Blocked tonight: YouTube's channel feeds refuse this workspace, and the built-in browser is not reachable right now, so the outlier database needs either a YouTube Data API key from Nick or his desktop app open.
+Waiting on Nick: which of those two, so Investigation A can start.
