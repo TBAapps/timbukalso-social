@@ -1325,3 +1325,15 @@ Done: three examples in the new style, built in code, no paid generation (v2opts
 - C map: OpenStreetMap, red X on Lake Erie near Cleveland "1957: DROWNED", red arrow to Omaha "1965: ON TV"; "DECLARED DEAD. THEN SEEN ON TV."
 All three give away that he turns up alive, so any of them goes up only with the new twist title. Credits needed in the description for whichever photo is used.
 My pick told to Nick: A.
+
+### Dec 20, 12:25 to 12:26 am: map goes to video 2; video 3 needs other options
+Nick: "hmm the map is a good one but then it feels weird to have a map one for the next video too" then "hmm ok lets use the map for 2 and then give me a few other options for video 3 before I decide on that one"
+Decisions: video 2's new thumbnail is the MAP (Lake Erie to Omaha). Video 3 will NOT be a map; he picks from other options.
+Done (v3opts.py in /home/claude/repack, sent in chat, not in the repo, no paid generation):
+- Video 2 map v2: headline shortened to "DEAD IN 1957?", red "1957: DROWNED" at the X on Lake Erie, red arrow to Omaha, red "1965: ON TV". Map: OpenStreetMap (credit needed).
+- Video 3 A mountains: real photo of the Flatirons (Commons "Bouldercolorado.jpg", public domain); "9 MONTHS AFTER JONBENET" / red "SAME TOWN. 2 MILES AWAY."
+- Video 3 B two dates: two calendar pages made in code, DEC 1996 -> SEPT 1997; "THE OTHER BOULDER GIRL" / red "2 MILES AWAY". No photo.
+- Video 3 C street: real photo of a Boulder street (Commons "Boulderado 8th@maxwell - panoramio.jpg", md. childress, CC BY 3.0), black-and-white, captioned as not a street from the case; "SAME TOWN. 9 MONTHS LATER." / red "CONNECTED?"
+Photo captures for these examples are low resolution; a final needs a full-size capture.
+My pick told to Nick: B.
+Waiting on Nick: OK on the video 2 map; which video 3 option; titles for videos 1 and 2.
