@@ -5,7 +5,9 @@ Thumbnail: "Super Bowl thumbnail - Sleep To.jpg" (bed on the hillside, SLEEP TO 
 Nick posts it himself, before Dec 23.
 
 ## Title
-The Entire History of the Super Bowl | Sports Stories for Sleep
+Sports Stories for Sleep: The Entire History of the Super Bowl
+
+(Nick's pick, Dec 20: people search sports/football stories for sleep, not "super bowl stories".)
 
 ## Description
 The whole story of the Super Bowl, told slowly by the fire. How two football leagues that couldn't stand each other made peace, how the very first game was played in a stadium a third empty, and every Super Bowl since, from I all the way to LX.
