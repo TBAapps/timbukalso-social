@@ -4,8 +4,10 @@
 - Version 2 (Dec 20 evening): new short intro in Nick's words, speed 1.0, ` <#0.8#> ` pauses, "Forty-Niners" spelled out in all TTS
   text. 31 pieces, total about 2 h 19 min. Pieces 20 and 29 remade for high starting pitch. First version (speed 0.85, 1.2 s
   pauses, 2 h 46 min) was judged too slow; its files are in /home/claude/sports-sleep/001-voice-v1.
-- Fire sound (v2): ElevenLabs sound-effects v3, 30 s loop clips tiled: "Fire sound 2" (cozy fire) under the intro at -33 LUFS,
-  "Fire sound 3" (low embers) under the ending at -35 LUFS. Nick: the self-made crackle was "absolutely terrible".
+- Fire sound (v3, Nick: keep the fire under the whole video, only about 20% quieter behind the voice): six 30 s ElevenLabs
+  fire clips (channels/sports-sleep/fire/) chained with 2 s crossfades so it never loops every 30 s, each at -33 LUFS. Full
+  level under the opening, 80% from the first story piece on, crossfades to the embers clip at the ending scene, back to full
+  after the last words, fades out over the last 8 s. Nick: the self-made crackle was "absolutely terrible".
 - Timing (align.py): per piece, paragraph pauses come from either the longest pauses or the pauses nearest each paragraph
   start found in the whisper transcript, whichever gives steadier reading speed.
 - Audio files live outside the repo in /home/claude/sports-sleep/001-voice/pNN.mp3; fal URLs are in voice_urls.json.
