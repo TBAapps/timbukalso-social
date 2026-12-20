@@ -35,3 +35,4 @@ bottom of the script.
 
 ## See also
 PLAYBOOK.md (Dec 20 2026): case gate, title and thumbnail rules, the first 60 seconds, segment structure, the two-reveal rule.
+STORYCRAFT.md (Dec 20 2026): two threads, but/therefore, the question ledger, the next-sentence test, sentence rules.
