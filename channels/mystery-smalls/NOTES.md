@@ -1276,3 +1276,7 @@ Numbers logged in GROWTH-RESEARCH-2.md. Reading: click-through 1.4 to 1.6% is th
 
 ### Dec 19, 11:29 pm: Nick sent the traffic-source tables
 Reading logged in GROWTH-RESEARCH-2.md: Suggested viewers watch 25 to 30% (6.6 and 4.8 minutes); External (paid TikTok click-throughs) watch 20 to 26 seconds. Packaging is the bottleneck. Proposed twist titles for videos 1 and 2 (two versions each: name hidden as the videos were built, or named) and asked for a go on real-photo thumbnails.
+
+### Dec 19, 11:32 pm: Nick on his own views
+Nick: "hmm but 2-4 of the views of each video is me on other channels of mine. like my new video today, its 3 of my views and 1 not me"
+So: video 3 has about one real viewer so far; on videos 1 and 2 his own views are 2 to 4 of about 150 and most likely sit under Channel pages / Direct, not Suggested. Reading unchanged (worst case, taking his full watches out of Suggested on video 1 leaves about 5.6 minutes a view). Still waiting on: which titles, and a go on real-photo thumbnails.
