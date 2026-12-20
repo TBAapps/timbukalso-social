@@ -20,5 +20,5 @@ e26=[t for a,t,n in C['cues'] if a=='e26'][0]+OFF
 place(e26,END,4.0,8.0,startoff=int(5*SR))
 mix=voice+bed
 sf.write('mix.wav',mix,SR,subtype='PCM_24')
-subprocess.run(['ffmpeg','-v','error','-y','-i','mix.wav','-c:a','aac','-b:a','96k','-ac','1','final_audio.m4a'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i','mix.wav','-c:a','aac','-b:a','72k','-ac','1','final_audio.m4a'],check=True)
 print('length',END, 'intro crackle until',intro_end+6,'ending crackle from',e26)

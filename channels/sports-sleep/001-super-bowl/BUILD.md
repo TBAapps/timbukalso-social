@@ -20,5 +20,5 @@
   firelight breathes; the Kling video was rejected because the whole room drifted and darkened.
 - Crackle: tools/crackle.py (made from filtered noise, -36 LUFS), under the intro (fades out 6 s after "Let's settle in")
   and back in at the embers scene through a 20 s hold at the end.
-- Build: tools/render.py (one chunk per piece, CRF 22, preset veryfast, tune stillimage), tools/audio.py (AAC 96k mono),
+- Build: tools/render.py (one chunk per piece, CRF 22, preset veryfast, tune stillimage), tools/audio.py (final file used AAC 72k mono: the chat and the Desktop copy both cap a file at 400 MiB; video+audio came to 385 MiB),
   then concat the chunks with -c copy and mux.
