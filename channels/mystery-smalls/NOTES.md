@@ -1280,3 +1280,7 @@ Reading logged in GROWTH-RESEARCH-2.md: Suggested viewers watch 25 to 30% (6.6 a
 ### Dec 19, 11:32 pm: Nick on his own views
 Nick: "hmm but 2-4 of the views of each video is me on other channels of mine. like my new video today, its 3 of my views and 1 not me"
 So: video 3 has about one real viewer so far; on videos 1 and 2 his own views are 2 to 4 of about 150 and most likely sit under Channel pages / Direct, not Suggested. Reading unchanged (worst case, taking his full watches out of Suggested on video 1 leaves about 5.6 minutes a view). Still waiting on: which titles, and a go on real-photo thumbnails.
+
+### Dec 19, 11:35 pm: titles and thumbnails study
+Nick: "ok. what are the top 10 true crime, missing persons, cold cases, and unsolved mystery channels on youtube? Then what are their top 3 videos each. Then what are the titles of those videos and ehat can we take from the? Also, what are their thumnails from all 30 of the videos we list and what can we do for our? and make sure to account for our stye vs their styles and what that means for making our thumbnails good but also align well"
+Done: `TITLES-THUMBNAILS-STUDY.md` (30 titles with views, all 30 thumbnails described and counted, title lessons, a proposed house thumbnail look). Two thumbnail sheets sent. Proposed: real photo on sketchbook paper, red marker circle or arrow, two hand-lettered lines (year + twist), Charles small in the corner. Waiting for Nick's yes to mock it up on videos 1 and 2.
