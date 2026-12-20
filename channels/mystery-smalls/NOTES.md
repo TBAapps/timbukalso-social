@@ -1315,3 +1315,13 @@ Decisions: videos 1 and 3 go to Test & Compare (he runs it). Video 2 moves to th
 Done: two-photo layout built with EMPTY frames (v2layout.py in /home/claude/repack, sent in chat): "1957: HE DROWNED" headline, before photo, red arrow, after photo, red "1965: ON TV". Not finished until real photos go in.
 Photo status: no free-licence photo of him found. Wikipedia shows a 1963 picture of him as the TV announcer; it is not on Wikimedia Commons, so it is probably used there under fair use. 1957 and 1965 newspaper pictures exist. Asked Nick to send the two pictures he wants; I place them.
 Open: paper or cork for 1 and 3 (suggested testing both against the current one, three-way); titles for videos 1 and 2.
+
+### Dec 20, 12:16 to 12:18 am: video 2 without a photo of him
+Nick: "no what other thumbnail design can we do that meets the improvemnt criteria that we have now?" then "give me a few examples"
+(He did not take up sending real photos of the man, or having the two faces drawn.)
+Done: three examples in the new style, built in code, no paid generation (v2opts.py in /home/claude/repack, sent in chat, not in the repo):
+- A television: real photo of a 1956 TV set (Wikimedia Commons, "Televisio, ASA-TV 221, 1956, Turku", Tampere museums, photo Timo Lehtinen, CC BY 2.0; a Finnish set), a dark outline of a man put on the screen in code, red circle; "1957: HE DROWNED" / red "1965: ON TV".
+- B empty boat: real photo "Old Boat on a Pond" (Commons, Rennett Stowe, CC BY 2.0), shown black-and-white with the caption "Photo for illustration: not the real boat"; "1957: THE BOAT WAS EMPTY" / red "1965: HE WAS ON TV".
+- C map: OpenStreetMap, red X on Lake Erie near Cleveland "1957: DROWNED", red arrow to Omaha "1965: ON TV"; "DECLARED DEAD. THEN SEEN ON TV."
+All three give away that he turns up alive, so any of them goes up only with the new twist title. Credits needed in the description for whichever photo is used.
+My pick told to Nick: A.
