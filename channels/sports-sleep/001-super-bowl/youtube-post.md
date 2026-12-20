@@ -10,6 +10,9 @@ Sports Stories for Sleep: The Entire History of the Super Bowl
 (Nick's pick, Dec 20: people search sports/football stories for sleep, not "super bowl stories".)
 
 ## Description
+(Copy everything inside the box as it is; each chapter stays on its own line.)
+
+```
 The whole story of the Super Bowl, told slowly by the fire. How two football leagues that couldn't stand each other made peace, how the very first game was played in a stadium a third empty, and every Super Bowl since, from I all the way to LX.
 
 Calm narration, soft drawings and a crackling fire, made for falling asleep, taking a nap, or just unwinding with the games you love. You don't need to follow along. If you drift off somewhere in the seventies, that's fine.
@@ -84,6 +87,7 @@ Calm narration, soft drawings and a crackling fire, made for falling asleep, tak
 The narration voice and the drawings were made with AI tools. The story was researched and written for Sports Stories for Sleep from the game records and widely reported accounts; a few old stories that have been told more than one way are told as "the story goes."
 
 #sleepstory #superbowl #sportshistory
+```
 
 ## Tags
 super bowl history, history of the super bowl, every super bowl, super bowl story, super bowl for sleep, sleep story, sleep stories for adults, bedtime story for adults, sports history for sleep, nfl history, football history, history to fall asleep to, fall asleep fast, fireplace, calm narration, sports stories for sleep
