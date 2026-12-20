@@ -1337,3 +1337,13 @@ Done (v3opts.py in /home/claude/repack, sent in chat, not in the repo, no paid g
 Photo captures for these examples are low resolution; a final needs a full-size capture.
 My pick told to Nick: B.
 Waiting on Nick: OK on the video 2 map; which video 3 option; titles for videos 1 and 2.
+
+### Dec 20, 12:31 to 12:33 am: real house photos are not free; Nick wants better and looser layouts
+Nick sent a Google Images screenshot of Ramsey house photos: "are these free use?" Answered no: all Getty Images, Alamy or Boulder Daily Camera; a licence can be bought, or we use our own drawing of the house.
+Nick: "hmm but we need something better than everything you have created so far. Also, you can shift charles to the other side and the pictures can be different sizes or multiple pictures. You don't need to keep the exact same template, just the general idea of the thumbnail stays consistent"
+Rule from this: thumbnails keep the general idea (board, taped pictures, red marker, bold words, Charles) but NOT a fixed template: Charles can be on either side, pictures can be different sizes, there can be several pictures.
+Done: three new video 3 examples from the video's own drawings (v3b.py in /home/claude/repack, sent in chat, not in the repo, no paid generation):
+- D two cases: m_rhouse and m_ahouse as two snapshots joined by a red string tagged "2 MILES"; "CONNECTED?"; tags "JONBENET: DEC 1996" and "THE OTHER GIRL: SEPT 1997"; Charles on the right.
+- E the intruder: a_window (the mother and the dark figure at the window) large, figure circled; small real map with the 2-mile circle in the corner; "9 MONTHS AFTER JONBENET" / red "AN INTRUDER IN THE HOUSE".
+- F the watcher: a_watch (figure behind the tree) large, figure circled; small m_rhouse snapshot tagged "JONBENET, 1996"; "THE OTHER BOULDER GIRL" / red "9 MONTHS LATER", "2 MILES AWAY"; Charles on the right.
+My pick told to Nick: E.
