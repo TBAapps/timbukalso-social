@@ -150,3 +150,33 @@ Five levers for reach, in order:
 5. Keep the signal clean: no views from Nick's other channels, no paid click-throughs.
 
 Measure per video: impressions at 24 hours, 48 hours and 7 days, split by source.
+
+## 8. Who has explained this publicly (added Dec 20, 11:55 am)
+
+Inside YouTube:
+- Todd Beaupre, senior director of growth and discovery; has run the Home feed and recommendations since 2014. Interview
+  on YouTube's Creator Insider channel, Sept 1 2026, "YouTube Algorithm 2026 - What Creators Need to Know". As reported
+  (PPC Land and OutlierKit write-ups, not the transcript):
+  - Videos are not pushed out at upload. Recommendations are pulled for each viewer when they open the app.
+  - A new channel with no history is matched to viewers by topic, from what the video is understood to be about. If no
+    interested audience shows up, impressions stop.
+  - A slow first hour does not kill a video. It keeps being tested for weeks; some videos get most of their audience a
+    month or more later.
+  - No single metric decides. Click rate drops as a video reaches beyond core fans. Watch time is checked against surveys.
+  - Long videos do well because people watching on TVs choose them, and series work on TV.
+  - Subscribing is weak: under 10% of subscribers click even a best video.
+- Rene Ritchie, creator liaison, with Kyle Monahan, head of content strategy: Creator Insider, Nov 24 2026. No channel-wide
+  score; each new subject means building a new audience.
+- Cristos Goodrow, VP of engineering: 2021 blog post "On YouTube's recommendation system" (valued watch time: only views a
+  surveyed viewer rates 4 or 5 stars count) and a 2020 Lex Fridman interview.
+- The 2016 Google paper by Covington, Adams and Sargin.
+
+Outside YouTube, closer to our kind of video than MrBeast:
+- Paddy Galloway, strategist. "YouTube is a click and watch platform." Colin and Samir, "The New Rules of YouTube"
+  (2025), includes a section on hooks that confirm the click, give context and flow into the story.
+- George Blackman, scriptwriter. Setup, tension, payoff inside every segment, and using it to read a retention graph.
+- MrBallen (John Allen), the storyteller Nick already models: picks stories with a straight-line plot and a great ending
+  and plants small details that build to the reveal. Interviews: Diary of a CEO (Sept 2024), The Why Files (The Basement).
+
+What this changes for us: topic matching is how our first impressions are chosen, so the title, description and the
+opening words must say plainly what kind of story it is and for whom. And a video is not dead after two days.
