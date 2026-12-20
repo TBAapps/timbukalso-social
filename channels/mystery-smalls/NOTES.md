@@ -1355,3 +1355,10 @@ Done: six 1920x1080 files, each video on cork and on paper, sent in chat and sav
 Credits to add to descriptions when these go live: video 1 hotel photo (Old Swan Hotel, Harrogate; Wikimedia Commons / geograph, CC BY-SA 2.0); video 2 map (OpenStreetMap contributors). Video 3 uses only our own drawings.
 Reminder: video 2's thumbnail gives away that he turns up alive; it goes up with the new title. Nick runs Test & Compare himself (current vs cork vs paper), video 1 first.
 Still open: titles for videos 1 and 2.
+
+### Dec 20, 1:04 to 1:10 am: titles, and the repackage goes live
+Nick: "what about titles?" then "is video 1 too long? is our cuirrent title not good?" then "ok all updates are in and live"
+Title advice given: video 1 keep "The Famous Woman Who Vanished Into the Night" during the thumbnail test (fallback if flat: "She Vanished For 11 Days. Found Under Another Woman's Name"); video 2 change with the map thumbnail (pick: "He Drowned In 1957. In 1965 He Was On TV Under Another Name"); video 3 keep his title for now (later option: "9 Months After JonBenet, An Intruder Struck 2 Miles Away").
+Status: Nick says all updates are in and live as of about 1:10 am Dec 20 (new thumbnails on videos 1 to 3). NOT yet confirmed by him: exactly which title is on video 2, whether Test & Compare is running on each video or the new thumbnail was set outright, and whether the credit lines were added. Posting sheets not updated until he confirms.
+Baselines to judge against (before the change): video 1 CTR 1.4% overall, 2.2% from Suggested, 2.2K impressions; video 2 CTR 1.6% overall, 1.6% from Suggested, 1.7K impressions; video 3 had 33 impressions.
+Next: read the results once the tests have enough impressions; video 4 (Spreckels) stays parked until Nick says go.
