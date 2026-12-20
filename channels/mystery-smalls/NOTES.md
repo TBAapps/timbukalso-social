@@ -1368,3 +1368,8 @@ Nick: "no I didn't add the credit lines but is it ok with the credit in the thum
 - Video 2 title now live: "He Drowned In 1957. In 1965 He Was On TV Under Another Name" (his words were "the he drowned in ..."; exact wording not confirmed).
 - MY MISTAKE, found while looking up the photographer: the hotel photo is "The Old Swan Hotel - geograph.org.uk - 654959.jpg" by Gordon Hatton, taken January 9 2008, not 2009. The small caption on video 1's thumbnail said "photographed in 2009". Rebuilt both video 1 files with "2008" (thumbnails folder and thumbnail-tools updated) and sent them to Nick to swap in.
 - Credits: the thumbnail captions are not enough. Video 1's caption names no photographer or licence; video 2's map caption is too small to read at feed size. Description lines written into both posting sheets for Nick to paste.
+
+### Dec 20, 1:30 am: repackage complete
+Nick: "ok I updated the thumbnails, I added the lines to the descriptions"
+Live now: video 1 corrected thumbnails (2008 caption) with the photo credit in the description; video 2 map thumbnail, new title, map credit in the description; video 3 two-cases thumbnail. Nothing left to do on the repackage but wait for results.
+Next: Nick sends Test & Compare screenshots when there are results; read them against the baselines logged at 1:10 am. Video 4 (Spreckels) parked until he says go. Still unanswered: which intro video he means (channel trailer or in-video bumper), whether he is pausing the paid TikTok pushes, the six-pointed star in video 3.
