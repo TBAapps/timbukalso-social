@@ -80,3 +80,16 @@ press-conference news photos; stock objects (calendar pages, gavel, DNA printout
 Findings"); real photo of the exonerated man with name and arrow. Brand bumper at about 2:25 ("Cold Case Redemption: cases
 like this") after a 2-minute cold open.
 Ours by comparison: one kind of picture (sketch drawings), held up to 12 s, with handwritten notes.
+
+## Our own numbers (Nick's YouTube Studio screenshots, Dec 19, 11:20 pm)
+| Video | Published | Impressions | CTR | Views | Avg view duration | Watch hours | Sources (since published) |
+|---|---|---|---|---|---|---|---|
+| 1 The Famous Woman Who Vanished (22:12) | Dec 13 | 2.2K | 1.4% | 142 | 3:37 (16%) | 6.9 | Suggested 33%, External 29%, Other 37% |
+| 2 Missing Man In The Storm (19:33) | Dec 15 | 1.7K | 1.6% | 156 | 2:45 (14%) | 3.7 | Browse 57%, External 23%, Other 19% |
+| 3 JonBenet And The Other Boulder Girl Case (37:23) | Dec 19, 12:20 pm | 33 | 15.2% | 6 | 27:20 (73%) | 1.8 | too few to read |
+Nick: the quick spikes on videos 1 and 2 are paid TikTok promotions of the TikTok posts; those viewers clicked through to YouTube.
+Both retention graphs fall from 100% to roughly a third almost at once, then sit flat near 20%.
+READING: YouTube is showing the videos (about 2K impressions each in a week). People are not clicking: 1.4 to 1.6% against
+YouTube's own "half of all channels are between 2 and 10%". So the first failure is title + thumbnail. Retention is also weak
+but is mixed with paid click-throughs, so it can't be judged until it is split by traffic source. Video 3's numbers are six
+views in eleven hours and mean nothing yet; its 33 impressions is a slower start than video 1 had.

@@ -1267,3 +1267,9 @@ Done: `GROWTH-RESEARCH-2.md` (channels, seven gaps, paid promotion, what I can't
 Nick: "ok we need an intro video for sure. and we probably need to add in more variety to our videos. watch the latest cold case redemption video and look at all of the variety of visuals they use"
 Nick (11:01 pm): "but it just doesn't make any sense at all. their first video got likr 58k or 85k views. 5 months ago. How? it doesn't make any sense"
 Done: watched the video through the built-in browser (44 frames); findings added to GROWTH-RESEARCH-2.md; two frame sheets sent. Answered the "how" with what can and can't be known. Asked which "intro video" he means (channel trailer or an in-video bumper) and whether real photos and documents may be mixed with the drawings.
+
+### Dec 19, 11:10 to 11:24 pm: Nick on direction, and his Studio numbers
+Nick (11:10): "hmm so we should copy the look of an already popular channel? yes I'm ok with real photos and real videos and docs and mixed in drawings. but idk. I feel lost"
+Nick (11:24): "I don't think we necessarily need solved videos, but the stories we pick need to be able to be written in a way that has a twist and reveal. but all stories can be written that way." And: "on the first 2 videos the quick spike in views comes from paid traffic from tiktok promotions on the videos posted there. so its people that have to click through."
+DECISIONS (Nick): real photos, real video and documents may be mixed with the drawings. Stories do not have to be solved; they must be writable with a twist and a reveal.
+Numbers logged in GROWTH-RESEARCH-2.md. Reading: click-through 1.4 to 1.6% is the first problem (packaging). Proposed: re-title and re-thumbnail videos 1 to 3 in the new style as a cheap test before video 4; stop paid TikTok click-throughs to the long videos; look at retention split by traffic source.
