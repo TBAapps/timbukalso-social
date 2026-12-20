@@ -1288,3 +1288,13 @@ Done: `TITLES-THUMBNAILS-STUDY.md` (30 titles with views, all 30 thumbnails desc
 ### Dec 19, 11:48 pm: Nick on real photos vs our illustrated videos
 Nick: "ok but will it hurt us to use a real picture if we are illustrated? or we will be changing to images too? but for repackaging the first 3, how do we do that right?"
 Answered: a pure real-photo thumbnail on a fully drawn video breaks his own rule 1 (thumbnail = first 30 seconds), so videos 1 to 3 get the HYBRID (real photo on sketch paper + drawn Charles + hand lettering), tested against the current thumbnail with Test & Compare, one video at a time, starting with video 1. From video 4 the videos themselves mix photos, documents and drawings. Changed my title advice for video 1: keep the name hidden, because the video holds her name until 18:26; use the real 1926 photo of the abandoned car, not her face. Waiting for his go.
+
+### Dec 19, 11:50 pm: hybrid thumbnail examples for videos 1 to 3
+Nick: "ok yes give me thumbnail examples for all 3"
+Done (mock-ups, built in code, no paid generation; kept OUT of the repo in /home/claude/repack with make.py, sent in chat):
+- 001: "1926: MISSING 11 DAYS" / red "FOUND HERE"; real photo of the Old Swan Hotel, Harrogate (Wikimedia Commons, geograph, CC BY-SA 2.0, 2009, shown black-and-white with a "photographed in 2009" caption); red circle and arrow.
+- 002: "1957: HE DROWNED HERE" / red "1965: HE WAS ON TV"; real old postcard of Lake Erie in a storm at Lakeside, Ohio (Commons / DPLA).
+- 003: "9 MONTHS AFTER JONBENET" / red "2 MILES AWAY"; real OpenStreetMap map of Boulder with a 2-mile red circle round the Ramsey house (the second house is NOT marked: its address is private).
+Photos were captured through the built-in browser (this workspace cannot download from Wikimedia). No free real photo found for the Ramsey house or for Bader. Charles is a cut-out of ch_ear (placeholder: he is smiling, wrong mood; a final needs a new drawing of him looking at the photo, concerned).
+My own read: the message is clearer than the current thumbnails but they are paler at feed size; the map is the weakest of the three.
+Side effect to tell Nick: opening a Boulder city PDF in the browser started a download prompt on his computer.
