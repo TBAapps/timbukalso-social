@@ -4,6 +4,31 @@ Written Dec 20 2026, from Nick's brief: "the viewer must like this first sentenc
 sentence over and over and over through the whole video", and his point that MrBeast holds people with a main plot and a
 side plot that trade off. Read with STYLE.md (how we sound) and PLAYBOOK.md (how we package and structure).
 
+## What we actually use (added Dec 20, 12:40 pm, after Nick asked whether these all go together)
+Most of the ideas below are the same idea at different sizes, so they fold into five rules. Two are tools for some
+stories only. Three are dropped.
+
+Always:
+1. One big question held to the end. The title's twist is shown up front, so the viewer watches people who do not know
+   (suspense), and one answer is kept back for the end (the single surprise). Lee Child + Hitchcock + the two-reveal rule.
+2. "But" or "therefore" between every beat. Parker and Stone.
+3. Every segment is setup, tension, payoff, and ends on a turn. Blackman, Sanderson and the MrBeast re-engagement are
+   this one rule.
+4. Every sentence earns the next, with the pull coming from the scene. Sugarman and Ira Glass are this one rule.
+5. Show the two and the two, not the four. Stanton, and already STYLE.md rule 4.
+
+Only when the story has it:
+- Two threads. Use it when the case naturally has two lives, two places or two cases. Otherwise tell it in one line, as
+  MrBallen does. Never invent a second thread to fill the slot.
+
+Dropped:
+- Shock reveals with no warning. We chose suspense, because our titles give the twist.
+- MrBeast's fast early "progression" and spectacle. It fights Nick's rule that tension climbs in small steps.
+- Narrator questions and promises as hooks. Nick's no-teasing rule stands.
+
+Checks cut from six to three: the question ledger, the but/therefore pass, and the next-sentence test. The thread map is
+added only for two-thread stories.
+
 ## The one idea underneath all of it
 A person keeps listening when three things are true at once:
 1. There is a question in their head they care about.
