@@ -1298,3 +1298,13 @@ Done (mock-ups, built in code, no paid generation; kept OUT of the repo in /home
 Photos were captured through the built-in browser (this workspace cannot download from Wikimedia). No free real photo found for the Ramsey house or for Bader. Charles is a cut-out of ch_ear (placeholder: he is smiling, wrong mood; a final needs a new drawing of him looking at the photo, concerned).
 My own read: the message is clearer than the current thumbnails but they are paler at feed size; the map is the weakest of the three.
 Side effect to tell Nick: opening a Boulder city PDF in the browser started a download prompt on his computer.
+
+### Dec 19, 11:59 pm: Nick on the hybrid examples
+Nick: "I like it for video 1 and 3 but not video 2. but thats ok because we need to have some variety so that yt doesn't mark the channel down for having a repeated pattern"
+Decisions: hybrid look goes forward for videos 1 and 3. Video 2 does NOT get the photo layout; thumbnails do not all have to share one layout.
+Done (Dec 20, kept OUT of the repo in /home/claude/repack, final.py; sent in chat, nothing uploaded, nothing approved yet):
+- New Charles drawing for thumbnails (one paid image, fal request 01a29209): worried, looking and pointing up-right. File ch_point.png.
+- Videos 1 and 3 rebuilt with him, each in two finishes: the cream paper Nick saw, and a darker corkboard (our own title_bg art) with a white outlined headline, which holds up better at feed size.
+- Video 2: kept the snorkel drawing he loves and changed only the words (one paid image, fal request 01a2920b): "1957: HE DROWNED" / red "1965: HE WAS ON TV". This gives away that he turns up alive, so it only goes up together with the new twist title.
+Told Nick: YouTube's repetitive-content rule is about the videos, not thumbnail layouts, so variety is his call, not a risk either way.
+Waiting on Nick: paper or cork for 1 and 3; yes/no on video 2's new words; which new titles for videos 1 and 2; then Test & Compare on video 1 first.
