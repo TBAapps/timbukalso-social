@@ -1,0 +1,2 @@
+d21 1400 01a29481-b63a-7833-8f0e-2200ba86b9b4 google/nano-banana-2.1
+c12 1401 01a29481-b65c-7b63-824c-aac03bd1ba3c google/nano-banana-2.1/edit

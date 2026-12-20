@@ -1,0 +1,2 @@
+e07 1600 01a29484-35c0-7c60-8e85-bcd6cbb1fcf4 google/nano-banana-2.1/edit
+e08 1601 01a29484-360a-71f1-bae8-ebad62d434f2 google/nano-banana-2.1/edit
