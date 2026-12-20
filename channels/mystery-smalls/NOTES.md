@@ -1373,3 +1373,8 @@ Nick: "no I didn't add the credit lines but is it ok with the credit in the thum
 Nick: "ok I updated the thumbnails, I added the lines to the descriptions"
 Live now: video 1 corrected thumbnails (2008 caption) with the photo credit in the description; video 2 map thumbnail, new title, map credit in the description; video 3 two-cases thumbnail. Nothing left to do on the repackage but wait for results.
 Next: Nick sends Test & Compare screenshots when there are results; read them against the baselines logged at 1:10 am. Video 4 (Spreckels) parked until he says go. Still unanswered: which intro video he means (channel trailer or in-video bumper), whether he is pausing the paid TikTok pushes, the six-pointed star in video 3.
+
+### Dec 20, 1:32 am: goals before video 4
+Nick: "I don't have any more paid traffic to yt now. the intro/channel trailer we can do tomorrow. before we do video 4 I want is to figure out the best path forward for the goals I want to set up"
+Decisions: no paid traffic to YouTube any more. The intro is a CHANNEL TRAILER, to do Dec 20/21 ("tomorrow"). Video 4 waits until the goals and path are settled.
+His answers to the goal questions: main goal = "all of the above, i'll explain more" (monetized, a monthly income target, subscriber/view targets, a video that takes off unpaid); deadline = "asap"; his time per video = as much as it takes; pace = whatever the goal needs. Waiting for his fuller explanation before proposing a path.
