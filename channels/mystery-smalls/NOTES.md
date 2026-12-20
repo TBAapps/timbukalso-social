@@ -1308,3 +1308,10 @@ Done (Dec 20, kept OUT of the repo in /home/claude/repack, final.py; sent in cha
 - Video 2: kept the snorkel drawing he loves and changed only the words (one paid image, fal request 01a2920b): "1957: HE DROWNED" / red "1965: HE WAS ON TV". This gives away that he turns up alive, so it only goes up together with the new twist title.
 Told Nick: YouTube's repetitive-content rule is about the videos, not thumbnail layouts, so variety is his call, not a risk either way.
 Waiting on Nick: paper or cork for 1 and 3; yes/no on video 2's new words; which new titles for videos 1 and 2; then Test & Compare on video 1 first.
+
+### Dec 20, 12:12 am: Nick on the finals round
+Nick: "yes i'll run a/b testing for video 1 & 3. I like the new style for video 2 not going back to the old one, I just think we need improvement for video 2. Maybe 2 real images of him before and after?"
+Decisions: videos 1 and 3 go to Test & Compare (he runs it). Video 2 moves to the new photo style for good; the snorkel thumbnail is retired. His idea: two real photos of the man, before and after.
+Done: two-photo layout built with EMPTY frames (v2layout.py in /home/claude/repack, sent in chat): "1957: HE DROWNED" headline, before photo, red arrow, after photo, red "1965: ON TV". Not finished until real photos go in.
+Photo status: no free-licence photo of him found. Wikipedia shows a 1963 picture of him as the TV announcer; it is not on Wikimedia Commons, so it is probably used there under fair use. 1957 and 1965 newspaper pictures exist. Asked Nick to send the two pictures he wants; I place them.
+Open: paper or cork for 1 and 3 (suggested testing both against the current one, three-way); titles for videos 1 and 2.
