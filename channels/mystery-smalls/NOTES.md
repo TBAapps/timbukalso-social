@@ -1258,3 +1258,7 @@ Searched for timely hooks: Netflix "The Body at the Mansion" (Rebecca Zahau, Spr
 Asked Nick story and format. His picks: STORY = Spreckels Mansion 2011; FORMAT = one case, long (same shape as video 3).
 Folder `004-mansion/`. Gate 1 pass 1 done: `research.md` (13 source groups, disagreements listed, care rules, seven things
 still to check). Target: public by Jan 4 or 5. Next: Nick's notes on the research, then finish the open checks and the baseline.
+
+### Dec 19, 10:44 pm: Nick: no organic views; second growth research
+Nick: "I'm getting no views unless I pay for them so we need to do some deep research. What are the best faceless youtube channels that you can find. Then what do they do that we dont?"
+Done: `GROWTH-RESEARCH-2.md` (channels, seven gaps, paid promotion, what I can't see). Asked Nick for his YouTube Studio numbers per video (impressions, CTR, average view duration, first-minute retention, traffic sources) and put four changes to him for video 4: a fixed series format, feeling/payoff titles, a real-photo thumbnail test, and his own voice as Charles. Video 4 research stays parked until he answers.
