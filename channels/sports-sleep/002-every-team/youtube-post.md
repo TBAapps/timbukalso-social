@@ -67,3 +67,25 @@ nfl history, every nfl team, history of every nfl team, nfl team history, nfl fo
 
 ## End screen
 About 20 seconds of embers after "Sleep well". Add a Subscribe element and a "watch next" element pointing to the Super Bowl video.
+
+---
+
+# Fireplace-only version (A/B test, Nick's idea Dec 21 2026)
+
+Video file: "The Story of Every NFL Team - Fireplace Only - Sports Stories for Sleep.mp4" (3:06:39, 720p).
+Same narration and fire sound; the picture is a realistic close-up fireplace (10 s seamless loop, only the flames move)
+with the team name in gold on the mantel beam, changing at each chapter. Made for TVs as a background.
+
+## Title
+Sports Stories for Sleep: The Story of Every NFL Team (Fireplace Only)
+
+## Description
+Same as the main version, with this line added right after the first paragraph:
+
+```
+This is the fireplace-only version: the same full story, with nothing on screen but a crackling fire and the name of each team on the mantel. Made for leaving on the TV while you fall asleep.
+```
+
+## Notes
+- Same chapters, tags and settings as the main version.
+- If one version is later deleted, its watch hours stop counting toward the Partner Program threshold.
