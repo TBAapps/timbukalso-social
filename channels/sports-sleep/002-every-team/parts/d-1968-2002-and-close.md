@@ -14,13 +14,13 @@ One of Paul Brown's assistant coaches in those years was Bill Walsh. And it was 
 
 But the Bengals did well too. In the nineteen eighty-one season, with Ken Anderson at quarterback, they went to their first Super Bowl.
 
-Ken Anderson came from a tiny college in Illinois called Augustana, that hardly anyone had heard of. Bill Walsh coached him in the early years, and taught him to throw quick, short, accurate passes. Anderson became one of the most accurate passers of his time, and in that nineteen eighty-one season he was voted the league's Most Valuable Player.
-
-And those Bengals had an offensive tackle named Anthony Muñoz, a huge, gentle man from Southern California, who'd been a pitcher on his college baseball team. A lot of people who know football will tell you he was the best offensive lineman who ever played. Every once in a while, the Bengals would even sneak him out as a receiver on a trick play. He caught four touchdown passes in his career. Not bad for a tackle.
-
 [art t26c: an outdoor football stadium in Cincinnati on a brutally cold, bright January day in 1982, players in orange and black with frost on their facemasks, a frozen crowd bundled in snowsuits and ski masks, breath steaming in the air, ice on the field]
 
 To get there, they had to win the coldest game in NFL history. The AFC championship game, at Riverfront Stadium, in January of nineteen eighty-two. The temperature was nine degrees below zero, and with the wind, it felt like fifty-nine below. They call it the Freezer Bowl. The Bengals' opponents that day were the San Diego Chargers, who, just one week before, had played the Epic in Miami, in all that heat and humidity. Imagine that. From the hottest game to the coldest, in eight days. The Bengals won, and went to the Super Bowl. Where they lost to Bill Walsh's Forty-Niners.
+
+Ken Anderson came from a tiny college in Illinois called Augustana, that hardly anyone had heard of. Bill Walsh coached him in the early years, and taught him to throw quick, short, accurate passes. Anderson became one of the most accurate passers of his time, and in that nineteen eighty-one season he was voted the league's Most Valuable Player.
+
+And those Bengals had an offensive tackle named Anthony Muñoz, a huge, gentle man from Southern California, who'd been a pitcher on his college baseball team. A lot of people who know football will tell you he was the best offensive lineman who ever played. Every once in a while, the Bengals would even sneak him out as a receiver on a trick play. He caught four touchdown passes in his career. Not bad for a tackle.
 
 In the nineteen eighty-eight season, with a lefthanded quarterback named Boomer Esiason, and a rookie running back named Ickey Woods, who did a funny little dance called the Ickey Shuffle every time he scored, they went back. And lost to the Forty-Niners again, on a touchdown pass in the last minute.
 
@@ -30,7 +30,7 @@ Paul Brown died in nineteen ninety-one, and his son Mike took over the team. In 
 
 And then, in twenty twenty, they drafted a quarterback from LSU named Joe Burrow, who'd grown up in a small town in southern Ohio. In just his second season, Burrow took the Bengals all the way to the Super Bowl, where they lost to the Rams, in Los Angeles, in the final minutes.
 
-[art t26e: Arrowhead Stadium in Kansas City on a cold January evening in 2022, a quiet visiting team in black and orange celebrating in a corner of the field while a stunned crowd in red files toward the exits, confetti not falling, just the cold air and the lights]
+[art t26e: Arrowhead Stadium in Kansas City on a cold January evening in 2022, a visiting team in white and orange celebrating quietly in a corner of the field while a stunned crowd in red files toward the exits, just the cold air and the lights]
 
 To get there, the Bengals had to go to Kansas City for the conference championship game, against Patrick Mahomes and the Chiefs, who had played in the last two Super Bowls. The Bengals fell behind twenty-one to three. And then they came all the way back, and won in overtime. It was Cincinnati's first trip to the Super Bowl in thirty-three years.
 
@@ -50,7 +50,7 @@ They played in the Kingdome, a giant grey concrete dome near the Seattle waterfr
 
 Largent had come to Seattle in a trade, before the team ever played a game. The Houston Oilers had been about to cut him. Seattle gave up just an eighth-round draft pick to get him. He played fourteen seasons for the Seahawks, every one of them in Seattle, and he became the first Seahawk in the Hall of Fame. After football, he served in the United States Congress for eight years.
 
-[art t27b: a happy loud Seattle crowd in the 1980s inside a big concrete dome, fans in blue and green waving small flags with a big number 12 on them, the dome's grey ceiling high above]
+[art t27b: a happy loud Seattle crowd in the 1980s inside a big concrete dome, fans in blue and green waving small plain blue and green flags, the dome's grey ceiling high above, a game on the field below]
 
 The Seahawks are the only team in modern NFL history to switch conferences twice. They started out in the NFC, moved to the AFC after their first season, and moved back to the NFC in two thousand and two.
 
@@ -66,11 +66,11 @@ In two thousand and two, the Seahawks moved into a new stadium, built on the spo
 
 The loudest moment of all came in a playoff game in January of twenty eleven. A running back named Marshawn Lynch broke through a tackle, then another, and another, and another, and ran sixty-seven yards for a touchdown, while the crowd went so wild that a seismograph nearby picked up the shaking, like a small earthquake. They call it the Beast Quake.
 
-In the two thousand and five season, the Seahawks had a running back named Shaun Alexander, who scored twenty-eight touchdowns and was named the Most Valuable Player. That team made it to the Super Bowl, the franchise's first. And a few years later came the team people in Seattle remember most. A quarterback named Russell Wilson, who'd been picked in the third round because most teams thought he was too short. A defensive backfield of Richard Sherman, Earl Thomas and Kam Chancellor, who called themselves the Legion of Boom. And Marshawn Lynch, who people called Beast Mode, running through tacklers like they were made of cardboard.
+In the two thousand and five season, the Seahawks had a running back named Shaun Alexander, who scored twenty-eight touchdowns and was named the league's Most Valuable Player.
 
-[art t27d: a stadium in the Santa Clara valley at night in February 2026, blue and lime green confetti falling over players in navy and lime green celebrating on the field, the stadium lights glowing, gentle hills dark beyond]
+[art t27d: a stadium in the Santa Clara valley at night in February, blue and lime green confetti falling over players in navy and lime green celebrating on the field, the stadium lights glowing, gentle hills dark beyond]
 
-The Seahawks went to their first Super Bowl after the two thousand and five season, and lost. Then came the coach Pete Carroll, a quarterback named Russell Wilson, and a defense called the Legion of Boom. In February of twenty fourteen, they won the Super Bowl forty-three to eight, over Denver. The next year, they went back and lost to the Patriots, on an interception at the goal line.
+The Seahawks went to their first Super Bowl after the two thousand and five season, and lost. Then came the coach Pete Carroll, a quarterback named Russell Wilson, who'd been picked in the third round because most teams thought he was too short, and a defensive backfield of Richard Sherman, Earl Thomas and Kam Chancellor, who called themselves the Legion of Boom. In February of twenty fourteen, they won the Super Bowl forty-three to eight, over Denver. The next year, they went back and lost to the Patriots, on an interception at the goal line.
 
 And then, in February of twenty twenty-six, eleven years later, the Seahawks met the Patriots again, in Super Bowl Sixty, in Santa Clara. With a young coach named Mike Macdonald and a ferocious defense, Seattle won it, twenty-nine to thirteen. Their second championship. And the twelfth man, all those miles away up north, celebrated in the rain.
 
@@ -100,7 +100,7 @@ But then came a long, long stretch of losing seasons. Fourteen of them in a row.
 
 In the two thousand and two season, with a new coach, Jon Gruden, the Buccaneers won the Super Bowl. And they beat the Oakland Raiders, Gruden's old team, to do it.
 
-[art t28d: an old, round concrete stadium in Philadelphia on a cold January afternoon in 2003, a defensive back in red and pewter racing down the sideline with an intercepted pass, the end zone ahead and nobody near him, a stunned crowd in green behind]
+[art t28d: an old, round concrete stadium in Philadelphia on a cold January afternoon in 2003, a defensive back in a white jersey with red trim racing down the sideline with an intercepted pass, the end zone ahead and nobody near him, players in green behind him, a stunned crowd in green]
 
 The moment people in Tampa love most from that run came the game before, in the conference championship, in the freezing cold in Philadelphia, in the very last game ever played at the old Veterans Stadium. The Bucs had never won a playoff game when the temperature was below forty degrees, and people loved to point that out. Late in the game, a Bucs cornerback named Ronde Barber intercepted a pass and ran it back ninety-two yards for a touchdown, and that sealed it.
 
@@ -122,7 +122,7 @@ The first was in Charlotte, North Carolina. The man behind it was Jerry Richards
 
 The Panthers' new stadium in Charlotte wasn't finished yet, so in their first season, nineteen ninety-five, they played in South Carolina, at Clemson University's stadium. And in nineteen ninety-six, they moved into their new home in downtown Charlotte, with big bronze statues of panthers standing guard at the gates.
 
-Even so, they won seven games that first season, more than any brand new team had ever won in its first year.
+Playing far from home that first year, they still won seven games, more than any brand new team had ever won in its first year.
 
 [art t29b: a downtown Charlotte football stadium on a warm autumn evening, large dark bronze statues of panthers at the entrance gates, the city's tall bank towers rising behind, a crowd in black and blue streaming in]
 
@@ -138,7 +138,7 @@ That season, the team's beloved linebacker coach, Sam Mills, who'd played for th
 
 In twenty eleven, the Panthers drafted a big, joyful quarterback from Auburn named Cam Newton. Newton would score a touchdown, then run over and give the ball to a little kid in the stands. In the twenty fifteen season, the Panthers went fifteen and one, Newton was voted the league's Most Valuable Player, and they made it to the Super Bowl, where they lost to Peyton Manning and the Denver Broncos.
 
-Those Panthers teams also had some wonderful players on defense. A big, rangy defensive end named Julius Peppers, who'd played basketball at North Carolina too. And a linebacker named Luke Kuechly, who seemed to know where every play was going before it started. And on offense, for thirteen seasons, a small, fierce receiver named Steve Smith, who was only about five foot nine, and who played like he was seven feet tall.
+Those Panthers teams also had some wonderful players on defense. A big, rangy defensive end named Julius Peppers, who'd played basketball at North Carolina too. And a linebacker named Luke Kuechly, who seemed to know where every play was going before it started. And on offense, for thirteen seasons, there was that small, fierce receiver, Steve Smith, who was only about five foot nine, and who played like he was seven feet tall.
 
 In twenty eighteen, a businessman named David Tepper bought the team. And the Panthers, two trips to the Super Bowl in their first thirty years, are still waiting for their first championship. But they keep pounding.
 
@@ -152,13 +152,13 @@ Fans in Jacksonville had already chosen a name, in a contest held a couple of ye
 
 They played in a new stadium built on the site of the old Gator Bowl, right beside the wide Saint Johns River. And their coach was Tom Coughlin, a strict, demanding man who later won two Super Bowls with the Giants.
 
-[art t30b: a big open stadium in Denver on a cold January afternoon in 1997, the Rocky Mountains far beyond, players in teal and black celebrating a stunning upset win on the field, a stunned home crowd in orange behind them]
+[art t30b: a big open stadium in Denver on a cold January afternoon in 1997, the Rocky Mountains far beyond, players in white and teal celebrating a stunning upset win on the field, a stunned home crowd in orange behind them]
 
 Like the Panthers, the Jaguars went to the conference championship game in only their second season. On the way there, they went to Denver and beat a Broncos team that had won thirteen games, in one of the great upsets in playoff history. When they flew home to Jacksonville in the middle of the night, about forty thousand fans were waiting at the stadium to cheer them.
 
 The Jaguars of the late nineties were very good. They had a quarterback named Mark Brunell, a running back named Fred Taylor, and a huge left tackle named Tony Boselli, who became the first Jaguar in the Hall of Fame. In nineteen ninety-nine, they went fourteen and two. But they lost the conference championship to the Tennessee Titans, the only team that beat them all season.
 
-[art t30d: a Jacksonville stadium on a warm January evening in 2000, players in teal and black celebrating on the field, and on the far sideline an older quarterback in aqua and orange walking slowly off the field with his helmet in his hand]
+[art t30d: a Jacksonville stadium on a warm January evening in 2000, players in teal and black celebrating on the field, and on the far sideline an older quarterback in a white jersey with aqua trim walking slowly off the field with his helmet in his hand]
 
 Those early Jaguars teams had a funny way of showing up at the end of famous careers. In their very first playoff game, in December of nineteen ninety-six, they went to Buffalo and beat the Bills. It turned out to be the last game Jim Kelly ever played. And three years later, in January of two thousand, they beat the Miami Dolphins in the playoffs by a score of sixty-two to seven. It was Dan Marino's very last game.
 
@@ -182,7 +182,7 @@ The local newspaper, the Baltimore Sun, held a poll, and more than thirty thousa
 
 And remember that Baltimore Colts marching band? The one that kept marching for twelve years with no team? It finally had a team again. The band became the Ravens' marching band.
 
-[art t31b: a tranquil scene in Baltimore at dusk, a small old brick churchyard with a modest stone grave monument for a poet, a single black raven perched on the iron fence, autumn leaves on the ground, warm streetlamps coming on]
+[art t31b: a tranquil scene in Baltimore at dusk, a small old brick churchyard with a modest plain stone grave monument, a single black raven perched on the iron fence, autumn leaves on the ground, warm streetlamps coming on]
 
 In their very first draft, the Ravens took a giant offensive tackle named Jonathan Ogden, and a fiery linebacker from the University of Miami named Ray Lewis. Both of them ended up in the Hall of Fame.
 
@@ -194,7 +194,7 @@ The Ravens played two seasons in the Colts' old stadium. And in nineteen ninety-
 
 In the two thousand season, the Ravens had one of the greatest defenses ever. It gave up fewer points than any team had in a sixteen-game season. And in January of two thousand and one, the Ravens won the Super Bowl, beating the New York Giants, thirty-four to seven. In only their fifth season.
 
-[art t31c: the inside of a huge domed stadium in New Orleans in February 2013, half the stadium lights out and the crowd sitting in a dim glow, players in purple and players in red standing around on the field waiting, one big brother coach on one sideline and his younger brother coach on the other]
+[art t31c: the inside of a huge domed stadium in New Orleans in February 2013, half the stadium lights out and the crowd sitting in a dim glow, players in white and purple and players in red standing around on the field waiting, a coach on each sideline]
 
 In two thousand and eight, the Ravens hired a coach named John Harbaugh. And in February of twenty thirteen, they went to the Super Bowl in New Orleans. The coach of the other team, the San Francisco Forty-Niners, was his younger brother, Jim Harbaugh. Two brothers, coaching against each other in the Super Bowl. Their parents sat in a suite and couldn't decide who to cheer for. Partway through the game, half the lights in the stadium went out, and everyone had to wait more than half an hour for them to come back on. The Ravens won, with quarterback Joe Flacco and Ray Lewis in his very last season.
 
@@ -220,21 +220,21 @@ The Texans played their very first game on a Sunday night in September of two th
 
 The early years were hard after that. Their young quarterback, David Carr, was sacked more times in that first season than anyone in history. But they had a great receiver named Andre Johnson, who caught passes for them for twelve years. And in twenty eleven, they finally made the playoffs.
 
-Their first playoff game came in January of twenty twelve, at home, against the Cincinnati Bengals. The Texans were starting a rookie quarterback, T. J. Yates, because of injuries. And in the second quarter, J. J. Watt leaped up at the line, caught a pass the Bengals' quarterback had thrown, and ran it back for a touchdown. The Texans won, and the roof nearly came off the building.
-
 Andre Johnson stayed in Houston through all of the hard early years, and when he retired, he'd caught more passes than any player in the team's history by a long way. In twenty twenty-four, he became the very first Texan elected to the Pro Football Hall of Fame. And for a while in the early twenty tens, the Texans had a running back named Arian Foster, who led the whole league in rushing in twenty ten, after going undrafted out of college.
 
-[art t32c: a big warm-hearted volunteer scene in Houston in 2017 after a flood, big trucks being loaded with water bottles, diapers and supplies outside a stadium, volunteers in deep blue and red Texans shirts passing boxes hand to hand under a clearing sky]
+[art t32c: a big warm-hearted volunteer scene in Houston in 2017 after a flood, big trucks being loaded with plain cases of water bottles and supply boxes outside a stadium, volunteers in plain deep blue and red shirts passing boxes hand to hand under a clearing sky]
 
 Then came a defensive end named J. J. Watt, who was voted the league's best defensive player three times. And in twenty seventeen, after Hurricane Harvey flooded Houston, Watt asked people to give to help his city. He hoped to raise two hundred thousand dollars. People from all over the country gave more than thirty-seven million.
 
 Watt played ten seasons in Houston. In twenty twelve, he knocked down passes at the line of scrimmage so often that people started calling him J. J. Swatt. And he was the kind of player who showed up at hospitals and schools without anybody asking him to, and the people of Houston loved him for it.
 
+Their first playoff game came in January of twenty twelve, at home, against the Cincinnati Bengals. The Texans were starting a rookie quarterback, T. J. Yates, because of injuries. And in the second quarter, J. J. Watt leaped up at the line, caught a pass the Bengals' quarterback had thrown, and ran it back for a touchdown. The Texans won, and the roof nearly came off the building.
+
 [art t32d: the Houston stadium at night with its roof open, warm lights glowing, the old Astrodome dark and quiet beside it under a sky full of stars, a calm city skyline in the distance]
 
-Bob McNair died in twenty eighteen, and his family runs the team now. The Texans have hosted two Super Bowls in their stadium, and they're still waiting to play in one of their own. But they're young. The youngest team in the league. They've got time.
+Bob McNair died in twenty eighteen, and his family runs the team now. The Texans have hosted two Super Bowls in their stadium, and they're still waiting to play in one of their own.
 
-The first of those two, in February of two thousand and four, was the one where the Carolina Panthers lost to the Patriots on a last-second field goal. The second, in February of twenty seventeen, was the night the Patriots came all the way back from twenty-eight to three against the Falcons. So the Texans have seen some history in their building, even if it wasn't their own. Yet.
+The first of those two, in February of two thousand and four, was the one where the Carolina Panthers lost to the Patriots on a last-second field goal. The second, in February of twenty seventeen, was the night the Patriots came all the way back from twenty-eight to three against the Falcons. So the Texans have seen some history in their building, even if it wasn't their own. Not yet. But they're young. The youngest team in the league. They've got time.
 
 ## Back by the fire
 

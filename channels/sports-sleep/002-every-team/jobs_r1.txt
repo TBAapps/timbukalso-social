@@ -1,0 +1,3 @@
+t16a 0 01a29968-d382-7cb1-a854-a8dbb8067bd3 google/nano-banana-2.1
+t21e 1 01a29968-d382-7cb1-a854-a8eafc05655b google/nano-banana-2.1
+t21c 2 01a29968-d382-7603-802f-d95f70cb50b6 google/nano-banana-2.1/edit

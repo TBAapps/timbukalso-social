@@ -24,11 +24,15 @@ The story goes that around the turn of the century, O'Brien bought a set of used
 
 So when a group of team owners gathered in a car dealership in Canton, Ohio, in the late summer of nineteen twenty, to start a new professional league, Chris O'Brien was there, and his Cardinals were one of the very first teams in it. That league became the National Football League. And of all the teams that were there in that first season, only two are still around today. The Cardinals are one of them.
 
+[art p05: real photo, see photos/p05.jpg]
+
 They became the Chicago Cardinals in nineteen twenty-two. And in nineteen twenty-five, they won the league championship. Though even that one comes with a story. A team from a small coal mining town in Pennsylvania, the Pottsville Maroons, had a strong claim to the title that year, but the league took it away from them for playing an exhibition game in Philadelphia, in another team's territory. So the title went to the Cardinals. People in Pottsville still talk about it, a hundred years later.
+
+[art p07: real photo, see photos/p07.jpg]
 
 A few years after that, on Thanksgiving Day in nineteen twenty-nine, the Cardinals' fullback, a big, strong man named Ernie Nevers, scored every one of his team's forty points against the Chicago Bears. Six touchdowns and four extra points, all by himself. It's the oldest record in the NFL. Nobody has broken it in almost a hundred years.
 
-[art t01e: a 1920s newspaper-photo style scene drawn in soft pencil, a big fullback in a dark leather helmet carrying the ball through a crowd of tacklers on a frozen field in Chicago, Thanksgiving Day, a packed old grandstand behind]
+[art p08: real photo, see photos/p08.jpg]
 
 Think about that for a moment. Every touchdown that's been scored since then, every great running back who's come along, all the way up to today. And still nobody has scored more points in a single game than Ernie Nevers did on that cold Thanksgiving afternoon in Chicago. And it was against the Bears, of all teams, the crosstown rivals, the team the city loved more.
 
@@ -70,6 +74,8 @@ The other team that was there in that Canton showroom, and is still here today, 
 
 In nineteen twenty, the A. E. Staley Manufacturing Company, in Decatur, Illinois, made starch from corn. The owner, Augustus Staley, liked sports, and he thought a good company football team would be fine advertising. So he hired a young man to run it. His name was George Halas.
 
+[art p01: real photo, see photos/p01.jpg]
+
 Halas was twenty-five years old. He had played football and baseball at the University of Illinois, and he'd even played a few games in right field for the New York Yankees, the year before Babe Ruth got there. Staley gave him a job at the plant, and the time to build a team, and Halas went out and found the best players he could. They called them the Decatur Staleys. And it was Halas who went to that meeting in Canton, and signed his team up for the new league.
 
 The next year, Mr. Staley told Halas that the starch business was having a hard time, and he couldn't afford a football team anymore. But he gave Halas five thousand dollars to take the team to Chicago, if they'd keep the Staleys name for one more season. So they did. They played the nineteen twenty-one season as the Chicago Staleys, at the ballpark where the Cubs played, and they won the championship.
@@ -79,6 +85,8 @@ Then, in nineteen twenty-two, Halas gave them a new name. The baseball team that
 [art t02b: Wrigley Field in the 1930s on a snowy late-autumn afternoon, the ivy on the brick outfield walls gone brown, a football field laid across the old ballpark, players in dark navy and orange leather helmets lined up in the snow]
 
 The Bears played at Wrigley Field for fifty years. And in the early days, when nobody much cared about professional football, it was the Bears, more than any other team, that got people to pay attention.
+
+[art p12: real photo, see photos/p12.jpg]
 
 In nineteen twenty-five, Halas signed the most famous college football player in the country, a running back from the University of Illinois named Red Grange. People called him the Galloping Ghost. Right after his last college game, Grange joined the Bears, and they set off on a tour across the country, playing game after game, in city after city, sometimes two or three games in a week. Huge crowds came out to see him. Seventy thousand people in New York. Seventy-five thousand in Los Angeles. For the first time, people in America started to think professional football might be something worth watching.
 
@@ -104,7 +112,7 @@ In nineteen seventy-one, the Bears moved from Wrigley Field to Soldier Field, a 
 
 The coach of that team was Mike Ditka, who'd been a tough, hard-nosed tight end for the Bears back in the sixties, on that nineteen sixty-three championship team. Halas himself hired him, in one of the last big decisions of his life. Ditka coached the Bears for eleven seasons, with a mustache and a scowl and a temper, and Chicago adored him.
 
-[art t02e: a huge domed stadium in Miami on a rainy February night in 2007, a kick returner in navy and orange racing alone down the sideline with the opening kickoff of the game, rain falling through the lights, a crowd rising]
+[art t02e: a big open-air stadium in Miami with no roof at all, on a rainy February night in 2007, rain pouring down through the stadium lights from the open night sky, a kick returner in navy and orange racing alone down the sideline with the opening kickoff, a crowd in rain ponchos rising]
 
 And there's one more moment people in Chicago love to remember. In February of two thousand and seven, the Bears made it back to the Super Bowl, in the rain in Miami, against Peyton Manning and the Indianapolis Colts. On the very first play of the game, the Bears' kick returner, Devin Hester, caught the opening kickoff and ran it back ninety-two yards for a touchdown. No one had ever returned the opening kickoff of a Super Bowl for a touchdown before. The Bears lost the game, in the end. But that first fourteen seconds was something.
 
@@ -122,11 +130,15 @@ There's no other team quite like them anywhere in the world of sports. Green Bay
 
 It started in nineteen nineteen. A young man named Curly Lambeau, who had played a little college football at Notre Dame, got together with a newspaper sports editor named George Calhoun, and they put together a team of local young men. Lambeau worked at a meatpacking company, the Indian Packing Company, and he went to his boss and asked for money for uniforms. The company gave him five hundred dollars, and asked that the team carry the company's name. So they were the Packers.
 
+[art p02: real photo, see photos/p02.jpg]
+
 They played on an open field with no stands, and people watched from the sidelines or sat in their cars, and at halftime they passed a hat through the crowd to pay the players. In nineteen twenty-one, they joined the young professional league.
 
-[art t03b: a small 1920s wooden-bleachered football field in Green Bay on a cold autumn day, a modest crowd in wool coats and caps, a few men walking along the sideline passing a hat for coins, players in dark blue and gold leather helmets on the field]
+[art p03: real photo, see photos/p03.jpg]
 
 Over and over in those early years, the team nearly ran out of money. And over and over, the town saved it. In nineteen twenty-three, a group of local businessmen, people called them the Hungry Five, organized the team as a non-profit corporation and sold shares to the people of Green Bay. Not to make money. You can't sell a Packers share for profit, and it pays no dividends. People buy them just to own a little piece of their team. They've sold shares like that several times over the years, and today there are hundreds of thousands of owners, all over the country. The team can never be moved away from Green Bay. It's written right into the rules.
+
+[art p04: real photo, see photos/p04.jpg]
 
 And the little town's team won. They won three championships in a row, in nineteen twenty-nine, thirty, and thirty-one. And three more by nineteen forty-four, with a tall, slender receiver from Alabama named Don Hutson, who invented a lot of the ways receivers still run today.
 
@@ -160,13 +172,15 @@ Not bad for a little town by the river, with a team its people own.
 
 ## The New York Giants
 
-[art t04a: the Polo Grounds in New York in the 1920s, a big old horseshoe-shaped double-decked ballpark beneath a rocky cliff, its outfield turned into a long football field, a modest crowd scattered in the huge stands on a crisp autumn afternoon]
+[art p10: real photo, see photos/p10.jpg]
 
 In the early nineteen twenties, professional football was mostly a game for small Midwestern towns. If the league was ever going to amount to something, it needed a team in New York City.
 
 In nineteen twenty-five, the league offered the New York franchise to a man named Tim Mara, a bookmaker who'd grown up selling newspapers on the streets of Lower Manhattan. Mara didn't know much about football. But he bought the team for five hundred dollars. The story goes that he said an empty store in New York was worth that much, so a football team ought to be too.
 
 He named them the Giants, after the baseball team that already played at the Polo Grounds, a great old horseshoe-shaped ballpark that sat under a rocky cliff at the north end of Manhattan.
+
+[art p11: real photo, see photos/p11.jpg]
 
 That first season, they lost a lot of money, and Mara thought about giving up. And then, late in the year, the Chicago Bears came to town with Red Grange, the most famous football player in America. Seventy thousand people packed into the Polo Grounds to see him. It was the biggest crowd that had ever watched a professional football game, and the money from that one afternoon saved the Giants.
 
@@ -188,7 +202,7 @@ After the early sixties, there was a long, quiet stretch for the Giants. Sevente
 
 And then came Bill Parcells, a big, gruff, funny coach from New Jersey, and a linebacker named Lawrence Taylor, who changed the way the whole game was played. They won two Super Bowls, in the eighty-six and ninety seasons. And later, a quarterback named Eli Manning won two more, both of them over the New England Patriots, both in the final minute.
 
-[art t04e: a domed stadium in Arizona in February 2008, a receiver in a white jersey with blue numbers leaping high in a crowd of players, pinning a football against the top of his helmet with one hand, flashbulbs sparkling in the stands]
+[art t04e: a domed stadium in Arizona in February 2008, a receiver in a dark blue jersey and grey pants leaping high in a crowd of defenders in white jerseys and silver helmets, pinning a football against the top of his helmet with one hand, flashbulbs sparkling in the stands]
 
 The first of those two was one of the great upsets in Super Bowl history. In February of two thousand and eight, the Patriots came in with eighteen wins and no losses. They were trying to become the first team since the nineteen seventy-two Dolphins to finish a perfect season. And with about a minute left, Eli Manning was nearly sacked, broke free somehow, and threw the ball deep down the middle. A backup receiver named David Tyree went up for it with a defender all over him, and caught it by pinning the ball against the top of his own helmet with one hand. People call it the Helmet Catch. A few plays later, the Giants scored, and won.
 
@@ -310,11 +324,11 @@ In the late eighties, the Eagles had one of the most feared defensive players wh
 
 The Eagles went to the Super Bowl in the nineteen eighty season, and again in the two thousand and four season, and lost both times. And for a long while it seemed like the city might never see that trophy. Then in February of two thousand and eighteen, with a backup quarterback named Nick Foles and a trick play called the Philly Special, they finally won it. They won it again in February of twenty twenty-five, beating the Kansas City Chiefs.
 
-The Philly Special was a play almost nobody would have the nerve to call in the Super Bowl. Just before halftime, on fourth down near the goal line, the ball was snapped to the running back, who tossed it to a tight end, who threw it to Nick Foles, the quarterback, wide open in the end zone. Foles caught it. He was the first quarterback ever to catch a touchdown pass in a Super Bowl. And after the game, the people of Philadelphia climbed light poles all over the city to celebrate.
-
 [art t07e: a loud, joyful crowd in an old round concrete stadium in Philadelphia in 1980, fans in kelly green on their feet, snow piled at the edges of the field, a running back in green and white breaking free on a long touchdown run]
 
-The first of those teams was coached by Dick Vermeil, a small, emotional man who worked such long hours he sometimes slept at the stadium. Years later, he'd go on to win a Super Bowl of his own with the Saint Louis Rams. And the second came in the long, steady years of Andy Reid, who coached the Eagles for fourteen seasons. His teams went to the conference championship game five times, with a quarterback named Donovan McNabb and a fierce, beloved safety named Brian Dawkins. They just couldn't quite win it all. Andy Reid would win his Super Bowls later, in Kansas City.
+The first of those losing Super Bowl teams, back in nineteen eighty, was coached by Dick Vermeil, a small, emotional man who worked such long hours he sometimes slept at the stadium. Years later, he'd go on to win a Super Bowl of his own with the Saint Louis Rams. And the second came in the long, steady years of Andy Reid, who coached the Eagles for fourteen seasons. His teams went to the conference championship game five times, with a quarterback named Donovan McNabb and a fierce, beloved safety named Brian Dawkins. They just couldn't quite win it all. Andy Reid would win his Super Bowls later, in Kansas City.
+
+The Philly Special was a play almost nobody would have the nerve to call in the Super Bowl. Just before halftime, on fourth down near the goal line, the ball was snapped to the running back, who tossed it to a tight end, who threw it to Nick Foles, the quarterback, wide open in the end zone. Foles caught it. He was the first quarterback ever to catch a touchdown pass in a Super Bowl. And after the game, the people of Philadelphia climbed light poles all over the city to celebrate.
 
 [art t07d: Lincoln Financial Field in Philadelphia on a crisp autumn afternoon, a modern stadium with sweeping silver roof canopies like wings, a sea of kelly and midnight green in the stands, the city skyline in the distance]
 
@@ -324,7 +338,7 @@ When the Eagles score, the whole stadium sings the fight song, Fly, Eagles, Fly.
 
 [art t08a: Pittsburgh in 1933, three rivers meeting below steep green hills, steel mills along the riverbanks with smoke rising from tall stacks, bridges crossing the water, a gritty, hardworking city on a grey autumn morning]
 
-In nineteen thirty-three, Pennsylvania changed its old laws that had kept pro football from being played on Sundays. That opened the door. And a big-hearted, cigar-smoking Irishman from Pittsburgh's North Side named Art Rooney paid the league a twenty-five-hundred-dollar fee for a new franchise.
+In nineteen thirty-three, Pennsylvania changed its old laws that had kept pro football from being played on Sundays. That opened the door. And a big-hearted, cigar-smoking Irishman from Pittsburgh's North Side named Art Rooney paid the league a twenty-five hundred dollar fee for a new franchise.
 
 He named the team the Pittsburgh Pirates, after the city's baseball team. Seven years later they had a contest to rename it, and the fans came up with the Steelers, after the mills that made the city run.
 
@@ -356,9 +370,9 @@ And in the draft of nineteen seventy-four, Chuck Noll and his scouts did somethi
 
 After Noll came Bill Cowher, a jut-jawed coach from just outside Pittsburgh, who won the Super Bowl in the two thousand and five season. Then came Mike Tomlin, who won another one in his second season. And here's something that's never happened anywhere else. From nineteen sixty-nine until twenty twenty-six, the Steelers had only three head coaches. Noll, Cowher, and Tomlin. And Mike Tomlin, in nineteen seasons, never had a losing season. Not one. He stepped down in January of twenty twenty-six.
 
-That one came in February of two thousand and nine, against the Arizona Cardinals, and it was won on one of the great catches in Super Bowl history. With less than a minute left, a receiver named Santonio Holmes stretched up high in the corner of the end zone, caught the pass, and got the tips of both his toes down on the grass before falling out of bounds.
+Cowher's Super Bowl was played in Detroit. And it was the hometown of the Steelers' big, beloved running back Jerome Bettis, who people called the Bus. Bettis had decided it would be his last season, and he got to finish his career by winning a championship in the city where he grew up.
 
-That Super Bowl was played in Detroit. And it was the hometown of the Steelers' big, beloved running back Jerome Bettis, who people called the Bus. Bettis had decided it would be his last season, and he got to finish his career by winning a championship in the city where he grew up.
+Tomlin's came in February of two thousand and nine, against the Arizona Cardinals, and it was won on one of the great catches in Super Bowl history. With less than a minute left, a receiver named Santonio Holmes stretched up high in the corner of the end zone, caught the pass, and got the tips of both his toes down on the grass before falling out of bounds.
 
 The Rooney family still runs the team, now in its third generation. Art Rooney's son Dan helped create a rule in two thousand and three that every team must interview minority candidates for head coaching jobs. It's called the Rooney Rule.
 

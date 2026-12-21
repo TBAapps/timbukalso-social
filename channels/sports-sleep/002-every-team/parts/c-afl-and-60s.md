@@ -6,7 +6,7 @@ The Boston Patriots were one of the original eight AFL teams, in nineteen sixty.
 
 For their first eleven years, the Patriots didn't have a home of their own. They wandered all around Boston. They played at Boston University's field, at Fenway Park, at Boston College, and at Harvard Stadium. They were always somebody else's guests.
 
-[art t18b: a simple new concrete stadium in the small town of Foxborough, Massachusetts, in 1971, surrounded by woods and a racetrack, a snowy winter day, a small tractor with a sweeper on the front driving across the snowy field during a game]
+[art t18b: a simple new concrete stadium in the small town of Foxborough, Massachusetts, in the early 1980s, surrounded by woods, a snowy winter day, a small tractor with a sweeper on the front driving across the snowy field during a game]
 
 Then in nineteen seventy-one, they finally got a stadium, out in the small town of Foxborough, about halfway between Boston and Providence. Since they weren't in Boston anymore, they took a new name for the whole region. The New England Patriots.
 
@@ -30,7 +30,7 @@ A few weeks later, the Patriots went to the Super Bowl as huge underdogs, agains
 
 They won so many after that. One of them, in February of twenty seventeen, came after they'd fallen behind the Atlanta Falcons twenty-eight to three, late in the third quarter. The Patriots came all the way back, scored the last thirty-one points of the game, and won in overtime. It was the first Super Bowl ever to go to overtime, and the biggest comeback the Super Bowl has ever seen.
 
-Brady left for Tampa Bay in twenty twenty. Belichick left in twenty twenty-four. And the Patriots started over again, with a young quarterback named Drake Maye, and a coach named Mike Vrabel, who'd won three Super Bowls as a Patriots linebacker. In just his second season, he took them back to the Super Bowl, the sixtieth one, where they lost to Seattle.
+Brady left for Tampa Bay in twenty twenty. Belichick left in twenty twenty-four. And the Patriots started over again, with a young quarterback named Drake Maye, and a coach named Mike Vrabel, who'd won three Super Bowls as a Patriots linebacker. In Maye's second season, they made it back to the Super Bowl, the sixtieth one, where they lost to Seattle.
 
 Six Super Bowl championships, tied with Pittsburgh for the most of any team. From a team that spent its first eleven years without a home.
 
@@ -112,7 +112,7 @@ They won it at the Rose Bowl, in Pasadena, on a sunny January day, beating the M
 
 They played in some of the most famous games in football history, too. Some went their way. Like the Holy Roller in nineteen seventy-eight, when their quarterback, about to be sacked, fumbled the ball forward on purpose, and his teammates batted it and kicked it along until one of them fell on it in the end zone. That one went their way. Others didn't. Like the Immaculate Reception, in Pittsburgh.
 
-[art t21e: a 1974 playoff game in Oakland, a left-handed quarterback in silver and black falling to the ground as he flips the ball forward, a running back far ahead reaching up and catching it in a crowd of white-jerseyed defenders in the end zone]
+[art t21e: a 1974 playoff game in a big concrete stadium in Oakland, a crowd in silver and black filling the stands, a quarterback in silver and black falling to the ground as he flips the ball forward with his left hand, and near the goal line a running back in silver and black reaching up to catch it in a crowd of defenders in white jerseys with aqua trim]
 
 They had a left-handed quarterback in the seventies named Ken Stabler, who people called the Snake, because of the way he'd once wiggled through a whole defense on a long run back in high school. Stabler was calm, cool, and loose. In a playoff game in December of nineteen seventy-four, the Raiders were losing to the two-time defending champion Miami Dolphins with less than a minute left. Stabler was being dragged down by a defender, and as he fell, he flipped the ball forward toward the end zone, where his running back, Clarence Davis, was surrounded by Dolphins. Somehow, Davis came out of the crowd of hands holding the ball. They call it the Sea of Hands. And it ended Miami's run of championships.
 
@@ -144,7 +144,7 @@ The Vikings played outdoors, at Metropolitan Stadium in Bloomington, in the bitt
 
 The Vikings won the NFL championship in nineteen sixty-nine, the last year before the merger. And then they went to four Super Bowls, and lost all four.
 
-[art t22e: a 1970s Minnesota courtroom-style library at night, warm lamplight, shelves of law books, a big, kind-looking man in a suit reading at a wooden table, an old purple football jersey with the number 88 framed on the wall behind him]
+[art t22e: a quiet law library in Minnesota at night, warm lamplight, shelves of law books, a big, kind-looking Black man in a suit reading at a wooden table, an old plain purple football jersey framed on the wall behind him]
 
 One of those Purple People Eaters was a defensive tackle named Alan Page. In nineteen seventy-one, Page became the first defensive player ever voted the Most Valuable Player in the whole league. And while he was still playing football, he went to law school at night. After he retired, he became a lawyer, and then a justice on the Minnesota Supreme Court, where he served for more than twenty years. A Steelers running back on the United States Supreme Court, and a Vikings defensive tackle on Minnesota's. Football has produced some surprising judges.
 
@@ -158,7 +158,7 @@ In nineteen eighty-two, the Vikings moved indoors, to a domed stadium in downtow
 
 Over the years, the Vikings have had some of the most exciting players ever. In nineteen ninety-eight, a rookie receiver named Randy Moss, who could outrun and outjump anybody. That team went fifteen and one and scored more points than any team had ever scored before. In twenty twelve, a running back named Adrian Peterson ran for two thousand and ninety-seven yards. And in a playoff game in January of twenty eighteen, with ten seconds left, a receiver named Stefon Diggs caught a pass on the sideline and ran untouched all the way to the end zone for the win. They call it the Minneapolis Miracle.
 
-That team also had a veteran receiver named Cris Carter, who caught touchdown passes so often that his coach, Dennis Green, once said that all he does is catch touchdowns. Carter's hands were as sure as anyone's who ever played.
+That nineteen ninety-eight team also had a veteran receiver named Cris Carter, who caught touchdown passes so often that his coach, Dennis Green, once said that all he does is catch touchdowns. Carter's hands were as sure as anyone's who ever played.
 
 [art t22d: a modern stadium in downtown Minneapolis in winter, a sharp angled dark glass building like the prow of a Viking ship, snow on the plaza around it, the city lights on a cold clear evening]
 
@@ -196,7 +196,7 @@ The Falcons are still waiting on their first championship. But in Atlanta, the t
 
 ## The Miami Dolphins
 
-[art t24a: the Orange Bowl stadium in Miami in 1966, an old open stadium in a neighborhood of palm trees and small houses, hot bright sun, a crowd in aqua and orange, and in one end zone a large water tank]
+[art t24a: the Orange Bowl stadium in Miami in 1966, an old open stadium in a neighborhood of palm trees and small houses, hot bright sun, a crowd in aqua and orange, and in one end zone a large water tank with a dolphin leaping out of it]
 
 In nineteen sixty-six, the American Football League added a new team in Miami. It was owned by a lawyer from Minnesota named Joe Robbie, and partly by the television star Danny Thomas. They held a contest for the name, and of all the thousands of entries, they chose the Dolphins. Robbie said the dolphin was one of the fastest, smartest creatures in the sea.
 
@@ -210,7 +210,7 @@ The Dolphins weren't very good at first. Then in nineteen seventy, they hired Do
 
 In nineteen eighty-three, the Dolphins drafted a quarterback named Dan Marino, the sixth quarterback picked in that famous draft. Marino had the quickest release anybody had ever seen. In just his second season, he threw for forty-eight touchdowns, a record that stood for twenty years, and took the Dolphins to the Super Bowl. But that was the only one he ever got to.
 
-[art t24d: a 1994 game in a stadium in the New Jersey meadowlands, a quarterback in aqua and orange pretending to spike the ball into the ground to stop the clock while the defense relaxes, and then, in the same scene, the ball already flying toward a receiver alone in the corner of the end zone]
+[art t24d: a 1994 game in a stadium in the New Jersey meadowlands, a quarterback in a white jersey with aqua and orange trim at the line of scrimmage throwing a quick pass toward a receiver standing all alone in the corner of the end zone, defenders in green relaxed and caught standing still]
 
 Marino had a lot of great moments. One of the cleverest came in November of nineteen ninety-four, against the Jets, with about half a minute left. The Dolphins were driving, and Marino ran up to the line and signaled that he was going to spike the ball into the ground to stop the clock. The Jets' defense relaxed for just a second. And instead of spiking it, Marino threw it into the corner of the end zone to Mark Ingram, who was all alone, for the winning touchdown. People call it the Fake Spike.
 
@@ -248,10 +248,10 @@ And then came the storm. In two thousand and five, after Hurricane Katrina, the 
 
 With quarterback Drew Brees and coach Sean Payton, the Saints won the Super Bowl in February of twenty ten. Brees became one of the greatest passers of all time, and he holds a stack of records.
 
-The Superdome has hosted more Super Bowls than almost any other stadium. One of them, in February of twenty thirteen, was the game where half the lights went out. Another, in February of twenty twenty-five, was the one where the Philadelphia Eagles beat the Kansas City Chiefs.
-
 That Super Bowl had one of the boldest plays ever called. To start the second half, Sean Payton had his kicker, Thomas Morstead, try a surprise onside kick, a short little kick that bounced off a Colts player, and the Saints recovered it. Nobody expected it. They called the play Ambush. And it turned the whole game. A few weeks later, people in New Orleans held a parade for the team that went right through the French Quarter, and it may have been the happiest day the city had had in years.
 
 The way they got to that Super Bowl was something too. In the conference championship game, in a deafening Superdome, they beat the Minnesota Vikings in overtime, on a field goal by a young kicker named Garrett Hartley. When it went through, the Saints were going to their first Super Bowl, after forty-three seasons of waiting.
+
+The Superdome has hosted more Super Bowls than almost any other stadium. One of them, in February of twenty thirteen, was the game where half the lights went out. Another, in February of twenty twenty-five, was the one where the Philadelphia Eagles beat the Kansas City Chiefs.
 
 Fans in New Orleans have a chant. Who dat say dey gonna beat dem Saints. They shout it at every game, in the Superdome and in the streets. And now, even through the losing seasons, the Saints always have their city behind them, marching in.
