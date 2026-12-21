@@ -88,7 +88,7 @@ And the Buccaneers lost. They lost every game of their first season. And they lo
 
 Finally, in December of nineteen seventy-seven, the Buccaneers won a game, in New Orleans. When they flew home, thousands of happy fans were waiting at the airport to greet them.
 
-[art t28b: a modern stadium in Tampa at night, a huge life-size wooden pirate ship built into the stands at one end, its cannons firing puffs of smoke, a crowd in red and pewter cheering, palm trees and warm humid evening air]
+[art t28b: Tampa Stadium (the Big Sombrero, same stadium as t28a, no pirate ship) packed with fans in orange and white for the January 1980 NFC championship, a defensive end in orange and white charging at a quarterback in blue and gold]
 
 And then, just two years later, in the nineteen seventy-nine season, the Bucs made it all the way to the NFC championship game. Their quarterback was Doug Williams, and their great defensive end was Lee Roy Selmon, the very first player they'd ever drafted. Selmon is in the Hall of Fame.
 
