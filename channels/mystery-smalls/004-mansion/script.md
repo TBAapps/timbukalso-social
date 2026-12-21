@@ -1,4 +1,6 @@
-# Twistories 004: script, DRAFT 1, Dec 21 2026 (not locked; waiting for Nick's notes)
+# Twistories 004: script, DRAFT 2, Dec 21 2026 (not locked; waiting for Nick's notes)
+
+Nick on draft 1 (5:34 pm): "extend with real material. lets provide all of the detail possible. Our title says \"Everything that you can know\" so make sure we fulfill that." Draft 1 is kept as script-draft1.md. Draft 2 adds the sheriff's full evidence list, the scene as the detectives recorded it, Jonah Shacknai's request to the state, more of both sides at the trial, and the detail of the 2018 review.
 
 Working title: The Spreckels Mansion Case: Police Said No Crime. A Jury Disagreed.
 Voice: Bill. Host and narrator: Charles. Cold open in the present tense, the rest in the past tense.
@@ -73,7 +75,7 @@ And the clerk looks down at the page, and
 
 But before we get to the rest of the story, welcome to Twistories. My name is Charles, and I'm the guy behind the channel. This is the very best channel for stories of true crime, mysteries and strange disappearances, told with all of the twists and turns. If that is your kind of story, like, subscribe and hit that bell so you don't miss the next one.
 
-Now, this is a case where two groups of serious people looked at the very same night and came away with two different answers. So I'm going to walk you through all of it, what the sheriff found and what the jury heard, and I'm not going to tell you which one to believe. To do that, we have to go back to a Monday morning, in a house by the ocean.
+Now, this is a case where two groups of serious people looked at the very same night and came away with two different answers. So I'm going to walk you through all of it, everything that is on the public record, what the sheriff found and what the jury heard, and I'm not going to tell you which one to believe. To do that, we have to go back to a Monday morning, in a house by the ocean.
 
 ## 3. MONDAY
 
@@ -81,7 +83,7 @@ If you stood on the beach in Coronado, California, with the famous old Hotel del
 
 In the summer of 2011 it belonged to a man named Jonah Shacknai. He ran a drug company out of Arizona, and he had bought the place as a summer home four years before. That July he was there with his girlfriend, Rebecca, and with his six-year-old son, Max.
 
-Rebecca Zahau was thirty-two. She had been born in Burma, and she had lived in Nepal and in Germany before she came to the United States. She had worked for years as a technician in an eye clinic, and she and Jonah had been together for about three years. The December before, she had left her job, and her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to soccer, and Rebecca was the one he wanted making his breakfast.
+Rebecca Zahau was thirty-two. She was a small woman, five foot three and about a hundred pounds. She had been born in Burma, in the hill country of the Chin people, and raised in a churchgoing Protestant family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier. Her parents and most of her family had settled in Saint Joseph, Missouri. She had been married once, to a man named Neil, and that marriage had ended in divorce only that February. She had worked for years as a technician in an eye clinic, and she and Jonah had been together for about three years. The December before, she had left her job, and her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to soccer, and Rebecca was the one he wanted making his breakfast.
 
 That week Rebecca's teenage sister, Xena, was visiting from out of town. So on the morning of Monday the eleventh of July, there were three people in that big house. Rebecca, Xena, and Max. Jonah was at a gym a few blocks away.
 
@@ -91,7 +93,7 @@ He went over the railing of the staircase on the second floor, and fell to the f
 
 Jonah got the call at the gym, and he ran home, and by the time he came through the door there were paramedics working on his son.
 
-Max was still alive when they carried him out. But he was hurt very badly. And of all the people who loved that little boy, Rebecca was the only adult who had been in the house when it happened.
+Max was still alive when they carried him out. They took him first to the small hospital there on the island, and then across the bay to the children's hospital in San Diego. But he was hurt very badly. And of all the people who loved that little boy, Rebecca was the only adult who had been in the house when it happened.
 
 ## 4. TUESDAY
 
@@ -139,7 +141,11 @@ Here is what the first officers found, and I will say it one time, plainly. Rebe
 
 Upstairs, the rope ran in through the balcony doors and across the floor of a guest bedroom, and it was tied to the leg of the bed.
 
-And on the door of that bedroom, somebody had painted a message, in black paint, in block capital letters.
+The detectives from the sheriff's homicide unit got there a little after nine, and they wrote down everything in that bedroom exactly as it lay. One side of the bed had been pulled away from the wall. On the floor beside it were two knives from the kitchen, a big one and a small one. There were two paintbrushes, and one of them had black paint on it. And there was a tube of black paint, sitting underneath a plastic bag.
+
+Out on the balcony, the tiles were dusty, and so was the top of the railing. And in that dust, there were marks.
+
+Then there was the door of that bedroom. Somebody had painted a message on it, in black paint, in block capital letters.
 
 SHE SAVED HIM. CAN YOU SAVE HER.
 
@@ -155,11 +161,27 @@ Then, on the second of September, the sheriff stood up in front of about a hundr
 
 Max's fall, he said, was an accident. And Rebecca's death was not a crime.
 
-This is what he said his people had found. On the rope, there was DNA from one person, and it was Rebecca's. On the knives, the fingerprints were Rebecca's. On the tube of paint, there was a print on the cap, and it was Rebecca's, and the lab matched the paint on the door to paint that was found on her. On the dusty floor of that balcony there were the prints of bare feet walking out to the rail, and they were Rebecca's, and the one boot print beside them belonged to a police officer. There were no drugs in her body. There was no sign in the room that anybody had fought.
+This is what he said his people had found, and I'm going to give you all of it, because this list is the whole of the county's case.
 
-And then they played a video. In it, somebody from the sheriff's department took a length of the same kind of rope, and tied their own wrists together, behind their own back, without anybody helping.
+The rope. There was DNA on the piece around her wrists, on the piece around her ankles, on the piece around her neck, and on the piece tied to the bed. All of it came from one person, and that person was Rebecca.
 
-The detectives also had her phone. There were notes she had written to herself in the months before, and they were sad. One of them said, "if I am not thinking I am crying." And there was that call to voicemail at ten to one. The sheriff's view was that the message about Max was the moment she made up her mind.
+The knives. The small one had Rebecca's DNA on it, and nobody else's. The large one had Rebecca's fingerprints on the blade.
+
+The paint. The lab compared the paint on the door with the paint on the brush and the paint in the tube, and it was all the same paint. And that same paint was on Rebecca's hand, and on her body, and on the rope.
+
+The fingerprints. They lifted prints from the frame of the bedroom door, from the balcony door, and from the leg of the bed, right beside the knot. Every one of them was Rebecca's.
+
+And the balcony. In the dust on those tiles were the prints of bare feet. They were the size of Rebecca's feet, and they were close together, the way they would be if her ankles were tied. There were toe marks at the rail, the kind a person leaves when they lean forward. The dust along the top of the rail had been rubbed away in a strip about as wide as she was. And there was one print from a boot, about eleven inches long, which they traced to one of the police officers who had answered the call. They even collected the boot.
+
+There were no drugs in her body. Nothing else in that room had been disturbed. And nothing, anywhere on that list, belonged to Adam Shacknai.
+
+Two things on it were not quite as tidy as the rest. On that large knife, the lab picked up a faint mixture of DNA from at least two people, and it was too little to test. And they had found gloves in the house, a latex glove in a crawl space and a pair of garden gloves on a table in the living room. One of the garden gloves had the same kind of faint mixture on it. Again, it was too little to tell them anything.
+
+Then they played a video. In it, somebody from the sheriff's department took a length of the same kind of rope, and tied their own wrists together, behind their own back, without anybody helping.
+
+The detectives had also been asking what kind of year Rebecca was having. A person who had seen her that January told them that she had lost weight, that she was not sleeping, and that she seemed worn down. And they had her phone. On it were notes she had written to herself, and they were sad. She wrote that she had doubts about where she and Jonah were going. She wrote that she felt cut off from her own life. One of them said, "if I am not thinking I am crying."
+
+And there was that call to voicemail at ten to one. Until then, the detectives said, what Rebecca had been hearing from the hospital was hopeful. That message was the first time anybody told her how bad it really was. The sheriff's view was that this was the moment she made up her mind.
 
 A reporter asked what the words on the door said. The sheriff would not read them out. He would only say that it was "not a clear suicide note."
 
@@ -185,7 +207,15 @@ Dr. Wecht found four places under her scalp where there had been bleeding. He sa
 
 The county's medical examiner had seen those same marks under the scalp. His answer was that they were shallow, and that she could have struck her head against the balcony on the way down.
 
-The sheriff looked at the new autopsy, and said it told him nothing he did not already know. The case stayed closed.
+That second autopsy had been arranged with a television show, and it was shown to a national audience that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it. The sheriff put out a statement saying that it told him nothing he did not already know, and he called the whole thing "sensationalism." The case stayed closed.
+
+## 7A. HER BOYFRIEND
+
+There was one more person who was not quite ready to let it lie, and it was Jonah Shacknai himself.
+
+He had accepted what the sheriff told him. But eighteen days after that press conference, he wrote a letter to the Attorney General of California, who at that time was Kamala Harris, and he asked her office to look over the whole investigation. He said that he did not doubt the findings. He said he hoped a second set of eyes might bring some comfort to the people who did.
+
+The answer came back the very next day. The state would not be reviewing the case.
 
 ## 8. THE OTHER FAMILY
 
@@ -231,7 +261,15 @@ And this is where the two halves of this story finally come together. Because fo
 
 The family's lawyer was a man named Keith Greer, and he told the jury a story with a beginning, a middle and an end. He said that Adam Shacknai came into the main house that night and confronted Rebecca. He said that Adam struck her on the head four times, hard enough to leave her barely conscious, that he attacked her, that he choked her, and that he then set the whole thing up to look like something she had done to herself. I'm going to leave the details of that claim in the courtroom. What matters is that this was the family's case, that Adam Shacknai has denied every part of it from the first day, and that the sheriff's investigators said they found no evidence for it.
 
-Then the family's lawyer started calling his experts.
+He pointed to things in that bedroom that the sheriff had treated as nothing. A chair had been found turned over. There were knives on the floor. To him, that was what was left of a confrontation that had gone very wrong. And he took the county's best evidence and turned it around. If Rebecca was the only person who had been in that room, he asked, then why was there so little on the doorknobs? He said a room that clean was a room that somebody had wiped.
+
+Then he had something carried into the courtroom. It was the bedroom door. The real one, with the black letters still on it, stood up where twelve jurors could look at it for as long as they liked.
+
+He played them a recording of the neighbor, who was elderly by then and gave her evidence on video. She told them about the voice she had heard that night, calling for help, and she said it had come from the porch of the mansion.
+
+And he told the jury what the family was asking for. For Rebecca herself, one penny. For her mother, five thousand dollars a year for the rest of her life, for the support that Rebecca would have given her. He said the family had not come for money. They had come so that somebody outside the sheriff's department would finally look at this.
+
+Then he started calling his experts.
 
 The first was a man who studied knots. He brought a life-sized mannequin into the courtroom under a white sheet, and he showed the jury how he believed Rebecca's wrists and ankles had been tied. The knots, he said, were a clove hitch and an overhand knot, the kind that people use on boats. And Adam Shacknai made his living on a tugboat.
 
@@ -245,7 +283,9 @@ For the family, that was the thing they had been asking for since 2011. Somebody
 
 Adam Shacknai's lawyer was Dan Webb, one of the best known trial lawyers in the country. And he did not really argue with the family's experts one at a time. He kept asking the jury a single question. Where is he?
 
-Because Webb could walk through that bedroom, item by item, and say the same thing about every one of them. The rope. Not his DNA. The knives. Not his fingerprints. The bed, the door, the paint, the balcony rail. A woman who had spent her career examining fingerprints for the sheriff told the jury she had not found one print from Adam Shacknai on anything she tested, and that she saw no sign that the balcony door had been wiped clean. No neighbor saw him go into the main house. No camera did either.
+Because Webb could walk through that bedroom, item by item, and say the same thing about every one of them. The rope. Not his DNA. The knives. Not his fingerprints. The bed, the door, the paint, the balcony rail. A woman who had spent her career examining fingerprints for the sheriff told the jury she had not found one print from Adam Shacknai on anything she tested, and that she saw no sign that the balcony door had been wiped clean, although when the family's lawyer pushed her, she agreed that parts of that door could have been. No neighbor saw him go into the main house. No camera did either.
+
+Webb reminded the jury that Dr. Wecht had not always called this a homicide. When he first examined Rebecca, he had said only that he could not tell how she died.
 
 Then Webb went after the knots. The family's own expert had to agree, when he was pressed, that a clove hitch and an overhand knot are about as simple as knots get, and that he could not tell anybody who had tied these ones. Webb called an expert of his own, a man who had written books on the subject, and that man said the way Rebecca was tied was something he had seen before, in cases where people had done it to themselves. Webb told the jury these were knots so simple that, in his words, "birds and gorillas" tie them.
 
@@ -262,6 +302,8 @@ The family's lawyer played the 911 call for the jury. Then Adam's own lawyer pla
 And the family's lawyer pressed him on one small thing. On the stand, Adam said that he called 911 first, and cut her down second. But on the very day it happened, sitting with a police examiner, he had put it another way. He had said he called 911 shortly after cutting her down, "if not before."
 
 To the family's lawyer, that was a man whose story had moved. To Adam's lawyer, it was a man trying to remember the worst five minutes of his life.
+
+In his last words to the jury, Webb turned to the family's lawyer and asked him to name one witness, out of the twenty-nine who had testified, who had said that Adam Shacknai killed anybody. And he told the jurors that this man's whole future now depended on them.
 
 Then the lawyers sat down. And twelve people who had been strangers to all of this, six weeks earlier, went into a room and closed the door.
 
@@ -303,7 +345,9 @@ They took eight months.
 
 In December of 2018, the sheriff called another press conference. The family's lawyer, Keith Greer, drove over to hear it for himself, and he was stopped at the door. He was not allowed in the room.
 
-Inside, the answer was the same one the county had given in 2011. The new team said they had gone looking for anything that pointed to another person, and they had not found it. The lieutenant who led the review said that all of the evidence pointed to "one logical conclusion."
+Inside, the answer was the same one the county had given in 2011. The new team said they had gone looking for anything that pointed to another person, and they had not found it.
+
+They went back over the things the family's lawyer had made so much of at the trial. The gloves, they said, had every one of them been tested back in 2011. The knots: people who knew Rebecca had told them she had some practice tying up a boat. The claim that she had been attacked: they said that neither autopsy had found evidence of it. The county's chief medical examiner read the file again as well, and wrote that the first finding had been "correctly concluded." The lieutenant who led the review said that all of the evidence pointed to "one logical conclusion."
 
 So the sheriff's answer had now been given twice. And it had not moved an inch.
 
@@ -353,7 +397,9 @@ In 2025 Mary published a book about her sister. She went to the new sheriff, and
 
 And then, on the nineteenth of October, 2026, Mary Zahau-Loehner died. She was forty-nine, and she had been sick with cancer. She had spent fifteen years of her life, close to a third of it, trying to get one word changed.
 
-Before she died, she sat down in front of a camera one more time. So did people from the other family in this story. And on the sixth of January, a three-part series built around those interviews comes out on Netflix, and a great many people are going to hear the name Rebecca Zahau for the first time.
+By then the case had been the subject of a book by a crime writer, called Death on Ocean Boulevard, and of a television series in 2019, in which a retired cold case detective went back through the evidence. Neither of them changed the official answer.
+
+Before she died, Mary sat down in front of a camera one more time. So did people from the other family in this story. And on the sixth of January, a three-part series built around those interviews comes out on Netflix, and a great many people are going to hear the name Rebecca Zahau for the first time.
 
 ## 16. YOU BE THE DETECTIVE
 
@@ -362,6 +408,8 @@ So let me set the two answers side by side, the way that jury had to.
 If the sheriff is right, then a woman who was sad, and frightened, and blaming herself, heard the worst possible news at ten to one in the morning. And everything in that room has her on it and nobody else. Her prints. Her DNA. Her bare feet in the dust. But then you have to believe she painted those words about herself, as if she were somebody else. And you have to believe she did all the rest of it, alone, in the dark.
 
 If the jury was right, then somebody came into that house. And you have an expert who says the writing looks more like his, and a pathologist who says those injuries came from hands, and a judge who heard all of it and had her doubts. But then you have to explain how a person could do all of that in a bedroom, and on a balcony covered in dust, and not leave a single trace of himself anywhere.
+
+And there are things that neither answer has ever explained. A faint mix of DNA on a knife, from at least two people, too small to test. A voicemail that somebody deleted at one in the morning, and that no phone company could bring back. A voice calling for help, that one woman heard two different ways.
 
 Each answer explains what the other one can't.
 
@@ -384,6 +432,12 @@ T11 San Diego Sheriff releases: Sept 6 2011 ("some findings cannot be entirely e
 T12 NBC San Diego and AP, Jan and Feb 2019 (tentative ruling; "someone else did"; settlement); KGTV ("name is cleared"); Union-Tribune ("a pittance")
 T13 NBC San Diego, Dec 2018 (Greer kept out of the news conference)
 T14 Times of San Diego (records suit, Judge Taylor)
+T15 Sheriff's evidence slides, 2011 (scene as recorded; full test results; boot print about 11 inches; arrival about 9:20; her height and weight; the January witness; the voicemail against earlier hopeful reports)
+T16 Sheriff's 2018 review slides (neighbor on video, "help me, help me" from the porch; Nina Romano interviewed by a state agent; phone notes; review closed Nov 30 2018)
+T17 Oxygen evidence article (large knife: mixed DNA from at least two people, too little to test; gloves; Lt. Williams on boat knots and on the autopsies; Wecht cross-examined on changing his opinion; print examiner on cross)
+T18 Courthouse News, closing arguments (door brought into court; overturned chair; wiped-room argument; one penny and $5,000 a year; Webb's challenge about the 29 witnesses)
+T19 Wikipedia (Jonah Shacknai's Sept 20 2011 request to the Attorney General, declined the next day; her background; chief medical examiner's Nov 2018 "correctly concluded"; the two books). To be re-sourced.
+T20 Sheriff's release, Nov 15 2011 (second autopsy; "sensationalism")
 Sections: 1 and 12: T1, T2, S7. 3: S3, S5, S8, T4, Oxygen. 4: S3, S10, NBC7 timeline, ID Crimefeed. 5: S5, S6, S10, S13, T4, T10, S8.
 6: S4, S5, T9, T10, T11, S8. 7: S3, S4, S5, T10, T11. 8: S1, S3, S12. 9: S5, S8, S12. 10: S7, T3, T5, T6. 11: S6, S7, T4, T5, T7, T8.
 13: S8, T11, T13. 14: S9, T12. 15: S1, S11, T14.
@@ -400,6 +454,7 @@ Sections: 1 and 12: T1, T2, S7. 3: S3, S5, S8, T4, Oxygen. 4: S3, S10, NBC7 time
 - Lt. Rich Williams: "one logical conclusion" (S8)
 - Judge Bacal: "And if she did not, someone else did." (S9)
 - Chief Medical Examiner Campman: "the conclusion of this office has not changed" (S1)
+- Sheriff's release, Nov 15 2011: "sensationalism" (T20). Chief Medical Examiner Wagner, Nov 2018: "correctly concluded" (T19)
 No spoken line is invented. Everything else people said is reported, not quoted.
 
 ## Invented small details (too small to matter if wrong)
@@ -419,4 +474,8 @@ my summary of the defence, not a quote; "the worst five minutes of his life" is 
 - The judge's doubt: AP reports that she "expressed skepticism" and quotes "And if she did not, someone else did." Whether that was in the written ruling or said from the bench is not confirmed; section 14 says "she wrote". Check the ruling PDF (KGTV links it).
 - The settlement figure is Adam Shacknai's own number; the terms were confidential.
 - "Three times": 2011 (sheriff), 2018 (review), 2023 (medical examiner).
-- Length: 5,409 words of narration, roughly 34 minutes at Bill's pace (video 3 ran about 160 words a minute). Short of the 50 minute target. More real material exists for sections 6, 10 and 11 (the sheriff's evidence list, the trial day by day); nothing is to be padded.
+- Left OUT on purpose, for Nick to rule on since the title promises everything: Rebecca's 2009 shoplifting plea in Arizona (not relevant to how she died, and it reads as a smear on a dead woman); the sheriff's step-by-step account of how he believes she did it and the height figure shown at trial (method detail); the details of the trial's assault claim.
+- T19 facts rest on Wikipedia and need a primary source before recording: the Attorney General letter and reply, "eighteen days", "correctly concluded".
+- "In the hill country of the Chin people" and "churchgoing": Falam is in the Chin Hills and she was raised Protestant; wording is mine.
+- The television series (Oxygen, 2019) and the book (Caitlin Rother, 2021) are described, not named in full, in section 15. Name them or not: Nick's call.
+- Length: 6639 words of narration, roughly 41 minutes at Bill's pace (about 160 words a minute). Still short of 50. What is left to add is the trial day by day (local TV coverage not yet read) and the 2019 outside review of the polygraph.
