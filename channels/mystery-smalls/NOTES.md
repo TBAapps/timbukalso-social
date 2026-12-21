@@ -1442,3 +1442,10 @@ Nick: "i agree with these as long as you think this will drive retention"
 Decision: the five always-rules, the two-thread tool and the three script checks in STORYCRAFT.md are agreed, on the condition that they are judged on retention.
 My answer to him: yes, with the reasons and the limits. Biggest expected gains: the first 30 seconds and the segment turns. Not proven on our videos yet; measured on video 4 against videos 1 to 3 (25 to 30% watched by viewers who chose the video; target 35% or better on a video twice as long, and a flatter first minute).
 Still open with Nick: the two playbook calls (teasing; two reveals), two threads only at segment boundaries, pace (2 or 3 a week), and a go to start video 4 under the new rules.
+
+### Dec 21, 4:59 pm: go
+Nick: "ok lets go with it and we can test how it goes."
+Decision: video 4 (Spreckels Mansion / Rebecca Zahau) starts now under PLAYBOOK.md and STORYCRAFT.md, as the test of the new rules. The proposals I made on the open conflicts are treated as accepted unless he says otherwise (keep no-teasing; two reveals; thread changes only at segment boundaries).
+Done: `004-mansion/package.md`: case gate (passes; demand/supply is a strong pass: Netflix trailer 1.15M views in 13 days, one big seven-year-old video, no current long both-sides documentary), story engine (two threads: the house in July 2011, and the 15-year argument; they meet at the trial; reveal 2 = the only verdict that blamed anyone no longer exists and the judge doubted the official answer), 30 titles with a shortlist of three, three thumbnail concepts, a written prediction (6 out of 10; 5,000 views at 28 days), and a schedule to a Jan 3 or 4 upload.
+Found: no free photo of the mansion on Wikimedia Commons; research.md's "two deaths in three days" is inaccurate (fall July 11, Rebecca July 13, Max died July 16).
+Waiting on Nick: OK on the angle, the title shortlist and the thumbnail concept to lead with. Research pass 2 starts regardless.
