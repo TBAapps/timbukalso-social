@@ -1436,3 +1436,9 @@ Offered: run the next-sentence test on video 3's first three minutes to show whe
 Nick: "I love all of these but they don't all go together do they? we'd have to pick a few and not do a few?"
 Answer given and written at the top of STORYCRAFT.md ("What we actually use"): five always-rules (one big question held to the end with the title twist shown up front; but/therefore; setup-tension-payoff ending on a turn; every sentence earns the next from inside the scene; show two and two), one tool for some stories (two threads, only when the case has them), three things dropped (no-warning shock reveals, MrBeast's fast early progression and spectacle, narrator questions as hooks). Script checks cut from six to three: question ledger, but/therefore pass, next-sentence test.
 Noted for him: the three published videos and Spreckels all have a natural second thread.
+
+### Dec 21, 4:25 pm: storycraft rules agreed
+Nick: "i agree with these as long as you think this will drive retention"
+Decision: the five always-rules, the two-thread tool and the three script checks in STORYCRAFT.md are agreed, on the condition that they are judged on retention.
+My answer to him: yes, with the reasons and the limits. Biggest expected gains: the first 30 seconds and the segment turns. Not proven on our videos yet; measured on video 4 against videos 1 to 3 (25 to 30% watched by viewers who chose the video; target 35% or better on a video twice as long, and a flatter first minute).
+Still open with Nick: the two playbook calls (teasing; two reveals), two threads only at segment boundaries, pace (2 or 3 a week), and a go to start video 4 under the new rules.
