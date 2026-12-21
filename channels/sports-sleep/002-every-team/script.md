@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 002: The Story of Every NFL Team
 
-Draft for Nick's review. About 17,606 spoken words, which is roughly 2 hours at the voice pace of video 001 (about 145 words a minute). 119 drawings.
+Draft 2 for Nick's review. About 26,866 spoken words, which is roughly 3 hours 5 minutes at the voice pace of video 001. 142 drawings, with 12 real 1918-1929 photos to swap in for the oldest teams.
 Order: oldest to newest. Fire under the whole video, embers at the end, same as 001.
 Lines in [brackets] are art and sound notes, not spoken.
 
@@ -36,6 +36,10 @@ They became the Chicago Cardinals in nineteen twenty-two. And in nineteen twenty
 
 A few years after that, on Thanksgiving Day in nineteen twenty-nine, the Cardinals' fullback, a big, strong man named Ernie Nevers, scored every one of his team's forty points against the Chicago Bears. Six touchdowns and four extra points, all by himself. It's the oldest record in the NFL. Nobody has broken it in almost a hundred years.
 
+[art t01e: a 1920s newspaper-photo style scene drawn in soft pencil, a big fullback in a dark leather helmet carrying the ball through a crowd of tacklers on a frozen field in Chicago, Thanksgiving Day, a packed old grandstand behind]
+
+Think about that for a moment. Every touchdown that's been scored since then, every great running back who's come along, all the way up to today. And still nobody has scored more points in a single game than Ernie Nevers did on that cold Thanksgiving afternoon in Chicago. And it was against the Bears, of all teams, the crosstown rivals, the team the city loved more.
+
 [art t01c: a cold, grey 1940s football afternoon at an old city ballpark in Chicago with steel grandstands and brick walls, players in dark red and white leather helmets running a play on a muddy field, breath steaming in the air]
 
 In nineteen thirty-two, a Chicago lawyer named Charles Bidwill bought the team. The Bidwill family would own the Cardinals for the rest of the century and beyond. Charles Bidwill spent a good deal of money building what he hoped would be a champion. He put together four talented running backs and people called them the Million Dollar Backfield. But Bidwill died in the spring of nineteen forty-seven, before he ever got to see them play together.
@@ -43,6 +47,12 @@ In nineteen thirty-two, a Chicago lawyer named Charles Bidwill bought the team. 
 That fall, the Million Dollar Backfield won the championship. They beat the Philadelphia Eagles on a frozen field at Comiskey Park, twenty-eight to twenty-one. It was the team's second title. And it would be a very, very long time before they got close to another one.
 
 The trouble was that Chicago had two teams, and the other one was the Bears, and the Bears were the ones the city loved. So in nineteen sixty, the Cardinals packed up and moved to Saint Louis. They shared a ballpark there with the baseball Cardinals, which made things simple, at least, when it came to the name.
+
+Though it did make things a little confusing for the newspapers. Two teams called the Cardinals in the same city, one baseball and one football. So people in Saint Louis started calling the football team the Big Red, to keep them straight.
+
+[art t01f: Busch Stadium in Saint Louis in the 1970s, a round modern stadium with a ring of white arches along the top edge, a football game under the lights on a warm early autumn night, the Gateway Arch rising beyond the stands]
+
+The Big Red had some wonderful players. Back in the fifties in Chicago, they'd had a fast, powerful runner named Ollie Matson, who'd won medals in track at the Olympics. Matson was so good that in nineteen fifty-nine, the Los Angeles Rams traded nine players to get him. Nine players for one man. And in Saint Louis, in the middle of the nineteen seventies, the Cardinals had a fun, fast, exciting team that kept winning games in the last minute. People called them the Cardiac Cards. Their coach was Don Coryell, the same man who later built Air Coryell out in San Diego, and their quarterback was a tough, steady man named Jim Hart. They won their division two years in a row. They just couldn't win in the playoffs.
 
 They stayed in Saint Louis for twenty-eight years. They had good players, and a few good seasons, but they never quite broke through. And in nineteen eighty-eight they moved again, this time out west to the desert, to play in the college stadium in Tempe, Arizona. They called themselves the Phoenix Cardinals at first, and then in nineteen ninety-four they became the Arizona Cardinals.
 
@@ -52,7 +62,11 @@ There's one story from those Arizona years that people tell quietly. In two thou
 
 That stadium opened in two thousand and six, in Glendale, and it's a remarkable building. The roof opens and closes. And the grass field sits on a giant tray that rolls right out of the stadium, through a big door in the wall, so it can sit outside in the Arizona sunshine between games, and then rolls back in again.
 
+It's hosted three Super Bowls already. One of them, in February of two thousand and eight, was the one where the New York Giants ended the Patriots' perfect season, with a catch a receiver pinned against the top of his own helmet. We'll come to that story a little later on.
+
 A couple of seasons later, with an old quarterback named Kurt Warner who'd once stocked grocery shelves for a living, and a young receiver named Larry Fitzgerald who seemed to catch everything thrown near him, the Cardinals made it to their first Super Bowl, in February of two thousand and nine. They lost it in the very last minute, to the Pittsburgh Steelers.
+
+But what a run it was to get there. That winter, Larry Fitzgerald caught passes for more yards than any player had ever caught in a single postseason, before or since. And he stayed. Larry Fitzgerald played seventeen seasons, every one of them with the Cardinals, and when he finished, only one man in history, Jerry Rice, had caught more passes or gained more receiving yards. He was known all through the league as one of the kindest people in the game, a man who'd stop and talk with anybody.
 
 So they're still waiting on that one. But they're the oldest team in professional football. They started with a painter and some faded jerseys on the South Side of Chicago, more than a hundred and twenty-five years ago, and they're still going.
 
@@ -82,13 +96,27 @@ There was another Bears star in those years, a fullback named Bronko Nagurski, w
 
 By the nineteen forties, the Bears were so good that people called them the Monsters of the Midway. They won four championships in seven years. One of them, in nineteen forty, was the most lopsided championship game ever played. The Bears beat Washington seventy-three to nothing, using a new kind of offense called the T-formation, which Halas had helped develop, and which nearly every team in football copied after that.
 
+The quarterback who ran that T-formation was Sid Luckman, a quiet, smart young man from Brooklyn, the son of immigrants, who'd played at Columbia University. Halas believed he was the perfect man for it. Luckman had to learn a whole new way of playing, handling the ball on every snap, faking and spinning and throwing. He became one of the great quarterbacks of his time. And in nineteen forty-one, the Bears got a new fight song, Bear Down, Chicago Bears, which the fans at Soldier Field still sing today.
+
 George Halas coached the Bears in four different stretches, across forty seasons. He won three hundred and eighteen regular season games, which stood as the record for decades. People simply called him Papa Bear.
+
+And there's one rivalry that runs through the whole Bears story like a thread. The Green Bay Packers. The two teams first met in nineteen twenty-one, and they've played each other more than two hundred times since. It's the oldest rivalry in the NFL. Halas and Curly Lambeau, the two founders, argued and competed with each other for decades. But when the Packers were desperate for money in the fifties, trying to build a new stadium, it was George Halas who came up to Green Bay and gave a speech to help them get it built. Rivals, yes. But they needed each other.
 
 [art t02d: Soldier Field in Chicago on a grey windy afternoon, its tall stone columns standing along the edge of the stadium, Lake Michigan behind it, and the city skyline beyond, a football game on the field below]
 
 The Bears won their last championship of that long era in nineteen sixty-three. Then came the great players of the sixties and seventies. A linebacker named Dick Butkus, who played like he was angry at the whole world. A running back named Gale Sayers, who glided across the field like he was on ice. And then, starting in nineteen seventy-five, a running back named Walter Payton. People called him Sweetness. He played thirteen seasons, and when he retired he had more rushing yards than anyone who had ever played the game.
 
+Payton was known as much for how he treated people as for how he played. Today, the NFL's highest honor for a player's work in the community, the award every player in the league hopes to win, is named the Walter Payton Man of the Year.
+
 In nineteen seventy-one, the Bears moved from Wrigley Field to Soldier Field, a big old stadium on the shore of Lake Michigan, with tall stone columns along its sides like an ancient temple. And in the nineteen eighty-five season, the Bears put together one of the greatest teams of all time and won the Super Bowl. That team is a whole story of its own, and we'll tell it on another night.
+
+The coach of that team was Mike Ditka, who'd been a tough, hard-nosed tight end for the Bears back in the sixties, on that nineteen sixty-three championship team. Halas himself hired him, in one of the last big decisions of his life. Ditka coached the Bears for eleven seasons, with a mustache and a scowl and a temper, and Chicago adored him.
+
+[art t02e: a huge domed stadium in Miami on a rainy February night in 2007, a kick returner in navy and orange racing alone down the sideline with the opening kickoff of the game, rain falling through the lights, a crowd rising]
+
+And there's one more moment people in Chicago love to remember. In February of two thousand and seven, the Bears made it back to the Super Bowl, in the rain in Miami, against Peyton Manning and the Indianapolis Colts. On the very first play of the game, the Bears' kick returner, Devin Hester, caught the opening kickoff and ran it back ninety-two yards for a touchdown. No one had ever returned the opening kickoff of a Super Bowl for a touchdown before. The Bears lost the game, in the end. But that first fourteen seconds was something.
+
+In two thousand and three, Soldier Field was rebuilt. They kept the old stone columns on the outside, and set a big modern bowl of seats down inside them. Some people thought it looked like a spaceship had landed in the old temple. But the Bears still play there, by the lake. And they've been looking for a new home for years now, trying to decide whether to build it in the suburbs or somewhere else entirely. Wherever they end up, they'll still be the Monsters of the Midway.
 
 George Halas died in nineteen eighty-three. Since then, the Bears have worn his initials on the sleeves of their jerseys. G. S. H. And the team has stayed in his family ever since. For almost a hundred years, the Bears had more wins than any team in the league, until their old friends and rivals from Green Bay finally passed them.
 
@@ -116,7 +144,17 @@ But by the nineteen fifties, the Packers had fallen on hard times. In nineteen f
 
 And then, in nineteen fifty-nine, they hired a stern, gap-toothed assistant coach from New York named Vince Lombardi. On his first day, Lombardi told his players that he had never been on a losing team, and he wasn't about to start now. And he meant it. The Packers won five championships in seven years, including the first two Super Bowls. Lombardi became the most famous coach in America, and the little town became known as Titletown.
 
+[art t03e: Lambeau Field on the last day of 1967, a bitterly cold, clear winter afternoon, the field frozen hard as concrete, players in green and gold and players in white and blue lined up at the one-yard line, breath steaming like smoke, a frozen crowd wrapped in blankets and hats]
+
+The most famous of all those games was played on the last day of nineteen sixty-seven, against the Dallas Cowboys, for the NFL championship. It was thirteen degrees below zero at kickoff. Lombardi had put an electric heating system under the field, but in that cold it simply quit, and the field froze hard as a sidewalk. The officials' whistles froze to their lips, so they had to shout instead. People in the stands lit small fires in coffee cans to keep warm. They call it the Ice Bowl.
+
+With sixteen seconds left, the Packers were behind, and they had the ball about a foot from the goal line. They called their last timeout. Their quarterback, Bart Starr, who'd been picked in the seventeenth round of the draft, two hundredth overall, went over to the sideline to talk with Lombardi. And instead of running a play they'd practiced, Starr decided to keep the ball himself. He followed his blockers, and squeezed across the goal line, and the Packers won. Two weeks later, they won the second Super Bowl. And not long after, the league named the Super Bowl trophy after Vince Lombardi.
+
 In nineteen fifty-seven, the team had moved into a new stadium, built just for them. When Curly Lambeau died in nineteen sixty-five, they named it after him. Lambeau Field. No team in the NFL has played in the same stadium for longer, and none is more beloved. The waiting list for season tickets is so long that people put their children's names on it the day they're born, and some families have been waiting for generations.
+
+For a long stretch, the Packers also played a few of their home games each season in Milwaukee, a couple of hours to the south, to reach more fans. They did it for sixty-two years, until nineteen ninety-four. And every summer, the shareholders, the regular people who own those little shares of the team, gather at Lambeau Field for their annual meeting. Thousands of them come. It's probably the only stockholders' meeting in America where people wear cheese on their heads.
+
+That's the other thing about Packers fans. They call themselves Cheeseheads. Wisconsin is dairy country, and years ago, fans from other teams started calling Wisconsin people cheeseheads as an insult. So a fellow from Milwaukee cut a big wedge of foam into the shape of a hunk of cheese and wore it on his head to a game. Now you see thousands of them, all over Lambeau Field, on any Sunday in the fall.
 
 [art t03d: a sold-out Lambeau Field on a snowy night in the 1990s, a green and gold crowd bundled in blankets, a player in green and gold leaping up into the arms of fans along the front row of the end zone stands, snow drifting through the stadium lights]
 
@@ -158,6 +196,12 @@ After the early sixties, there was a long, quiet stretch for the Giants. Sevente
 
 And then came Bill Parcells, a big, gruff, funny coach from New Jersey, and a linebacker named Lawrence Taylor, who changed the way the whole game was played. They won two Super Bowls, in the eighty-six and ninety seasons. And later, a quarterback named Eli Manning won two more, both of them over the New England Patriots, both in the final minute.
 
+[art t04e: a domed stadium in Arizona in February 2008, a receiver in a white jersey with blue numbers leaping high in a crowd of players, pinning a football against the top of his helmet with one hand, flashbulbs sparkling in the stands]
+
+The first of those two was one of the great upsets in Super Bowl history. In February of two thousand and eight, the Patriots came in with eighteen wins and no losses. They were trying to become the first team since the nineteen seventy-two Dolphins to finish a perfect season. And with about a minute left, Eli Manning was nearly sacked, broke free somehow, and threw the ball deep down the middle. A backup receiver named David Tyree went up for it with a defender all over him, and caught it by pinning the ball against the top of his own helmet with one hand. People call it the Helmet Catch. A few plays later, the Giants scored, and won.
+
+The Giants have had some other strange and famous moments too. There was a game in nineteen seventy-eight, against the Eagles, when the Giants were ahead with less than a minute to go and only needed to let the clock run out. But instead of just kneeling down with the ball, they tried a handoff. The ball was fumbled, an Eagles player picked it up and ran it in for the winning touchdown. People in Philadelphia call it the Miracle at the Meadowlands. And it's the reason every team in football now does the same thing at the end of a game when they're ahead. The quarterback takes the snap, and quietly kneels down.
+
 Eight championships in all. A hundred years in the biggest city in America. And it all started with a five-hundred-dollar bet that a football team in New York might be worth something.
 
 ## The Detroit Lions
@@ -174,7 +218,13 @@ That first season in Detroit, Richards had an idea. He scheduled a game on Thank
 
 The very next year, nineteen thirty-five, the Lions won the championship.
 
+Their star was a quarterback named Dutch Clark, who had come with the team from Portsmouth. He was one of the last of the great drop-kickers, dropping the ball onto the ground and kicking it on the bounce for field goals and extra points.
+
+And the Thanksgiving games kept on giving people stories. In nineteen sixty-two, Vince Lombardi's Packers came to Detroit on Thanksgiving Day with ten wins and no losses. The Lions' defense knocked down Bart Starr again and again, eleven times in all, and Detroit won the game easily. It was the only game the Packers lost all season.
+
 Then in the nineteen fifties, they had one of the best teams in the league. Their quarterback was a tough, cocky Texan named Bobby Layne, who played hard and lived hard. Their halfback was Doak Walker, a small, smiling player who could run and catch and kick. The Lions won three championships in six seasons, nineteen fifty-two, fifty-three, and fifty-seven.
+
+The last of those came after Bobby Layne had broken his leg late in the season. His backup, Tobin Rote, stepped in and played the game of his life, and the Lions beat the Cleveland Browns in the championship game, fifty-nine to fourteen.
 
 Then in nineteen fifty-eight, they traded Bobby Layne away to Pittsburgh. And the story goes that Layne, who was not happy about it, said the Lions wouldn't win for fifty years. Whether he really said it or not, they didn't.
 
@@ -184,11 +234,17 @@ For a long time, the Lions were one of those teams that just couldn't get over t
 
 And then, in the summer of nineteen ninety-nine, at the age of thirty-one, still near the very top of his game, he retired. Just like that. He sent a letter to his hometown newspaper in Kansas and was gone. He'd simply decided he was done.
 
+[art t05e: a 1960s Lions training camp on a summer afternoon, a tall, thin, clearly out-of-place man in a practice uniform awkwardly trying to take a snap from center while big players in Honolulu blue grin at each other, a writer's notebook sitting on the bench nearby]
+
+There's one more Lions story that's a little different from the rest. In the summer of nineteen sixty-three, a writer named George Plimpton talked his way into the Lions' training camp as a backup quarterback. He was a tall, thin, polite man from New York who had never played pro football in his life. The players figured out pretty quickly that he wasn't really a quarterback, but they liked him, and they let him stay. He even got to run a few plays in a team scrimmage in front of the fans, and lost yardage on every one of them. Then he wrote a book about the whole thing called Paper Lion. It's still one of the best and funniest books ever written about what it's like to be on a football team.
+
 [art t05d: Ford Field in downtown Detroit on a lively autumn day, a modern glass-walled stadium built into an old brick warehouse along one side, a crowd in blue and silver streaming toward it past old downtown buildings, autumn leaves in the street]
 
 The Lions moved back downtown in two thousand and two, into Ford Field, a stadium built right into an old brick warehouse. The Ford family has owned the team since nineteen sixty-three. They had a tall, gentle receiver named Calvin Johnson, who people called Megatron. And they had some very hard years too, including a season in two thousand and eight when they lost every single game.
 
 But not long ago, things finally turned. A new coach named Dan Campbell came to town in twenty twenty-one, a big, emotional former player who told the city his team would bite kneecaps. People laughed a little at first. Then the Lions started winning, and the whole city of Detroit fell in love with them again. In the twenty twenty-three season, they won their first playoff game in more than thirty years.
+
+And they kept going that season, all the way to the conference championship game. The next year, they won fifteen games, more than any Lions team ever had. People in Detroit had waited a long, long time to feel that way about their team, and they filled Ford Field with so much noise that visiting teams could barely hear themselves think.
 
 The Lions are one of only a few teams that have never been to a Super Bowl. But on Thanksgiving, they'll be on, the way they always have been.
 
@@ -204,6 +260,8 @@ The next year they moved to Fenway Park and changed the name to the Redskins. Bu
 
 It worked out right away. That first season in Washington, nineteen thirty-seven, they had a skinny rookie quarterback from Texas named Sammy Baugh, who people called Slingin' Sammy. He could throw a football like nobody had ever seen, and he could punt it a mile, and he played defense too. In his very first season they won the championship. They won another in nineteen forty-two.
 
+In nineteen forty-three, Baugh did something no one has done since. In one single season, he led the entire league in passing, in punting, and in interceptions, which he made while playing on defense. Three completely different jobs, and he was the best in football at all three, in the same year.
+
 Marshall was a showman. He started the first marching band in pro football, and he loved a big halftime production. The team's fight song, written in nineteen thirty-eight, became one of the most famous in the sport.
 
 But there's a harder part of the story too. In the early years of the league, a few Black players had played professional football. But from nineteen thirty-four until after the war, none did, and when the other teams began signing Black players again, Washington under Marshall refused. They were the very last team in the league to do it. It wasn't until nineteen sixty-two, after pressure from the federal government, which owned the land their new stadium sat on, that Washington finally traded for a Black player, a running back named Bobby Mitchell. He became a star, and later worked in the team's front office for decades, and he's in the Hall of Fame.
@@ -213,6 +271,14 @@ But there's a harder part of the story too. In the early years of the league, a 
 In nineteen sixty-one, Washington moved into a round new stadium near the Anacostia River, later named RFK Stadium. It was loud and close, and when the crowd jumped, the stands actually bounced. Vince Lombardi came to coach there for one season, in nineteen sixty-nine, before he got sick. And then came George Allen, who loved veteran players and once said the future is now.
 
 The great era came with Joe Gibbs, the coach who slept in his office during the season. With a huge, friendly offensive line called the Hogs, Washington went to four Super Bowls in ten years and won three of them, with three different quarterbacks.
+
+[art t06e: a sunny Super Bowl in Pasadena, California, in January 1983, a big powerful running back in burgundy and gold breaking a tackle and rumbling down the sideline, a defender falling away, the crowd rising in the stands under a clear sky]
+
+The first of those came in January of nineteen eighty-three. Washington was losing to the Miami Dolphins in the fourth quarter, and it was fourth down, with less than a yard to go. They handed the ball to their big, stubborn, funny running back, John Riggins. Riggins ran straight ahead, shook off a tackler, and kept going, forty-three yards for a touchdown. That was the game.
+
+The second came five years later, and it was a moment in history. Washington's quarterback that day was Doug Williams, the same man who'd taken the young Tampa Bay Buccaneers to their first conference championship years before. Williams became the first Black quarterback ever to start a Super Bowl. And after falling behind early, he threw four touchdown passes in a single quarter, and Washington won going away. He was named the game's Most Valuable Player.
+
+Washington had some players who seemed to last forever, too. A cornerback named Darrell Green, who was one of the fastest men in all of football, played twenty seasons for Washington, every single one of them in burgundy and gold.
 
 In nineteen ninety-seven, the team moved out of the city, to a new stadium in Landover, Maryland. And in twenty twenty, after years of protest and debate, they dropped the name they'd carried since nineteen thirty-three. For two seasons, they were simply called the Washington Football Team. Then in twenty twenty-two, they became the Washington Commanders.
 
@@ -240,13 +306,23 @@ After the war, the Eagles got very good. They had a strong, fast running back na
 
 And then in nineteen sixty, they won it again. That team had a center and linebacker named Chuck Bednarik, who people called Concrete Charlie, because he worked selling concrete in the off-season. Bednarik played both offense and defense, the whole game, the last of the sixty-minute men. That nineteen sixty championship game was played against Vince Lombardi's Green Bay Packers, and it turned out to be the only playoff game Lombardi ever lost.
 
+The game ended with Bednarik tackling the Packers' great fullback, Jim Taylor, just short of the goal line as the clock ran out. Bednarik stayed on top of him, holding him down, until the last second ticked away. And then, the way the story is told, he looked down and said, you can get up now, this game's over.
+
 [art t07c: Veterans Stadium in Philadelphia in the late 1970s, a big round concrete bowl stadium on a winter evening, its stands packed with a loud crowd in kelly green, players on a worn artificial turf field under bright lights]
 
 The Eagles moved around Philadelphia over the years. From old Shibe Park, to the University of Pennsylvania's Franklin Field, to a big round concrete stadium called the Vet, and then in two thousand and three, to Lincoln Financial Field, where they play now.
 
 And their fans became famous. Philadelphia fans are passionate, loyal, honest, and very, very loud. There's an old story from nineteen sixty-eight, at a cold, disappointing game at the end of a bad season, when a fellow dressed as Santa Claus walked across the field at halftime, and the crowd pelted him with snowballs. They've never been allowed to forget it. But anyone who has been to an Eagles game knows they would do anything for their team.
 
+In the late eighties, the Eagles had one of the most feared defensive players who ever lived, a big, powerful defensive end named Reggie White. He was also an ordained minister, so people called him the Minister of Defense. He played eight seasons in Philadelphia before he went to Green Bay, and in all those years, quarterbacks across the league dreaded the sight of number ninety-two coming at them.
+
 The Eagles went to the Super Bowl in the nineteen eighty season, and again in the two thousand and four season, and lost both times. And for a long while it seemed like the city might never see that trophy. Then in February of two thousand and eighteen, with a backup quarterback named Nick Foles and a trick play called the Philly Special, they finally won it. They won it again in February of twenty twenty-five, beating the Kansas City Chiefs.
+
+The Philly Special was a play almost nobody would have the nerve to call in the Super Bowl. Just before halftime, on fourth down near the goal line, the ball was snapped to the running back, who tossed it to a tight end, who threw it to Nick Foles, the quarterback, wide open in the end zone. Foles caught it. He was the first quarterback ever to catch a touchdown pass in a Super Bowl. And after the game, the people of Philadelphia climbed light poles all over the city to celebrate.
+
+[art t07e: a loud, joyful crowd in an old round concrete stadium in Philadelphia in 1980, fans in kelly green on their feet, snow piled at the edges of the field, a running back in green and white breaking free on a long touchdown run]
+
+The first of those teams was coached by Dick Vermeil, a small, emotional man who worked such long hours he sometimes slept at the stadium. Years later, he'd go on to win a Super Bowl of his own with the Saint Louis Rams. And the second came in the long, steady years of Andy Reid, who coached the Eagles for fourteen seasons. His teams went to the conference championship game five times, with a quarterback named Donovan McNabb and a fierce, beloved safety named Brian Dawkins. They just couldn't quite win it all. Andy Reid would win his Super Bowls later, in Kansas City.
 
 [art t07d: Lincoln Financial Field in Philadelphia on a crisp autumn afternoon, a modern stadium with sweeping silver roof canopies like wings, a sea of kelly and midnight green in the stands, the city skyline in the distance]
 
@@ -276,9 +352,21 @@ In the nineteen seventy-two playoffs came one of the most famous plays in the hi
 
 That was the beginning. The Steelers won four Super Bowls in six years. And in nineteen seventy-five, their radio announcer, a high-voiced, funny man named Myron Cope, told fans to bring yellow dish towels to the playoff game and wave them. He called it the Terrible Towel. Now you'll see them at every Steelers game, and in Steelers bars all over the world.
 
+Years later, Myron Cope gave all the rights to the Terrible Towel to a school near Pittsburgh for people with disabilities, where his own son lived. Every towel sold since has helped pay for the school's work. Millions of dollars, all from waving a yellow towel.
+
+[art t08e: a 1970s Steelers practice field on a grey autumn day in Pittsburgh, a huge defensive line in black jerseys crouched and ready, a tall, fierce-looking defensive tackle at the center of them, steam rising from their breath, a quiet coach watching from behind]
+
+Those teams were built on a defense that people called the Steel Curtain. In the middle of it was a huge, fierce, but actually quite gentle defensive tackle named Joe Greene, who people called Mean Joe Greene, mostly because of his college team, the Mean Green. Behind him were linebackers like Jack Lambert, who'd lost his front teeth and played with a ferocious, gap-toothed snarl, and Jack Ham, who always seemed to be exactly where the ball was going.
+
+And in the draft of nineteen seventy-four, Chuck Noll and his scouts did something no team has ever matched. In that single draft, they picked four players who all ended up in the Hall of Fame. Two receivers, Lynn Swann and John Stallworth. The linebacker Jack Lambert. And a center named Mike Webster. With a strong-armed quarterback from Louisiana named Terry Bradshaw, and Franco Harris running the ball, those Steelers were as good as any team that's ever played.
+
 [art t08d: Pittsburgh's modern riverside football stadium on a golden autumn evening, its open end looking out over the river toward the city skyline and its bridges, a crowd in black and gold waving yellow towels in the stands]
 
 After Noll came Bill Cowher, a jut-jawed coach from just outside Pittsburgh, who won the Super Bowl in the two thousand and five season. Then came Mike Tomlin, who won another one in his second season. And here's something that's never happened anywhere else. From nineteen sixty-nine until twenty twenty-six, the Steelers had only three head coaches. Noll, Cowher, and Tomlin. And Mike Tomlin, in nineteen seasons, never had a losing season. Not one. He stepped down in January of twenty twenty-six.
+
+That one came in February of two thousand and nine, against the Arizona Cardinals, and it was won on one of the great catches in Super Bowl history. With less than a minute left, a receiver named Santonio Holmes stretched up high in the corner of the end zone, caught the pass, and got the tips of both his toes down on the grass before falling out of bounds.
+
+That Super Bowl was played in Detroit. And it was the hometown of the Steelers' big, beloved running back Jerome Bettis, who people called the Bus. Bettis had decided it would be his last season, and he got to finish his career by winning a championship in the city where he grew up.
 
 The Rooney family still runs the team, now in its third generation. Art Rooney's son Dan helped create a rule in two thousand and three that every team must interview minority candidates for head coaching jobs. It's called the Rooney Rule.
 
@@ -310,11 +398,21 @@ They won the championship again in nineteen fifty-one, on a long touchdown pass 
 
 In nineteen eighty, the Rams moved down the freeway to Anaheim, to the stadium where the baseball Angels played. And in nineteen ninety-five, they left California altogether, for Saint Louis. In Saint Louis, they had a quarterback named Kurt Warner and an offense that people called the Greatest Show on Turf, and in the nineteen ninety-nine season they won the Super Bowl.
 
+[art t09e: a domed stadium in Atlanta in January 2000, a defender in blue and gold wrapping up a receiver in light blue and red at the one-yard line as the final second ticks away, the receiver stretching the ball toward the goal line, a stunned crowd]
+
+That Super Bowl ended with one of the most famous plays ever made on defense. The Rams were ahead by seven, and the Tennessee Titans had the ball on the last play of the game. Their receiver, Kevin Dyson, caught a pass and stretched for the goal line, and the Rams' linebacker Mike Jones grabbed him and pulled him down, one yard short. They call it The Tackle.
+
+Kurt Warner's story was the kind people love. He hadn't been drafted out of college. He'd played arena football, indoors, and for a while he worked stocking shelves at a grocery store in Iowa, at night, for five dollars and fifty cents an hour. Then he got his chance in Saint Louis when the starting quarterback got hurt, and in that one season he went from nobody to the league's Most Valuable Player and the Super Bowl champion. A few years later, as you'll remember, he'd take the Arizona Cardinals to a Super Bowl too.
+
+The Rams had another record from their Los Angeles years that still stands today. In nineteen eighty-four, a tall, smooth running back with goggles named Eric Dickerson ran for two thousand one hundred and five yards. Nobody in history has ever run for more in a single season.
+
 [art t09d: SoFi Stadium in Inglewood, Los Angeles, at sunset, its huge sweeping translucent roof glowing gold and white like a giant canopy, palm trees and a calm lake beside it, planes passing high above on their way to the airport]
 
 But Los Angeles never stopped missing them. And in twenty sixteen, after twenty-one years away, the Rams came home. They played in the old Coliseum again for a few seasons while their new stadium was being built, a stunning place called SoFi Stadium, in Inglewood, with a giant clear roof like a sail.
 
 And in February of twenty twenty-two, the Rams won the Super Bowl in that very stadium, in their own home, with a young coach named Sean McVay. Cleveland, Los Angeles, Anaheim, Saint Louis, and Los Angeles again. They've been all over. But they've won championships in three different cities along the way.
+
+That team had a quarterback named Matthew Stafford, who'd spent twelve seasons with the Detroit Lions before the Rams traded for him, a receiver named Cooper Kupp who seemed to catch everything, and a defensive tackle named Aaron Donald, one of the most dominant defensive players the game has ever seen. In the last minutes of the Super Bowl, it was Donald who made the final big play, pressuring the Cincinnati quarterback into an incomplete pass, and the Rams were champions.
 
 ## The Cleveland Browns
 
@@ -326,6 +424,8 @@ The owner, a businessman named Arthur McBride, hired the most famous coach in Oh
 
 Paul Brown changed football. He was the first coach to have a full-time staff of assistants all year round. He gave his players intelligence tests and playbooks to study, and he sent plays in from the sideline using messenger players. He filmed games so he could study them. A lot of what every team does today, he did first.
 
+He even invented the face mask, more or less. In the early fifties, his quarterback, Otto Graham, took an elbow to the face in a game. So Paul Brown had a simple bar of plastic attached across the front of Graham's helmet, to protect him. Before long, every player in the league had one.
+
 And in that first season, nineteen forty-six, the Browns signed two Black players, a fullback named Marion Motley and a lineman named Bill Willis. The same year that the Rams signed Kenny Washington and Woody Strode in Los Angeles. Together those four men changed the game for good.
 
 [art t10b: a 1950s football game at Cleveland's huge lakefront stadium on a cold December afternoon, a quarterback in a plain orange helmet throwing a pass, players in brown and orange and white, a massive crowd in overcoats, light snow beginning to fall over the lake]
@@ -334,6 +434,10 @@ The Browns won all four championships the new league ever played. They lost only
 
 In their very first NFL game, the Browns played the defending champions, the Philadelphia Eagles, and beat them, thirty-five to ten. And at the end of that first season, they won the NFL championship too. The Browns played in the championship game ten years in a row, from nineteen forty-six through nineteen fifty-five. Their quarterback, Otto Graham, went to the title game in every single one of his ten seasons.
 
+They had a kicker, too, named Lou Groza, who was also one of their offensive tackles. People called him the Toe. He kicked field goals from distances nobody else would even try in those days, and in the nineteen fifty championship game, he kicked the winning field goal with less than half a minute left.
+
+And there's one more thing about those Browns teams that has lasted all the way to today. Look at a Browns helmet sometime. It's plain orange, with a stripe down the middle. No logo. No letter. Nothing. Every other team in the NFL has something painted on the side of its helmet. The Browns never have. They like it that way.
+
 Then in nineteen fifty-seven came a running back named Jim Brown. He was big, fast, strong and graceful all at once, and many people still say he was the greatest football player who ever lived. He led the league in rushing in eight of his nine seasons. In nineteen sixty-four, the Browns won another championship. And then, in the summer of nineteen sixty-six, at thirty years old, at the very top of the game, Jim Brown retired to become a movie actor.
 
 [art t10c: a cold, dark winter evening in Cleveland in the 1980s, the old lakefront stadium lit up, the end zone bleachers packed with fans in brown and orange wearing floppy dog-ear hats and barking, snow on the field]
@@ -341,6 +445,8 @@ Then in nineteen fifty-seven came a running back named Jim Brown. He was big, fa
 The Browns haven't won a championship since. In nineteen sixty-three, a new owner named Art Modell fired Paul Brown, the man the team was named for. And the long wait began.
 
 But Cleveland never stopped loving its team. In the nineteen eighties, the fans in the cheap bleacher seats in the east end zone started wearing dog masks and barking, to fire up the defense. They called it the Dawg Pound. The Browns of those years had a gutsy, never-say-die team that people called the Kardiac Kids, and later, a quarterback named Bernie Kosar who'd grown up just outside of Cleveland. But time after time, they came close, and fell short, often against John Elway's Denver Broncos.
+
+The most painful of those came in January of nineteen eighty-seven, in the AFC championship game, in Cleveland. The Browns had just scored to go ahead, late in the fourth quarter. Denver got the ball on their own two-yard line, ninety-eight yards from the end zone, with about five minutes left. And John Elway marched them all the way down the field, play after play, and tied the game with thirty-seven seconds to go. Denver won it in overtime. People in Cleveland just call it The Drive. And the next year, the two teams met again in the same game, and the Browns lost again, on a fumble near the goal line in the last couple of minutes.
 
 And then in nineteen ninety-five, something happened that almost nobody could believe. Art Modell announced he was moving the Browns to Baltimore.
 
@@ -351,6 +457,8 @@ The people of Cleveland would not have it. They protested, they went to court, a
 For three seasons, there was no football in Cleveland. And then, in nineteen ninety-nine, the Browns came back, in a brand new stadium on the same spot by the lake.
 
 The years since then have not been easy. There have been a lot of coaches and a lot of quarterbacks, and in twenty seventeen a season with no wins at all. The Browns are one of only four teams that have never played in a Super Bowl.
+
+But even in the hardest years, the Browns have had players people loved. One of them was a giant offensive tackle named Joe Thomas, who played for Cleveland for eleven seasons. For ten of those seasons, he never missed a single play. Not one. More than ten thousand plays in a row, which is a record that may never be broken. He's in the Hall of Fame now. And through all those losing seasons, he never once asked to leave.
 
 But the Dawg Pound is still barking. And now they're building a new home, a domed stadium in Brook Park, just outside the city near the airport, set to open in twenty twenty-nine. Wherever it is, the people of Cleveland will fill it. They proved that a long time ago.
 
@@ -364,11 +472,15 @@ They were started by a man named Tony Morabito, who ran a lumber business in San
 
 They played at Kezar Stadium, a cozy old concrete stadium at the edge of Golden Gate Park, where the fog rolled in from the ocean in the afternoons. And when the new league folded in nineteen fifty, the Forty-Niners were one of the three teams the NFL took in.
 
+In those early years, the Forty-Niners had a running back named Joe Perry, who was so quick off the ball that people called him the Jet. Perry was the first player in NFL history to run for a thousand yards in back-to-back seasons, and he was one of the first Black stars in the league. He played sixteen seasons, most of them in San Francisco.
+
 [art t11b: a 1950s Forty-Niners game at Kezar Stadium, a tall receiver in red and gold leaping high above a defender at the edge of the end zone to catch a long high pass, fog drifting through the trees behind the stands]
 
 In the nineteen fifties they had a quarterback and three running backs, all four of them now in the Hall of Fame, playing in the same backfield. People called them the Million Dollar Backfield, too. The quarterback was Y. A. Tittle. And they had a tall, springy receiver named R. C. Owens, who'd been a basketball player in college. Tittle would throw the ball high up in the air, and Owens would just jump higher than everyone else and come down with it. They called it the Alley-Oop.
 
 The Forty-Niners were good, but they never quite won it all. In nineteen seventy-one they moved to Candlestick Park, a ballpark out on a windy point by the bay, which they shared with the baseball Giants. And through the sixties and most of the seventies, they were mostly an ordinary team.
+
+Candlestick was a strange old place. It sat out on a point of land sticking into the bay, and the wind came whipping in off the water in the afternoons, cold and hard, even in the summer. It blew hot dog wrappers around the field and pushed fly balls and field goals off course. But it had its moments. In August of nineteen sixty-six, the Beatles played what turned out to be their very last full concert there, on a chilly night at Candlestick Park.
 
 [art t11c: Candlestick Park in San Francisco on a cold, windy January day in the early 1980s, the round stadium on a point by the grey bay, a receiver in red and gold leaping high in the back of the end zone to pull down a pass with his fingertips, the crowd rising]
 
@@ -376,7 +488,15 @@ Then, in nineteen seventy-nine, a young owner named Eddie DeBartolo Junior hired
 
 In January of nineteen eighty-two, in the conference championship game at Candlestick, Montana rolled out to his right, with defenders chasing him, and threw a high pass toward the back of the end zone. His receiver, Dwight Clark, leaped up and caught it with his fingertips. They call it The Catch. Two weeks later, the Forty-Niners won their first Super Bowl.
 
+The team on the other side that day was the Dallas Cowboys, and that game began one of the great rivalries of the eighties and nineties. For years after that, the road to the Super Bowl in the NFC seemed to run straight through San Francisco and Dallas.
+
 They won four more. Three more with Montana before the eighties were over, the last two with the great receiver Jerry Rice, who caught more passes and scored more touchdowns than anyone in history. And one more in the nineteen ninety-four season, with Steve Young, who'd waited years behind Montana for his chance. For a while there, the Forty-Niners were the team of the whole era.
+
+[art t11e: Candlestick Park in January 1999 on a grey, drizzly afternoon, a receiver in red and gold catching a pass in the middle of a crowd of defenders in the end zone, getting hit as he holds on, the crowd behind exploding]
+
+Steve Young had his own famous catch, too, in a way. In a playoff game in January of nineteen ninety-nine, against the Packers, with just a few seconds left, Young stumbled as he dropped back, nearly fell, caught his balance, and threw a pass into a crowd in the end zone. His receiver, Terrell Owens, who had dropped several passes that day, caught it, and held on while three defenders hit him. People in San Francisco call it The Catch Two.
+
+And Joe Montana, by the way, didn't finish his career in San Francisco. When Steve Young took over, Montana was traded to the Kansas City Chiefs, and he played two seasons there, and took the Chiefs to the conference championship game, before he finally retired.
 
 [art t11d: a modern stadium in Santa Clara, California, at sunset, its tall tower of suites on one side and open stands on the other, palm trees, a creek and trails nearby, and distant golden hills behind, a crowd in red and gold arriving]
 
@@ -398,6 +518,8 @@ The man who made the Colts great had a story nobody would believe if you made it
 
 The next year, the Colts called him. And Johnny Unitas, with his flat-top haircut and his high-top black shoes, became maybe the greatest quarterback of his time. He threw a touchdown pass in forty-seven games in a row, a record that lasted more than fifty years. And in the championship game of nineteen fifty-eight, at Yankee Stadium, he led the Colts down the field in sudden-death overtime to beat the Giants, in what people still call the greatest game ever played. They won another championship the next year.
 
+Unitas had a wonderful receiver named Raymond Berry, who wasn't fast and wasn't strong and had one leg slightly shorter than the other. But Berry practiced harder than anybody. He would catch passes for hours after practice, he studied film at home, and he knew exactly how many steps he'd take on every route. In that famous nineteen fifty-eight championship game, he caught twelve passes. And when it was over, the winning touchdown, in overtime, was scored by the Colts' fullback, Alan Ameche, from one yard out, as the crowd in Yankee Stadium poured out of the stands.
+
 Later came the coach Don Shula, and the loss to Joe Namath's Jets in Super Bowl Three, and then a win in Super Bowl Five.
 
 [art t12c: a snowy night in Baltimore in March 1984, a long line of big moving vans with their headlights on, pulling away down a quiet snowy street at night past a dark empty stadium]
@@ -412,7 +534,11 @@ People in Baltimore never forgot it. But that marching band of theirs refused to
 
 In Indianapolis, the Colts played in a new domed stadium downtown. And the good times came back when they drafted a quarterback named Peyton Manning, in nineteen ninety-eight. Manning spent fourteen seasons in Indianapolis. He studied defenses like a professor, and at the line of scrimmage he'd wave his arms and shout and change the play while everybody watched. In February of two thousand and seven, in the rain in Miami, the Colts won the Super Bowl.
 
+Their coach was Tony Dungy, the same calm, kind man who'd built that great defense in Tampa Bay. And when the Colts won, Dungy became the first Black head coach ever to win the Super Bowl. To get there, they'd beaten Tom Brady's Patriots in the conference championship game, after falling behind twenty-one to three. It was the biggest comeback that had ever happened in a conference championship game.
+
 They built a beautiful new brick stadium in two thousand and eight, with a huge window at one end that looks out at downtown. And in twenty twelve, they drafted another brilliant young quarterback, Andrew Luck. Luck took the Colts to the playoffs again and again. And then, in the summer of twenty nineteen, after years of injuries, he retired, at twenty-nine years old. Like Barry Sanders and Jim Brown before him, he just decided he was done.
+
+Lucas Oil Stadium has hosted a Super Bowl too, in February of twenty twelve. And every spring, the NFL holds its scouting combine there, where hundreds of college players come to run and jump and lift weights in front of all the league's coaches and scouts, hoping to be drafted. So in a way, almost every player in the NFL today has passed through Indianapolis at least once.
 
 The Colts have won five championships, four of them in Baltimore and one in Indianapolis. And the people of Indianapolis, a basketball town at heart, have come to love them as their own.
 
@@ -426,6 +552,8 @@ The owner was Clint Murchison Junior, a quiet, rich Texas oilman's son who loved
 
 There's a fun story about how they got in. The owner of the Washington team, George Preston Marshall, didn't want a team in Dallas and was going to vote against it. So Murchison quietly bought the rights to Washington's beloved fight song. And then he let Marshall know that if he wanted his song back, he'd better vote yes. Marshall voted yes.
 
+The Cowboys' very first draft pick, in their second season, was a defensive tackle from Texas Christian University named Bob Lilly. He played fourteen seasons in Dallas, never missed a game, and people still call him Mr. Cowboy.
+
 The Cowboys didn't win a game that first season. Not one. But Landry, Schramm, and Brandt were building something.
 
 [art t13b: Texas Stadium in Irving, Texas, on a sunny autumn afternoon in the 1970s, a stadium with a roof over the stands but a big rectangular hole in the middle of the roof open to the sky, a shaft of sunlight falling onto the field below where players in silver and blue play]
@@ -438,11 +566,19 @@ The Cowboys started playing every year on Thanksgiving in nineteen sixty-six, li
 
 In the seventies, the Cowboys went to five Super Bowls and won two of them, most of those years with Roger Staubach at quarterback.
 
+[art t13d: a cold December playoff afternoon in Minnesota in 1975, a quarterback in silver and blue throwing a long, high, desperate pass from his own side of the field, a receiver racing down the sideline far below, the crowd in purple watching the ball hang in the grey sky]
+
+Staubach was a Navy man. He'd won the Heisman Trophy at the Naval Academy, and then he served four years in the Navy, including a tour in Vietnam, before he ever played a game for the Cowboys. He was twenty-seven years old as a rookie. And he was famous for comebacks. In a playoff game in Minnesota in December of nineteen seventy-five, with less than a minute left, he threw a long, desperate pass down the sideline to Drew Pearson, who caught it and scored, and the Cowboys won. After the game, Staubach said that when he let go of the ball, he'd closed his eyes and said a Hail Mary. And that's where the name comes from. Every long, last-second prayer of a pass in football is now called a Hail Mary.
+
+In January of nineteen eighty-three, in a Monday night game, a Cowboys running back named Tony Dorsett took a handoff on his own one-yard line and ran ninety-nine yards for a touchdown. The funny part is, the Cowboys only had ten men on the field for that play. Somebody missed the call to go in. It's still the longest run from scrimmage in NFL history, and it can never be broken. It can only be tied.
+
 [art t13c: an enormous modern domed stadium in Arlington, Texas, at night, its huge arched steel roof glowing, and inside, a gigantic high-definition video board hanging over the whole length of the field, a crowd in silver and blue]
 
 In nineteen eighty-nine, an Arkansas oilman named Jerry Jones bought the team. On his very first day, he fired Tom Landry, the only coach the Cowboys had ever had, and a lot of people in Texas were furious. He hired his old college teammate Jimmy Johnson. And their first season, the Cowboys won one game.
 
 But then they made a trade with the Minnesota Vikings for a running back named Herschel Walker. And the Vikings gave the Cowboys so many draft picks for him that Dallas built a whole new team. Troy Aikman at quarterback, Emmitt Smith at running back, Michael Irvin at receiver. They won three Super Bowls in four years, in the early nineties.
+
+Emmitt Smith, the running back on those teams, wasn't very big and wasn't especially fast, but he was smart and patient and almost impossible to knock down. He played fifteen seasons, and when he finished, he had run for more yards than anybody in the history of the NFL, more even than Walter Payton. Nobody has passed him since.
 
 In two thousand and nine, the Cowboys moved into a giant new stadium in Arlington, with a roof that opens and closes, and a video screen hanging over the field so big that it stretches nearly from one twenty yard line to the other.
 
@@ -456,7 +592,11 @@ Now we come to the eight teams of the American Football League, the upstart leag
 
 Hunt called them the Dallas Texans. They played in the Cotton Bowl, the very same stadium as the brand new Dallas Cowboys. Two new teams in one city, fighting over the same fans, one in each league.
 
-The Texans were good. In nineteen sixty-two, they won the AFL championship in a double overtime game against the Houston Oilers. It was the longest game anyone had ever played. And it has one of the funniest moments ever, too. Before the first overtime, the Texans' captain, Abner Haynes, won the coin toss. He meant to choose which end of the field to defend, so they'd have the wind at their backs. But he got mixed up and said, we'll kick to the clock. Which meant he gave Houston both the ball and the wind. Luckily for him, it worked out.
+The Texans were good. In nineteen sixty-two, they won the AFL championship in a double overtime game against the Houston Oilers. It was a long, long game. And it has one of the funniest moments ever, too. Before the first overtime, the Texans' captain, Abner Haynes, won the coin toss. He meant to choose which end of the field to defend, so they'd have the wind at their backs. But he got mixed up and said, we'll kick to the clock. Which meant he gave Houston both the ball and the wind. Luckily for him, it worked out.
+
+It was the longest championship game anyone had played up to then. Though the Chiefs would play in an even longer one, years later. On Christmas Day of nineteen seventy-one, they played the Miami Dolphins in a playoff game that went into a second overtime, eighty-two minutes and forty seconds of football in all. Miami finally won it on a field goal. It's still the longest game in NFL history. And it was the very last football game ever played at the Chiefs' old ballpark in Kansas City.
+
+Lamar Hunt gave football something else, too. A name. When the NFL and the AFL agreed to play a championship game against each other, people needed something to call it. Hunt's children had a little bouncy rubber ball they played with, called a Super Ball. And one day, half joking, Hunt suggested they call the game the Super Bowl. Everyone thought it was a silly name. It stuck anyway.
 
 [art t14b: a sunny 1960s Kansas City afternoon at an old city ballpark with a small wooden-and-steel grandstand, a big friendly-looking man in a cowboy hat waving to a crowd in red and gold, and a football game on the field]
 
@@ -464,13 +604,21 @@ But Dallas was the Cowboys' town, and Hunt knew it. So in nineteen sixty-three, 
 
 They won the AFL championship in nineteen sixty-six, and lost the very first Super Bowl to the Packers. Then they won the AFL again in nineteen sixty-nine, and beat the Minnesota Vikings in Super Bowl Four, with their talkative little coach, Hank Stram, wearing that famous microphone.
 
+Those Chiefs had a calm, unflappable quarterback named Len Dawson, and a defense full of Hall of Famers, like the huge defensive tackle Buck Buchanan and the linebacker Willie Lanier. They were one of the first teams to have many Black stars from small, historically Black colleges in the South, which the AFL scouted more carefully than the NFL did back then. And that helped make the AFL as good as the older league.
+
 In nineteen seventy-two, they moved into Arrowhead Stadium, which has become one of the loudest places in all of sports. The fans in red fill every seat, and the noise there has been measured as among the loudest crowds ever recorded.
+
+A Chiefs linebacker named Derrick Thomas once sacked the quarterback seven times in a single game, in November of nineteen ninety, against the Seattle Seahawks. It's still the record. He did it on Veterans Day, and he dedicated the game to his father, who'd been a pilot in the Air Force.
+
+And hours before every game, the parking lots around Arrowhead fill up with smoke from hundreds of barbecue grills. Kansas City is a barbecue town, maybe the best one in America, and people take their tailgating seriously. Brisket, burnt ends, ribs, all slow-cooked in the parking lot while the sun comes up over the stadium.
 
 [art t14c: Arrowhead Stadium in Kansas City on a cold, clear December night, a huge sea of fans dressed in red in the tall bowl of stands, red smoke from pyrotechnics drifting through the lights, players in red and gold on the field]
 
 After that came a long wait. There were good seasons, under a coach named Marty Schottenheimer in the nineties. But for half a century, the Chiefs never made it back to the Super Bowl.
 
 Then, in twenty thirteen, they hired Andy Reid, the patient, mustached coach who'd spent years in Philadelphia. And in twenty seventeen, they drafted a young quarterback from Texas Tech named Patrick Mahomes. Mahomes became the starter the next year, and everything changed. The Chiefs won the Super Bowl in the twenty nineteen season, and again after the twenty twenty-two and twenty twenty-three seasons. Five trips to the Super Bowl in six years.
+
+Mahomes did things nobody had seen a quarterback do. Throwing sidearm, throwing without looking, throwing on the run across his body. In a playoff game in January of twenty twenty-two, against the Buffalo Bills, the Chiefs were behind with just thirteen seconds left. In those thirteen seconds, Mahomes got them close enough for a field goal to tie the game. And then they won in overtime. People in Kansas City just call it Thirteen Seconds. People in Buffalo try not to talk about it at all.
 
 Lamar Hunt died in two thousand and six. His son, Clark, runs the team now. And the trophy for the AFC champion has carried Lamar Hunt's name for years.
 
@@ -492,6 +640,12 @@ In nineteen sixty-eight, the Oilers moved into the Astrodome, the first domed st
 
 In the late seventies, the Oilers had a wonderful, folksy coach named Bum Phillips, who always wore a cowboy hat, except, he said, indoors, because his mama taught him not to wear a hat indoors, so he never wore it in the Astrodome. And they had a running back named Earl Campbell, who ran like a runaway truck. Houston fell in love with them. The fans waved little blue pom-poms and sang a song called Luv Ya Blue.
 
+[art t15e: the Astrodome at night in November 1978, a big, powerful running back in light blue and white breaking away down the sideline for a long touchdown, his thick thighs pumping, the crowd waving light blue pom-poms all around the dome]
+
+Earl Campbell's greatest night came on a Monday night in November of nineteen seventy-eight, in the Astrodome, against the Miami Dolphins. He ran for nearly two hundred yards and four touchdowns, and the last one, late in the game, was an eighty-one yard run down the sideline, with nobody able to catch him. The whole country was watching on television, and a lot of people became Oilers fans that night.
+
+Warren Moon's story was remarkable too. When he came out of college, no NFL team drafted him as a quarterback. So he went to Canada, and played for six seasons in Edmonton, and won five Grey Cups, the championship of the Canadian league. Then he came to Houston, and became one of the best passers in football. Years later, he became the first Black quarterback in the Pro Football Hall of Fame.
+
 But they could never quite get past the Pittsburgh Steelers, in those years. And later, in the early nineties, with a quarterback named Warren Moon, they had great teams that kept losing in the playoffs in heartbreaking ways.
 
 [art t15c: Nashville in the late 1990s at dusk, a new football stadium on the east bank of the Cumberland River, the city skyline across the water with its tall twin-spired building, a riverboat moving slowly along the river]
@@ -503,6 +657,8 @@ That very first season as the Titans was magical. In the playoffs, they beat the
 [art t15d: a big new football stadium under construction beside the Cumberland River in Nashville, cranes standing over its rising steel and roof, the old stadium beside it, and the Nashville skyline across the water on a calm golden evening]
 
 The Titans have had some great players since. A tough quarterback named Steve McNair. A running back named Eddie George. And a huge, powerful running back named Derrick Henry, who ran for more than two thousand yards in twenty twenty.
+
+The season before that, the Titans had a playoff run nobody saw coming. In January of twenty twenty, they went to New England and beat the Patriots, in what turned out to be Tom Brady's very last game as a Patriot. Then they went to Baltimore and beat the Ravens, who'd had the best record in football. Derrick Henry just kept running, carrying the ball again and again, wearing defenses down a little more every quarter, the way the great old Oilers running back Earl Campbell used to.
 
 Bud Adams died in twenty thirteen, and his daughter Amy runs the team now. And they're building a new stadium right next to the old one, along the river, set to open in twenty twenty-seven.
 
@@ -520,13 +676,25 @@ A couple of years later, a new coach came in, and in front of the fans at a scri
 
 For a long time, the Broncos weren't very good. But Denver loved them anyway. They've sold out every home game since nineteen seventy. And in nineteen seventy-seven, with a defense people called the Orange Crush and a veteran quarterback named Craig Morton, they made it to their first Super Bowl.
 
+In those early years, there was a running back named Floyd Little, who people called the Franchise. When the Broncos drafted him in nineteen sixty-seven, there was talk that the team might leave Denver. Little became the first real star the team ever had, and he gave people a reason to buy tickets. People in Denver credit him, as much as anyone, with helping keep the Broncos home.
+
+And when Mile High Stadium was full and the crowd started stomping, the old east stands actually rocked, so much that you could feel it all the way down on the field. The noise and the thin air and the stomping all made Mile High one of the hardest places in the league to play.
+
 In nineteen eighty-three, the Broncos traded for the first pick in the draft, a strong-armed quarterback from Stanford named John Elway. Elway had made it clear he didn't want to play for the Baltimore Colts, who drafted him, and the Colts gave in and traded him to Denver. Elway spent his whole career with the Broncos. He led them to three Super Bowls in the eighties, and they lost all three. And then, at the very end of his career, he won two in a row.
+
+[art t16d: a Super Bowl in San Diego in January 1998, a quarterback in orange and blue diving headfirst over the line for a first down, hit in midair by two defenders and spinning sideways like a helicopter, the crowd on its feet]
+
+The first of those came in January of nineteen ninety-eight, against the Green Bay Packers. The moment everyone remembers came in the third quarter. Elway, thirty-seven years old, ran for a first down and dove headfirst for the marker, and two Packers hit him in midair at the same time. He spun around sideways like a helicopter and landed past the first down. His teammates said later that was the moment they knew they were going to win. And they did. Their running back that day, Terrell Davis, ran for three touchdowns and was named the game's Most Valuable Player.
+
+On top of the scoreboard at the Broncos' stadium, there's a big white statue of a rearing horse, named Bucky. And when Denver wins, people say, the horse looks a little happier.
 
 Denver sits a mile above sea level. The air is thin up there, and visiting players sometimes find themselves out of breath. Footballs fly a little farther in that thin air, too. Kickers love it. A kicker named Matt Prater kicked a sixty-four yard field goal there in twenty thirteen, which was the longest in history at the time.
 
 [art t16c: a modern stadium in Denver at dusk with tall curving stands, the downtown skyline nearby, and the Rocky Mountains glowing pink and purple in the last light, a crowd in orange streaming toward the gates]
 
 In two thousand and one, the Broncos moved into a new stadium right next to where the old Mile High Stadium had stood, and the fans made sure it kept the name Mile High. In twenty twelve, Peyton Manning came to Denver, after his years in Indianapolis, and in the twenty fifteen season, with a great defense, the Broncos won the Super Bowl one more time.
+
+In Manning's second season in Denver, twenty thirteen, he threw fifty-five touchdown passes, more than any quarterback had ever thrown in a single season. He was thirty-seven years old, and he'd had several operations on his neck just two years before. Nobody had been sure he'd ever play again. And that Super Bowl, after the twenty fifteen season, was the very last game he ever played. He walked off the field a champion.
 
 Three championships. And for a team that started out with secondhand uniforms and silly socks, sixty-some years of sellout crowds, a mile up, in the shadow of the Rocky Mountains.
 
@@ -546,6 +714,10 @@ The great Bills era came in the late eighties and early nineties. They had a gen
 
 And they went to four Super Bowls in a row. And lost all four.
 
+[art t17e: a Super Bowl in Tampa in January 1991, a kicker in red, white and blue watching his long field goal attempt sail just outside the right upright, the holder kneeling, players frozen in place, a stadium full of American flags]
+
+The first one was the closest. In January of nineteen ninety-one, in Tampa, just after the start of the Gulf War, with American flags waving all through the stadium, the Bills played the New York Giants. Buffalo was behind by a single point, with eight seconds left. Their kicker, Scott Norwood, tried a forty-seven yard field goal. It had the distance. It drifted just outside the right upright. People in Buffalo still call it Wide Right. And a few days later, when the team came home, thousands of fans gathered downtown to welcome them back anyway, and they chanted Norwood's name until he came up to the microphone, with tears in his eyes.
+
 There's a game from those years that people in Buffalo still talk about. In the playoffs in January of nineteen ninety-three, the Bills were losing to the Houston Oilers thirty-five to three, early in the third quarter. Their starting quarterback was hurt, and their backup, Frank Reich, came in. And the Bills scored and scored and came all the way back and won it in overtime. It was the biggest comeback in NFL history.
 
 [art t17c: a snowy tailgate party in a stadium parking lot outside Buffalo, fans in red and blue winter coats around grills and pickup trucks, snow falling, steam rising from the grills, the big stadium glowing behind them]
@@ -553,6 +725,8 @@ There's a game from those years that people in Buffalo still talk about. In the 
 Ralph Wilson owned the team for fifty-four years, until he died in twenty fourteen. Then a local family, Terry and Kim Pegula, bought it and promised to keep the Bills in Buffalo.
 
 And the Buffalo fans are something special. They call themselves Bills Mafia. They tailgate in the snow, in the coldest weather, for hours before games. They have their own odd, joyful traditions, and they're famous for kindness too. When a rival quarterback helps the Bills somehow, they've sent thousands of small donations to his favorite charity, just to say thank you.
+
+And these days, the Bills have a big, strong, fearless quarterback named Josh Allen, from a farming town in California, who barely got a scholarship offer out of high school and played his college football at Wyoming. Allen runs over linebackers, throws the ball through the snow, and plays every snap like it might be his last. In the twenty twenty-four season, he was voted the league's Most Valuable Player. People in Buffalo have waited a long time for a quarterback like that.
 
 [art t17d: a brand new football stadium in Orchard Park outside Buffalo at night, a tall modern building with a wrap-around canopy roof over the stands, fireworks bursting in the sky above it, snow-dusted fields and trees around it, a crowd streaming in]
 
@@ -574,11 +748,21 @@ There's a funny story from a snowy game in Foxborough in December of nineteen ei
 
 The Patriots went to the Super Bowl after the nineteen eighty-five season, and again after nineteen ninety-six, and lost both times.
 
+Back in their AFL days, they'd made it to the league championship game once, in nineteen sixty-three, and lost it badly to the San Diego Chargers. They had a receiver and kicker named Gino Cappelletti in those years, who scored more points than anyone else in the history of the AFL. And the nineteen eighty-five team that went to the Super Bowl ran into the Chicago Bears, at the very height of their powers. That's another story for another night.
+
 [art t18c: a big modern stadium in Foxborough, Massachusetts, on a cold January night, a white lighthouse-like tower and a covered bridge at one end, a crowd in navy and red and silver, light snow falling through the stadium lights]
 
 In nineteen ninety-four, a Boston businessman named Robert Kraft, who'd been a season ticket holder since the early seventies, bought the team. And in two thousand, he hired a coach named Bill Belichick. That spring, in the sixth round of the draft, with the hundred and ninety-ninth pick, they chose a skinny quarterback from Michigan named Tom Brady.
 
 What happened next is one of the great runs in the history of sports. The Patriots won six Super Bowls in eighteen years, with Brady and Belichick, and went to nine. They moved into a new stadium in Foxborough in two thousand and two, with a covered bridge at one end, and these days, a tall white lighthouse too. And they won so much, for so long, that the whole rest of the league got pretty tired of them.
+
+[art t18d: an old concrete stadium in Foxborough on a snowy January night in 2002, heavy snow falling through the stadium lights, a kicker in navy and red swinging through a long field goal, the ball rising through the snowflakes toward the goalposts, the crowd a blur of white]
+
+It started in a snowstorm. In January of two thousand and two, the Patriots played the Oakland Raiders in a playoff game, in the last game ever played at their old stadium. Snow was coming down hard. Late in the game, Brady was hit and the ball came loose, and it looked like a fumble that would end the Patriots' season. But the officials looked at the replay and ruled that Brady's arm had been moving forward, under a little-known rule called the tuck rule, so it was only an incomplete pass. A few plays later, their kicker, Adam Vinatieri, kicked a forty-five yard field goal through the falling snow to tie the game. And then he won it in overtime. People in Oakland have never quite gotten over it.
+
+A few weeks later, the Patriots went to the Super Bowl as huge underdogs, against the Saint Louis Rams and their Greatest Show on Turf. And with the game tied and the clock running out, Vinatieri kicked another field goal, on the very last play, to win it. It was the first Super Bowl ever decided on the final play.
+
+They won so many after that. One of them, in February of twenty seventeen, came after they'd fallen behind the Atlanta Falcons twenty-eight to three, late in the third quarter. The Patriots came all the way back, scored the last thirty-one points of the game, and won in overtime. It was the first Super Bowl ever to go to overtime, and the biggest comeback the Super Bowl has ever seen.
 
 Brady left for Tampa Bay in twenty twenty. Belichick left in twenty twenty-four. And the Patriots started over again, with a young quarterback named Drake Maye, and a coach named Mike Vrabel, who'd won three Super Bowls as a Patriots linebacker. In just his second season, he took them back to the Super Bowl, the sixtieth one, where they lost to Seattle.
 
@@ -602,7 +786,15 @@ There's a funny Jets story from that same season, too. In November of nineteen s
 
 The years since have been harder for the Jets. They moved to the Meadowlands in New Jersey in nineteen eighty-four, sharing a stadium with the Giants. In the eighties they had a ferocious defensive line called the New York Sack Exchange. They've had some exciting teams over the years. But they haven't been back to the Super Bowl since that day in Miami.
 
+[art t19d: a hotel banquet room in Miami in January 1969, a young quarterback with long dark hair and a confident grin standing at a microphone at a podium, a room of men in suits at round tables laughing, palm trees outside the windows]
+
+That Super Bowl is worth staying with for a moment. Three days before the game, Joe Namath was giving a talk at a dinner in Miami, and somebody in the crowd was heckling him, telling him the Jets had no chance against the mighty Baltimore Colts. And Namath answered right back. He said the Jets were going to win on Sunday, and he guaranteed it. Nobody guaranteed things like that, especially not when the other team was favored by eighteen points. And then the Jets went out and did it. Namath trotted off the field at the end, holding up one finger. The Jets' coach that day was Weeb Ewbank, who, remarkably, had coached those same Baltimore Colts to their championships ten years earlier. He's the only coach to win championships in both the NFL and the AFL.
+
+The Jets have had good teams since. In nineteen ninety-eight, under Bill Parcells, they made it to the conference championship game. And in two thousand nine and twenty ten, with a loud, funny, confident coach named Rex Ryan, they made it there twice in a row. In the early two thousands, they had a quiet, steady running back named Curtis Martin, who ran for more than ten thousand yards in New York and ended up in the Hall of Fame.
+
 Their fans are some of the most patient, loyal, long-suffering fans in all of sports. They chant J-E-T-S, Jets, Jets, Jets, at every game, the way they've done for decades. And they're still waiting, the way they always have, for the next Joe Namath.
+
+These days the Jets and the Giants share a stadium in the New Jersey meadowlands, taking turns on Sundays. When the Jets play there, the lights on the outside of the building glow green. When the Giants play, they glow blue.
 
 ## The Los Angeles Chargers
 
@@ -614,11 +806,19 @@ They played their first season in Los Angeles, at the Coliseum. But the crowds w
 
 The Chargers' first coach was Sid Gillman, one of the great passing minds in football history. They wore powder blue uniforms with gold lightning bolts on the helmets, which a lot of people think are the most beautiful uniforms ever. And in nineteen sixty-three, they won the AFL championship, beating the Boston Patriots fifty-one to ten.
 
+In fact, the Chargers played in five of the first six AFL championship games. They were the class of the new league in those early years, and a lot of what Sid Gillman taught about the passing game is still used by every team in football.
+
+And they had a receiver named Lance Alworth, who was so graceful, and leaped so high, that people called him Bambi. Alworth caught at least one pass in ninety-six games in a row. He was the very first player from the AFL to be voted into the Pro Football Hall of Fame.
+
 [art t20b: a sweltering hot humid night game in Miami in January 1982, an exhausted tight end in powder blue and gold being helped off the field by two teammates, soaked with sweat, a huge crowd and bright stadium lights]
 
 In the late seventies and early eighties, the Chargers had the most exciting offense in football. Their coach was Don Coryell, and people called it Air Coryell. Their quarterback, Dan Fouts, threw the ball all over the field. And in a playoff game in Miami in January of nineteen eighty-two, in the heat and humidity, the Chargers beat the Dolphins in overtime, forty-one to thirty-eight. Their tight end, Kellen Winslow, caught thirteen passes, and blocked a field goal, and at the end of the game he was so exhausted that his teammates had to help him off the field. People call it the Epic in Miami.
 
+Fouts was the first quarterback ever to pass for more than four thousand yards in three seasons in a row. With his big beard and his receivers running all over the field, those Chargers teams were some of the most fun to watch in the history of the game.
+
 The Chargers made it to one Super Bowl, after the nineteen ninety-four season, with a much-loved linebacker named Junior Seau. Later, a running back named LaDainian Tomlinson scored thirty-one touchdowns in one season, in two thousand and six, which is still the record.
+
+And they had a quarterback named Philip Rivers, from Alabama, who started every single game for the Chargers for fourteen straight seasons. Two hundred and twenty-four starts in a row. He had a big family, and he never cursed on the field. When he got upset with somebody, the worst he'd say was something like, dadgummit.
 
 [art t20c: a small soccer stadium south of Los Angeles in 2017 with low stands holding only a modest crowd, a football field laid across it, players in powder blue and gold, palm trees and a warm evening sky]
 
@@ -642,7 +842,15 @@ Then, in nineteen sixty-three, they hired a coach and general manager named Al D
 
 Al Davis eventually became the owner too, and he ran the Raiders for almost fifty years. The Raiders were the rebels of the league. Tough, rough, a little dangerous, and proud of it. Their coach in the seventies was John Madden, and in the nineteen seventy-six season, they won their first Super Bowl.
 
+They won it at the Rose Bowl, in Pasadena, on a sunny January day, beating the Minnesota Vikings by eighteen points. And their fans, in the far end of the stadium in Oakland, came to be known as the Black Hole. They dressed in black and silver, wore spikes and face paint and wild costumes, and they made that end zone one of the scariest places in football for a visiting team to play.
+
 They played in some of the most famous games in football history, too. Some went their way. Like the Holy Roller in nineteen seventy-eight, when their quarterback, about to be sacked, fumbled the ball forward on purpose, and his teammates batted it and kicked it along until one of them fell on it in the end zone. That one went their way. Others didn't. Like the Immaculate Reception, in Pittsburgh.
+
+[art t21e: a 1974 playoff game in Oakland, a left-handed quarterback in silver and black falling to the ground as he flips the ball forward, a running back far ahead reaching up and catching it in a crowd of white-jerseyed defenders in the end zone]
+
+They had a left-handed quarterback in the seventies named Ken Stabler, who people called the Snake, because of the way he'd once wiggled through a whole defense on a long run back in high school. Stabler was calm, cool, and loose. In a playoff game in December of nineteen seventy-four, the Raiders were losing to the two-time defending champion Miami Dolphins with less than a minute left. Stabler was being dragged down by a defender, and as he fell, he flipped the ball forward toward the end zone, where his running back, Clarence Davis, was surrounded by Dolphins. Somehow, Davis came out of the crowd of hands holding the ball. They call it the Sea of Hands. And it ended Miami's run of championships.
+
+There was the Ghost to the Post, too, on Christmas Eve of nineteen seventy-seven, a long, high pass to a tight end named Dave Casper, nicknamed the Ghost, that set up a field goal against the Colts, in a game that went into a second overtime. And in the late eighties, the Raiders had Bo Jackson, who played football in the fall and baseball in the summer for the Kansas City Royals. On a Monday night in Seattle in nineteen eighty-seven, Bo ran ninety-one yards for a touchdown, and he was running so fast that he couldn't stop, and he kept right on going, down the tunnel and out of sight.
 
 [art t21c: the Los Angeles Memorial Coliseum in the 1980s on a hot sunny afternoon, its tall arched peristyle, a crowd in silver and black, a running back in silver and black breaking through on a long run]
 
@@ -670,11 +878,21 @@ The Vikings played outdoors, at Metropolitan Stadium in Bloomington, in the bitt
 
 The Vikings won the NFL championship in nineteen sixty-nine, the last year before the merger. And then they went to four Super Bowls, and lost all four.
 
+[art t22e: a 1970s Minnesota courtroom-style library at night, warm lamplight, shelves of law books, a big, kind-looking man in a suit reading at a wooden table, an old purple football jersey with the number 88 framed on the wall behind him]
+
+One of those Purple People Eaters was a defensive tackle named Alan Page. In nineteen seventy-one, Page became the first defensive player ever voted the Most Valuable Player in the whole league. And while he was still playing football, he went to law school at night. After he retired, he became a lawyer, and then a justice on the Minnesota Supreme Court, where he served for more than twenty years. A Steelers running back on the United States Supreme Court, and a Vikings defensive tackle on Minnesota's. Football has produced some surprising judges.
+
+Another of them was a defensive end named Jim Marshall, who played in almost three hundred games in a row for the Vikings, which was a record. But people often remember him for one funny afternoon in San Francisco in nineteen sixty-four. He picked up a fumble, and in all the excitement, he ran sixty-six yards the wrong way, into his own end zone, and happily threw the ball into the air to celebrate. It gave the Forty-Niners two points. Marshall laughed about it for the rest of his life. And the Vikings won the game anyway.
+
+Fran Tarkenton, by the way, was traded away to the New York Giants in nineteen sixty-seven. Five years later, the Vikings traded to get him back. And he led them to three of those four Super Bowls. When he retired, he had thrown for more yards and more touchdowns than any quarterback in history.
+
 [art t22c: the inside of an inflated white fabric-roofed dome stadium in Minneapolis in December 2010, the roof torn open and sagging in the middle with a mountain of snow pouring down onto the empty field, empty seats all around, a few workers looking up]
 
 In nineteen eighty-two, the Vikings moved indoors, to a domed stadium in downtown Minneapolis with a puffy white roof held up by air pressure. And in December of twenty ten, after a huge snowstorm, the roof tore open and collapsed under the weight of the snow, and it all came pouring down onto the field. The Vikings had to play their next home game in Detroit.
 
 Over the years, the Vikings have had some of the most exciting players ever. In nineteen ninety-eight, a rookie receiver named Randy Moss, who could outrun and outjump anybody. That team went fifteen and one and scored more points than any team had ever scored before. In twenty twelve, a running back named Adrian Peterson ran for two thousand and ninety-seven yards. And in a playoff game in January of twenty eighteen, with ten seconds left, a receiver named Stefon Diggs caught a pass on the sideline and ran untouched all the way to the end zone for the win. They call it the Minneapolis Miracle.
+
+That team also had a veteran receiver named Cris Carter, who caught touchdown passes so often that his coach, Dennis Green, once said that all he does is catch touchdowns. Carter's hands were as sure as anyone's who ever played.
 
 [art t22d: a modern stadium in downtown Minneapolis in winter, a sharp angled dark glass building like the prow of a Viking ship, snow on the plaza around it, the city lights on a cold clear evening]
 
@@ -690,6 +908,8 @@ Their name came from a contest. A schoolteacher from a little town outside Atlan
 
 The Falcons played in a round stadium near downtown that they shared with the baseball Braves. And for a long time, they weren't very good. They didn't make the playoffs until their thirteenth season.
 
+That first playoff team, in nineteen seventy-eight, had a strong-armed quarterback named Steve Bartkowski. And the year before, the Falcons had put together a defense that people called the Grits Blitz, because, they said, it was made in Georgia. In a fourteen-game season, that defense gave up only one hundred and twenty-nine points. No team since has allowed fewer in a season that long.
+
 [art t23b: a happy, energetic Atlanta football crowd in the late 1990s in a domed stadium, fans in red and black flapping their arms like wings, a player in the end zone doing a funny celebration dance]
 
 The Falcons had some memorable characters, though. Like Deion Sanders, a dazzling, flashy cornerback who also played baseball for the Atlanta Braves. One day in October of nineteen ninety-two, he played in a Falcons game in Miami in the afternoon, then flew to Pittsburgh to be in uniform for a Braves playoff game that night. Two pro sports, on the same day, in two different cities.
@@ -698,9 +918,13 @@ In nineteen ninety-two, the team moved into a new domed stadium, the Georgia Dom
 
 In two thousand and two, the Smith family sold the team to Arthur Blank, who'd started the Home Depot. Later came a quarterback named Matt Ryan and a receiver named Julio Jones, and in the twenty sixteen season, the Falcons went back to the Super Bowl again. The night of the twenty-eight to three lead.
 
+It was one of the hardest nights any team has ever had. Matt Ryan was the league's Most Valuable Player that season, and the Falcons played a wonderful first half and more, and they were ahead by twenty-five points late in the third quarter. And then everything slipped away, a little at a time, until the Patriots won in overtime. People in Atlanta don't like to talk about it much. But they kept coming back the next fall, the way fans do.
+
 [art t23c: a striking modern stadium in downtown Atlanta at night, its unusual roof made of eight triangular panels that open like the lens of a camera, glowing from inside, the Atlanta skyline around it]
 
 In twenty seventeen, they moved into a remarkable new stadium right next door, with a roof made of eight big triangular panels that open and close like the lens of a camera. It's one of the most beautiful stadiums in the world.
+
+It's hosted a Super Bowl of its own, and a college football championship, and soccer games for Atlanta's professional soccer team, which plays there too. When the roof is open on a nice evening, and the light comes in through those big panels, it's a lovely place to watch a game. And the Falcons have had some fine players along the way. A quarterback named Michael Vick, who ran like nobody had ever seen a quarterback run. A tight end named Tony Gonzalez, who finished his career in Atlanta and caught more passes than any tight end in history.
 
 The Falcons are still waiting on their first championship. But in Atlanta, the team named for a proud, brave bird is still out there trying, every Sunday, the way the teacher said it would.
 
@@ -719,6 +943,12 @@ For a few seasons, there was even a real dolphin at the games, named Flipper, af
 The Dolphins weren't very good at first. Then in nineteen seventy, they hired Don Shula from the Baltimore Colts. And within three years, they'd done something no team has ever matched. In nineteen seventy-two, the Dolphins won every game. Seventeen wins and no losses, the only perfect season in NFL history. That team deserves a whole night of its own, and we'll give it one soon. Then they won the Super Bowl again the next year.
 
 In nineteen eighty-three, the Dolphins drafted a quarterback named Dan Marino, the sixth quarterback picked in that famous draft. Marino had the quickest release anybody had ever seen. In just his second season, he threw for forty-eight touchdowns, a record that stood for twenty years, and took the Dolphins to the Super Bowl. But that was the only one he ever got to.
+
+[art t24d: a 1994 game in a stadium in the New Jersey meadowlands, a quarterback in aqua and orange pretending to spike the ball into the ground to stop the clock while the defense relaxes, and then, in the same scene, the ball already flying toward a receiver alone in the corner of the end zone]
+
+Marino had a lot of great moments. One of the cleverest came in November of nineteen ninety-four, against the Jets, with about half a minute left. The Dolphins were driving, and Marino ran up to the line and signaled that he was going to spike the ball into the ground to stop the clock. The Jets' defense relaxed for just a second. And instead of spiking it, Marino threw it into the corner of the end zone to Mark Ingram, who was all alone, for the winning touchdown. People call it the Fake Spike.
+
+In the early eighties, the Dolphins also had a defense so full of players whose last names started with the letter B, Baumhower, Betters, Bokamper, Brudzinski, and two brothers named Blackwood, that people called them the Killer B's. And Marino had two fast receivers who were both named Mark, Mark Clayton and Mark Duper. People called them the Marks Brothers.
 
 [art t24c: a big modern stadium in Miami Gardens, Florida, on a warm evening, its huge sweeping canopy roof shading the stands, palm trees outside, a crowd in aqua and orange, a soft tropical sunset sky]
 
@@ -744,11 +974,19 @@ In nineteen seventy-five, they moved into the Louisiana Superdome, the biggest d
 
 It took the Saints twenty-one seasons to have their first winning one, in nineteen eighty-seven. Their coach then, Jim Mora, had a defense with four great linebackers that people called the Dome Patrol.
 
+And through a lot of those hard years in the seventies, the Saints had a quarterback named Archie Manning, a skinny, scrambling young man from Mississippi who played with all his heart on teams that just weren't very good. He was sacked more times than almost anybody. But people in New Orleans loved him, and he and his family stayed in the city after he retired. And two of his sons grew up to be pretty fair quarterbacks themselves. Their names were Peyton and Eli.
+
 [art t25c: the Louisiana Superdome in New Orleans at night, its huge round golden-white roof glowing, a happy crowd in black and gold spilling into the streets, a brass band playing on the sidewalk, old buildings with iron balconies nearby]
 
 And then came the storm. In two thousand and five, after Hurricane Katrina, the Saints couldn't play a single game in New Orleans. When they came home to the repaired Superdome in September of two thousand and six, in their very first game back, one of their players blocked a punt early in the game, and the Saints recovered it in the end zone for a touchdown. The noise in the Superdome that night was something people still describe with tears in their eyes. There's a statue of that blocked punt outside the stadium now. They call it Rebirth.
 
 With quarterback Drew Brees and coach Sean Payton, the Saints won the Super Bowl in February of twenty ten. Brees became one of the greatest passers of all time, and he holds a stack of records.
+
+The Superdome has hosted more Super Bowls than almost any other stadium. One of them, in February of twenty thirteen, was the game where half the lights went out. Another, in February of twenty twenty-five, was the one where the Philadelphia Eagles beat the Kansas City Chiefs.
+
+That Super Bowl had one of the boldest plays ever called. To start the second half, Sean Payton had his kicker, Thomas Morstead, try a surprise onside kick, a short little kick that bounced off a Colts player, and the Saints recovered it. Nobody expected it. They called the play Ambush. And it turned the whole game. A few weeks later, people in New Orleans held a parade for the team that went right through the French Quarter, and it may have been the happiest day the city had had in years.
+
+The way they got to that Super Bowl was something too. In the conference championship game, in a deafening Superdome, they beat the Minnesota Vikings in overtime, on a field goal by a young kicker named Garrett Hartley. When it went through, the Saints were going to their first Super Bowl, after forty-three seasons of waiting.
 
 Fans in New Orleans have a chant. Who dat say dey gonna beat dem Saints. They shout it at every game, in the Superdome and in the streets. And now, even through the losing seasons, the Saints always have their city behind them, marching in.
 
@@ -768,6 +1006,10 @@ One of Paul Brown's assistant coaches in those years was Bill Walsh. And it was 
 
 But the Bengals did well too. In the nineteen eighty-one season, with Ken Anderson at quarterback, they went to their first Super Bowl.
 
+Ken Anderson came from a tiny college in Illinois called Augustana, that hardly anyone had heard of. Bill Walsh coached him in the early years, and taught him to throw quick, short, accurate passes. Anderson became one of the most accurate passers of his time, and in that nineteen eighty-one season he was voted the league's Most Valuable Player.
+
+And those Bengals had an offensive tackle named Anthony Muñoz, a huge, gentle man from Southern California, who'd been a pitcher on his college baseball team. A lot of people who know football will tell you he was the best offensive lineman who ever played. Every once in a while, the Bengals would even sneak him out as a receiver on a trick play. He caught four touchdown passes in his career. Not bad for a tackle.
+
 [art t26c: an outdoor football stadium in Cincinnati on a brutally cold, bright January day in 1982, players in orange and black with frost on their facemasks, a frozen crowd bundled in snowsuits and ski masks, breath steaming in the air, ice on the field]
 
 To get there, they had to win the coldest game in NFL history. The AFC championship game, at Riverfront Stadium, in January of nineteen eighty-two. The temperature was nine degrees below zero, and with the wind, it felt like fifty-nine below. They call it the Freezer Bowl. The Bengals' opponents that day were the San Diego Chargers, who, just one week before, had played the Epic in Miami, in all that heat and humidity. Imagine that. From the hottest game to the coldest, in eight days. The Bengals won, and went to the Super Bowl. Where they lost to Bill Walsh's Forty-Niners.
@@ -779,6 +1021,12 @@ In the nineteen eighty-eight season, with a lefthanded quarterback named Boomer 
 Paul Brown died in nineteen ninety-one, and his son Mike took over the team. In two thousand, the Bengals moved into a new stadium, right on the river, first named for Paul Brown himself.
 
 And then, in twenty twenty, they drafted a quarterback from LSU named Joe Burrow, who'd grown up in a small town in southern Ohio. In just his second season, Burrow took the Bengals all the way to the Super Bowl, where they lost to the Rams, in Los Angeles, in the final minutes.
+
+[art t26e: Arrowhead Stadium in Kansas City on a cold January evening in 2022, a quiet visiting team in black and orange celebrating in a corner of the field while a stunned crowd in red files toward the exits, confetti not falling, just the cold air and the lights]
+
+To get there, the Bengals had to go to Kansas City for the conference championship game, against Patrick Mahomes and the Chiefs, who had played in the last two Super Bowls. The Bengals fell behind twenty-one to three. And then they came all the way back, and won in overtime. It was Cincinnati's first trip to the Super Bowl in thirty-three years.
+
+The Bengals have had some colorful characters, too. In the two thousands they had a receiver named Chad Johnson, who loved to celebrate his touchdowns in creative ways, and who once even changed his last name, legally, to Ochocinco, which was a playful way of saying his number, eighty-five, in Spanish. Well, sort of in Spanish. It's really more like eight-five. But everybody knew what he meant.
 
 Three trips to the Super Bowl, and three close losses. But in Cincinnati, the fans still yell their old chant. Who dey, who dey, who dey think gonna beat them Bengals. And Paul Brown's family still runs the team, more than fifty years after he started it.
 
@@ -792,6 +1040,8 @@ The team was owned by a group led by the Nordstrom family, of the department sto
 
 They played in the Kingdome, a giant grey concrete dome near the Seattle waterfront. And they had a quarterback named Jim Zorn and a receiver named Steve Largent. Largent wasn't very big and he wasn't very fast, but he caught everything. When he retired, he held almost every receiving record there was.
 
+Largent had come to Seattle in a trade, before the team ever played a game. The Houston Oilers had been about to cut him. Seattle gave up just an eighth-round draft pick to get him. He played fourteen seasons for the Seahawks, every one of them in Seattle, and he became the first Seahawk in the Hall of Fame. After football, he served in the United States Congress for eight years.
+
 [art t27b: a happy loud Seattle crowd in the 1980s inside a big concrete dome, fans in blue and green waving small flags with a big number 12 on them, the dome's grey ceiling high above]
 
 The Seahawks are the only team in modern NFL history to switch conferences twice. They started out in the NFC, moved to the AFC after their first season, and moved back to the NFC in two thousand and two.
@@ -800,17 +1050,23 @@ They had a coach named Chuck Knox in the eighties who took them deep into the pl
 
 In the nineties, the team's owner tried to move the Seahawks to Los Angeles. But in nineteen ninety-seven, Paul Allen, one of the founders of Microsoft, who'd grown up in Seattle, bought the team and kept it home.
 
+In those years they also had a big, quiet defensive tackle from Arkansas named Cortez Kennedy. In nineteen ninety-two, Kennedy was voted the best defensive player in the whole league, even though the Seahawks won only two games that season. He was that good.
+
 [art t27c: an outdoor stadium in Seattle on a rainy January evening, its two big arched roofs over the stands, a running back in navy and lime green breaking tackle after tackle on a long run along the sideline, the whole crowd on its feet, rain shining in the lights]
 
 In two thousand and two, the Seahawks moved into a new stadium, built on the spot where the Kingdome had stood. It has two big roofs over the stands that hold in the noise, and it's one of the loudest stadiums in the world. In twenty thirteen, the fans there set a record for crowd noise.
 
 The loudest moment of all came in a playoff game in January of twenty eleven. A running back named Marshawn Lynch broke through a tackle, then another, and another, and another, and ran sixty-seven yards for a touchdown, while the crowd went so wild that a seismograph nearby picked up the shaking, like a small earthquake. They call it the Beast Quake.
 
+In the two thousand and five season, the Seahawks had a running back named Shaun Alexander, who scored twenty-eight touchdowns and was named the Most Valuable Player. That team made it to the Super Bowl, the franchise's first. And a few years later came the team people in Seattle remember most. A quarterback named Russell Wilson, who'd been picked in the third round because most teams thought he was too short. A defensive backfield of Richard Sherman, Earl Thomas and Kam Chancellor, who called themselves the Legion of Boom. And Marshawn Lynch, who people called Beast Mode, running through tacklers like they were made of cardboard.
+
 [art t27d: a stadium in the Santa Clara valley at night in February 2026, blue and lime green confetti falling over players in navy and lime green celebrating on the field, the stadium lights glowing, gentle hills dark beyond]
 
 The Seahawks went to their first Super Bowl after the two thousand and five season, and lost. Then came the coach Pete Carroll, a quarterback named Russell Wilson, and a defense called the Legion of Boom. In February of twenty fourteen, they won the Super Bowl forty-three to eight, over Denver. The next year, they went back and lost to the Patriots, on an interception at the goal line.
 
 And then, in February of twenty twenty-six, eleven years later, the Seahawks met the Patriots again, in Super Bowl Sixty, in Santa Clara. With a young coach named Mike Macdonald and a ferocious defense, Seattle won it, twenty-nine to thirteen. Their second championship. And the twelfth man, all those miles away up north, celebrated in the rain.
+
+Before every Seahawks home game, someone special raises a big flag with the number twelve on it, high above the south end of the stadium. Sometimes it's a former player, sometimes a local hero, sometimes a famous Seattle musician. And when the team is doing well, there's a twelve flag flying on top of the Space Needle, too, high above the city.
 
 ## The Tampa Bay Buccaneers
 
@@ -828,9 +1084,19 @@ Finally, in December of nineteen seventy-seven, the Buccaneers won a game, in Ne
 
 And then, just two years later, in the nineteen seventy-nine season, the Bucs made it all the way to the NFC championship game. Their quarterback was Doug Williams, and their great defensive end was Lee Roy Selmon, the very first player they'd ever drafted. Selmon is in the Hall of Fame.
 
+That championship game was a strange one. The Bucs lost it to the Los Angeles Rams by a score of nine to nothing, in Tampa, with no touchdowns at all. Still, people in Tampa couldn't believe how far their team had come in just four seasons.
+
+Their old stadium had tall, curving sides that swooped up and down around the field, and from above it looked a little like a big hat. So people in Tampa called it the Big Sombrero.
+
 But then came a long, long stretch of losing seasons. Fourteen of them in a row. In nineteen ninety-five, the Glazer family bought the team. They hired a calm, kind coach named Tony Dungy, who built a fast, swarming defense with Derrick Brooks, Warren Sapp, and John Lynch. They changed the uniforms to red and pewter, with a pirate flag. And in nineteen ninety-eight, they moved into a new stadium with a giant pirate ship at one end, that fires its cannons every time the Bucs score.
 
 In the two thousand and two season, with a new coach, Jon Gruden, the Buccaneers won the Super Bowl. And they beat the Oakland Raiders, Gruden's old team, to do it.
+
+[art t28d: an old, round concrete stadium in Philadelphia on a cold January afternoon in 2003, a defensive back in red and pewter racing down the sideline with an intercepted pass, the end zone ahead and nobody near him, a stunned crowd in green behind]
+
+The moment people in Tampa love most from that run came the game before, in the conference championship, in the freezing cold in Philadelphia, in the very last game ever played at the old Veterans Stadium. The Bucs had never won a playoff game when the temperature was below forty degrees, and people loved to point that out. Late in the game, a Bucs cornerback named Ronde Barber intercepted a pass and ran it back ninety-two yards for a touchdown, and that sealed it.
+
+Those Buccaneers also had a big, bruising fullback named Mike Alstott, who people called the A-Train, and who seemed to carry three or four tacklers with him every time he ran.
 
 [art t28c: a calm, half-filled stadium in Tampa at night in February 2021, cardboard cutouts in some of the seats, the pirate ship in the end zone, red and pewter confetti falling on players celebrating on the field]
 
@@ -848,17 +1114,23 @@ The first was in Charlotte, North Carolina. The man behind it was Jerry Richards
 
 The Panthers' new stadium in Charlotte wasn't finished yet, so in their first season, nineteen ninety-five, they played in South Carolina, at Clemson University's stadium. And in nineteen ninety-six, they moved into their new home in downtown Charlotte, with big bronze statues of panthers standing guard at the gates.
 
+Even so, they won seven games that first season, more than any brand new team had ever won in its first year.
+
 [art t29b: a downtown Charlotte football stadium on a warm autumn evening, large dark bronze statues of panthers at the entrance gates, the city's tall bank towers rising behind, a crowd in black and blue streaming in]
 
 That second season, nineteen ninety-six, the Panthers went twelve and four and made it all the way to the NFC championship game. Nobody had ever seen a new team come so far, so fast. Except, as it happened, the other new team that started the same year as them. We'll get to them in a moment.
 
 In the two thousand and three season, with a quarterback named Jake Delhomme and a coach named John Fox, the Panthers went to their first Super Bowl, and lost to the Patriots on a field goal in the final seconds.
 
+That team was full of close games. People called them the Cardiac Cats. On the way to the Super Bowl, they played a playoff game in Saint Louis that went into a second overtime. And on the very first play of that second overtime, Jake Delhomme threw a pass over the middle to Steve Smith, who caught it in stride and ran all the way to the end zone, sixty-nine yards, and the Panthers won.
+
 That season, the team's beloved linebacker coach, Sam Mills, who'd played for the Panthers in their early years, gave a talk to the team the night before a playoff game. He told them to keep pounding. Never stop, never quit, keep pounding. The words have been the Panthers' motto ever since. Before every home game, someone beats a big drum to start the game. They call it the Keep Pounding drum.
 
 [art t29c: a happy football crowd in Charlotte at night in 2015, fans in black and blue, a tall young quarterback in a black and blue uniform smiling and handing a football to a child in the front row after a touchdown]
 
 In twenty eleven, the Panthers drafted a big, joyful quarterback from Auburn named Cam Newton. Newton would score a touchdown, then run over and give the ball to a little kid in the stands. In the twenty fifteen season, the Panthers went fifteen and one, Newton was voted the league's Most Valuable Player, and they made it to the Super Bowl, where they lost to Peyton Manning and the Denver Broncos.
+
+Those Panthers teams also had some wonderful players on defense. A big, rangy defensive end named Julius Peppers, who'd played basketball at North Carolina too. And a linebacker named Luke Kuechly, who seemed to know where every play was going before it started. And on offense, for thirteen seasons, a small, fierce receiver named Steve Smith, who was only about five foot nine, and who played like he was seven feet tall.
 
 In twenty eighteen, a businessman named David Tepper bought the team. And the Panthers, two trips to the Super Bowl in their first thirty years, are still waiting for their first championship. But they keep pounding.
 
@@ -878,11 +1150,19 @@ Like the Panthers, the Jaguars went to the conference championship game in only 
 
 The Jaguars of the late nineties were very good. They had a quarterback named Mark Brunell, a running back named Fred Taylor, and a huge left tackle named Tony Boselli, who became the first Jaguar in the Hall of Fame. In nineteen ninety-nine, they went fourteen and two. But they lost the conference championship to the Tennessee Titans, the only team that beat them all season.
 
+[art t30d: a Jacksonville stadium on a warm January evening in 2000, players in teal and black celebrating on the field, and on the far sideline an older quarterback in aqua and orange walking slowly off the field with his helmet in his hand]
+
+Those early Jaguars teams had a funny way of showing up at the end of famous careers. In their very first playoff game, in December of nineteen ninety-six, they went to Buffalo and beat the Bills. It turned out to be the last game Jim Kelly ever played. And three years later, in January of two thousand, they beat the Miami Dolphins in the playoffs by a score of sixty-two to seven. It was Dan Marino's very last game.
+
+The Jaguars' running back in those years, Fred Taylor, played eleven seasons in Jacksonville and ran for more than eleven thousand yards. His teammate, a receiver named Jimmy Smith, caught passes for them for eleven seasons too. In Jacksonville, those two are as beloved as anybody who ever wore the teal.
+
 [art t30c: a football stadium in Jacksonville on a hot sunny afternoon, in a corner of the upper stands two small blue swimming pools with fans relaxing in them in teal shirts, a game in progress on the field below, palm trees outside]
 
 In twenty twelve, a businessman named Shad Khan, who had come to America from Pakistan as a college student, washed dishes for a dollar twenty an hour, and built a giant auto parts company, bought the team. The Jaguars have played a game in London almost every year since twenty thirteen, and they've built a loyal group of fans over there. And at their home stadium, they put in something you won't find at any other NFL game. Swimming pools. Right in the stands.
 
 In the twenty seventeen season, with a fierce defense that people called Sacksonville, the Jaguars made it back to the AFC championship game, and came within a few minutes of the Super Bowl before losing to the Patriots. They're still waiting for their first trip there. But they're a young team, as these things go. And they're still working at it.
+
+And they've had some moments since. In January of twenty twenty-three, in a playoff game at home against the Los Angeles Chargers, the Jaguars fell behind twenty-seven to nothing in the first half. It looked hopeless. And then they came back, a little at a time, and won it on a field goal as time ran out, thirty-one to thirty. It's one of the biggest comebacks in the history of the playoffs. When the Jaguars are winning at home, the whole stadium chants a single word, the name of the county Jacksonville sits in. Duval. Duval.
 
 ## The Baltimore Ravens
 
@@ -898,6 +1178,10 @@ And remember that Baltimore Colts marching band? The one that kept marching for 
 
 In their very first draft, the Ravens took a giant offensive tackle named Jonathan Ogden, and a fiery linebacker from the University of Miami named Ray Lewis. Both of them ended up in the Hall of Fame.
 
+Their kicker, Matt Stover, had come along with the team from Cleveland. He was one of the few players who'd been part of the Browns and then stayed on with the brand new Ravens, and he kicked for Baltimore for thirteen seasons. And over the years, the Ravens and the Pittsburgh Steelers built up one of the toughest rivalries in all of football. Two hard-nosed, defense-first teams from old port and mill towns, and when they played, it was always close, and always loud.
+
+The Ravens' very first game was played on the first of September, nineteen ninety-six, at old Memorial Stadium, against the Oakland Raiders. The stadium was full, and the Colts' old marching band played, and Baltimore had professional football again. The Ravens won it. And Ray Lewis went on to play seventeen seasons, every one of them in Baltimore, the heart and voice of the team the whole way through. In later years, he was joined by a safety named Ed Reed, who could read a quarterback's eyes so well that he seemed to know where the ball was going before the quarterback did.
+
 The Ravens played two seasons in the Colts' old stadium. And in nineteen ninety-eight, they moved into a new stadium downtown, right next to the Orioles' baseball park at Camden Yards.
 
 In the two thousand season, the Ravens had one of the greatest defenses ever. It gave up fewer points than any team had in a sixteen-game season. And in January of two thousand and one, the Ravens won the Super Bowl, beating the New York Giants, thirty-four to seven. In only their fifth season.
@@ -909,6 +1193,8 @@ In two thousand and eight, the Ravens hired a coach named John Harbaugh. And in 
 [art t31d: a downtown Baltimore stadium on a crisp autumn evening, the city's harbor nearby with its old ships and brick warehouses, fans in purple and black, a young quarterback in purple running free through the open field, the crowd cheering]
 
 Later, the Ravens drafted a quarterback from Louisville named Lamar Jackson, who ran like no quarterback ever had, and was voted Most Valuable Player twice. John Harbaugh coached the Ravens for eighteen seasons, through the twenty twenty-five season.
+
+In the twenty nineteen season, Jackson ran for more than twelve hundred yards, more than any quarterback ever had in a season, and threw thirty-six touchdown passes besides. Watching him play, people said, was like watching a video game.
 
 Two Super Bowl championships. A team that began in Cleveland, but became something brand new in Baltimore. And whenever they're winning, the old Colts band, now in purple, plays on.
 
@@ -926,13 +1212,21 @@ The Texans played their very first game on a Sunday night in September of two th
 
 The early years were hard after that. Their young quarterback, David Carr, was sacked more times in that first season than anyone in history. But they had a great receiver named Andre Johnson, who caught passes for them for twelve years. And in twenty eleven, they finally made the playoffs.
 
+Their first playoff game came in January of twenty twelve, at home, against the Cincinnati Bengals. The Texans were starting a rookie quarterback, T. J. Yates, because of injuries. And in the second quarter, J. J. Watt leaped up at the line, caught a pass the Bengals' quarterback had thrown, and ran it back for a touchdown. The Texans won, and the roof nearly came off the building.
+
+Andre Johnson stayed in Houston through all of the hard early years, and when he retired, he'd caught more passes than any player in the team's history by a long way. In twenty twenty-four, he became the very first Texan elected to the Pro Football Hall of Fame. And for a while in the early twenty tens, the Texans had a running back named Arian Foster, who led the whole league in rushing in twenty ten, after going undrafted out of college.
+
 [art t32c: a big warm-hearted volunteer scene in Houston in 2017 after a flood, big trucks being loaded with water bottles, diapers and supplies outside a stadium, volunteers in deep blue and red Texans shirts passing boxes hand to hand under a clearing sky]
 
 Then came a defensive end named J. J. Watt, who was voted the league's best defensive player three times. And in twenty seventeen, after Hurricane Harvey flooded Houston, Watt asked people to give to help his city. He hoped to raise two hundred thousand dollars. People from all over the country gave more than thirty-seven million.
 
+Watt played ten seasons in Houston. In twenty twelve, he knocked down passes at the line of scrimmage so often that people started calling him J. J. Swatt. And he was the kind of player who showed up at hospitals and schools without anybody asking him to, and the people of Houston loved him for it.
+
 [art t32d: the Houston stadium at night with its roof open, warm lights glowing, the old Astrodome dark and quiet beside it under a sky full of stars, a calm city skyline in the distance]
 
 Bob McNair died in twenty eighteen, and his family runs the team now. The Texans have hosted two Super Bowls in their stadium, and they're still waiting to play in one of their own. But they're young. The youngest team in the league. They've got time.
+
+The first of those two, in February of two thousand and four, was the one where the Carolina Panthers lost to the Patriots on a last-second field goal. The second, in February of twenty seventeen, was the night the Patriots came all the way back from twenty-eight to three against the Falcons. So the Texans have seen some history in their building, even if it wasn't their own. Yet.
 
 ## Back by the fire
 
@@ -942,12 +1236,17 @@ And that's every one of them. All thirty-two.
 
 From a neighborhood team on the South Side of Chicago in eighteen ninety-eight, wearing faded hand-me-down jerseys, to a brand new team in Houston that won its very first game. From a starch factory in Decatur, and a meat packing company in Green Bay, and a twenty-five hundred dollar fee for a little team in Pittsburgh. From the wandering Rams and the Raiders, to the Browns, who left, and came back. From the snowy night the moving vans drove away from Baltimore, to the poem that gave Baltimore a new team.
 
+From Ernie Nevers' forty points on Thanksgiving, to Barry Sanders walking away, to Dan Marino's fake spike. From the Ice Bowl in Green Bay, to the Freezer Bowl in Cincinnati, to the Epic in Miami. From Red Grange filling the Polo Grounds, to a wonderful old quarterback who'd once stocked grocery shelves, to a little-known sixth-round pick from Michigan who a lot of people think turned out to be the best of them all.
+
 Some of these teams have won again and again. Some of them are still waiting for their very first championship. But every one of them has a city that cares about it. People who sit in the cold and the rain and the heat, and wear the colors, and come back every fall, to see what happens this time.
 
 The fire's burned down low now. The stadiums are dark, and the parking lots are empty, and somewhere the groundskeepers are rolling out the tarps for the night. The season will still be there tomorrow.
 
-Thank you for sitting by the fire with me tonight. Sleep well.
+Out in Green Bay, the snow is falling softly on Lambeau Field. In Seattle, it's raining on the roof, the way it nearly always is. In Miami, the warm wind is moving through the palm trees outside the stadium. In Buffalo, the new building sits quiet in the dark, its roof dusted white. And in Chicago, by the lake, the old stone columns of Soldier Field are standing where they've stood for a hundred years, keeping watch over the water.
 
+All thirty-two of them, resting for the night. Every one with its own long story, and every one with another chapter still to be written.
+
+Thank you for sitting by the fire with me tonight. Sleep well.
 ---
 
 ## Points to confirm before voicing
@@ -968,6 +1267,9 @@ These are well-known stories that are told as legend more than record. The scrip
 - Buccaneers: John McKay's "I'm in favor of it"
 - Seahawks: the Beast Quake reading on a seismograph
 - Panthers: Sam Mills' "keep pounding" talk
+- Packers: the Ice Bowl details (frozen whistles, fires in coffee cans)
+- Giants: George Plimpton's scrimmage snaps
+- Raymond Berry's shorter leg, Bednarik's "you can get up now", Staubach's Hail Mary quote
 
 Facts checked for recent years (as of December 2026):
 

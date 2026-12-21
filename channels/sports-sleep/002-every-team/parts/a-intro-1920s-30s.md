@@ -28,6 +28,10 @@ They became the Chicago Cardinals in nineteen twenty-two. And in nineteen twenty
 
 A few years after that, on Thanksgiving Day in nineteen twenty-nine, the Cardinals' fullback, a big, strong man named Ernie Nevers, scored every one of his team's forty points against the Chicago Bears. Six touchdowns and four extra points, all by himself. It's the oldest record in the NFL. Nobody has broken it in almost a hundred years.
 
+[art t01e: a 1920s newspaper-photo style scene drawn in soft pencil, a big fullback in a dark leather helmet carrying the ball through a crowd of tacklers on a frozen field in Chicago, Thanksgiving Day, a packed old grandstand behind]
+
+Think about that for a moment. Every touchdown that's been scored since then, every great running back who's come along, all the way up to today. And still nobody has scored more points in a single game than Ernie Nevers did on that cold Thanksgiving afternoon in Chicago. And it was against the Bears, of all teams, the crosstown rivals, the team the city loved more.
+
 [art t01c: a cold, grey 1940s football afternoon at an old city ballpark in Chicago with steel grandstands and brick walls, players in dark red and white leather helmets running a play on a muddy field, breath steaming in the air]
 
 In nineteen thirty-two, a Chicago lawyer named Charles Bidwill bought the team. The Bidwill family would own the Cardinals for the rest of the century and beyond. Charles Bidwill spent a good deal of money building what he hoped would be a champion. He put together four talented running backs and people called them the Million Dollar Backfield. But Bidwill died in the spring of nineteen forty-seven, before he ever got to see them play together.
@@ -35,6 +39,12 @@ In nineteen thirty-two, a Chicago lawyer named Charles Bidwill bought the team. 
 That fall, the Million Dollar Backfield won the championship. They beat the Philadelphia Eagles on a frozen field at Comiskey Park, twenty-eight to twenty-one. It was the team's second title. And it would be a very, very long time before they got close to another one.
 
 The trouble was that Chicago had two teams, and the other one was the Bears, and the Bears were the ones the city loved. So in nineteen sixty, the Cardinals packed up and moved to Saint Louis. They shared a ballpark there with the baseball Cardinals, which made things simple, at least, when it came to the name.
+
+Though it did make things a little confusing for the newspapers. Two teams called the Cardinals in the same city, one baseball and one football. So people in Saint Louis started calling the football team the Big Red, to keep them straight.
+
+[art t01f: Busch Stadium in Saint Louis in the 1970s, a round modern stadium with a ring of white arches along the top edge, a football game under the lights on a warm early autumn night, the Gateway Arch rising beyond the stands]
+
+The Big Red had some wonderful players. Back in the fifties in Chicago, they'd had a fast, powerful runner named Ollie Matson, who'd won medals in track at the Olympics. Matson was so good that in nineteen fifty-nine, the Los Angeles Rams traded nine players to get him. Nine players for one man. And in Saint Louis, in the middle of the nineteen seventies, the Cardinals had a fun, fast, exciting team that kept winning games in the last minute. People called them the Cardiac Cards. Their coach was Don Coryell, the same man who later built Air Coryell out in San Diego, and their quarterback was a tough, steady man named Jim Hart. They won their division two years in a row. They just couldn't win in the playoffs.
 
 They stayed in Saint Louis for twenty-eight years. They had good players, and a few good seasons, but they never quite broke through. And in nineteen eighty-eight they moved again, this time out west to the desert, to play in the college stadium in Tempe, Arizona. They called themselves the Phoenix Cardinals at first, and then in nineteen ninety-four they became the Arizona Cardinals.
 
@@ -44,7 +54,11 @@ There's one story from those Arizona years that people tell quietly. In two thou
 
 That stadium opened in two thousand and six, in Glendale, and it's a remarkable building. The roof opens and closes. And the grass field sits on a giant tray that rolls right out of the stadium, through a big door in the wall, so it can sit outside in the Arizona sunshine between games, and then rolls back in again.
 
+It's hosted three Super Bowls already. One of them, in February of two thousand and eight, was the one where the New York Giants ended the Patriots' perfect season, with a catch a receiver pinned against the top of his own helmet. We'll come to that story a little later on.
+
 A couple of seasons later, with an old quarterback named Kurt Warner who'd once stocked grocery shelves for a living, and a young receiver named Larry Fitzgerald who seemed to catch everything thrown near him, the Cardinals made it to their first Super Bowl, in February of two thousand and nine. They lost it in the very last minute, to the Pittsburgh Steelers.
+
+But what a run it was to get there. That winter, Larry Fitzgerald caught passes for more yards than any player had ever caught in a single postseason, before or since. And he stayed. Larry Fitzgerald played seventeen seasons, every one of them with the Cardinals, and when he finished, only one man in history, Jerry Rice, had caught more passes or gained more receiving yards. He was known all through the league as one of the kindest people in the game, a man who'd stop and talk with anybody.
 
 So they're still waiting on that one. But they're the oldest team in professional football. They started with a painter and some faded jerseys on the South Side of Chicago, more than a hundred and twenty-five years ago, and they're still going.
 
@@ -74,13 +88,27 @@ There was another Bears star in those years, a fullback named Bronko Nagurski, w
 
 By the nineteen forties, the Bears were so good that people called them the Monsters of the Midway. They won four championships in seven years. One of them, in nineteen forty, was the most lopsided championship game ever played. The Bears beat Washington seventy-three to nothing, using a new kind of offense called the T-formation, which Halas had helped develop, and which nearly every team in football copied after that.
 
+The quarterback who ran that T-formation was Sid Luckman, a quiet, smart young man from Brooklyn, the son of immigrants, who'd played at Columbia University. Halas believed he was the perfect man for it. Luckman had to learn a whole new way of playing, handling the ball on every snap, faking and spinning and throwing. He became one of the great quarterbacks of his time. And in nineteen forty-one, the Bears got a new fight song, Bear Down, Chicago Bears, which the fans at Soldier Field still sing today.
+
 George Halas coached the Bears in four different stretches, across forty seasons. He won three hundred and eighteen regular season games, which stood as the record for decades. People simply called him Papa Bear.
+
+And there's one rivalry that runs through the whole Bears story like a thread. The Green Bay Packers. The two teams first met in nineteen twenty-one, and they've played each other more than two hundred times since. It's the oldest rivalry in the NFL. Halas and Curly Lambeau, the two founders, argued and competed with each other for decades. But when the Packers were desperate for money in the fifties, trying to build a new stadium, it was George Halas who came up to Green Bay and gave a speech to help them get it built. Rivals, yes. But they needed each other.
 
 [art t02d: Soldier Field in Chicago on a grey windy afternoon, its tall stone columns standing along the edge of the stadium, Lake Michigan behind it, and the city skyline beyond, a football game on the field below]
 
 The Bears won their last championship of that long era in nineteen sixty-three. Then came the great players of the sixties and seventies. A linebacker named Dick Butkus, who played like he was angry at the whole world. A running back named Gale Sayers, who glided across the field like he was on ice. And then, starting in nineteen seventy-five, a running back named Walter Payton. People called him Sweetness. He played thirteen seasons, and when he retired he had more rushing yards than anyone who had ever played the game.
 
+Payton was known as much for how he treated people as for how he played. Today, the NFL's highest honor for a player's work in the community, the award every player in the league hopes to win, is named the Walter Payton Man of the Year.
+
 In nineteen seventy-one, the Bears moved from Wrigley Field to Soldier Field, a big old stadium on the shore of Lake Michigan, with tall stone columns along its sides like an ancient temple. And in the nineteen eighty-five season, the Bears put together one of the greatest teams of all time and won the Super Bowl. That team is a whole story of its own, and we'll tell it on another night.
+
+The coach of that team was Mike Ditka, who'd been a tough, hard-nosed tight end for the Bears back in the sixties, on that nineteen sixty-three championship team. Halas himself hired him, in one of the last big decisions of his life. Ditka coached the Bears for eleven seasons, with a mustache and a scowl and a temper, and Chicago adored him.
+
+[art t02e: a huge domed stadium in Miami on a rainy February night in 2007, a kick returner in navy and orange racing alone down the sideline with the opening kickoff of the game, rain falling through the lights, a crowd rising]
+
+And there's one more moment people in Chicago love to remember. In February of two thousand and seven, the Bears made it back to the Super Bowl, in the rain in Miami, against Peyton Manning and the Indianapolis Colts. On the very first play of the game, the Bears' kick returner, Devin Hester, caught the opening kickoff and ran it back ninety-two yards for a touchdown. No one had ever returned the opening kickoff of a Super Bowl for a touchdown before. The Bears lost the game, in the end. But that first fourteen seconds was something.
+
+In two thousand and three, Soldier Field was rebuilt. They kept the old stone columns on the outside, and set a big modern bowl of seats down inside them. Some people thought it looked like a spaceship had landed in the old temple. But the Bears still play there, by the lake. And they've been looking for a new home for years now, trying to decide whether to build it in the suburbs or somewhere else entirely. Wherever they end up, they'll still be the Monsters of the Midway.
 
 George Halas died in nineteen eighty-three. Since then, the Bears have worn his initials on the sleeves of their jerseys. G. S. H. And the team has stayed in his family ever since. For almost a hundred years, the Bears had more wins than any team in the league, until their old friends and rivals from Green Bay finally passed them.
 
@@ -108,7 +136,17 @@ But by the nineteen fifties, the Packers had fallen on hard times. In nineteen f
 
 And then, in nineteen fifty-nine, they hired a stern, gap-toothed assistant coach from New York named Vince Lombardi. On his first day, Lombardi told his players that he had never been on a losing team, and he wasn't about to start now. And he meant it. The Packers won five championships in seven years, including the first two Super Bowls. Lombardi became the most famous coach in America, and the little town became known as Titletown.
 
+[art t03e: Lambeau Field on the last day of 1967, a bitterly cold, clear winter afternoon, the field frozen hard as concrete, players in green and gold and players in white and blue lined up at the one-yard line, breath steaming like smoke, a frozen crowd wrapped in blankets and hats]
+
+The most famous of all those games was played on the last day of nineteen sixty-seven, against the Dallas Cowboys, for the NFL championship. It was thirteen degrees below zero at kickoff. Lombardi had put an electric heating system under the field, but in that cold it simply quit, and the field froze hard as a sidewalk. The officials' whistles froze to their lips, so they had to shout instead. People in the stands lit small fires in coffee cans to keep warm. They call it the Ice Bowl.
+
+With sixteen seconds left, the Packers were behind, and they had the ball about a foot from the goal line. They called their last timeout. Their quarterback, Bart Starr, who'd been picked in the seventeenth round of the draft, two hundredth overall, went over to the sideline to talk with Lombardi. And instead of running a play they'd practiced, Starr decided to keep the ball himself. He followed his blockers, and squeezed across the goal line, and the Packers won. Two weeks later, they won the second Super Bowl. And not long after, the league named the Super Bowl trophy after Vince Lombardi.
+
 In nineteen fifty-seven, the team had moved into a new stadium, built just for them. When Curly Lambeau died in nineteen sixty-five, they named it after him. Lambeau Field. No team in the NFL has played in the same stadium for longer, and none is more beloved. The waiting list for season tickets is so long that people put their children's names on it the day they're born, and some families have been waiting for generations.
+
+For a long stretch, the Packers also played a few of their home games each season in Milwaukee, a couple of hours to the south, to reach more fans. They did it for sixty-two years, until nineteen ninety-four. And every summer, the shareholders, the regular people who own those little shares of the team, gather at Lambeau Field for their annual meeting. Thousands of them come. It's probably the only stockholders' meeting in America where people wear cheese on their heads.
+
+That's the other thing about Packers fans. They call themselves Cheeseheads. Wisconsin is dairy country, and years ago, fans from other teams started calling Wisconsin people cheeseheads as an insult. So a fellow from Milwaukee cut a big wedge of foam into the shape of a hunk of cheese and wore it on his head to a game. Now you see thousands of them, all over Lambeau Field, on any Sunday in the fall.
 
 [art t03d: a sold-out Lambeau Field on a snowy night in the 1990s, a green and gold crowd bundled in blankets, a player in green and gold leaping up into the arms of fans along the front row of the end zone stands, snow drifting through the stadium lights]
 
@@ -150,6 +188,12 @@ After the early sixties, there was a long, quiet stretch for the Giants. Sevente
 
 And then came Bill Parcells, a big, gruff, funny coach from New Jersey, and a linebacker named Lawrence Taylor, who changed the way the whole game was played. They won two Super Bowls, in the eighty-six and ninety seasons. And later, a quarterback named Eli Manning won two more, both of them over the New England Patriots, both in the final minute.
 
+[art t04e: a domed stadium in Arizona in February 2008, a receiver in a white jersey with blue numbers leaping high in a crowd of players, pinning a football against the top of his helmet with one hand, flashbulbs sparkling in the stands]
+
+The first of those two was one of the great upsets in Super Bowl history. In February of two thousand and eight, the Patriots came in with eighteen wins and no losses. They were trying to become the first team since the nineteen seventy-two Dolphins to finish a perfect season. And with about a minute left, Eli Manning was nearly sacked, broke free somehow, and threw the ball deep down the middle. A backup receiver named David Tyree went up for it with a defender all over him, and caught it by pinning the ball against the top of his own helmet with one hand. People call it the Helmet Catch. A few plays later, the Giants scored, and won.
+
+The Giants have had some other strange and famous moments too. There was a game in nineteen seventy-eight, against the Eagles, when the Giants were ahead with less than a minute to go and only needed to let the clock run out. But instead of just kneeling down with the ball, they tried a handoff. The ball was fumbled, an Eagles player picked it up and ran it in for the winning touchdown. People in Philadelphia call it the Miracle at the Meadowlands. And it's the reason every team in football now does the same thing at the end of a game when they're ahead. The quarterback takes the snap, and quietly kneels down.
+
 Eight championships in all. A hundred years in the biggest city in America. And it all started with a five-hundred-dollar bet that a football team in New York might be worth something.
 
 ## The Detroit Lions
@@ -166,7 +210,13 @@ That first season in Detroit, Richards had an idea. He scheduled a game on Thank
 
 The very next year, nineteen thirty-five, the Lions won the championship.
 
+Their star was a quarterback named Dutch Clark, who had come with the team from Portsmouth. He was one of the last of the great drop-kickers, dropping the ball onto the ground and kicking it on the bounce for field goals and extra points.
+
+And the Thanksgiving games kept on giving people stories. In nineteen sixty-two, Vince Lombardi's Packers came to Detroit on Thanksgiving Day with ten wins and no losses. The Lions' defense knocked down Bart Starr again and again, eleven times in all, and Detroit won the game easily. It was the only game the Packers lost all season.
+
 Then in the nineteen fifties, they had one of the best teams in the league. Their quarterback was a tough, cocky Texan named Bobby Layne, who played hard and lived hard. Their halfback was Doak Walker, a small, smiling player who could run and catch and kick. The Lions won three championships in six seasons, nineteen fifty-two, fifty-three, and fifty-seven.
+
+The last of those came after Bobby Layne had broken his leg late in the season. His backup, Tobin Rote, stepped in and played the game of his life, and the Lions beat the Cleveland Browns in the championship game, fifty-nine to fourteen.
 
 Then in nineteen fifty-eight, they traded Bobby Layne away to Pittsburgh. And the story goes that Layne, who was not happy about it, said the Lions wouldn't win for fifty years. Whether he really said it or not, they didn't.
 
@@ -176,11 +226,17 @@ For a long time, the Lions were one of those teams that just couldn't get over t
 
 And then, in the summer of nineteen ninety-nine, at the age of thirty-one, still near the very top of his game, he retired. Just like that. He sent a letter to his hometown newspaper in Kansas and was gone. He'd simply decided he was done.
 
+[art t05e: a 1960s Lions training camp on a summer afternoon, a tall, thin, clearly out-of-place man in a practice uniform awkwardly trying to take a snap from center while big players in Honolulu blue grin at each other, a writer's notebook sitting on the bench nearby]
+
+There's one more Lions story that's a little different from the rest. In the summer of nineteen sixty-three, a writer named George Plimpton talked his way into the Lions' training camp as a backup quarterback. He was a tall, thin, polite man from New York who had never played pro football in his life. The players figured out pretty quickly that he wasn't really a quarterback, but they liked him, and they let him stay. He even got to run a few plays in a team scrimmage in front of the fans, and lost yardage on every one of them. Then he wrote a book about the whole thing called Paper Lion. It's still one of the best and funniest books ever written about what it's like to be on a football team.
+
 [art t05d: Ford Field in downtown Detroit on a lively autumn day, a modern glass-walled stadium built into an old brick warehouse along one side, a crowd in blue and silver streaming toward it past old downtown buildings, autumn leaves in the street]
 
 The Lions moved back downtown in two thousand and two, into Ford Field, a stadium built right into an old brick warehouse. The Ford family has owned the team since nineteen sixty-three. They had a tall, gentle receiver named Calvin Johnson, who people called Megatron. And they had some very hard years too, including a season in two thousand and eight when they lost every single game.
 
 But not long ago, things finally turned. A new coach named Dan Campbell came to town in twenty twenty-one, a big, emotional former player who told the city his team would bite kneecaps. People laughed a little at first. Then the Lions started winning, and the whole city of Detroit fell in love with them again. In the twenty twenty-three season, they won their first playoff game in more than thirty years.
+
+And they kept going that season, all the way to the conference championship game. The next year, they won fifteen games, more than any Lions team ever had. People in Detroit had waited a long, long time to feel that way about their team, and they filled Ford Field with so much noise that visiting teams could barely hear themselves think.
 
 The Lions are one of only a few teams that have never been to a Super Bowl. But on Thanksgiving, they'll be on, the way they always have been.
 
@@ -196,6 +252,8 @@ The next year they moved to Fenway Park and changed the name to the Redskins. Bu
 
 It worked out right away. That first season in Washington, nineteen thirty-seven, they had a skinny rookie quarterback from Texas named Sammy Baugh, who people called Slingin' Sammy. He could throw a football like nobody had ever seen, and he could punt it a mile, and he played defense too. In his very first season they won the championship. They won another in nineteen forty-two.
 
+In nineteen forty-three, Baugh did something no one has done since. In one single season, he led the entire league in passing, in punting, and in interceptions, which he made while playing on defense. Three completely different jobs, and he was the best in football at all three, in the same year.
+
 Marshall was a showman. He started the first marching band in pro football, and he loved a big halftime production. The team's fight song, written in nineteen thirty-eight, became one of the most famous in the sport.
 
 But there's a harder part of the story too. In the early years of the league, a few Black players had played professional football. But from nineteen thirty-four until after the war, none did, and when the other teams began signing Black players again, Washington under Marshall refused. They were the very last team in the league to do it. It wasn't until nineteen sixty-two, after pressure from the federal government, which owned the land their new stadium sat on, that Washington finally traded for a Black player, a running back named Bobby Mitchell. He became a star, and later worked in the team's front office for decades, and he's in the Hall of Fame.
@@ -205,6 +263,14 @@ But there's a harder part of the story too. In the early years of the league, a 
 In nineteen sixty-one, Washington moved into a round new stadium near the Anacostia River, later named RFK Stadium. It was loud and close, and when the crowd jumped, the stands actually bounced. Vince Lombardi came to coach there for one season, in nineteen sixty-nine, before he got sick. And then came George Allen, who loved veteran players and once said the future is now.
 
 The great era came with Joe Gibbs, the coach who slept in his office during the season. With a huge, friendly offensive line called the Hogs, Washington went to four Super Bowls in ten years and won three of them, with three different quarterbacks.
+
+[art t06e: a sunny Super Bowl in Pasadena, California, in January 1983, a big powerful running back in burgundy and gold breaking a tackle and rumbling down the sideline, a defender falling away, the crowd rising in the stands under a clear sky]
+
+The first of those came in January of nineteen eighty-three. Washington was losing to the Miami Dolphins in the fourth quarter, and it was fourth down, with less than a yard to go. They handed the ball to their big, stubborn, funny running back, John Riggins. Riggins ran straight ahead, shook off a tackler, and kept going, forty-three yards for a touchdown. That was the game.
+
+The second came five years later, and it was a moment in history. Washington's quarterback that day was Doug Williams, the same man who'd taken the young Tampa Bay Buccaneers to their first conference championship years before. Williams became the first Black quarterback ever to start a Super Bowl. And after falling behind early, he threw four touchdown passes in a single quarter, and Washington won going away. He was named the game's Most Valuable Player.
+
+Washington had some players who seemed to last forever, too. A cornerback named Darrell Green, who was one of the fastest men in all of football, played twenty seasons for Washington, every single one of them in burgundy and gold.
 
 In nineteen ninety-seven, the team moved out of the city, to a new stadium in Landover, Maryland. And in twenty twenty, after years of protest and debate, they dropped the name they'd carried since nineteen thirty-three. For two seasons, they were simply called the Washington Football Team. Then in twenty twenty-two, they became the Washington Commanders.
 
@@ -232,13 +298,23 @@ After the war, the Eagles got very good. They had a strong, fast running back na
 
 And then in nineteen sixty, they won it again. That team had a center and linebacker named Chuck Bednarik, who people called Concrete Charlie, because he worked selling concrete in the off-season. Bednarik played both offense and defense, the whole game, the last of the sixty-minute men. That nineteen sixty championship game was played against Vince Lombardi's Green Bay Packers, and it turned out to be the only playoff game Lombardi ever lost.
 
+The game ended with Bednarik tackling the Packers' great fullback, Jim Taylor, just short of the goal line as the clock ran out. Bednarik stayed on top of him, holding him down, until the last second ticked away. And then, the way the story is told, he looked down and said, you can get up now, this game's over.
+
 [art t07c: Veterans Stadium in Philadelphia in the late 1970s, a big round concrete bowl stadium on a winter evening, its stands packed with a loud crowd in kelly green, players on a worn artificial turf field under bright lights]
 
 The Eagles moved around Philadelphia over the years. From old Shibe Park, to the University of Pennsylvania's Franklin Field, to a big round concrete stadium called the Vet, and then in two thousand and three, to Lincoln Financial Field, where they play now.
 
 And their fans became famous. Philadelphia fans are passionate, loyal, honest, and very, very loud. There's an old story from nineteen sixty-eight, at a cold, disappointing game at the end of a bad season, when a fellow dressed as Santa Claus walked across the field at halftime, and the crowd pelted him with snowballs. They've never been allowed to forget it. But anyone who has been to an Eagles game knows they would do anything for their team.
 
+In the late eighties, the Eagles had one of the most feared defensive players who ever lived, a big, powerful defensive end named Reggie White. He was also an ordained minister, so people called him the Minister of Defense. He played eight seasons in Philadelphia before he went to Green Bay, and in all those years, quarterbacks across the league dreaded the sight of number ninety-two coming at them.
+
 The Eagles went to the Super Bowl in the nineteen eighty season, and again in the two thousand and four season, and lost both times. And for a long while it seemed like the city might never see that trophy. Then in February of two thousand and eighteen, with a backup quarterback named Nick Foles and a trick play called the Philly Special, they finally won it. They won it again in February of twenty twenty-five, beating the Kansas City Chiefs.
+
+The Philly Special was a play almost nobody would have the nerve to call in the Super Bowl. Just before halftime, on fourth down near the goal line, the ball was snapped to the running back, who tossed it to a tight end, who threw it to Nick Foles, the quarterback, wide open in the end zone. Foles caught it. He was the first quarterback ever to catch a touchdown pass in a Super Bowl. And after the game, the people of Philadelphia climbed light poles all over the city to celebrate.
+
+[art t07e: a loud, joyful crowd in an old round concrete stadium in Philadelphia in 1980, fans in kelly green on their feet, snow piled at the edges of the field, a running back in green and white breaking free on a long touchdown run]
+
+The first of those teams was coached by Dick Vermeil, a small, emotional man who worked such long hours he sometimes slept at the stadium. Years later, he'd go on to win a Super Bowl of his own with the Saint Louis Rams. And the second came in the long, steady years of Andy Reid, who coached the Eagles for fourteen seasons. His teams went to the conference championship game five times, with a quarterback named Donovan McNabb and a fierce, beloved safety named Brian Dawkins. They just couldn't quite win it all. Andy Reid would win his Super Bowls later, in Kansas City.
 
 [art t07d: Lincoln Financial Field in Philadelphia on a crisp autumn afternoon, a modern stadium with sweeping silver roof canopies like wings, a sea of kelly and midnight green in the stands, the city skyline in the distance]
 
@@ -268,9 +344,21 @@ In the nineteen seventy-two playoffs came one of the most famous plays in the hi
 
 That was the beginning. The Steelers won four Super Bowls in six years. And in nineteen seventy-five, their radio announcer, a high-voiced, funny man named Myron Cope, told fans to bring yellow dish towels to the playoff game and wave them. He called it the Terrible Towel. Now you'll see them at every Steelers game, and in Steelers bars all over the world.
 
+Years later, Myron Cope gave all the rights to the Terrible Towel to a school near Pittsburgh for people with disabilities, where his own son lived. Every towel sold since has helped pay for the school's work. Millions of dollars, all from waving a yellow towel.
+
+[art t08e: a 1970s Steelers practice field on a grey autumn day in Pittsburgh, a huge defensive line in black jerseys crouched and ready, a tall, fierce-looking defensive tackle at the center of them, steam rising from their breath, a quiet coach watching from behind]
+
+Those teams were built on a defense that people called the Steel Curtain. In the middle of it was a huge, fierce, but actually quite gentle defensive tackle named Joe Greene, who people called Mean Joe Greene, mostly because of his college team, the Mean Green. Behind him were linebackers like Jack Lambert, who'd lost his front teeth and played with a ferocious, gap-toothed snarl, and Jack Ham, who always seemed to be exactly where the ball was going.
+
+And in the draft of nineteen seventy-four, Chuck Noll and his scouts did something no team has ever matched. In that single draft, they picked four players who all ended up in the Hall of Fame. Two receivers, Lynn Swann and John Stallworth. The linebacker Jack Lambert. And a center named Mike Webster. With a strong-armed quarterback from Louisiana named Terry Bradshaw, and Franco Harris running the ball, those Steelers were as good as any team that's ever played.
+
 [art t08d: Pittsburgh's modern riverside football stadium on a golden autumn evening, its open end looking out over the river toward the city skyline and its bridges, a crowd in black and gold waving yellow towels in the stands]
 
 After Noll came Bill Cowher, a jut-jawed coach from just outside Pittsburgh, who won the Super Bowl in the two thousand and five season. Then came Mike Tomlin, who won another one in his second season. And here's something that's never happened anywhere else. From nineteen sixty-nine until twenty twenty-six, the Steelers had only three head coaches. Noll, Cowher, and Tomlin. And Mike Tomlin, in nineteen seasons, never had a losing season. Not one. He stepped down in January of twenty twenty-six.
+
+That one came in February of two thousand and nine, against the Arizona Cardinals, and it was won on one of the great catches in Super Bowl history. With less than a minute left, a receiver named Santonio Holmes stretched up high in the corner of the end zone, caught the pass, and got the tips of both his toes down on the grass before falling out of bounds.
+
+That Super Bowl was played in Detroit. And it was the hometown of the Steelers' big, beloved running back Jerome Bettis, who people called the Bus. Bettis had decided it would be his last season, and he got to finish his career by winning a championship in the city where he grew up.
 
 The Rooney family still runs the team, now in its third generation. Art Rooney's son Dan helped create a rule in two thousand and three that every team must interview minority candidates for head coaching jobs. It's called the Rooney Rule.
 
@@ -302,8 +390,18 @@ They won the championship again in nineteen fifty-one, on a long touchdown pass 
 
 In nineteen eighty, the Rams moved down the freeway to Anaheim, to the stadium where the baseball Angels played. And in nineteen ninety-five, they left California altogether, for Saint Louis. In Saint Louis, they had a quarterback named Kurt Warner and an offense that people called the Greatest Show on Turf, and in the nineteen ninety-nine season they won the Super Bowl.
 
+[art t09e: a domed stadium in Atlanta in January 2000, a defender in blue and gold wrapping up a receiver in light blue and red at the one-yard line as the final second ticks away, the receiver stretching the ball toward the goal line, a stunned crowd]
+
+That Super Bowl ended with one of the most famous plays ever made on defense. The Rams were ahead by seven, and the Tennessee Titans had the ball on the last play of the game. Their receiver, Kevin Dyson, caught a pass and stretched for the goal line, and the Rams' linebacker Mike Jones grabbed him and pulled him down, one yard short. They call it The Tackle.
+
+Kurt Warner's story was the kind people love. He hadn't been drafted out of college. He'd played arena football, indoors, and for a while he worked stocking shelves at a grocery store in Iowa, at night, for five dollars and fifty cents an hour. Then he got his chance in Saint Louis when the starting quarterback got hurt, and in that one season he went from nobody to the league's Most Valuable Player and the Super Bowl champion. A few years later, as you'll remember, he'd take the Arizona Cardinals to a Super Bowl too.
+
+The Rams had another record from their Los Angeles years that still stands today. In nineteen eighty-four, a tall, smooth running back with goggles named Eric Dickerson ran for two thousand one hundred and five yards. Nobody in history has ever run for more in a single season.
+
 [art t09d: SoFi Stadium in Inglewood, Los Angeles, at sunset, its huge sweeping translucent roof glowing gold and white like a giant canopy, palm trees and a calm lake beside it, planes passing high above on their way to the airport]
 
 But Los Angeles never stopped missing them. And in twenty sixteen, after twenty-one years away, the Rams came home. They played in the old Coliseum again for a few seasons while their new stadium was being built, a stunning place called SoFi Stadium, in Inglewood, with a giant clear roof like a sail.
 
 And in February of twenty twenty-two, the Rams won the Super Bowl in that very stadium, in their own home, with a young coach named Sean McVay. Cleveland, Los Angeles, Anaheim, Saint Louis, and Los Angeles again. They've been all over. But they've won championships in three different cities along the way.
+
+That team had a quarterback named Matthew Stafford, who'd spent twelve seasons with the Detroit Lions before the Rams traded for him, a receiver named Cooper Kupp who seemed to catch everything, and a defensive tackle named Aaron Donald, one of the most dominant defensive players the game has ever seen. In the last minutes of the Super Bowl, it was Donald who made the final big play, pressuring the Cincinnati quarterback into an incomplete pass, and the Rams were champions.
