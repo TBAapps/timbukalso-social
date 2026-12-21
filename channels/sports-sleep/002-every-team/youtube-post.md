@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 002 posting sheet: The Story of Every NFL Team
 
-Video file: "The Story of Every NFL Team - Sports Stories for Sleep.mp4" (3:06:55). No captions.
+Video file: "The Story of Every NFL Team - Sports Stories for Sleep.mp4" (3:06:39). No captions.
 Thumbnail: Nick picks A (hillside of stadiums) or B (helmet shelf), both on his Desktop.
 Nick posts it himself.
 
