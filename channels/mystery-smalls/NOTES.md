@@ -1593,3 +1593,8 @@ Nick: "Ok good, go ahead and insert all changes and review and rewrite the rest 
 Done: script.md DRAFT 5, 9,265 words, about 58 minutes (draft 4c kept as script-draft4c.md). His four notes are in. Review against style rules 16 and 17 changed: clock order for Tuesday night's calls and texts; the Missouri visit before the press conference; Jonah's letter before the second autopsy (new section 7B); the handwriting point moved to the trial; the years 2019 to 2026 in order; stalling constructions removed; dates said plainly. No facts added.
 Still his to rule on: the shirt sentence (in), the three things left out. Top-of-script planning notes still need tidying before lock.
 Next: he keeps reading; then narration.
+
+### Dec 22, 5:10 to 5:12 pm: Rebecca's marriage
+Nick: "Did Rebecca start dating him even while she was married? When did she separate crime Neil?" then "Ok that all is good to add, I just know people will say \"wait, so was she cheating on Neil or were they separated and the divorce took a long time?\""
+Found: married Neil Nalepa in 2002 (met at a Bible college in Austria in her late teens); began dating Jonah about two years before her death by one account, 2008 by another, while still legally married; divorce final February 2011. NO source gives the date they separated. Neil told the Union-Tribune he would not believe she took her own life: "It's out of character."
+In the script (reading note 5): the marriage and the overlap, with a plain sentence that the record does not say when they separated, which answers the viewer's question honestly; "about three years" changed to "two or three years"; Neil's doubt added after Mary's in section 7. How she and Jonah met is left out (sources disagree: at her job, or through friends).
