@@ -1556,3 +1556,7 @@ Open: the last line of the cold open. He wants an ending that leaves viewers cur
 ### Dec 21, 11:02 pm: cold open last line
 Nick: "oh! can we say something like 7 years later, the case is going to get another deep review and a jury of 12 people is about to give their thoughts on what actually happened in that room on that morning?"
 Done. The cold open now ends by holding the jury's answer back; the courtroom scene after the shoutout picks it up and cuts at "and". Changed one word ("their answer" for "their thoughts"), flagged to him.
+
+### Dec 21, 11:04 pm: cold open approved
+Nick: "ok that looks good"
+The cold open (his, with the approved fixes and the new last line) is APPROVED. Do not change it. Next: his notes on the rest of script.md (from the shoutout on), then narration.
