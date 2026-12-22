@@ -57,6 +57,18 @@ sentence to sentence."
     he works out from it, how it lands on him, each sentence handing on to the next.
 15. This holds in every point of view. A stand-back documentary passage still has to sound like somebody telling it.
 
+16. Nick's fix, Dec 22: mine was "there were three people inside that big house, and they were Rebecca, Xena and Max."
+    His: "there were only three people inside that big house, Rebecca, Xena and Max." Why his is better: (a) "only" tells the
+    listener why the number matters (a big house, almost nobody in it, almost nobody to see what happens next), so the
+    sentence carries intrigue instead of just counting; (b) the names follow straight on, the way a person says it out loud,
+    where "and they were" is a writer's device that stalls for effect. Rule: one plain word that says why a fact matters
+    beats a dramatic construction; never stall before a list of names or things.
+17. Nick, Dec 22, on a background paragraph: "feels rushed or short ... like you have written it to where it's supposed to
+    leave people confused about what and why and when". The fault: three different times packed into one sentence out of
+    order ("for years ... but by that summer ... and the December before"), and the reason given before the facts that
+    explain it. Rule: background goes in the order it happened, one point in time per sentence, with the month and year said
+    plainly, and the cause before the effect. Give it the room it needs; compressing background reads as hiding something.
+
 ## See also
 PLAYBOOK.md (Dec 20 2026): case gate, title and thumbnail rules, the first 60 seconds, segment structure, the two-reveal rule.
 STORYCRAFT.md (Dec 20 2026): two threads, but/therefore, the question ledger, the next-sentence test, sentence rules.

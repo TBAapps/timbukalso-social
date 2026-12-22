@@ -1582,3 +1582,8 @@ Nick: "To end th channel shoutout section also add something like \"…. And giv
 1. Shoutout ends "...an ordinary Monday morning at the mansion, and give you a bit of background on the house." APPLIED.
 2. Divorce: "final in February of 2011, just five months before any of this happened." APPLIED. (Year of the marriage itself not sourced; left out.)
 More notes expected. Apply each as it comes, send one fresh reading copy when he is done.
+
+### Dec 22, 4:48 pm: reading notes 3 and 4
+Nick: "This whole paragraph feels rushed or short. And it's like you have written it to where it's supposed to leave people confused about what and why and when and everything" (the eye clinic / gave up her job paragraph). "Also in the next paragraph after that one, you need to change it to say \"…few blocks away, there were only three people inside that big house, Rebecca, Xena and Max.\" And please analyze and understand why I'm making that change and why it's so much better than what you had"
+3. Paragraph rewritten in time order: the clinic, dating about three years before, her part in Max's life, then December 2010 leaving the job and Mary's reason. APPLIED.
+4. His sentence in word for word. APPLIED. Analysis written into STYLE.md as rules 16 and 17.
