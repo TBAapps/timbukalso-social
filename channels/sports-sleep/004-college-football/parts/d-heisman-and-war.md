@@ -82,7 +82,7 @@ Of course, Vince Lombardi went on to coach the Green Bay Packers, and won the fi
 
 ## Old Ninety-Eight
 
-[art t28a: Memorial Stadium in Berkeley, California, on a sunny late-September afternoon in 1940, the stadium set into the green hills above the bay, the stands full, seen from the stands near the sideline: a halfback in a dark blue jersey and plain leather helmet racing down the sideline toward the end zone with the ball, and a man in a suit and hat who has jumped out of the stands chasing after him across the grass]
+[art t28a: Memorial Stadium in Berkeley, California, on a sunny afternoon in 1940, the stands full and green hills beyond, a halfback in a dark blue jersey and plain leather helmet running with the ball in the middle of the field toward the far end zone, alone in the open, and a single man in a dark suit and hat who has run out from the stands chasing him across the grass from the side, players in gold and blue far behind. The camera is behind the play looking straight down the length of the field toward the far end zone and its goal posts, so the white yard lines run straight across the picture from left to right, and the players move away from us toward the far end zone.]
 
 The last great star before the war was a tall, powerful halfback from Michigan named Tom Harmon. He wore number ninety-eight. He could run, and pass, and punt, and kick, and he played defense, too.
 
@@ -118,7 +118,7 @@ One was Doc Blanchard, a big, powerful fullback from South Carolina, who ran str
 
 A New York newspaper writer gave them nicknames. Blanchard was Mr. Inside. Davis was Mr. Outside.
 
-[art t30b: a football game on a crisp, sunny autumn afternoon at West Point in the 1940s, seen from high in the stands, the Army team in black jerseys and gold helmets on offense against a team in white: the Army fullback bursting straight up the middle through the line, and another Army back far out to the side sweeping around the end, cadets in gray filling the stands]
+[art t30b: the end of a football game on a crisp, sunny autumn afternoon at West Point in the 1940s, two Army players in black jerseys and gold leather helmets, one big and broad, one small and slim, walking side by side off the field toward the tunnel, helmets in hand, seen from behind, cadets in gray uniforms standing and cheering in the stands, gray stone buildings and autumn hills beyond]
 
 With Mr. Inside and Mr. Outside, Army didn't lose a single game for three straight years. They won the national championship in nineteen forty-four, and again in nineteen forty-five. That year, they beat Notre Dame forty-eight to nothing. Blanchard won the Heisman Trophy in nineteen forty-five. Davis won it in nineteen forty-six.
 

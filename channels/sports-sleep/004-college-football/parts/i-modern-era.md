@@ -68,7 +68,7 @@ The very first playoff season had a perfect story.
 
 Ohio State, coached by Urban Meyer, had lost its starting quarterback to an injury before the season even began. Then, late in the season, it lost its backup quarterback too, with a broken ankle. That left a big, strong, little-known third-string quarterback named Cardale Jones. He'd never started a college game.
 
-[art t83b: a huge modern domed stadium with a giant video screen hanging over the field, the stands packed, seen from the stands: a tall, powerful quarterback in a scarlet jersey and silver helmet dropping back to throw a long pass, his linemen in scarlet blocking defenders in green and yellow in front of him]
+[art t83b: a huge modern domed stadium with a giant video screen hanging over the middle of the field and the stands packed, seen from high in the stands behind the offense, looking straight down the length of the field toward the far end zone and its goal posts, the white yard lines running straight across the picture from left to right. In the middle of the field a quarterback in a scarlet jersey and silver helmet stands with his back to us a few steps behind his linemen, arm cocked to throw; his scarlet linemen form a pocket in front of him, blocking defenders in green and yellow who face us. No other players on the field.]
 
 In his very first start, Jones led Ohio State to a fifty-nine to nothing win in the Big Ten championship game. They snuck into the playoff as the number four seed. Then they beat number one Alabama in the semifinal, in the Sugar Bowl. And in the first College Football Playoff championship game, in January of two thousand fifteen, in Arlington, Texas, they beat Oregon and its Heisman Trophy quarterback, Marcus Mariota, forty-two to twenty.
 

@@ -156,7 +156,7 @@ Woody Hayes had died back in nineteen eighty-seven. And now, almost twenty years
 
 ## The Statue of Liberty
 
-[art t77a: the brand new stadium in Glendale, Arizona, on New Year's night in 2007, its silver roof closed, the stands packed with fans in crimson and cream and in blue and orange, seen from the sideline: two teams lined up facing each other across the ball, all of the smaller players in white jerseys with blue and orange trim together on one side, all of the bigger players in crimson together on the other side, eleven on each side]
+[art t77a: the brand new stadium in Glendale, Arizona, on New Year's night in 2007, its silver roof closed and the stands packed with fans in crimson and cream and in blue and orange. The small Boise State offense in white jerseys with blue and orange trim is lined up in the foreground with its back to us, the quarterback in the shotgun, and the bigger Oklahoma defense in crimson is lined up facing us across the ball, every Oklahoma player on the far side of the ball and every Boise State player on the near side. The camera is behind the play looking straight down the length of the field toward the far end zone and its goal posts, so the white yard lines run straight across the picture from left to right, and the players move away from us toward the far end zone.]
 
 One year later, on New Year's Day, two thousand seven, came a game that showed the little schools could play too.
 
@@ -164,7 +164,7 @@ Boise State was a small school in Idaho, in a smaller conference. They were famo
 
 And Boise State led most of the game. But Oklahoma came storming back, and with a minute to go, Oklahoma scored, and returned an interception for another touchdown, and led, thirty-five to twenty-eight.
 
-[art t77b: a wide view from the stands of a trick play near midfield under the lights: a receiver in a white jersey, just after catching a short pass, tossing the ball sideways to a teammate in white racing past him at full speed, while the defenders in crimson all close in on the receiver who no longer has the ball, open field ahead of the runner]
+[art t77b: a football stadium at night under bright lights, a runner in a white jersey sprinting straight down the middle of the field toward the far end zone with the ball, open grass ahead of him, defenders in crimson diving and falling behind him, a teammate in white with his arms raised behind them, the crowd rising. The camera is behind the play looking straight down the length of the field toward the far end zone and its goal posts, so the white yard lines run straight across the picture from left to right, and the players move away from us toward the far end zone.]
 
 Boise State had the ball at midfield, fourth down and eighteen yards to go, with eighteen seconds left. And they ran a trick play. The quarterback threw a short pass to a receiver, who caught it, and, as the Oklahoma defenders closed in on him, pitched it sideways to a teammate running past him at full speed. The teammate ran all the way to the end zone. Touchdown. Overtime.
 
