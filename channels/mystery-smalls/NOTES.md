@@ -1490,3 +1490,13 @@ Nick: "ok images are here C:\Users\nickn\Desktop\Twistories\Spreckels Mansion Ph
 He gave read access to that folder. 15 files copied to 004-mansion/photos/ with clear names; map and placements in photos/README.md. All checked enlarged.
 Two flags: the courtyard diagrams (11, 14) contain a small drawn figure of her on the ground, so they are cropped or left out; photo 03 shows the rope hanging from the balcony, so it is used once and briefly or cropped.
 Next: Nick's script notes; his thumbnail (photo 01 is the candidate).
+
+### Dec 21, 7:15 to 7:16 pm: titles and thumbnail options for video 4
+Nick: "ok whats the title and thumbnail?" then "hahaha I dont remember saying i'd make the thmbnail. please create a few thumbnails in our new style"
+(My note that he would make the thumbnail came from his 5:24 pm line "I'll work on a thumbnail". Thumbnail is back with me.)
+Titles for the test: "The Spreckels Mansion Case: Police Said No Crime. A Jury Disagreed." and "Everything You Can Know About The Rebecca Zahau Spreckels Mansion Case".
+Three options built on cork from the sheriff's photos (builder: /home/claude/repack/v4.py, to be copied into thumbnail-tools once he picks; mock-ups sent in chat, not saved in the repo):
+A "POLICE SAID NO CRIME" + red "A JURY DISAGREED", front aerial of the house circled, Charles right.
+B "WHO WROTE THIS?" door photo left, the door's wording on a white note, red "PAINTED ON HER DOOR", Charles right.
+C "CASE CLOSED?" house photo with the door photo overlapping, "2011: NO CRIME" / "2018: JURY DISAGREES", Charles left.
+Waiting for his pick; then cork and paper finals.
