@@ -82,7 +82,7 @@ And seven years later, this case is going to get another deep review, and a jury
 
 But before we get to the rest of the story, welcome to Twistories. My name is Charles, and I'm the guy behind the channel. This is the very best channel for stories of true crime, mysteries and strange disappearances, told with all of the twists and turns. If that is your kind of story, like, subscribe and hit that bell so you don't miss the next one.
 
-Now, let's get back to it. To make sense of what Officer Langlais found in that bedroom, we need to go back two days, to an ordinary Monday morning at the mansion.
+Now, let's get back to it. To make sense of what Officer Langlais found in that bedroom, we need to go back two days, to an ordinary Monday morning at the mansion, and give you a bit of background on the house.
 
 ## 3. MONDAY
 
@@ -102,7 +102,7 @@ The man who bought it in March of 2007, for twelve and three quarter million dol
 
 So in the summer of 2011, a little more than a hundred years after it was built, the old Spreckels beach house had a new family in it. Jonah was staying there that July with his six-year-old son, Max, and with his girlfriend, Rebecca.
 
-Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final a few months earlier, in February.
+Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final in February of 2011, just five months before any of this happened.
 
 For years Rebecca had worked as a technician in an eye clinic, but by that summer she had been with Jonah for about three years, and the December before she had given up her job. Her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to his soccer games, and when it was time for breakfast, Rebecca was the one he wanted making it.
 

@@ -1576,3 +1576,9 @@ Done (script draft 4b): section 2A removed. Order is now cold open, shoutout, Mo
 Nick: "I think we have a missed opportunity to give even more back story on the mansion. We only have a very small amount but we could double or triple the amount while still being interesting if there is more to know"
 Done (script draft 4c): the mansion history went from about 60 words to about 430. New facts, all sourced (T30): Spreckels controlled Coronado, owned the Hotel del Coronado, the streetcars and two newspapers; moved after the 1906 earthquake; three oceanfront lots, nearly half an acre; Harrison Albright; Italian Renaissance style; steel-reinforced concrete; finished 1908; wedding present to Claus and Ellis in 1910; guest house added by Claus; Ellis there until 1967; out of the family 1970; sold 1986 under $1.7 million; listed 2005 at $16.9 million; Jonah Shacknai March 2007, $12.75 million, 27 rooms; historic status. Section 15 adds what became of it: sold within months for a reported $9 million, remodeled, on and off the market six times, up to $17.9 million.
 Left out: the 2008 fight over a facade remodel (the preservation group's page does not name the owner).
+
+### Dec 22, 4:41 pm: Nick's reading notes on draft 4c (running list; he is still reading)
+Nick: "To end th channel shoutout section also add something like \"…. And give you a bit of background on the house.\" For Rebecca's divorce, explain what february. The one right after getting married in the one right before this all happened? Hold these notes as I read more now"
+1. Shoutout ends "...an ordinary Monday morning at the mansion, and give you a bit of background on the house." APPLIED.
+2. Divorce: "final in February of 2011, just five months before any of this happened." APPLIED. (Year of the marriage itself not sourced; left out.)
+More notes expected. Apply each as it comes, send one fresh reading copy when he is done.
