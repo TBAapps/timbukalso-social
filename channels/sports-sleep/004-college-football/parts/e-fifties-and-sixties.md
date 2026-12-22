@@ -8,7 +8,7 @@ On the Saturday after Thanksgiving, nineteen fifty, Michigan went to Columbus to
 
 The snow came down sideways. The wind howled. The temperature was down around ten degrees. The field was covered in snow, so deep that you couldn't see the yard lines, and at times, you couldn't even see the goal posts. Neither coach really wanted to play. But the game went ahead anyway. And somehow, tens of thousands of people still came out to watch.
 
-[art t32a: two football teams lined up in deep snow in a blizzard, one in scarlet and one in dark blue, both caked white with snow, a punter in the backfield kicking the ball high into the swirling snow, the crowd behind almost hidden by the storm]
+[art t32a: a football game in a howling blizzard, the field buried in deep snow, seen from the side: a lone punter in scarlet standing deep in his own backfield kicking the ball high into the swirling snow, his scarlet teammates blocking in a line in front of him, the team in dark blue rushing toward him from the far side of the line, all the players caked white with snow, the crowd behind almost hidden by the storm]
 
 It wasn't really football. Nobody could hold onto the ball, or throw it, or run with it. So both teams decided that the best thing to do was just to punt, and hope the other team fumbled. Sometimes they punted on first down.
 

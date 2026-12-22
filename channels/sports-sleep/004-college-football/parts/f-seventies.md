@@ -46,7 +46,7 @@ Texas was ranked number one. Arkansas was number two. Both were undefeated. They
 
 And the President of the United States, Richard Nixon, decided to come and watch. His big airplane couldn't land at the little airport in Fayetteville. So he flew to Fort Smith, about sixty miles away, and then took a helicopter, which landed on a practice field right beside the stadium. He'd said beforehand that he'd present a plaque to the winner, as the national champion.
 
-[art t43b: a cold, gray football game in Fayetteville in December 1969, a team in cardinal red leading on the scoreboard, a team in white jerseys and burnt orange trimmed helmets lining up on offense, the packed stands full of fans in red coats and hats]
+[art t43b: a cold, gray football game in Fayetteville, Arkansas, in December 1969, seen from the sideline: two teams lined up facing each other across the ball at the line of scrimmage, all of the players in cardinal red together on one side of the ball on defense, all of the players in white jerseys with burnt orange trim together on the other side on offense, eleven on each side, the packed stands full of fans in red coats and hats, wooded hills beyond]
 
 For three quarters, Arkansas was the better team. They led, fourteen to nothing. Texas kept fumbling and making mistakes.
 
@@ -236,7 +236,7 @@ That year, Pitt didn't lose a game. Dorsett won the Heisman Trophy. And on New Y
 
 ## The Bear's last years
 
-[art t52a: the Louisiana Superdome in New Orleans on New Year's night in 1979, the huge dome glowing, a football game inside, a team in white jerseys stacked up at the goal line against a wall of defenders in crimson, the crowd standing and roaring]
+[art t52a: the Louisiana Superdome in New Orleans on New Year's night in 1979, seen from the end zone stands: a goal line stand at the one-yard line, eleven players in white jerseys on offense driving into eleven defenders in crimson, the two lines crashing together and the ball carrier stopped short of the goal line, the crowd standing and roaring under the huge dome]
 
 Meanwhile, Bear Bryant just kept winning.
 
