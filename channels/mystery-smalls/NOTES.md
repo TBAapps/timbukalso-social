@@ -1484,3 +1484,9 @@ NOT to use (2018 album, not opened on purpose): "forehead", "hands back knife", 
 Her picture: scene photos of her are out (graphic, age restriction, our care rule). A normal portrait of her alive is allowed by our rules (the rule is against drawing a victim realistically); the sheriff's album has the headshot the department released. Nick saves any photo of a person himself.
 Primary documents on that page that clear open checks: Jonah Shacknai's Sept 20 2011 request (doc 422), the Attorney General's decision (doc 416), sheriff's Sept 22 2011 statement (doc 440), the Nov 15 2011 response (doc 436). To read before recording.
 The workspace cannot download from sdsheriff.gov (blocked); the browser can view it.
+
+### Dec 21, 7:02 to 7:12 pm: Nick saved the sheriff's photos
+Nick: "ok images are here C:\Users\nickn\Desktop\Twistories\Spreckels Mansion Photos"
+He gave read access to that folder. 15 files copied to 004-mansion/photos/ with clear names; map and placements in photos/README.md. All checked enlarged.
+Two flags: the courtyard diagrams (11, 14) contain a small drawn figure of her on the ground, so they are cropped or left out; photo 03 shows the rope hanging from the balcony, so it is used once and briefly or cropped.
+Next: Nick's script notes; his thumbnail (photo 01 is the candidate).
