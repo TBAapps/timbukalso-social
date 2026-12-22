@@ -1505,3 +1505,10 @@ Waiting for his pick; then cork and paper finals.
 Nick: "do you want the image of the door with the writing? its in the sheriff images. I kind of think maybe C is the best option but something other than \"Case Closed?\"" then "ok its in the folder now. hmmm maybe we just put \"SOLVED?\" in the upper left corner?"
 Done: door-with-writing photo saved as photos/16-bedroom-door-writing.jpg. Option C rebuilt with the real door (large, left of centre), the mansion on the right, "2011: NO CRIME" and "2018: JURY DISAGREES", Charles bottom left, headline "SOLVED?" upper left. Cork and paper built, plus a "WHO WROTE THIS?" headline pair for comparison. Builders: thumbnail-tools/v4.py and v4c.py. Mock-ups sent in chat.
 Waiting: his pick of headline and finish.
+
+### Dec 21, 7:26 pm: video 4 thumbnail chosen
+Nick: "I'll do A/B testing with the solved version both cork and paper"
+Decision: thumbnail = "SOLVED?" with the door photo and the mansion, tested cork against paper. Finals saved as 004-mansion/thumbnails/thumb-solved-door-cork-1920x1080.jpg and thumb-solved-door-paper-1920x1080.jpg (both under YouTube's 2 MB limit).
+Rule 1 follow-up for the script: the thumbnail shows the door and asks "SOLVED?", so the first 30 seconds must show the door or the message as well as the two answers. The cold open is the courtroom; add the door in the opening pictures or lines when revising after his notes.
+Still to confirm: that photo 16 is the real door and not the sheriff's recreation. Description credit: "Scene photographs: San Diego County Sheriff's Office."
+Next: Nick's script notes.
