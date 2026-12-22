@@ -1,7 +1,7 @@
 # Sports Stories for Sleep 003: Tom Brady (with the Patriots dynasty)
 
-Draft 1 for Nick's review. About 19,426 spoken words, which is roughly 2 hours 15 minutes at the voice pace of video 002. 117 drawings.
-Brady's whole life, start to finish, with the Patriots dynasty woven in: the team's history before him, Belichick's story, Kraft, the teammates, Boston's run of championships, and the Patriots after he left.
+Draft 2 for Nick's review. About 21,795 spoken words, which is roughly 2 hours 31 minutes at the voice pace of video 002. 126 drawings.
+Changes from draft 1: Michigan expanded (first college pass, the 1998 season and Citrus Bowl, the Michigan State game, Indiana and the Penn State comeback). The exit from New England is now told in full (Guerrero's sideline ban, the 2019 contract and house sale, the Hulu ad, the night at Kraft's house). Tampa expanded (why Tampa over the Chargers, Godwin's number, Jeter's house, the first-game loss, the torn MCL, the Dolphins investigation, the last game). New side stories: State of the Union, SNL, the Brady Rule, Gronk denting the trophy, Moss leaving, the combine photo joke, 80 for Brady.
 Same fireplace intro and "Back by the fire" ending as 002. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Names are spelled normally here; respellings for the voice are in pronounce.json.
 
@@ -117,13 +117,21 @@ When Tom Brady got to Ann Arbor in the summer of nineteen ninety-five, he found 
 
 Michigan had a lot of quarterbacks. By his own count, he was seventh on the depth chart. Seventh. In practice, the coaches had to divide the throws between all of them, and the seventh quarterback didn't get many. Some days, he'd stand at the back of the line for most of practice, waiting for a turn that barely came.
 
-He didn't play at all his first year. He was what's called a redshirt, which means he practiced with the team, but sat out the games, so he'd have an extra year to play later on. The next two seasons, he was a backup, behind a quarterback named Brian Griese, the son of the old Miami Dolphins quarterback Bob Griese. In nineteen ninety-seven, Michigan went undefeated, won the Rose Bowl, and shared the national championship. It was a wonderful team. And Tom Brady watched almost all of it from the sideline.
+He didn't play at all his first year. He was what's called a redshirt, which means he practiced with the team, but sat out the games, so he'd have an extra year to play later on.
+
+His first real moment in a college game came in September of his second year, against UCLA, in front of more than a hundred thousand people at the Big House. Michigan was so far ahead, thirty-five to three, that the coaches sent the backups in to finish the game. And Tom Brady, on the very first pass he ever threw in college, threw it right to a UCLA linebacker, who caught it and ran the other way for a touchdown.
+
+Years later, he'd laugh about it. He called it one of the most embarrassing moments of his whole time in college. He said the ball hit the other guy right in the numbers.
+
+[art t05b: Michigan Stadium on a sunny September afternoon in 1996, the enormous bowl packed with fans in maize and blue, a defender in a light blue jersey racing down the sideline with an intercepted football, a young quarterback in a dark blue jersey trailing far behind]
+
+For the next two seasons, he was a backup, behind a quarterback named Brian Griese, the son of the old Miami Dolphins quarterback Bob Griese. In nineteen ninety-seven, Michigan went undefeated, won the Rose Bowl, and shared the national championship. It was a wonderful team. And Tom Brady watched almost all of it from the sideline.
 
 He was homesick. He missed his family, and the warm California sun, and he wasn't sure Michigan wanted him at all. At one point he went into the office of the head coach, Lloyd Carr, and told him he was thinking about transferring back home, to Cal, where they'd wanted him all along.
 
 Carr told him he was free to go if he wanted to. But he told him something else, too. He said that if Tom left, he might regret it for the rest of his life. He'd never find out whether he could have won the job at Michigan, against the best. Tom went home and thought about it. And he decided to stay.
 
-[art t05b: a small, warm office inside a college athletic building in the 1990s, a counselor in a cardigan sitting across a desk from a tall young college football player, a window with snow falling outside, bookshelves, a desk lamp]
+[art t05c: a small, warm office inside a college athletic building in the 1990s, a counselor in a cardigan sitting across a desk from a tall young college football player, a window with snow falling outside, bookshelves, a desk lamp]
 
 He also started meeting with a man named Greg Harden, who worked in the Michigan athletic department as a kind of counselor for the athletes. Harden didn't talk much about football with him. He talked about the way Tom was thinking. Tom was spending a lot of his energy worrying about the coaches, and the other quarterbacks, and the things he couldn't control. Harden helped him turn all of that around. Stop worrying about everybody else, Harden told him, and just be the very best version of yourself, every single day. When you get a chance, any chance, even two throws in a practice, treat it like it's the biggest moment of your life.
 
@@ -131,23 +139,49 @@ Brady said many years later that Greg Harden changed his life. That the way he t
 
 So he went back out to practice, and the next time he got two throws at the end of a drill, he treated them like the last two minutes of a championship game. And slowly, very slowly, he started moving up the line.
 
-[art t05c: Michigan Stadium on a cold November afternoon in 1998, the huge crowd in maize and blue, a quarterback in a dark blue jersey and winged helmet dropping back to pass, seen from high in the stands, long shadows across the field]
+[art t05d: Michigan Stadium on a cold November afternoon in 1998, the huge crowd in maize and blue, a quarterback in a dark blue jersey and winged helmet dropping back to pass, seen from high in the stands, long shadows across the field]
 
 In the fall of nineteen ninety-eight, when Brian Griese graduated and went off to the NFL, Tom Brady finally became the starting quarterback at Michigan. He was twenty-one years old.
 
 But even then, it wasn't simple. That same year, Michigan brought in a freshman quarterback named Drew Henson, who was one of the most famous high school athletes in the country. Henson was big, strong, and gifted at everything. He was also a star baseball player, and the New York Yankees had drafted him and wanted him badly. Michigan's coaches were afraid that if Henson didn't get to play football, he'd leave for baseball. And the fans loved him. Every time Brady threw an incomplete pass, you could hear some of the crowd in the Big House calling for Henson.
 
-Brady started every game that season anyway, and Michigan won ten games, including a New Year's Day bowl game against Arkansas.
+And that first season didn't start well. Michigan had just won the national championship, and they lost their first two games, to Notre Dame and to Syracuse. Every time something went wrong, more of the crowd wanted Henson.
+
+Brady kept starting. And Michigan won its next eight games in a row, and finished with a share of the Big Ten championship.
+
+[art t05e: the Citrus Bowl stadium in Orlando, Florida, on a warm, sunny New Year's Day in 1999, palm trees outside, the stands split between fans in maize and blue and fans in cardinal red, a quarterback in a dark blue jersey throwing over the middle]
+
+They finished that season on New Year's Day, in the Citrus Bowl, in Orlando, against Arkansas. After three quarters, it was tied. Then Arkansas scored to go ahead, thirty-one to twenty-four. And in the fourth quarter, Michigan scored three touchdowns. With about two and a half minutes left, Brady threw a twenty-one yard touchdown pass to a receiver named DiAllo Johnson, and Michigan took the lead for good. They won, forty-five to thirty-one.
+
+It was the first of a lot of fourth quarters like that.
 
 The next year, his senior year, it got even stranger. For the first seven games of the season, Lloyd Carr split the job between them. Brady would play the first quarter. Henson would play the second. And then, at halftime, Carr would decide which one of them would play the second half.
 
-It might have broken a lot of young quarterbacks. Brady just kept playing. He was named one of the team's captains that year, which he said later was one of the greatest honors of his life. And by the middle of the season, it was clear to everyone who the quarterback ought to be. Carr gave Brady the job for the rest of the year.
+It might have broken a lot of young quarterbacks. Brady just kept playing.
+
+[art t05f: Spartan Stadium in East Lansing, Michigan, on a cool October afternoon in 1999, the stands packed with fans in green and white, a quarterback in a dark blue jersey throwing from the pocket, the scoreboard at the far end, autumn trees around the stadium]
+
+The day it all came to a head was in October, at Michigan State, Michigan's in-state rivals. Brady played the first quarter. Henson played the second, and he got the second half too. But he struggled, and threw an interception, and Michigan fell way behind, by seventeen points in the fourth quarter.
+
+So Carr sent Brady back in. And Brady nearly won the game by himself. He led Michigan to twenty-one points in the fourth quarter, and Michigan threw for more yards that day than in any game in the school's history. They ran out of time, and lost, thirty-four to thirty-one. But everybody in the stadium had seen it.
+
+Then, two weeks later, Michigan lost again, at home to Illinois. And after that, the rotation was over. He was named one of the team's captains that year, which he said later was one of the greatest honors of his life. And by the middle of the season, it was clear to everyone who the quarterback ought to be. Carr gave Brady the job for the rest of the year.
 
 And then Brady did something that would become very familiar.
 
-[art t05d: the Orange Bowl game in Miami on New Year's night 2000, a warm humid stadium full of fans, palm trees beyond the stands, a quarterback in dark blue rolling out to his right and throwing, defenders in crimson chasing him, bright stadium lights]
+The very next week, at Indiana, Michigan let a seventeen-point lead slip away and fell behind in the fourth quarter. Brady brought them back and won it.
 
-In his last three games at Michigan, he beat Penn State, then Ohio State, and then, on New Year's Day of the year two thousand, he played Alabama in the Orange Bowl, in Miami.
+[art t05g: Beaver Stadium in State College, Pennsylvania, on a cold, gray November afternoon in 1999, the huge stands packed with fans in white and navy blue, bare trees and rolling hills beyond the stadium, a quarterback in a dark blue jersey scrambling away from a big defender]
+
+Two weeks after that, Michigan went to State College, Pennsylvania, to play Penn State, one of the best teams in the country, with a famous linebacker named LaVar Arrington. The Penn State defense knocked Brady around all afternoon. Midway through the fourth quarter, Michigan was behind, twenty-seven to seventeen.
+
+Then Brady took over. He led one touchdown drive and ran the ball in himself. And then, in the final minutes, he led another, and threw the winning touchdown pass. Michigan won, thirty-one to twenty-seven. People around Ann Arbor started calling him the Comeback Kid.
+
+The next week, he beat Ohio State.
+
+[art t05h: the Orange Bowl game in Miami on New Year's night 2000, a warm humid stadium full of fans, palm trees beyond the stands, a quarterback in dark blue rolling out to his right and throwing, defenders in crimson chasing him, bright stadium lights]
+
+And then, on New Year's Day of the year two thousand, in his very last game at Michigan, he played Alabama in the Orange Bowl, in Miami.
 
 Alabama jumped ahead by fourteen points. Michigan came back and tied it. Alabama jumped ahead by fourteen points again. And Michigan came back and tied it again, all on Brady's arm. The game went to overtime. And on the very first play of overtime, Brady faked a handoff, rolled out to his right, and threw a touchdown pass to his tight end.
 
@@ -165,7 +199,7 @@ The combine did not go well for Tom Brady.
 
 He ran the forty-yard dash in five point two eight seconds. For a quarterback, that's slow. Very slow. Over the years, it's become one of the slowest times ever recorded by a quarterback at the combine. His vertical jump was small. He didn't look especially strong.
 
-And there's a photograph from that day that people still pass around. Brady, standing in his gray shorts with no shirt on, looking pale and skinny and a little soft around the middle. Not at all the way people picture a professional football player. Years later, when he'd won all those championships, people would put that picture next to the ones of him holding up trophies, and laugh about it.
+And there's a photograph from that day that people still pass around. Brady, standing in his gray shorts with no shirt on, looking pale and skinny and a little soft around the middle. Not at all the way people picture a professional football player. Years later, when he'd won all those championships, people would put that picture next to the ones of him holding up trophies, and laugh about it. Brady learned to laugh about it too. Every year, when the combine came around, people would post that picture again, and he'd joke that it was his least favorite day of the year. He once even asked, half kidding, for the picture to be deleted from the internet.
 
 The scouting reports that spring weren't very kind, either. One of them said he had a poor build. Very skinny and narrow. It said he lacked mobility, and couldn't avoid the rush. It said he lacked a really strong arm. Some of the good things were there too. That he was smart, and poised, and tough, and a good leader. But most teams read that report and moved on.
 
@@ -401,7 +435,7 @@ Super Bowl Thirty-Six was played on the third of February, two thousand and two,
 
 Ankle healed, Tom Brady was back at quarterback. The question was whether it would matter.
 
-The Patriots were playing the Saint Lewis Rams. The Greatest Show on Turf. Kurt Warner, Marshall Faulk, Isaac Bruce, Torry Holt. The best, fastest, highest-scoring aw-fence in football. The Rams had beaten the Patriots earlier that season. And the people who set the betting lines in Las Vegas made the Rams fourteen-point favorites. Almost nobody gave New England a chance.
+The Patriots were playing the Saint Louis Rams. The Greatest Show on Turf. Kurt Warner, Marshall Faulk, Isaac Bruce, Torry Holt. The best, fastest, highest-scoring aw-fence in football. The Rams had beaten the Patriots earlier that season. And the people who set the betting lines in Las Vegas made the Rams fourteen-point favorites. Almost nobody gave New England a chance.
 
 [art t16b: a football team running out of a tunnel together onto the field of a domed stadium, dozens of players in navy blue jerseys and silver helmets coming out side by side as one group, confetti and fireworks, a huge crowd]
 
@@ -511,6 +545,8 @@ Two years before, in New Orleans, Brady had had a minute and twenty-one seconds 
 
 Tom Brady was named Most Valuable Player for the second time. He was twenty-six years old.
 
+By then, he was becoming famous far beyond football. A couple of weeks before that Super Bowl, he'd been invited to Washington, D.C., to sit with the First Lady, Laura Bush, in her box at the President's State of the Union speech. The White House said it was because he and his teammates had run a sports camp for local kids. And there he was on national television, the kid who'd been the seventh quarterback at Michigan, sitting in the balcony of the Capitol.
+
 ## Twenty-one
 
 [art t20a: a quiet autumn morning in Foxborough in 2004, the empty white bridge and the lighthouse at the end of Gillette Stadium glowing in low golden sunlight, a few fallen leaves blowing across a parking lot]
@@ -544,6 +580,8 @@ Their quiet, quick receiver, Deion Branch, caught eleven passes and was named th
 Three Super Bowls in four years. People started calling the Patriots a dynasty. And for the first time, people started to say something about Tom Brady out loud. That he might, someday, if he kept going like this, be one of the greatest quarterbacks who ever lived.
 
 He was only twenty-seven.
+
+That spring, he even hosted Saturday Night Live, in New York. He wasn't an actor, and he knew it, and he leaned into it. He sang a little in his opening monologue, about all his so-called talents. He played a man selling falafel in a made-up commercial. Years later, he admitted he'd been so nervous that night that he needed a little something to calm his nerves before he went on.
 
 ## The quarterback
 
@@ -691,6 +729,8 @@ The next season, on the first Sunday of September, two thousand and eight, in th
 
 Brady went down, and he didn't get up. He'd torn two ligaments in his knee. His season was over, before the first quarter was even finished.
 
+The Chiefs player had been knocked to the ground by a blocker, and then lunged forward at Brady's legs from the ground. At the time, that was legal. The next spring, the league changed the rules, so that a defender on the ground couldn't lunge at a quarterback's knees anymore. People called it the Brady Rule.
+
 It was the first time since that day in two thousand and one that the Patriots had played without him. His backup was a quarterback named Matt Cassel, who hadn't started a game since high school. Not college. High school. And Cassel played well, and the Patriots went eleven and five. But they just missed the playoffs.
 
 Brady had surgery that fall, and then an infection after the surgery that meant more operations. It was a long, hard, frustrating year for him. He was thirty-one years old. And some people wondered whether he'd ever be quite the same.
@@ -716,6 +756,8 @@ He was back.
 The years after Brady came back were good years. Very good years. But they were also years of coming close, and not quite getting there.
 
 In two thousand and ten, the Patriots drafted a big, joyful, fun-loving tight end from Arizona named Rob Gronkowski. Gronk, everybody called him. He was six foot six and well over two hundred and fifty pounds, he could catch anything, and he was almost impossible to tackle. And after every touchdown he'd spike the ball into the ground so hard it bounced up into the stands. He and Brady became close friends, and for the next decade, whenever the Patriots needed a play, Brady would usually look for Gronk.
+
+That same fall, the Patriots said goodbye to Randy Moss. Four games into the season, they traded him to Minnesota, where his career had started. It happened fast, the way things often did in New England. Belichick was always willing to move on from a player a little early rather than a little late. Years later, people would remember that, when it came time for Brady's own goodbye.
 
 That same season, two thousand and ten, Brady threw thirty-six touchdown passes and only four interceptions. The Patriots went fourteen and two. And Brady became the first player in the history of the league to be named Most Valuable Player unanimously. Every single voter picked him. His second MVP award.
 
@@ -991,31 +1033,83 @@ Then, midway through the fourth quarter, Brady threw a long pass to Gronk, who c
 
 Julian Edelman, with ten catches, was named Most Valuable Player. And Tom Brady, at forty-one, had won his sixth Super Bowl. More than any other player in the history of the NFL.
 
-## The end in New England
+That spring, the Patriots were invited to Fenway Park, for the Red Sox's opening day, to show off their new trophy. And while the players were warming up before the ceremony, Gronk, who had just retired, picked up the brand new silver Lombardi Trophy, held it like a baseball bat, and told Edelman to pitch him one. Edelman did. Gronk bunted it. And the ball left a big dent in the trophy. The Patriots never had it fixed. They decided the dent was part of the story.
 
-[art t40a: Gillette Stadium on a cold, quiet January night in 2020, the stands half emptied after a game, a lone tall quarterback in a navy blue jersey walking slowly off the field toward the tunnel, the stadium lights shining on the empty turf]
+## The last years together
 
-That spring, Gronk retired. And Brady's last season in New England, two thousand and nineteen, felt a little different. The Patriots started eight and oh, with one of the best defenses in years. But the aw-fence struggled. Brady didn't have many weapons left. And in the playoffs, on a cold night in Foxborough in early January, the Tennessee Titans beat them.
+[art t40a: a long, empty hallway inside a football stadium at night, a row of closed office doors, one with light glowing under it, a training room door at the end, quiet and still]
+
+From the outside, the Patriots looked as strong as ever in those last few years. They kept winning. They kept going to Super Bowls. But inside the building, things were getting a little more complicated.
+
+Part of it was about Alex Guerrero, Brady's trainer and his business partner in TB12. For years, the Patriots had given Guerrero unusual freedom. He flew with the team on its plane. He stood on the sideline during games. He had his own office near the locker room, and he worked with a lot of other players, not just Brady.
+
+The team's own doctors and trainers weren't always happy about that. And in December of two thousand and seventeen, the newspapers reported that Belichick had quietly taken most of it away. Guerrero couldn't fly on the team plane anymore. He wasn't allowed on the sideline. And at the stadium, he could only work with Brady. Belichick wouldn't say why. And when reporters asked Brady about it, he didn't want to talk about it either.
+
+It was a small thing, in a way. But people around the team saw it as a sign. Brady was forty, and he wanted to keep playing for years. Belichick was always thinking about the future. And the trade of Jimmy Garoppolo that same fall had shown that the team was still Brady's, but it had also shown how carefully everyone was watching the clock.
+
+They still won the Super Bowl at the end of the next season. They were still a great team together. But the questions never quite went away.
+
+## It is what it is
+
+[art t41a: a big stone and shingle house on a green lawn beside a golf course in Brookline, Massachusetts, on a summer evening, a small real estate sign by the gate, tall old trees, soft golden light]
+
+In August of two thousand and nineteen, just before his twentieth season, Brady signed a new contract with the Patriots. On paper, it was a two-year extension. But the details told a different story.
+
+The last two years of the deal would disappear, automatically, at the end of the season. And the Patriots agreed that they would not use the franchise tag on him, the rule that lets a team keep a player from leaving. Which meant that for the first time in his whole career, when that season was over, Tom Brady would be a free agent. Free to go anywhere he wanted.
+
+A few days later, Brady and his family put their big house in Brookline, near Boston, up for sale.
+
+When reporters asked him about the contract, Brady gave them a very short answer. "It is what it is," he said. That was one of Belichick's favorite sayings. People in New England noticed.
+
+Years later, Brady told an interviewer that he'd known, even before that season started, that it was going to be his last year in New England.
+
+[art t41b: Gillette Stadium on a cold, quiet January night in 2020, the stands half emptied after a game, a lone tall quarterback in a navy blue jersey walking slowly off the field toward the tunnel, the stadium lights shining on the empty turf]
+
+That spring, Gronk had retired. And Brady's last season in New England, two thousand and nineteen, felt a little different. The Patriots started eight and oh, with one of the best defenses in years. But the aw-fence struggled. Brady didn't have many weapons left, and he was frustrated, and sometimes you could see it on the sideline. In the playoffs, on a cold night in Foxborough in early January, the Tennessee Titans beat them.
 
 Brady's last pass of that game, and his last pass as a Patriot, was intercepted by a cornerback named Logan Ryan, who'd played with him in New England for four seasons, and who ran it back for a touchdown.
 
-For a couple of months after that, nobody knew what Tom Brady was going to do. He was forty-two years old. His contract was up. He and the Patriots had talked, but hadn't agreed on anything. People in New England were nervous.
+## Goodbye
 
-[art t40b: a quiet early-morning kitchen in March 2020, a phone lying face up on a wooden kitchen table next to a cup of coffee, gray light through a window, a newspaper folded beside it]
+[art t42a: a dark stadium tunnel seen from inside, a tall figure in a long coat walking slowly toward the bright, empty field at the far end, everything in soft black and white]
 
-And then, on the seventeenth of March, two thousand and twenty, he posted a long message thanking the Patriots, and Robert Kraft, and Bill Belichick, and his teammates, and the fans of New England. And he said that his football journey would take place somewhere else.
+For two months after that, nobody knew what Tom Brady was going to do. He was forty-two years old. Would he retire? Would he stay? Would he leave?
+
+At the end of January, he posted a mysterious black-and-white picture of himself, walking through the tunnel at Gillette Stadium, with no words at all. Walking in, or walking out? New England panicked a little.
+
+It turned out to be a joke. A few days later, during the Super Bowl, a television commercial came on, for a streaming service. Brady, in black and white, in that same tunnel, saying that all good things must come to an end, and that his fans deserved to hear it from him. And then the twist. He was only talking about television. And at the very end, he said he wasn't going anywhere.
+
+Nobody was quite sure what that meant either.
+
+[art t42b: a quiet tree-lined street in Brookline, Massachusetts, on a cold March night in 2020, a large brick house with warm lights glowing in the windows, a single car parked in the driveway, bare trees, a light mist]
+
+On the night of the sixteenth of March, two thousand and twenty, Brady called Robert Kraft and asked if he could come over. They lived near each other in Brookline. Brady drove over to Kraft's house. And when Kraft opened the door, Brady was already crying.
+
+They sat down together, and Brady told him that he'd decided to move on. That night, together, they called Bill Belichick, and Robert Kraft's son Jonathan, to tell them too. And when Brady left, Kraft watched him drive away.
+
+"I love him like a son," Kraft said the next day. He said it wasn't the way he'd wanted it to end. But after twenty years, Brady had earned the right to choose. Years later, Kraft said that normally the team would have used the franchise tag to keep a player like that, but that he'd given Brady his word, and he kept it. He said it was one of the worst days he'd ever had. Like losing a child.
+
+[art t42c: a quiet early-morning kitchen in March 2020, a phone lying face up on a wooden kitchen table next to a cup of coffee, gray light through a window, a newspaper folded beside it]
+
+The next morning, the seventeenth of March, Brady posted a long message thanking the Patriots, and Robert Kraft, and Bill Belichick, and his teammates, and the fans of New England. And he said that his football journey would take place somewhere else.
 
 After twenty seasons, nine Super Bowls, six championships, and more wins than any quarterback had ever had with one team, Tom Brady was leaving New England.
 
-It was a strange moment for everyone. The whole world was shutting down that very week, at the start of the pandemic. And in New England, it felt like the end of something enormous.
+It was a strange moment for everyone. The whole world was shutting down that very week, at the start of the pandemic. Schools were closing. Stores were closing. People were staying home. And in New England, it felt like the end of something enormous.
 
 But Tom Brady, at forty-two years old, wasn't done yet.
 
 ## Tampa
 
-[art t41a: Tampa, Florida, on a warm, bright spring day in 2020, palm trees along the waterfront, the Hillsborough River calm and blue, a few low downtown towers in the background, nearly empty sidewalks]
+[art t43a: Tampa, Florida, on a warm, bright spring day in 2020, palm trees along the waterfront, the Hillsborough River calm and blue, a few low downtown towers in the background, nearly empty sidewalks]
 
-Three days after he said goodbye to New England, Tom Brady signed with the Tampa Bay Buccaneers.
+For the first time in his life, at forty-two years old, Tom Brady was a free agent. Teams could call him. And they did.
+
+By the time he said goodbye to New England, it had come down to two teams. The Los Angeles Chargers, out in California, near where he grew up. And the Tampa Bay Buccaneers, in Florida. Brady's side sent both teams the same terms. Two years, about thirty million dollars a year, all of it guaranteed. Both teams said yes.
+
+So he chose for other reasons. Florida was closer to his oldest son, who lived in New York. Florida has no state income tax. The Buccaneers had a coach who loved to throw the ball, and receivers who could catch it. And they played in a division that a great quarterback could win.
+
+Three days after he said goodbye to New England, on the twentieth of March, Tom Brady signed with the Tampa Bay Buccaneers. Two years, fifty million dollars guaranteed, with millions more in bonuses if the team did well. Because of the pandemic, there was no big press conference with cameras and a podium. He was introduced to Tampa on a phone call.
 
 It was a surprising place to go. The Buccaneers hadn't been to the playoffs in twelve years. They'd only won one Super Bowl in their whole history, way back in the two thousand and two season. For a long time, they'd been one of the losing teams in the league.
 
@@ -1025,7 +1119,7 @@ Arians had been a coach for more than forty years. He'd coached a young Peyton M
 
 And there was one more thing. It was warm in Tampa. After twenty winters in Foxborough, a forty-two year old quarterback could play his home games in the sunshine.
 
-[art t41b: a small, empty city park in Tampa in spring 2020, green grass and tall palm trees, a few football cones scattered on the grass, a single park bench, a white gate at the entrance with a closed sign hanging on it]
+[art t43b: a small, empty city park in Tampa in spring 2020, green grass and tall palm trees, a few football cones scattered on the grass, a single park bench, a white gate at the entrance with a closed sign hanging on it]
 
 Of course, it was the spring of two thousand and twenty. The whole world had shut down. Teams weren't allowed to practice together. So Brady and a few of his new teammates started meeting on their own to throw, wherever they could find a field.
 
@@ -1033,19 +1127,25 @@ One day, early on, he was working out in a city park in Tampa that had been clos
 
 And around that same time, he once told a talk show host, he was trying to find his new offensive coordinator's house, and walked right in through the front door. Only then did he realize he was in the wrong house. The neighbor's house. He apologized and walked out.
 
+There was the matter of his number, too. In Tampa, number twelve already belonged to one of the team's best young receivers, Chris Godwin, who'd worn it since high school, and loved it. Godwin offered it to Brady anyway, and switched to fourteen. He said there was no payment, no deal. He did it out of respect.
+
+And Brady needed a place to live. He ended up renting a house on Davis Islands, a little neighborhood built on man-made islands in Tampa Bay. The house belonged to the old New York Yankees shortstop Derek Jeter, a fellow Michigan man. It was enormous, thirty thousand square feet, the biggest house in the county. The great Yankee's house, now home to the great Patriot.
+
 It was a funny, strange beginning. But by the time the season started, the Buccaneers had one more piece. In late April, Rob Gronkowski came out of retirement, and the Patriots traded him to Tampa. Brady and Gronk were together again.
 
 ## The first season in Florida
 
-[art t42a: Raymond James Stadium in Tampa on a warm fall evening in 2020, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, only a scattering of fans in the seats, cardboard cutouts of fans filling many of the other seats, the Buccaneers in red jerseys on the field]
+[art t44a: Raymond James Stadium in Tampa on a warm fall evening in 2020, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, only a scattering of fans in the seats, cardboard cutouts of fans filling many of the other seats, the Buccaneers in red jerseys on the field]
 
 That first season was played mostly in front of empty seats. Some stadiums let in a few thousand fans. Others filled their seats with cardboard cutouts of people's faces. It was strange and quiet, and every game felt a little like a practice.
 
-The Buccaneers started slowly, as Brady learned a whole new aw-fence with new teammates. They lost some games they should have won. At one point in November they were seven and five, and people wondered if the experiment would work.
+His very first game for the Buccaneers was in New Orleans, against the Saints and Drew Brees, the other great old quarterback still playing. It didn't go well. Brady threw two interceptions, one of them returned for a touchdown, and the Saints won, thirty-four to twenty-three. In Tampa, a few people wondered what they'd gotten themselves into.
+
+The Buccaneers kept learning, slowly, as Brady learned a whole new aw-fence with new teammates. They lost some games they should have won. At one point in November they were seven and five, and people wondered if the experiment would work.
 
 Then they didn't lose again for the rest of the regular season. Brady threw forty touchdown passes that year, at forty-three years old. And the Buccaneers went to the playoffs as a wild card team, which meant they'd have to win every game on the road.
 
-[art t42b: Lambeau Field in Green Bay on a cold, gray January afternoon in 2021, patches of snow around the stadium, a smaller crowd than usual spread across the bowl in green and gold, a team in white jerseys on the field]
+[art t44b: Lambeau Field in Green Bay on a cold, gray January afternoon in 2021, patches of snow around the stadium, a smaller crowd than usual spread across the bowl in green and gold, a team in white jerseys on the field]
 
 First, they beat Washington. Then they went to New Orleans to play the Saints. The Saints had beaten the Buccaneers twice during the regular season, once by thirty-five points, thirty-eight to three, on a Sunday night when nothing went right for Brady at all. But in the playoffs, it was different. The Buccaneers forced four turnovers, and beat the Saints, in what turned out to be the last game for the great Saints quarterback Drew Brees. And then, for the NFC championship, they went to Green Bay, to Lambeau Field in the cold, to play Aaron Rodgers and the Packers.
 
@@ -1055,7 +1155,7 @@ Tom Brady was going to his tenth Super Bowl. And this one would be special for a
 
 ## Seven
 
-[art t43a: Raymond James Stadium in Tampa on Super Bowl night in February 2021, the stadium about a third full with spread-out fans, cardboard cutouts filling the other seats, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, fireworks rising into the warm night sky]
+[art t45a: Raymond James Stadium in Tampa on Super Bowl night in February 2021, the stadium about a third full with spread-out fans, cardboard cutouts filling the other seats, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, fireworks rising into the warm night sky]
 
 The opponent was the Kansas City Chiefs, the defending champions, with Patrick Mahomes. Two years earlier, in that overtime game in the cold at Arrowhead, Mahomes had never even gotten the ball. Now they were meeting again.
 
@@ -1067,15 +1167,17 @@ The Buccaneers' defense chased Mahomes all night. He ran for his life, throwing 
 
 And Brady threw two touchdown passes to Gronk in the first half, just like old times. Then one more, just before halftime, to a receiver named Antonio Brown. At halftime it was twenty-one to six. The final score was thirty-one to nine.
 
-[art t43b: a wide view of a Super Bowl celebration on a warm night in Tampa, red and pewter confetti falling over the field, players in red jerseys hugging, a silver trophy being raised high in the middle of a crowd, the pirate ship lit up in the stands behind the end zone]
+[art t45b: a wide view of a Super Bowl celebration on a warm night in Tampa, red and pewter confetti falling over the field, players in red jerseys hugging, a silver trophy being raised high in the middle of a crowd, the pirate ship lit up in the stands behind the end zone]
 
 Tom Brady was named the Super Bowl Most Valuable Player for the fifth time. He'd won his seventh Super Bowl. Seven. That was more than any single team in the NFL had ever won. The Patriots had six. The Steelers had six. Tom Brady had seven.
 
 He'd won his first one at twenty-four years old. He'd won this one at forty-three.
 
+And there was something nobody knew yet. That whole season, Brady had been playing with a badly torn ligament in his left knee. He'd hurt it during his last season in New England, and it had gotten worse all year in Tampa. He never said a word about it, never showed up on the injury report. A few weeks after the Super Bowl, he had surgery to fix it. It was months before the details came out, and people found out he'd won it all on one good knee.
+
 A few days later, the Buccaneers held their victory parade. Not on the streets, but on the water. Dozens of boats went slowly down the Hillsborough River through downtown Tampa, with thousands of fans lining the riverbanks.
 
-[art t43c: a sunny boat parade on the Hillsborough River in downtown Tampa, a line of boats full of players in red and white moving slowly down the river, a silver trophy flying through the air between two boats, fans packed along the riverbanks waving]
+[art t45c: a sunny boat parade on the Hillsborough River in downtown Tampa, a line of boats full of players in red and white moving slowly down the river, a silver trophy flying through the air between two boats, fans packed along the riverbanks waving]
 
 And at one point, standing at the back of his boat, Brady took the silver Lombardi Trophy, swung it back and forth a couple of times, and threw it across the open water to another boat. To tight end Cameron Brate, who caught it.
 
@@ -1083,7 +1185,7 @@ People gasped. Brady's young daughter could be heard on the video yelling at him
 
 ## Back to Foxborough
 
-[art t44a: Gillette Stadium on a rainy Sunday night in October 2021, rain falling in sheets through the bright stadium lights, every seat filled with fans in navy blue and in red ponchos, a team in white jerseys warming up on the wet field]
+[art t46a: Gillette Stadium on a rainy Sunday night in October 2021, rain falling in sheets through the bright stadium lights, every seat filled with fans in navy blue and in red ponchos, a team in white jerseys warming up on the wet field]
 
 The next fall, the schedule makers did what everyone hoped they'd do. On the third of October, two thousand and twenty-one, on a Sunday night, the Tampa Bay Buccaneers played in Foxborough, against the New England Patriots.
 
@@ -1091,7 +1193,7 @@ Tom Brady was coming home.
 
 It rained all night. Hard, cold, steady rain. And the stadium was full, every seat. When Brady ran out of the tunnel, in a white Buccaneers jersey, the Patriots fans stood and cheered for him. A long, warm, loud ovation. Some of them were wearing his old Patriots jersey, number twelve. The Patriots played a video tribute on the big screen, and he waved to the crowd.
 
-[art t44b: a wide shot of a rain-soaked football game at Gillette Stadium at night, a quarterback in a white jersey throwing from the pocket, the ball cutting through the rain, the crowd in ponchos on its feet, lights glowing through the mist]
+[art t46b: a wide shot of a rain-soaked football game at Gillette Stadium at night, a quarterback in a white jersey throwing from the pocket, the ball cutting through the rain, the crowd in ponchos on its feet, lights glowing through the mist]
 
 He needed just sixty-eight passing yards that night to break the NFL's all-time record for career passing yards, held by Drew Brees. He got it in the first quarter, with a twenty-eight yard pass to Mike Evans across the middle. Drew Brees himself was there that night, working in the television booth. And a lot of the Patriots fans cheered for that too.
 
@@ -1101,7 +1203,7 @@ Afterward, Brady and Bill Belichick met in the Patriots' locker room, privately,
 
 ## One last time
 
-[art t45a: Raymond James Stadium in Tampa on a warm December afternoon in 2021, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, the stands full of fans in red, a quarterback in a red jersey dropping back to pass]
+[art t47a: Raymond James Stadium in Tampa on a warm December afternoon in 2021, the big wooden pirate ship up in the stands behind the end zone, set sideways beside the scoreboards, the stands full of fans in red, a quarterback in a red jersey dropping back to pass]
 
 The two thousand and twenty-one season might have been the best Brady ever had, by the numbers. At forty-four years old, he led the entire league with five thousand, three hundred and sixteen passing yards and forty-three touchdown passes. The Buccaneers won thirteen games.
 
@@ -1109,27 +1211,31 @@ That season had one of the funniest little stories of his career, too. In Octobe
 
 But Evans didn't know that. He was just happy to score. So he did what receivers sometimes do, and handed the ball to a fan in the front row, a young man wearing an Evans jersey.
 
-[art t45b: the front row of the stands behind the end zone at Raymond James Stadium on a sunny October afternoon, a smiling young fan in a red jersey holding a football up high, people around him cheering, the field just below]
+[art t47b: the front row of the stands behind the end zone at Raymond James Stadium on a sunny October afternoon, a smiling young fan in a red jersey holding a football up high, people around him cheering, the field just below]
 
 The Buccaneers' staff hurried over to explain. And the fan, a young doctor named Byron Kennedy, gave the ball back. In return, the team gave him signed jerseys, a helmet, and season tickets. And Brady, joking on television that the young man had given away all his bargaining power a little too fast, sent him a bitcoin as a thank you.
 
 In the playoffs, the Los Angeles Rams went ahead of them twenty-seven to three. And Brady, of course, brought them back. All the way back. He tied the game at twenty-seven with less than a minute to go. But the Rams had just enough time. Their quarterback, Matthew Stafford, completed two quick passes, and their kicker made a field goal as time ran out. The Rams won, and went on to win the Super Bowl.
 
-[art t45c: a quiet beach on the Gulf Coast of Florida at sunrise, gentle waves rolling in, soft pink and gold light on the water, a single football resting in the sand near the water's edge, no people]
+[art t47c: a quiet beach on the Gulf Coast of Florida at sunrise, gentle waves rolling in, soft pink and gold light on the water, a single football resting in the sand near the water's edge, no people]
 
 On the first of February, two thousand and twenty-two, Tom Brady announced that he was retiring.
 
 Six weeks later, on the thirteenth of March, he changed his mind. He said he had unfinished business. He was coming back for one more season.
 
-That last season, the two thousand and twenty-two season, was a harder one. Brady was forty-five. Bruce Arians had stepped away from coaching. Gronk had retired again. The Buccaneers' aw-fence struggled to run the ball, and so Brady threw it, more often than anyone in the league. He set an NFL record that year with four hundred and ninety completions. And that fall, counting the regular season and the playoffs together, he became the first quarterback ever to throw for one hundred thousand yards.
+That summer, it came out that during all of this, another team had been very interested in Tom Brady. The league investigated the Miami Dolphins, and found that the Dolphins had broken the rules by talking with Brady while he was under contract with other teams, first back in his last year in New England, and again while he was in Tampa. At one point, they'd talked about him coming to Miami, maybe to play, maybe even as a part-owner of the team. The league took away the Dolphins' first-round draft pick and fined their owner. Brady himself wasn't punished.
 
-[art t45d: the Allianz Arena in Munich, Germany, on a gray November afternoon in 2022, its huge white cushioned outer shell glowing softly, the stands inside packed with fans in red and in blue and green, a football field on the pitch]
+That last season, the two thousand and twenty-two season, was a harder one. Brady was forty-five. Bruce Arians had stepped away from coaching that spring, and his defensive coordinator, Todd Bowles, had taken over. Gronk had retired again. The Buccaneers' aw-fence struggled to run the ball, and so Brady threw it, more often than anyone in the league. He set an NFL record that year with four hundred and ninety completions. And that fall, counting the regular season and the playoffs together, he became the first quarterback ever to throw for one hundred thousand yards.
+
+[art t47d: the Allianz Arena in Munich, Germany, on a gray November afternoon in 2022, its huge white cushioned outer shell glowing softly, the stands inside packed with fans in red and in blue and green, a football field on the pitch]
 
 In the middle of that season, he played in Germany. On the thirteenth of November, two thousand and twenty-two, the Buccaneers played the Seattle Seahawks in Munich, in the first regular-season NFL game ever held in Germany. Nearly seventy thousand people came, many of them wearing Brady's number twelve. Brady threw two touchdown passes and the Buccaneers won, twenty-one to sixteen. And near the end, the whole crowd sang old American songs together, Sweet Caroline, and Country Roads. Brady said afterward it was one of the great football experiences of his life.
 
-The Buccaneers finished that season with a losing record, eight and nine. But it was still good enough to win their division. In the playoffs, they lost to the Dallas Cowboys.
+Away from the field, it was a hard year for him personally, too, a year of big changes in his family life. He didn't talk about it much in public. He kept going to work.
 
-[art t45e: an empty NFL stadium tunnel at night, looking out from the shadows onto a bright, empty green field, a single red helmet with a pewter facemask resting on a bench just inside the tunnel]
+The Buccaneers finished that season with a losing record, eight and nine. But it was still good enough to win their division. In the playoffs, in January, the Dallas Cowboys came to Tampa and beat them, thirty-one to fourteen. It was the last game Tom Brady ever played in the NFL.
+
+[art t47e: an empty NFL stadium tunnel at night, looking out from the shadows onto a bright, empty green field, a single red helmet with a pewter facemask resting on a bench just inside the tunnel]
 
 And on the first of February, two thousand and twenty-three, one year to the day after the first time, Tom Brady posted a short video, recorded on a beach in the early morning, with the wind blowing. He said he was retiring, this time for good. He thanked everyone. And he said he wouldn't be long-winded, because he'd only get one super emotional retirement essay, and he'd used his up the year before.
 
@@ -1137,27 +1243,31 @@ He was forty-five years old. He'd played twenty-three seasons in the NFL, and he
 
 ## After football
 
-[art t46a: a television broadcast booth high above a football stadium on a sunny early-September afternoon, two empty chairs, headsets and notes on the desk, big windows looking out over a green field and a full crowd far below]
+[art t48a: a television broadcast booth high above a football stadium on a sunny early-September afternoon, two empty chairs, headsets and notes on the desk, big windows looking out over a green field and a full crowd far below]
 
 For the first time since he was a little boy in San Mateo, Tom Brady didn't have a football season to get ready for.
 
 He spent the first year mostly with his children. He'd always said that when he was done, he wanted to be there for them, for the games and the school events and the ordinary days that a football player misses. And he was.
 
+He also did something he'd never had time for. He made a movie. Well, he helped. It was called Eighty for Brady, and it came out in February of two thousand and twenty-three, right after he retired. It was a comedy, inspired by a real group of lifelong friends, all in their eighties, who'd watched every Patriots game together for years and called themselves a Brady fan club. In the movie, four great actresses, Lily Tomlin, Jane Fonda, Rita Moreno, and Sally Field, played four friends who go on a wild trip to Houston to see Brady play in the twenty-eight to three Super Bowl. Brady helped produce it, and played himself. Gronk and Edelman and Danny Amendola showed up too.
+
+[art t48b: four cheerful older women in Patriots jerseys and winter scarves, seen from behind, walking arm in arm across a sunny stadium plaza toward a big domed stadium, a crowd of fans around them, banners flying]
+
 Then, in the fall of two thousand and twenty-four, he went back to football, in a different way. Before he'd even retired, he'd signed a long contract with Fox to become the main analyst on its NFL broadcasts. Sitting up in the booth, next to the play-by-play announcer Kevin Burkhardt, explaining to millions of people at home what the quarterbacks were seeing.
 
 His first game was on the eighth of September, two thousand and twenty-four, the Dallas Cowboys at the Cleveland Browns. It took him a little while to get comfortable up there. But he got better at it, week by week. He was good at seeing a play before it happened. He'd been doing that his whole life.
 
-[art t46b: Allegiant Stadium in Las Vegas at dusk, its sleek black dome glowing against a desert sky turning orange and purple, the lights of the city beginning to shine in the distance]
+[art t48c: Allegiant Stadium in Las Vegas at dusk, its sleek black dome glowing against a desert sky turning orange and purple, the lights of the city beginning to shine in the distance]
 
 That first season in the booth ended at the biggest game of all. Fox had the Super Bowl that year, in February of two thousand and twenty-five, in New Orleans. So Tom Brady, who'd played in ten Super Bowls, sat upstairs and called his first one, as the Philadelphia Eagles beat the Kansas City Chiefs.
 
-[art t46c: a wide night view of a big domed stadium in New Orleans on Super Bowl night, the dome glowing softly, crowds streaming in under palm trees and old street lamps, the city lights reflecting on wet pavement]
+[art t48d: a wide night view of a big domed stadium in New Orleans on Super Bowl night, the dome glowing softly, crowds streaming in under palm trees and old street lamps, the city lights reflecting on wet pavement]
 
 Back in that first fall, in October of two thousand and twenty-four, the other NFL owners voted to approve Brady as one of the owners of the Las Vegas Raiders. Just a small piece of the team, but a real one. The skinny kid who was picked one hundred and ninety-ninth was now one of the people who owned an NFL team.
 
 ## Coach and quarterback
 
-[art t47a: an empty coach's office at night overlooking a dark football field, a desk covered with neat stacks of papers and a playbook, a single desk lamp on, a gray hooded sweatshirt draped over the back of the chair]
+[art t49a: an empty coach's office at night overlooking a dark football field, a desk covered with neat stacks of papers and a playbook, a single desk lamp on, a gray hooded sweatshirt draped over the back of the chair]
 
 Back in New England, life after Brady was harder than people expected.
 
@@ -1167,7 +1277,7 @@ And in January of two thousand and twenty-four, Bill Belichick and the Patriots 
 
 For years, people had argued about it. Who deserved more of the credit? The coach, or the quarterback? Brady had won a Super Bowl without Belichick, in Tampa. Belichick had won games without Brady, too, but never a championship.
 
-[art t47b: a wide view of a football sideline from behind the bench on a cold, clear day, a coach in a hooded sweatshirt and a tall quarterback in a navy blue jersey standing side by side, looking out at the field, the crowd blurred in the background]
+[art t49b: a wide view of a football sideline from behind the bench on a cold, clear day, a coach in a hooded sweatshirt and a tall quarterback in a navy blue jersey standing side by side, looking out at the field, the crowd blurred in the background]
 
 The truth is probably simple. They needed each other. Belichick built the teams, and prepared them, and always seemed to know what the other side was going to do. Brady carried out the plan, and found a way, every week, to make it work, even when it didn't look like it should. Together, for twenty seasons, they were better than anybody had ever been.
 
@@ -1175,7 +1285,7 @@ Brady said almost exactly that himself, a few months later, on a summer night in
 
 ## Number twelve
 
-[art t48a: Gillette Stadium on a warm June evening in 2024, the stadium full of fans in navy blue, a stage set up on the green field, a giant number 12 on the big video screen above the end zone, soft golden light]
+[art t50a: Gillette Stadium on a warm June evening in 2024, the stadium full of fans in navy blue, a stage set up on the green field, a giant number 12 on the big video screen above the end zone, soft golden light]
 
 And on the twelfth of June, two thousand and twenty-four, Tom Brady came back to Gillette Stadium one more time.
 
@@ -1185,7 +1295,7 @@ More than a hundred of his old teammates and coaches were there. His family was 
 
 Then Brady put on the red jacket that every member of the Patriots Hall of Fame wears, and he spoke for about twenty minutes. He thanked Kraft, and Belichick, and his teammates, and the fans. He said that none of it was about one person. It was about all of them, together. And he finished with one simple line. "I am Tom Brady, and I am a Patriot."
 
-[art t48b: a tall bronze statue of a quarterback in full uniform standing on a stone base on a plaza outside Gillette Stadium on a clear August morning, the stadium behind it, a few fans looking up at it from the plaza]
+[art t50b: a tall bronze statue of a quarterback in full uniform standing on a stone base on a plaza outside Gillette Stadium on a clear August morning, the stadium behind it, a few fans looking up at it from the plaza]
 
 A year later, in August of two thousand and twenty-five, the Patriots unveiled a statue of him outside the stadium. Twelve feet tall, in bronze. Twelve feet, for number twelve.
 
@@ -1199,7 +1309,7 @@ In two thousand and twenty-eight, Tom Brady will be eligible for the Pro Footbal
 
 ## The numbers
 
-[art t49a: a quiet trophy room at night, seven silver football trophies lined up in a neat row on a long wooden shelf, softly lit from above, a worn football resting at the end of the row]
+[art t51a: a quiet trophy room at night, seven silver football trophies lined up in a neat row on a long wooden shelf, softly lit from above, a worn football resting at the end of the row]
 
 When it was all over, here's what Tom Brady had done.
 

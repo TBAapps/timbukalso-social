@@ -1,26 +1,30 @@
 ## After football
 
-[art t46a: a television broadcast booth high above a football stadium on a sunny early-September afternoon, two empty chairs, headsets and notes on the desk, big windows looking out over a green field and a full crowd far below]
+[art t48a: a television broadcast booth high above a football stadium on a sunny early-September afternoon, two empty chairs, headsets and notes on the desk, big windows looking out over a green field and a full crowd far below]
 
 For the first time since he was a little boy in San Mateo, Tom Brady didn't have a football season to get ready for.
 
 He spent the first year mostly with his children. He'd always said that when he was done, he wanted to be there for them, for the games and the school events and the ordinary days that a football player misses. And he was.
 
+He also did something he'd never had time for. He made a movie. Well, he helped. It was called Eighty for Brady, and it came out in February of two thousand and twenty-three, right after he retired. It was a comedy, inspired by a real group of lifelong friends, all in their eighties, who'd watched every Patriots game together for years and called themselves a Brady fan club. In the movie, four great actresses, Lily Tomlin, Jane Fonda, Rita Moreno, and Sally Field, played four friends who go on a wild trip to Houston to see Brady play in the twenty-eight to three Super Bowl. Brady helped produce it, and played himself. Gronk and Edelman and Danny Amendola showed up too.
+
+[art t48b: four cheerful older women in Patriots jerseys and winter scarves, seen from behind, walking arm in arm across a sunny stadium plaza toward a big domed stadium, a crowd of fans around them, banners flying]
+
 Then, in the fall of two thousand and twenty-four, he went back to football, in a different way. Before he'd even retired, he'd signed a long contract with Fox to become the main analyst on its NFL broadcasts. Sitting up in the booth, next to the play-by-play announcer Kevin Burkhardt, explaining to millions of people at home what the quarterbacks were seeing.
 
 His first game was on the eighth of September, two thousand and twenty-four, the Dallas Cowboys at the Cleveland Browns. It took him a little while to get comfortable up there. But he got better at it, week by week. He was good at seeing a play before it happened. He'd been doing that his whole life.
 
-[art t46b: Allegiant Stadium in Las Vegas at dusk, its sleek black dome glowing against a desert sky turning orange and purple, the lights of the city beginning to shine in the distance]
+[art t48c: Allegiant Stadium in Las Vegas at dusk, its sleek black dome glowing against a desert sky turning orange and purple, the lights of the city beginning to shine in the distance]
 
 That first season in the booth ended at the biggest game of all. Fox had the Super Bowl that year, in February of two thousand and twenty-five, in New Orleans. So Tom Brady, who'd played in ten Super Bowls, sat upstairs and called his first one, as the Philadelphia Eagles beat the Kansas City Chiefs.
 
-[art t46c: a wide night view of a big domed stadium in New Orleans on Super Bowl night, the dome glowing softly, crowds streaming in under palm trees and old street lamps, the city lights reflecting on wet pavement]
+[art t48d: a wide night view of a big domed stadium in New Orleans on Super Bowl night, the dome glowing softly, crowds streaming in under palm trees and old street lamps, the city lights reflecting on wet pavement]
 
 Back in that first fall, in October of two thousand and twenty-four, the other NFL owners voted to approve Brady as one of the owners of the Las Vegas Raiders. Just a small piece of the team, but a real one. The skinny kid who was picked one hundred and ninety-ninth was now one of the people who owned an NFL team.
 
 ## Coach and quarterback
 
-[art t47a: an empty coach's office at night overlooking a dark football field, a desk covered with neat stacks of papers and a playbook, a single desk lamp on, a gray hooded sweatshirt draped over the back of the chair]
+[art t49a: an empty coach's office at night overlooking a dark football field, a desk covered with neat stacks of papers and a playbook, a single desk lamp on, a gray hooded sweatshirt draped over the back of the chair]
 
 Back in New England, life after Brady was harder than people expected.
 
@@ -30,7 +34,7 @@ And in January of two thousand and twenty-four, Bill Belichick and the Patriots 
 
 For years, people had argued about it. Who deserved more of the credit? The coach, or the quarterback? Brady had won a Super Bowl without Belichick, in Tampa. Belichick had won games without Brady, too, but never a championship.
 
-[art t47b: a wide view of a football sideline from behind the bench on a cold, clear day, a coach in a hooded sweatshirt and a tall quarterback in a navy blue jersey standing side by side, looking out at the field, the crowd blurred in the background]
+[art t49b: a wide view of a football sideline from behind the bench on a cold, clear day, a coach in a hooded sweatshirt and a tall quarterback in a navy blue jersey standing side by side, looking out at the field, the crowd blurred in the background]
 
 The truth is probably simple. They needed each other. Belichick built the teams, and prepared them, and always seemed to know what the other side was going to do. Brady carried out the plan, and found a way, every week, to make it work, even when it didn't look like it should. Together, for twenty seasons, they were better than anybody had ever been.
 
@@ -38,7 +42,7 @@ Brady said almost exactly that himself, a few months later, on a summer night in
 
 ## Number twelve
 
-[art t48a: Gillette Stadium on a warm June evening in 2024, the stadium full of fans in navy blue, a stage set up on the green field, a giant number 12 on the big video screen above the end zone, soft golden light]
+[art t50a: Gillette Stadium on a warm June evening in 2024, the stadium full of fans in navy blue, a stage set up on the green field, a giant number 12 on the big video screen above the end zone, soft golden light]
 
 And on the twelfth of June, two thousand and twenty-four, Tom Brady came back to Gillette Stadium one more time.
 
@@ -48,7 +52,7 @@ More than a hundred of his old teammates and coaches were there. His family was 
 
 Then Brady put on the red jacket that every member of the Patriots Hall of Fame wears, and he spoke for about twenty minutes. He thanked Kraft, and Belichick, and his teammates, and the fans. He said that none of it was about one person. It was about all of them, together. And he finished with one simple line. "I am Tom Brady, and I am a Patriot."
 
-[art t48b: a tall bronze statue of a quarterback in full uniform standing on a stone base on a plaza outside Gillette Stadium on a clear August morning, the stadium behind it, a few fans looking up at it from the plaza]
+[art t50b: a tall bronze statue of a quarterback in full uniform standing on a stone base on a plaza outside Gillette Stadium on a clear August morning, the stadium behind it, a few fans looking up at it from the plaza]
 
 A year later, in August of two thousand and twenty-five, the Patriots unveiled a statue of him outside the stadium. Twelve feet tall, in bronze. Twelve feet, for number twelve.
 
@@ -62,7 +66,7 @@ In two thousand and twenty-eight, Tom Brady will be eligible for the Pro Footbal
 
 ## The numbers
 
-[art t49a: a quiet trophy room at night, seven silver football trophies lined up in a neat row on a long wooden shelf, softly lit from above, a worn football resting at the end of the row]
+[art t51a: a quiet trophy room at night, seven silver football trophies lined up in a neat row on a long wooden shelf, softly lit from above, a worn football resting at the end of the row]
 
 When it was all over, here's what Tom Brady had done.
 

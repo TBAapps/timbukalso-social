@@ -6,13 +6,21 @@ When Tom Brady got to Ann Arbor in the summer of nineteen ninety-five, he found 
 
 Michigan had a lot of quarterbacks. By his own count, he was seventh on the depth chart. Seventh. In practice, the coaches had to divide the throws between all of them, and the seventh quarterback didn't get many. Some days, he'd stand at the back of the line for most of practice, waiting for a turn that barely came.
 
-He didn't play at all his first year. He was what's called a redshirt, which means he practiced with the team, but sat out the games, so he'd have an extra year to play later on. The next two seasons, he was a backup, behind a quarterback named Brian Griese, the son of the old Miami Dolphins quarterback Bob Griese. In nineteen ninety-seven, Michigan went undefeated, won the Rose Bowl, and shared the national championship. It was a wonderful team. And Tom Brady watched almost all of it from the sideline.
+He didn't play at all his first year. He was what's called a redshirt, which means he practiced with the team, but sat out the games, so he'd have an extra year to play later on.
+
+His first real moment in a college game came in September of his second year, against UCLA, in front of more than a hundred thousand people at the Big House. Michigan was so far ahead, thirty-five to three, that the coaches sent the backups in to finish the game. And Tom Brady, on the very first pass he ever threw in college, threw it right to a UCLA linebacker, who caught it and ran the other way for a touchdown.
+
+Years later, he'd laugh about it. He called it one of the most embarrassing moments of his whole time in college. He said the ball hit the other guy right in the numbers.
+
+[art t05b: Michigan Stadium on a sunny September afternoon in 1996, the enormous bowl packed with fans in maize and blue, a defender in a light blue jersey racing down the sideline with an intercepted football, a young quarterback in a dark blue jersey trailing far behind]
+
+For the next two seasons, he was a backup, behind a quarterback named Brian Griese, the son of the old Miami Dolphins quarterback Bob Griese. In nineteen ninety-seven, Michigan went undefeated, won the Rose Bowl, and shared the national championship. It was a wonderful team. And Tom Brady watched almost all of it from the sideline.
 
 He was homesick. He missed his family, and the warm California sun, and he wasn't sure Michigan wanted him at all. At one point he went into the office of the head coach, Lloyd Carr, and told him he was thinking about transferring back home, to Cal, where they'd wanted him all along.
 
 Carr told him he was free to go if he wanted to. But he told him something else, too. He said that if Tom left, he might regret it for the rest of his life. He'd never find out whether he could have won the job at Michigan, against the best. Tom went home and thought about it. And he decided to stay.
 
-[art t05b: a small, warm office inside a college athletic building in the 1990s, a counselor in a cardigan sitting across a desk from a tall young college football player, a window with snow falling outside, bookshelves, a desk lamp]
+[art t05c: a small, warm office inside a college athletic building in the 1990s, a counselor in a cardigan sitting across a desk from a tall young college football player, a window with snow falling outside, bookshelves, a desk lamp]
 
 He also started meeting with a man named Greg Harden, who worked in the Michigan athletic department as a kind of counselor for the athletes. Harden didn't talk much about football with him. He talked about the way Tom was thinking. Tom was spending a lot of his energy worrying about the coaches, and the other quarterbacks, and the things he couldn't control. Harden helped him turn all of that around. Stop worrying about everybody else, Harden told him, and just be the very best version of yourself, every single day. When you get a chance, any chance, even two throws in a practice, treat it like it's the biggest moment of your life.
 
@@ -20,23 +28,49 @@ Brady said many years later that Greg Harden changed his life. That the way he t
 
 So he went back out to practice, and the next time he got two throws at the end of a drill, he treated them like the last two minutes of a championship game. And slowly, very slowly, he started moving up the line.
 
-[art t05c: Michigan Stadium on a cold November afternoon in 1998, the huge crowd in maize and blue, a quarterback in a dark blue jersey and winged helmet dropping back to pass, seen from high in the stands, long shadows across the field]
+[art t05d: Michigan Stadium on a cold November afternoon in 1998, the huge crowd in maize and blue, a quarterback in a dark blue jersey and winged helmet dropping back to pass, seen from high in the stands, long shadows across the field]
 
 In the fall of nineteen ninety-eight, when Brian Griese graduated and went off to the NFL, Tom Brady finally became the starting quarterback at Michigan. He was twenty-one years old.
 
 But even then, it wasn't simple. That same year, Michigan brought in a freshman quarterback named Drew Henson, who was one of the most famous high school athletes in the country. Henson was big, strong, and gifted at everything. He was also a star baseball player, and the New York Yankees had drafted him and wanted him badly. Michigan's coaches were afraid that if Henson didn't get to play football, he'd leave for baseball. And the fans loved him. Every time Brady threw an incomplete pass, you could hear some of the crowd in the Big House calling for Henson.
 
-Brady started every game that season anyway, and Michigan won ten games, including a New Year's Day bowl game against Arkansas.
+And that first season didn't start well. Michigan had just won the national championship, and they lost their first two games, to Notre Dame and to Syracuse. Every time something went wrong, more of the crowd wanted Henson.
+
+Brady kept starting. And Michigan won its next eight games in a row, and finished with a share of the Big Ten championship.
+
+[art t05e: the Citrus Bowl stadium in Orlando, Florida, on a warm, sunny New Year's Day in 1999, palm trees outside, the stands split between fans in maize and blue and fans in cardinal red, a quarterback in a dark blue jersey throwing over the middle]
+
+They finished that season on New Year's Day, in the Citrus Bowl, in Orlando, against Arkansas. After three quarters, it was tied. Then Arkansas scored to go ahead, thirty-one to twenty-four. And in the fourth quarter, Michigan scored three touchdowns. With about two and a half minutes left, Brady threw a twenty-one yard touchdown pass to a receiver named DiAllo Johnson, and Michigan took the lead for good. They won, forty-five to thirty-one.
+
+It was the first of a lot of fourth quarters like that.
 
 The next year, his senior year, it got even stranger. For the first seven games of the season, Lloyd Carr split the job between them. Brady would play the first quarter. Henson would play the second. And then, at halftime, Carr would decide which one of them would play the second half.
 
-It might have broken a lot of young quarterbacks. Brady just kept playing. He was named one of the team's captains that year, which he said later was one of the greatest honors of his life. And by the middle of the season, it was clear to everyone who the quarterback ought to be. Carr gave Brady the job for the rest of the year.
+It might have broken a lot of young quarterbacks. Brady just kept playing.
+
+[art t05f: Spartan Stadium in East Lansing, Michigan, on a cool October afternoon in 1999, the stands packed with fans in green and white, a quarterback in a dark blue jersey throwing from the pocket, the scoreboard at the far end, autumn trees around the stadium]
+
+The day it all came to a head was in October, at Michigan State, Michigan's in-state rivals. Brady played the first quarter. Henson played the second, and he got the second half too. But he struggled, and threw an interception, and Michigan fell way behind, by seventeen points in the fourth quarter.
+
+So Carr sent Brady back in. And Brady nearly won the game by himself. He led Michigan to twenty-one points in the fourth quarter, and Michigan threw for more yards that day than in any game in the school's history. They ran out of time, and lost, thirty-four to thirty-one. But everybody in the stadium had seen it.
+
+Then, two weeks later, Michigan lost again, at home to Illinois. And after that, the rotation was over. He was named one of the team's captains that year, which he said later was one of the greatest honors of his life. And by the middle of the season, it was clear to everyone who the quarterback ought to be. Carr gave Brady the job for the rest of the year.
 
 And then Brady did something that would become very familiar.
 
-[art t05d: the Orange Bowl game in Miami on New Year's night 2000, a warm humid stadium full of fans, palm trees beyond the stands, a quarterback in dark blue rolling out to his right and throwing, defenders in crimson chasing him, bright stadium lights]
+The very next week, at Indiana, Michigan let a seventeen-point lead slip away and fell behind in the fourth quarter. Brady brought them back and won it.
 
-In his last three games at Michigan, he beat Penn State, then Ohio State, and then, on New Year's Day of the year two thousand, he played Alabama in the Orange Bowl, in Miami.
+[art t05g: Beaver Stadium in State College, Pennsylvania, on a cold, gray November afternoon in 1999, the huge stands packed with fans in white and navy blue, bare trees and rolling hills beyond the stadium, a quarterback in a dark blue jersey scrambling away from a big defender]
+
+Two weeks after that, Michigan went to State College, Pennsylvania, to play Penn State, one of the best teams in the country, with a famous linebacker named LaVar Arrington. The Penn State defense knocked Brady around all afternoon. Midway through the fourth quarter, Michigan was behind, twenty-seven to seventeen.
+
+Then Brady took over. He led one touchdown drive and ran the ball in himself. And then, in the final minutes, he led another, and threw the winning touchdown pass. Michigan won, thirty-one to twenty-seven. People around Ann Arbor started calling him the Comeback Kid.
+
+The next week, he beat Ohio State.
+
+[art t05h: the Orange Bowl game in Miami on New Year's night 2000, a warm humid stadium full of fans, palm trees beyond the stands, a quarterback in dark blue rolling out to his right and throwing, defenders in crimson chasing him, bright stadium lights]
+
+And then, on New Year's Day of the year two thousand, in his very last game at Michigan, he played Alabama in the Orange Bowl, in Miami.
 
 Alabama jumped ahead by fourteen points. Michigan came back and tied it. Alabama jumped ahead by fourteen points again. And Michigan came back and tied it again, all on Brady's arm. The game went to overtime. And on the very first play of overtime, Brady faked a handoff, rolled out to his right, and threw a touchdown pass to his tight end.
 
@@ -54,7 +88,7 @@ The combine did not go well for Tom Brady.
 
 He ran the forty-yard dash in five point two eight seconds. For a quarterback, that's slow. Very slow. Over the years, it's become one of the slowest times ever recorded by a quarterback at the combine. His vertical jump was small. He didn't look especially strong.
 
-And there's a photograph from that day that people still pass around. Brady, standing in his gray shorts with no shirt on, looking pale and skinny and a little soft around the middle. Not at all the way people picture a professional football player. Years later, when he'd won all those championships, people would put that picture next to the ones of him holding up trophies, and laugh about it.
+And there's a photograph from that day that people still pass around. Brady, standing in his gray shorts with no shirt on, looking pale and skinny and a little soft around the middle. Not at all the way people picture a professional football player. Years later, when he'd won all those championships, people would put that picture next to the ones of him holding up trophies, and laugh about it. Brady learned to laugh about it too. Every year, when the combine came around, people would post that picture again, and he'd joke that it was his least favorite day of the year. He once even asked, half kidding, for the picture to be deleted from the internet.
 
 The scouting reports that spring weren't very kind, either. One of them said he had a poor build. Very skinny and narrow. It said he lacked mobility, and couldn't avoid the rush. It said he lacked a really strong arm. Some of the good things were there too. That he was smart, and poised, and tough, and a good leader. But most teams read that report and moved on.
 
