@@ -1534,3 +1534,8 @@ Nick: "hmm reading the intro. feels flat. is there a way to make it a pov scene?
 Done (script.md draft 3b): new cold open is a present-tense scene, the first police officer arriving after the 911 call, the courtyard, the red rope, up the stairs, the bedroom, then the door and its seven words; it ends on the two answers (sheriff in seven weeks, jury in seven years). The courtroom scene moved to after the shoutout as section 2A and still cuts off at "and". The officer's path is staged; what he sees is from the sheriff's record (listed under invented details).
 Lesson: his cold opens are scenes with a person in them, in the present tense, with no explaining. Summary belongs after the shoutout.
 Next: his notes on the rest.
+
+### Dec 21, 10:17 pm: Nick will write the cold open himself
+Nick on the scene version: "close but not good. its the right direction but feels low quality still. I'll write it out and see how it sounds"
+Decision: Nick writes the cold open. Direction (a scene, in the moment) is right; my execution was not good enough. When his version arrives, put it in word for word, do not correct his wording, and study it as the style model for the rest of the script, as with videos 2 and 3.
+Facts he can use for it are in the reply sent to him (times, what was in the room, what must stay out).
