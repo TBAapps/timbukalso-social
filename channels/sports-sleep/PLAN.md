@@ -12,6 +12,17 @@ Football first (5 videos), then 4 baseball, then 1 of each per week or every 2 w
 4. The 1985 Chicago Bears.
 5. Knute Rockne and Notre Dame (Four Horsemen, 1924).
 
+## Updated lineup (Nick, Dec 22 2026)
+
+Results after launch: Super Bowl video 93 views (26 the night before), every-team video 47 after its first night. Nick expects most views at night and will track them over the next few weeks.
+
+- Length: longer does better, so new videos run 3 to 5 hours (about 26,000 to 43,000 spoken words at the 002 pace of about 144 words a minute).
+- 003 Tom Brady: draft 2 done (about 2h31m), shelved and kept ready for later.
+- Next two football videos, to reach 4:
+  - 004 History of college football: one chronological story, 1869 to today. Rockne gets a section but is kept light, so a Rockne video still works later.
+  - 005 Greatest NFL playoff moments: playoff games before the Super Bowl only (Ice Bowl, Immaculate Reception, The Catch, The Drive, Music City Miracle, Minneapolis Miracle, 13 Seconds and more). No Super Bowls, so no overlap with 001.
+- The Dolphins, Bears and Rockne ideas below are still on the list for later.
+
 ## Avoid repeating ourselves across 1 to 4
 
 - Super Bowl video: tells the games. Keep VII (Dolphins) and XX (Bears) short and point ahead to their own videos.
