@@ -1512,3 +1512,6 @@ Decision: thumbnail = "SOLVED?" with the door photo and the mansion, tested cork
 Rule 1 follow-up for the script: the thumbnail shows the door and asks "SOLVED?", so the first 30 seconds must show the door or the message as well as the two answers. The cold open is the courtroom; add the door in the opening pictures or lines when revising after his notes.
 Still to confirm: that photo 16 is the real door and not the sheriff's recreation. Description credit: "Scene photographs: San Diego County Sheriff's Office."
 Next: Nick's script notes.
+
+### Dec 21, 7:29 pm
+Nick: "its the real door". Photo 16 confirmed as the real door, not the recreation. Thumbnails stand as built.

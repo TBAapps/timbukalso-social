@@ -28,4 +28,4 @@ a map of Coronado (OpenStreetMap), the documents (sheriff's releases, the verdic
 
 Added Dec 21, 7:24 pm: 16-bedroom-door-writing (805 x 1035, from the 2018 review album): the bedroom door with the painted
 message readable. Use for the door reveal in section 5 and in the thumbnail. Crop off the bottom-left corner, where the red
-rope shows. Confirm with Nick that this is the album's "writing on door" photo and not the sheriff's "recreation".
+rope shows. Nick confirmed Dec 21, 7:29 pm: "its the real door".
