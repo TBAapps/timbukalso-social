@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 3b, Dec 21 2026 (complete draft for Nick to read; not locked)
+# Twistories 004: script, DRAFT 3c, Dec 21 2026 (complete draft for Nick to read; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -56,27 +56,29 @@ This story involves a death that was officially ruled a suicide, and the death o
 
 ## 1. COLD OPEN
 
-It's a quarter to seven in the morning, and a 911 call has just come in from a mansion on the beach.
+(Written by Nick, Dec 21, 10:51 pm. His wording, kept as written; only spelling fixed for the voice. Style model for the rest of the script.)
 
-A police officer pulls up out front. It's one of the biggest houses in Coronado, California. Twenty-seven rooms, with the ocean right across the street. And officers from his department were at this same address just two days ago, for a little boy.
+On a warm summer morning, 2011, Officer Langlais pulls up to a Coronado, California mansion at around 7am. He gets out of his squad car, looks up and sees a huge property in front of him. It has 27 rooms, a guest house, and across the street the morning tide of the ocean gently run up along the beach.
 
-He goes around to the courtyard in back. There is a man on the grass, and beside him, on the ground, is a young woman. And there is nothing anybody can do for her now.
+This wasn't the first time an officer was at this house in recent days. Just 2 days ago another officer from Langlais' same department had been sent out for a little boy.
 
-The officer looks up. Right above them is a balcony on the second floor. And hanging down from its iron railing is a length of bright red rope.
+Langlais takes a deep breath, gathers himself, and then heads around back to the courtyard. As he turns the corner he sees a man standing on the courtyard grass. And next to him on the ground, a young woman. But there is nothing that anybody can do for her now.
 
-He goes inside, and he climbs the stairs.
+In his peripheral vision, something catches his eye from the second floor balcony. As he looks up, he sees a bright red rope hanging down from the iron railing.
 
-The rope comes in through the balcony doors. It runs across the carpet of a bedroom, and it's tied to the leg of the bed. The bed has been dragged away from the wall. And on the floor next to it are two kitchen knives, a paintbrush, and a tube of black paint.
+He heads inside, climbs the stairs to the second floor and heads into the room that has the balcony he was just looking at. Upon entering the room, he sees that same red rope tied around the leg of the bed and then running across the floor of the room, out of the balcony doors. He notices the bed has been dragged a little bit away from the wall and then sees next to the bed on the floor, there are 2 kitchen knives, a paint brush, and a tube of black paint.
 
-Then he turns around. And he sees the door.
+He turns around, and sees the white bedroom door and realizes what the brush and paint was there for. On the door he reads a one chilling message. Seven words. Thick black and all capital letters.
 
-Somebody has painted on it, in black capital letters. Seven words.
+"She saved him. Can you save her."
 
-She saved him. Can you save her.
+The words send an uneasy feel through his body.
 
-Seven weeks from now, the sheriff is going to stand in front of the cameras and say that no crime happened in this room.
+Seven weeks from now, the sheriff is going to stand in front of the cameras and press and say that no crime was committed in this room.
 
-And seven years from now, twelve jurors are going to look at everything he looked at, and say that one did.
+And seven years later, twelve jurors are going to look at every single aspect of the events that took place in this room and they are going to say that a crime did in fact occur here.
+
+But who is correct?
 
 ## 2. CHARLES
 
@@ -531,6 +533,9 @@ again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
 1: the officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 3c, Dec 21, 10:51 pm
+The cold open is now Nick's own, word for word (spelling only: "infront", "periferal", "back paint", "tthe", "infact"). Four points raised with him, none changed without his say: (1) Langlais himself was one of the officers at Max's fall two days earlier, so "another officer" undersells it; (2) Langlais is a real, living, named officer, and "takes a deep breath, gathers himself" and "send an uneasy feel through his body" are feelings he never described, and his route through the house is staged; (3) two small wording slips the voice will read aloud ("the morning tide ... gently run", "a one chilling message"); (4) "But who is correct?" is a narrator question, which our own rules dropped as a hook.
 
 ## Draft 3b, Dec 21, 10:13 pm
 Nick on the opening: "feels flat. is there a way to make it a pov scene? th eintro part feels like it should be after the channel shoutout not the hook to get viewers to keep watching". Done: the cold open is now a present-tense scene, the first officer walking into the house and finding the door, in the style of his own cold opens for videos 2 and 3. The courtroom moved to after the shoutout as 2A.

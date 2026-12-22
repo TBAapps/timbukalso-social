@@ -1543,3 +1543,7 @@ Facts he can use for it are in the reply sent to him (times, what was in the roo
 ### Dec 21, 10:30 pm: the responding officer
 Nick: "who was the responding officer that moring?"
 Found: Officer Marc Langlais, Coronado PD, testified Mar 5 2018 that he went to the mansion that morning and had also answered the call for Max's fall two days before (NBC San Diego). 10News reports an officer it does not name, among the first to arrive, whose job was to sweep the house, whose boots were taken and whose print was the one on the balcony; he also answered questions about the earlier call. Probably the same man, same day of testimony, NOT confirmed. On the earlier call he saw the boy on the floor and remembered Rebecca crying and very upset. No source says he was THE first officer.
+
+### Dec 21, 10:51 pm: Nick's cold open
+Nick wrote the cold open himself (Officer Langlais arriving, the courtyard, the rope, the room, the door, "The words send an uneasy feel through his body", the two answers, "But who is correct?") and marked "channel shoutout" after it. It is in script.md word for word, spelling only fixed. This is the style model: one named person, his eyes and body, each thing seen in the order he sees it, a reaction line after the reveal, and a direct question to close.
+Raised with him, waiting for his answer: Langlais himself was at the earlier call; invented feelings and a staged route for a named living officer; two wording slips the voice will read; the closing question against our no-narrator-question rule.
