@@ -1470,3 +1470,17 @@ Scoreboard started: `SCOREBOARD.md`. Video 2 on the new package is at roughly 4%
 Nick: "I think 41 minutes is good for now. We may get a bit more from improved detailing/storytelling/scene setting. I'll read through the script and send you notes"
 Decision: no trial-day-by-day research pass for now. Any added length comes from better detail, storytelling and scene setting in the rewrite after his notes.
 Next step: wait for Nick's notes on script.md draft 2. Still his to rule on: the three things left out (2009 shoplifting plea, the sheriff's step-by-step method account, detail of the assault claim). Open checks at the bottom of script.md must be cleared before recording.
+
+### Dec 21, 6:47 to 6:53 pm: photos
+Nick: "did you pull a photo?" then a Getty editorial listing (Sandy Huffaker, Oct 25 2011, rights-managed, "Not released", "Contact your local office for all commercial or promotional uses"), then "hmm no how do other creatoers get the right photos then?" and "oh so we already have them? yes look for an image to use there. why should we not use her image?"
+Told him: no photo pulled, because the ones he found were the San Francisco mansion. The Getty listing is paid, one-use, editorial only; thumbnail use would need Getty's say-so. Other creators mostly use news photos unlicensed (fair use is a defence, not a permission), public records, Google Earth/Street View with attribution, or paid stock.
+FOUND: the sheriff's own case page has two photo albums and every release as a document.
+- Page: https://www.sdsheriff.gov/bureaus/media-relations/common-questions/coronado-death-investigation
+- Album "Rebecca Zahau Investigation" (2011): /Home/Components/PhotoAlbum/PhotoAlbum/8/225
+- Album "Rebecca Zahau Case Review - December 7, 2018": /Home/Components/PhotoAlbum/PhotoAlbum/6/225
+- Album "Max Shacknai Investigation": /Home/Components/PhotoAlbum/PhotoAlbum/10/225
+Usable from the 2011 album (all watermarked SDSHERIFF.NET, 2000 px wide): aerial of the back of the house and courtyard; the balcony from the courtyard; the balcony rail close up; the bedroom door with the message blanked out by the sheriff; evidence markers 26/27/28 (knives, bag), 31 (bed leg), 33/36 (brush, paint tube); the balcony tile close-ups; the courtyard and bedroom diagrams. From the 2018 album: aerial of the FRONT of the house from Ocean Boulevard (the right house, best opening picture); balcony doors; door writing and the sheriff's recreation of it (not yet viewed).
+NOT to use (2018 album, not opened on purpose): "forehead", "hands back knife", "victim hands close up". They show her body.
+Her picture: scene photos of her are out (graphic, age restriction, our care rule). A normal portrait of her alive is allowed by our rules (the rule is against drawing a victim realistically); the sheriff's album has the headshot the department released. Nick saves any photo of a person himself.
+Primary documents on that page that clear open checks: Jonah Shacknai's Sept 20 2011 request (doc 422), the Attorney General's decision (doc 416), sheriff's Sept 22 2011 statement (doc 440), the Nov 15 2011 response (doc 436). To read before recording.
+The workspace cannot download from sdsheriff.gov (blocked); the browser can view it.
