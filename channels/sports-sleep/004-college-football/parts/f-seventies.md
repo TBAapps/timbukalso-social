@@ -56,7 +56,7 @@ With under five minutes left, Texas had the ball near midfield, on fourth down, 
 
 Two plays later, Texas scored. The extra point was good. Fifteen to fourteen.
 
-[art t43c: a locker room after a football game in 1969, players in white and burnt orange uniforms crowded together, cheering, a man in a dark suit and overcoat standing in the middle of them holding up a small plaque, photographers with flashbulbs around them]
+[art t43c: a locker room after a football game in 1969, seen from the back of the room, players in white and burnt orange uniforms crowded together cheering, a man in a dark overcoat seen from behind in the middle of them holding up a small plaque, photographers with flashbulbs around them]
 
 Arkansas drove back down the field one last time, and Texas intercepted a pass to end it. Texas had won.
 
@@ -152,7 +152,7 @@ One afternoon in nineteen seventy-two, against Lane College, he scored seven tou
 
 It was at Jackson State that he got his famous nickname. Sweetness. His name was Walter Payton. And he went on to the Chicago Bears, where he became, for many years, the leading rusher in the history of the NFL.
 
-[art t47d: a big, modern football stadium in Atlanta in mid-December, the stands full of fans from two different Black colleges, two marching bands on the field before kickoff, banners waving, the city skyline visible through the open end of the stadium on a mild winter afternoon]
+[art t47d: a big, modern domed football stadium in Atlanta in mid-December, the stands full of fans from two different Black colleges, two marching bands on the field before kickoff standing in long straight rows facing each other, plain banners waving]
 
 Today, the champions of the two big Black college conferences, the SWAC and the MEAC, meet every December in Atlanta, in a game called the Celebration Bowl. It's a kind of national championship for Black college football. And the bands still play, and the fans still come dressed in their best, and the classics still go on, every fall, in stadiums all across the South.
 
@@ -254,7 +254,7 @@ The day before, the worst ice storm Dallas had seen in thirty years had swept th
 
 Notre Dame was playing Houston. And Notre Dame's quarterback was a skinny senior from western Pennsylvania named Joe Montana. Montana was sick with the flu. And in that terrible cold, his body temperature began to drop, dangerously low.
 
-[art t53b: a quiet stadium locker room in 1979, a football player in a green and gold uniform sitting wrapped in heavy blankets on a bench, holding a steaming cup in both hands, a team doctor kneeling beside him, gray light through a small high window]
+[art t53b: a quiet stadium locker room in 1979 seen from across the room, a football player in a green and gold uniform sitting on a bench with his back to us, wrapped in heavy blankets, steam rising from a cup in his hands, a team doctor kneeling beside him, gray light through a small high window]
 
 At halftime, Montana couldn't go back out. He stayed in the locker room, wrapped in blankets, shivering. The team doctor had some chicken soup on hand, and gave it to him, cup after cup, trying to warm him up.
 

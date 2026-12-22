@@ -220,7 +220,7 @@ Only once has the Heisman gone to a player on a losing team. In nineteen fifty-s
 
 Only one player has ever won it twice. Archie Griffin, a running back at Ohio State, in nineteen seventy-four and nineteen seventy-five. He wasn't very big, only about five foot nine. But he ran for at least a hundred yards in thirty-one straight games. And he started in four straight Rose Bowls. When people ask him about it, he always talks about his teammates, and his parents, and how lucky he was.
 
-[art t66b: a quick receiver in a dark blue jersey and a winged helmet standing still in an end zone on a cold November afternoon, one leg lifted high and one arm stretched straight out in front, in the exact pose of the famous trophy, the huge crowd behind him roaring]
+[art t66b: a wide view from high in the stands of a huge packed stadium on a cold November afternoon, far below in the end zone a small receiver in a dark blue jersey striking a pose with one leg lifted high and one arm stretched straight out, the crowd roaring]
 
 In nineteen ninety-one, a Michigan receiver named Desmond Howard was the favorite to win the Heisman. In the last game of the season, against Ohio State, he caught a punt at his own seven-yard line and ran it all the way back, ninety-three yards, for a touchdown. And in the end zone, in front of a hundred thousand people and a national television audience, he stopped, and lifted one leg, and stuck one arm straight out. The Heisman pose. Just like the trophy. Some people thought it was showing off. Most people loved it. He won the Heisman by one of the biggest margins ever.
 

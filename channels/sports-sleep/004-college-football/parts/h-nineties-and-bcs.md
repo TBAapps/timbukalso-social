@@ -28,7 +28,7 @@ The trouble was the bowls. Each bowl game had promised its spots to certain conf
 
 Starting in nineteen ninety-two, the conferences and the bowls tried to fix it. First came something called the Bowl Coalition, and then the Bowl Alliance. They tried to match up the top two teams in one of the big bowls. Sometimes it worked. But the Rose Bowl, with the Big Ten and the Pac-Ten, wasn't part of it. And in nineteen ninety-seven, it went wrong again. Michigan, undefeated, won the Rose Bowl, and the writers voted Michigan number one. Nebraska, also undefeated, won the Orange Bowl, and the coaches voted Nebraska number one. Split again.
 
-[art t68b: two silver football trophies standing side by side on a long wooden table in a quiet trophy room, soft light falling on them from a high window, two different team pennants hanging faintly on the wall behind each]
+[art t68b: two identical silver loving-cup trophies standing side by side on a long wooden table in a quiet trophy room, soft light falling on them from a high window, two different plain team pennants hanging faintly on the wall behind each]
 
 So in nineteen ninety-eight, everyone finally got together, the Rose Bowl too. And they created the Bowl Championship Series. The BCS. A complicated formula, mixing the polls with computer rankings, would decide the top two teams at the end of the season. And those two teams would play each other, in one of the big bowl games, for the national championship.
 

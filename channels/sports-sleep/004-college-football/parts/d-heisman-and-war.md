@@ -144,7 +144,7 @@ Nobody won. And people still talked about it for years. Some said it was the gre
 
 Notre Dame finished the season ranked number one, and was named national champion. Army finished second.
 
-[art t31b: the empty Yankee Stadium at dusk after the 1946 game, the stands slowly emptying, scraps of paper blowing across the field, lights coming on in the apartment buildings of the Bronx beyond]
+[art t31b: the empty Yankee Stadium at dusk after the 1946 game, white football yard lines and goal posts on the field, the stands slowly emptying, scraps of paper blowing across the grass, lights coming on in the apartment buildings of the Bronx beyond]
 
 College football was coming into a new age now. The soldiers were coming home. Many of them went to college on the GI Bill, which paid their way. The campuses were full again, and so were the stadiums. And there was a new invention arriving in living rooms all across the country, one that would change college football forever.
 
