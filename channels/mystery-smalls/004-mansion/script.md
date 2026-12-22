@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 3d, Dec 21 2026 (complete draft for Nick to read; not locked)
+# Twistories 004: script, DRAFT 3e, Dec 21 2026 (complete draft for Nick to read; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -76,9 +76,7 @@ The words send an uneasy feel through his body.
 
 Seven weeks from now, the sheriff is going to stand in front of the cameras and press and say that no crime was committed in this room.
 
-And seven years later, twelve jurors are going to look at every single aspect of the events that took place in this room and they are going to say that a crime did in fact occur here.
-
-But who is correct?
+And seven years later, this case is going to get another deep review, and a jury of twelve people is about to give their answer on what actually happened in that room on that morning.
 
 ## 2. CHARLES
 
@@ -533,6 +531,9 @@ again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 3e, Dec 21, 11:02 pm
+Nick's new last line for the cold open: "7 years later, the case is going to get another deep review and a jury of 12 people is about to give their thoughts on what actually happened in that room on that morning". In, with "their answer" for "their thoughts". It replaces the line that gave the jury's answer away and "But who is correct?". The jury's answer is now held for the courtroom scene after the shoutout.
 
 ## Draft 3d, Dec 21, 11:00 pm
 Nick: "yes if he was there both days then yes say that in the script, thats stronger. for #2 keep everything i put in, its nothing bad, just small scene setting pieces. correct everything I made mistakes on in #3. I needed a way to wrap it up while leaving viewers curious for whats to come. It almost feels like it wraps up with how we have it at the end". Applied. The officer's feelings and route stay, by his decision (small scene setting). The closing line is still open: his "But who is correct?" stays in until he picks.

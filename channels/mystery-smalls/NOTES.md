@@ -1552,3 +1552,7 @@ Raised with him, waiting for his answer: Langlais himself was at the earlier cal
 Nick: "yes if he was there both days then yes say that in the script, thats stronger. for #2 keep everything i put in, its nothing bad, just small scene setting pieces. correct everything I made mistakes on in #3. I needed a way to wrap it up while leaving viewers curious for whats to come. It almost feels like it wraps up with how we have it at the end"
 Done: Langlais himself at the earlier call; "runs"; "one chilling message". The officer's feelings and staged route stay (his call: small scene setting, nothing bad). RULE for later: when he says to correct his mistakes, fix grammar slips; otherwise leave his wording.
 Open: the last line of the cold open. He wants an ending that leaves viewers curious instead of feeling wrapped up. Options sent; "But who is correct?" stays until he picks.
+
+### Dec 21, 11:02 pm: cold open last line
+Nick: "oh! can we say something like 7 years later, the case is going to get another deep review and a jury of 12 people is about to give their thoughts on what actually happened in that room on that morning?"
+Done. The cold open now ends by holding the jury's answer back; the courtroom scene after the shoutout picks it up and cuts at "and". Changed one word ("their answer" for "their thoughts"), flagged to him.
