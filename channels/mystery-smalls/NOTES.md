@@ -1539,3 +1539,7 @@ Next: his notes on the rest.
 Nick on the scene version: "close but not good. its the right direction but feels low quality still. I'll write it out and see how it sounds"
 Decision: Nick writes the cold open. Direction (a scene, in the moment) is right; my execution was not good enough. When his version arrives, put it in word for word, do not correct his wording, and study it as the style model for the rest of the script, as with videos 2 and 3.
 Facts he can use for it are in the reply sent to him (times, what was in the room, what must stay out).
+
+### Dec 21, 10:30 pm: the responding officer
+Nick: "who was the responding officer that moring?"
+Found: Officer Marc Langlais, Coronado PD, testified Mar 5 2018 that he went to the mansion that morning and had also answered the call for Max's fall two days before (NBC San Diego). 10News reports an officer it does not name, among the first to arrive, whose job was to sweep the house, whose boots were taken and whose print was the one on the balcony; he also answered questions about the earlier call. Probably the same man, same day of testimony, NOT confirmed. On the earlier call he saw the boy on the floor and remembered Rebecca crying and very upset. No source says he was THE first officer.
