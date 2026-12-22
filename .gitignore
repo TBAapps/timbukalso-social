@@ -2,3 +2,4 @@ __pycache__/
 shows/hungry-games/rig/cache/k0-flat-raw.png
 channels/**/*.mp4
 channels/sports-sleep/*/art/**/*.png
+channels/**/final_audio.m4a
