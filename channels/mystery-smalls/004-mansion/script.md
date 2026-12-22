@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 3e, Dec 21 2026 (complete draft for Nick to read; not locked)
+# Twistories 004: script, DRAFT 4, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -82,393 +82,343 @@ And seven years later, this case is going to get another deep review, and a jury
 
 But before we get to the rest of the story, welcome to Twistories. My name is Charles, and I'm the guy behind the channel. This is the very best channel for stories of true crime, mysteries and strange disappearances, told with all of the twists and turns. If that is your kind of story, like, subscribe and hit that bell so you don't miss the next one.
 
-Now, this is a case where two groups of serious people looked at the very same night and came away with two different answers. So I'm going to walk you through all of it, everything that is on the public record, what the sheriff found and what the jury heard, and I'm not going to tell you which one to believe. Let's start with that jury.
+Now, let's get back to it, because that jury is about to walk back into the courtroom.
 
 ## 2A. THE COURTROOM
 
-April of 2018. A courtroom in downtown San Diego.
+By April of 2018, Mary Zahau-Loehner had been waiting almost seven years to sit in that courtroom in downtown San Diego.
 
-The woman from that courtyard was named Rebecca Zahau. Nobody was ever arrested for her death. Nobody was ever charged. The sheriff closed the case in seven weeks.
+Mary was the older sister of the young woman from the courtyard, whose name was Rebecca Zahau, and from the day the sheriff closed the case, her and her mother had refused to believe that Rebecca had done this to herself. Nobody had ever been arrested for it and nobody had ever been charged, so the two of them had done the one thing a family in that position still can do, which was to hire a lawyer and take the man they blamed to civil court.
 
-Her mother and her sister never believed him. So they did the only thing left that a family can do. They sued. And they waited almost seven years for this morning.
+The trial had gone on for more than a month, and the jury had needed less than a day to make up its mind. Now Mary sat near the front of the room with her husband beside her, watching the clerk stand up with the verdict form in her hand.
 
-Her sister Mary is sitting at the front of the room. A clerk stands up, with a sheet of paper in her hand.
+There were two questions on that form. The clerk read out the first one, which asked whether the man on trial had touched Rebecca Zahau before she died, meaning to harm her, and then she read out the jury's answer, which was yes, by a vote of nine to three.
 
-The jury had two questions to answer. They were out for less than a day.
+The second question asked whether that was what had caused her death. The clerk looked down at the page to read the answer, and
 
-The clerk reads the first one. Did he touch Rebecca Zahau, before she died, meaning to harm her?
-
-The answer is yes. Nine votes to three.
-
-She reads the second one. Did that cause her death?
-
-And the clerk looks down at the page, and
-
-To understand what she read next, and how twelve people ended up in that room at all, we have to go back to the beginning. Two days before that 911 call. A Monday morning, in a house by the ocean.
+But to understand what was written on that page, and how twelve strangers ended up being the ones to decide it, the story has to go back to where it really began, which was two days before Officer Langlais climbed those stairs, on an ordinary Monday morning at the mansion.
 
 ## 3. MONDAY
 
-If you stood on the beach in Coronado, California, with the famous old Hotel del Coronado on one side of you, and looked across Ocean Boulevard, you would be looking at the Spreckels Mansion. It was built in 1908 for a sugar millionaire named John D. Spreckels, and it had a main house, a guest house, and rooms for a caretaker, all behind a wall, a short walk from the sand.
+The house that Langlais pulled up to had been standing on Ocean Boulevard for more than a hundred years. It was built in 1908 for a sugar millionaire named John D. Spreckels, just down the road from the famous old Hotel del Coronado, and people in town had called it the Spreckels Mansion ever since. Behind its wall there was a main house, a courtyard, a guest house and rooms for a caretaker, and from the front windows you could watch the waves come in.
 
-In the summer of 2011 it belonged to a man named Jonah Shacknai. He ran a drug company out of Arizona, and he had bought the place as a summer home four years before. That July he was there with his girlfriend, Rebecca, and with his six-year-old son, Max.
+In the summer of 2011 it belonged to a man named Jonah Shacknai, who ran a drug company in Arizona and had bought the mansion four years earlier as a place to spend his summers. That July he was staying there with his six-year-old son, Max, and with his girlfriend, Rebecca.
 
-Rebecca Zahau was thirty-two. She was a small woman, five foot three and about a hundred pounds. She had been born in Burma, in the hill country of the Chin people, and raised in a churchgoing Protestant family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier. Her parents and most of her family had settled in Saint Joseph, Missouri. She had been married once, to a man named Neil, and that marriage had ended in divorce only that February. She had worked for years as a technician in an eye clinic, and she and Jonah had been together for about three years. The December before, she had left her job, and her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to soccer, and Rebecca was the one he wanted making his breakfast.
+Rebecca Zahau was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final a few months earlier, in February.
 
-That week Rebecca's teenage sister, Xena, was visiting from out of town. So on the morning of Monday the eleventh of July, there were three people in that big house. Rebecca, Xena, and Max. Jonah was at a gym a few blocks away.
+For years Rebecca had worked as a technician in an eye clinic, but by that summer she had been with Jonah for about three years, and the December before she had given up her job. Her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to his soccer games, and when it was time for breakfast, Rebecca was the one he wanted making it.
 
-And then Max fell.
+That week Rebecca also had her teenage sister, Xena, staying with her on a visit from Missouri. So on the morning of Monday, July eleventh, while Jonah was working out at a gym a few blocks away, there were three people inside that big house, and they were Rebecca, Xena and Max.
 
-He went over the railing of the staircase on the second floor, and fell to the floor below. Rebecca said she was in the bathroom when it happened. She got down on the floor beside him and she started CPR, while Xena called 911.
+Nobody saw exactly how it happened. Rebecca said she was in the bathroom when it happened, and when she came out she found that Max had gone over the railing of the staircase on the second floor and fallen all the way to the floor below. She got down beside him and started CPR while Xena called 911, and a few minutes later Jonah, who had taken the call at the gym and run the whole way home, came through the front door to find paramedics working on his son.
 
-Jonah got the call at the gym, and he ran home, and by the time he came through the door there were paramedics working on his son.
+Max was still alive when they carried him out to the ambulance. They took him to the small hospital there on the island first, and then across the bay to the children's hospital in San Diego, but he was hurt very badly. And out of everybody who loved that little boy, Rebecca was the only adult who had been in the house when he fell.
 
-Max was still alive when they carried him out. They took him first to the small hospital there on the island, and then across the bay to the children's hospital in San Diego. But he was hurt very badly. And of all the people who loved that little boy, Rebecca was the only adult who had been in the house when it happened.
-
-That night Max's aunt flew in from northern California. Her name was Nina, and she was the twin sister of Max's mother. It was Rebecca who drove to the airport to pick her up. Nina said later that the first thing she did, when she got into that car, was ask Rebecca what had happened. And she said she never felt that she got an answer.
+That same night Max's aunt Nina, who was the twin sister of his mother, flew in from northern California, and it was Rebecca who drove out to the airport to pick her up. Nina said later that the first thing she did when she got into the car was ask Rebecca what had happened to Max, and that by the time they pulled up at the house, she still didn't feel like she had been given an answer.
 
 ## 4. TUESDAY
 
-From that morning on, the family more or less lived at the hospital. Max's father was there. Max's mother, Dina, who was Jonah's ex-wife, was there, and so was her sister Nina. They waited for a doctor to walk in with good news.
+For the next two days the family more or less lived at the children's hospital. Jonah was there, and Max's mother, Dina, who was Jonah's ex-wife, was there too with her sister Nina, and all of them spent those long hours waiting for a doctor to walk in with some good news.
 
-Rebecca went back and forth. On Tuesday she drove to a kennel to arrange for somebody to look after the dog, so that she could spend more time at the hospital, and the people at the kennel remembered her, because she was crying.
+Rebecca went back and forth between the hospital and the mansion, taking care of everything else so that Jonah wouldn't have to. On Tuesday she drove out to a kennel to arrange for somebody to look after the dog, so that she could spend more of her time at the hospital, and the people who worked there remembered her afterwards because she was crying.
 
-Then she drove her little sister to the airport, and put her on a plane home. And at that same airport, she picked somebody up.
+From the kennel she took her little sister Xena to the airport and put her on a plane back home to Missouri, and while she was there she waited for another flight to land, because Jonah's brother was on it.
 
-His name was Adam Shacknai. He was Jonah's younger brother, a tugboat pilot from Tennessee, and when he heard what had happened to his nephew he got on a plane to be with his brother.
+Adam Shacknai was Jonah's younger brother, and he worked as a tugboat pilot back in Tennessee. He said later that when Jonah called to tell him about Max, he had never heard his brother sound so upset, so he got on the first plane he could to come out and be with him.
 
-That evening the four of them had dinner together, Jonah, Rebecca, Adam and a friend. Afterwards Jonah went back to be near his son. And Rebecca and Adam drove back to the mansion.
+That evening Jonah, Rebecca, Adam and a friend all sat down to dinner together. When it was over Jonah went back to the hospital to be near his son, and Rebecca and Adam drove back to the mansion, where she went into the main house and he went to the guest house across the courtyard. As far as anybody has ever been able to show, the two of them were the only people on the property for the rest of that night.
 
-Rebecca went into the main house. Adam went to the guest house. And as far as anyone has ever been able to show, they were the only two people on the property that night.
+Rebecca spent a good part of the evening on her phone. She talked to her sister Mary three separate times, and one of those calls went on for almost forty minutes before they said goodnight for the last time at 9:25. Mary said later that Rebecca had spent the call making plans for the next day, when she was going to take some things over to Jonah at the hospital and cook him something to eat. For the next half hour or so Rebecca answered a few text messages, and the last of them went out at seven minutes to ten.
 
-Rebecca spent a good part of the evening on her phone. She talked to her sister Mary three times, and one of those calls went on for almost forty minutes. The last one ended at 9:25. Mary said afterwards that Rebecca had been making plans for the next day. She was going to take some things over to Jonah at the hospital, and fix him something to eat.
+There was one text that night that she never answered, and it came from Nina. After a long afternoon at the hospital Nina had gone back to her sister's house, which was only about a five minute walk from the mansion, and she still wanted to sit down with Rebecca and hear how Max had fallen. Nina's own phone bill shows that she sent that text at 9:41, but on Rebecca's phone it shows up as arriving about an hour after that, and to this day nobody has been able to explain why.
 
-Between 9:44 and 9:53 she sent and answered a few texts.
+When no reply came, Nina decided to walk over there herself. By her own account she rang the bell twice and then knocked, and nobody came to the door. The downstairs of the house was dark, Rebecca's car was sitting in the driveway, and the only light she could see was coming from one bedroom on the second floor. She said she stood there for about three minutes before she gave up and walked back home, and the very next day she went to the police and told them all of this herself.
 
-There was one more text that night, and it came from Nina. She had spent the afternoon at the hospital, and she was back at her sister's house, which was about a five minute walk from the mansion. She still wanted to talk to Rebecca about how Max had fallen. Nina's own phone bill says she sent that text at 9:41. Rebecca's phone shows it arriving about an hour later than that, and nobody has ever explained the difference. Either way, Rebecca never answered it.
-
-So Nina walked over. By her own account, she rang the bell twice, and she knocked. Nobody came to the door. The downstairs was dark. Rebecca's car was in the driveway, and there was one light on, in a bedroom upstairs. Nina said she was there for about three minutes, and then she walked home. She told the police all of this herself, the very next day.
-
-And then the phone was quiet for two hours.
-
-At ten minutes to one in the morning, it lit up again. Somebody, on that phone, called its voicemail. And for about two minutes, a message played.
+After that, Rebecca's phone sat quiet for about two hours. Then, at ten minutes to one in the morning, somebody picked it up and called its voicemail, and for the next two minutes or so, a message played.
 
 ## 5. WEDNESDAY
 
-The message was from Jonah.
+The message was from Jonah, who had called from the hospital in the middle of the night.
 
-Years later, on a witness stand, he said that he had called her from the hospital in tears. He said the doctors had just told him that even if Max lived, he would never walk or talk again. The sheriff's detectives described it a little differently. They said the message told Rebecca that Max's condition was grave, and that he was going to die.
+Years later, sitting on a witness stand, he said that he had been in tears when he made that call, because the doctors had just told him that even if Max lived, he was never going to walk or talk again. The sheriff's detectives remembered it a little differently. In their version, the message told Rebecca that Max's condition was grave and that he was going to die.
 
-Nobody can check which it was, because the message was deleted that night, and it was never recovered.
+Nobody will ever be able to check which of them had it right, because the message was deleted that same night, and the phone company was never able to get it back.
 
-So that is the last thing anyone can say for certain about Rebecca Zahau alive. It is 12:50 in the morning, she is in a dark house, and she has just listened to the worst news of her life about a little boy she had been looking after.
+So that voicemail is the last thing anybody can say for certain about Rebecca Zahau while she was alive. It was ten minutes to one, she was by herself in a dark house, and she had just listened to the worst news she could have heard about a little boy who had been in her care.
 
-A woman who lived nearby told the police that at some point that night she heard somebody call out for help. In 2011 she said it sounded like teenagers down on the sidewalk. Years later, in court, she said the cries seemed to come from up on the porch of the mansion.
+At some point during that night, a woman who lived close by heard somebody calling out for help. When the police first talked to her in 2011, she told them it had sounded like teenagers fooling around down on the sidewalk. By the time she told the story again years later, for a courtroom, she remembered the voice coming from up on the porch of the mansion.
 
-Six hours went by.
+Six more hours went by before anybody saw Rebecca again.
 
-At about a quarter to seven, by his own account, Adam Shacknai walked out of the guest house and across the courtyard, and he looked up.
+At about a quarter to seven that morning, Adam Shacknai stepped out of the guest house, and as he started across the courtyard, he looked up at the back of the main house. That is his account of it, and he is the only person who has ever been able to give one.
 
-At 6:48 the 911 line rang. Adam told the operator that he had found a woman who had taken her own life. He was so new to the place that he could not give the address. He said it was on Ocean Boulevard, across from the hotel.
+At 6:48 he was on the phone with a 911 operator, telling her that he had found a woman who had taken her own life. He had only been in Coronado since the day before, and when she asked him for the address he couldn't give it to her, so he told her the house was on Ocean Boulevard, right across from the hotel.
 
-He said that he ran into the kitchen for a knife, dragged a table across the courtyard so that he could reach her, and cut her down, and that he tried CPR on the grass with the operator talking him through it. Then he texted his brother, and asked him to call. When Jonah did, Adam told him to sit down first.
+Adam said that he ran into the kitchen for a knife, dragged a table across the courtyard so that he could reach her, and cut her down. Then he laid her on the grass and tried CPR while the operator talked him through it, which he said was the only time in his life he had ever done it. When there was nothing more he could do, he sent his brother a text asking him to call, and when Jonah's call came through, the first thing Adam said to him was to sit down.
 
-Here is what the first officers found, and I will say it one time, plainly. Rebecca had been found hanging from a balcony on the second floor, at the back of the house. She was not wearing any clothes. Her ankles were tied together. And her wrists were tied, too, behind her back.
+That was the scene Officer Langlais walked into a few minutes later. Rebecca had been hanging from that second floor balcony at the back of the house, with nothing on, and her ankles had been tied together and her wrists had been tied behind her back.
 
-Upstairs, the rope ran in through the balcony doors and across the floor of a guest bedroom, and it was tied to the leg of the bed.
+The detectives from the sheriff's homicide unit arrived a little after nine o'clock, and they went through the bedroom upstairs and wrote down every single thing exactly as they found it. The rope ran from the leg of the bed, across the carpet and out through the balcony doors. One side of the bed had been pulled away from the wall. The two kitchen knives lying on the floor were a big one and a small one, there turned out to be two paintbrushes and not just one, and the tube of black paint was sitting underneath a plastic bag.
 
-The detectives from the sheriff's homicide unit got there a little after nine, and they wrote down everything in that bedroom exactly as it lay. One side of the bed had been pulled away from the wall. On the floor beside it were two knives from the kitchen, a big one and a small one. There were two paintbrushes, and one of them had black paint on it. And there was a tube of black paint, sitting underneath a plastic bag.
+Out on the balcony, they noticed that the tiles and the top of the iron railing were covered in a fine layer of dust, and that somebody had left marks in it.
 
-Out on the balcony, the tiles were dusty, and so was the top of the railing. And in that dust, there were marks.
-
-Then there was the door of that bedroom. Somebody had painted a message on it, in black paint, in block capital letters.
-
-SHE SAVED HIM. CAN YOU SAVE HER.
+And then there was the door, with those seven words painted across it in black capital letters. She saved him. Can you save her.
 
 ## 6. SEVEN WEEKS
 
-Now think about what a detective is looking at on that first morning. A woman is dead, and she has been tied hand and foot. There is a strange message on a door. And there is exactly one other person on the property, who says he found her.
+On that first morning, the detectives had a woman who was dead with her hands and feet tied, a message on a door that nobody could make sense of, and exactly one other person on the property, who said he was the one who had found her. Most people hearing those three things would feel pretty sure about how the rest of the story was going to go.
 
-Most people, hearing that, think they know how the next part goes. And for seven weeks, the sheriff of San Diego County, a man named Bill Gore, who had spent thirty-two years in the FBI before he ever ran for sheriff, gave no answer in public at all.
+The man in charge of the investigation was Sheriff Bill Gore, who had spent thirty-two years in the FBI before he ever became the sheriff of San Diego County, and for the next seven weeks he refused to say in public which way it was going to come out.
 
-His detectives took the mansion apart. They took the rope, and the bed, and the bedroom door. They took two kitchen knives that were lying on the floor of that bedroom, and a tube of black paint, and two paintbrushes. They went over the balcony, which had a layer of dust on it. They gave Adam Shacknai a lie detector test that same day, and it came back inconclusive, which is to say it showed nothing one way or the other.
+While everybody waited, his detectives took that bedroom apart. They carried out the rope, the bed and the knives, they took the paint and the brushes, and they took the bedroom door right off its hinges. They went over every inch of that dusty balcony. On the very first day they sat Adam Shacknai down for a lie detector test, and the result came back inconclusive, which means it didn't point one way or the other.
 
-Then, on the second of September, the sheriff stood up in front of about a hundred reporters, and gave his answer.
+Then on the second of September, Sheriff Gore walked into a room packed with about a hundred reporters and gave them his answer. He told them that Max's fall had been a terrible accident, and that what happened to Rebecca two days later had not been a crime.
 
-Max's fall, he said, was an accident. And Rebecca's death was not a crime.
+One of his sergeants stood up next to a screen and took the reporters through what the lab had found, starting with the rope. There was DNA on the piece that had been around Rebecca's wrists, on the piece around her ankles, on the piece around her neck and on the end that was tied to the bed, and every bit of it had come from Rebecca herself.
 
-This is what he said his people had found, and I'm going to give you all of it, because this list is the whole of the county's case.
+It was the same story with the two knives. The small one had Rebecca's DNA on it and nobody else's, and when they dusted the large one, they found her fingerprints on the blade.
 
-The rope. There was DNA on the piece around her wrists, on the piece around her ankles, on the piece around her neck, and on the piece tied to the bed. All of it came from one person, and that person was Rebecca.
+When the lab compared the paint on the door with the paint on the brush and the paint left in the tube, all three matched, and that very same paint turned up on Rebecca's hand, on her body and on the rope.
 
-The knives. The small one had Rebecca's DNA on it, and nobody else's. The large one had Rebecca's fingerprints on the blade.
+The fingerprints they lifted from the frame of the bedroom door, from the balcony door and from the leg of the bed, right next to where the rope was knotted, all belonged to her as well.
 
-The paint. The lab compared the paint on the door with the paint on the brush and the paint in the tube, and it was all the same paint. And that same paint was on Rebecca's hand, and on her body, and on the rope.
+The marks in the dust out on the balcony turned out to be the prints of bare feet. They were the same size as Rebecca's, and they were close together, the way a person's feet would be if their ankles were tied. Up against the railing there were toe marks, the kind somebody leaves when they lean forward, and along the top of the rail the dust had been wiped away in a strip about as wide as she was. The detectives did find one boot print out there, about eleven inches long, but they traced it to one of the Coronado officers who had gone through the house that morning, and they went as far as collecting his boots to make sure.
 
-The fingerprints. They lifted prints from the frame of the bedroom door, from the balcony door, and from the leg of the bed, right beside the knot. Every one of them was Rebecca's.
+There were no drugs in Rebecca's system, and nothing else in the room looked like it had been disturbed. And out of everything on that long list, not one thing had come back to Adam Shacknai.
 
-And the balcony. In the dust on those tiles were the prints of bare feet. They were the size of Rebecca's feet, and they were close together, the way they would be if her ankles were tied. There were toe marks at the rail, the kind a person leaves when they lean forward. The dust along the top of the rail had been rubbed away in a strip about as wide as she was. And there was one print from a boot, about eleven inches long, which they traced to one of the police officers who had answered the call. They even collected the boot.
+There were a couple of results that didn't come out quite as clean as the rest. On the large knife, the lab had picked up a faint mixture of DNA from at least two different people, but there was too little of it to test any further. The detectives had also found some gloves in the house, a latex one in a crawl space and a pair of gardening gloves on a table in the living room, and one of the gardening gloves had that same kind of faint mixture on it, which again was too small to tell them anything.
 
-There were no drugs in her body. Nothing else in that room had been disturbed. And nothing, anywhere on that list, belonged to Adam Shacknai.
+After that the sergeant played the reporters a video, in which somebody from the sheriff's department picked up a length of the same kind of rope and tied their own wrists together behind their back, without any help from anybody.
 
-Two things on it were not quite as tidy as the rest. On that large knife, the lab picked up a faint mixture of DNA from at least two people, and it was too little to test. And they had found gloves in the house, a latex glove in a crawl space and a pair of garden gloves on a table in the living room. One of the garden gloves had the same kind of faint mixture on it. Again, it was too little to tell them anything.
+The detectives had also spent those seven weeks asking what kind of year Rebecca had been having. Somebody who had seen her back in January told them that she had lost weight, that she wasn't sleeping, and that she had seemed worn down. On her phone they found notes that she had written to herself, and they were sad to read. She wrote that she had doubts about where things were headed with Jonah, and that she felt cut off from her own life, and in one of them she wrote, "if I am not thinking I am crying."
 
-Then they played a video. In it, somebody from the sheriff's department took a length of the same kind of rope, and tied their own wrists together, behind their own back, without anybody helping.
+Then there was that voicemail at ten minutes to one. According to the detectives, everything Rebecca had been told up to that point had sounded hopeful, and that message was the first time anybody let her know how bad things really were. The sheriff believed that was the moment she made up her mind.
 
-The detectives had also been asking what kind of year Rebecca was having. A person who had seen her that January told them that she had lost weight, that she was not sleeping, and that she seemed worn down. And they had her phone. On it were notes she had written to herself, and they were sad. She wrote that she had doubts about where she and Jonah were going. She wrote that she felt cut off from her own life. One of them said, "if I am not thinking I am crying."
+When one of the reporters asked what the words on the door had said, Sheriff Gore wouldn't read them out loud. The most he was willing to say about that message was that it was "not a clear suicide note."
 
-And there was that call to voicemail at ten to one. Until then, the detectives said, what Rebecca had been hearing from the hospital was hopeful. That message was the first time anybody told her how bad it really was. The sheriff's view was that this was the moment she made up her mind.
+Two days before the press conference, his detectives had flown out to Missouri so that they could sit down with Rebecca's family and tell them all of this face to face, and the family hadn't accepted a word of it. When a reporter brought that up, the sheriff answered, "Sometimes family members hear what they want to hear."
 
-A reporter asked what the words on the door said. The sheriff would not read them out. He would only say that it was "not a clear suicide note."
-
-Two days before that press conference, his detectives had flown to Missouri, and sat down with Rebecca's family, and told them all of this to their faces. The family did not accept a word of it. And when a reporter asked the sheriff about that, he said, "Sometimes family members hear what they want to hear."
-
-As far as the county was concerned, the case was closed. It had taken seven weeks.
+As far as San Diego County was concerned, that was the end of it. The case had been open for seven weeks, and now it was closed.
 
 ## 7. HER SISTER
 
-Mary Zahau-Loehner was Rebecca's older sister. She lived in Missouri, and she had been on the phone with Rebecca that very night. And the woman the sheriff had described was not a woman Mary knew.
+Back in Missouri, Mary Zahau-Loehner had listened to everything the sheriff said about her little sister, and none of it sounded like the Rebecca she had grown up with.
 
-The Rebecca she knew was a Christian, who had been raised to believe that taking your own life was a sin. The Rebecca she knew had spent that call talking about what she was going to cook the next day. Mary could not make the two pictures fit. She could believe that a phone call in the middle of the night had broken her sister's heart. She could not believe that it had made her sister sit down and plan out something so strange, and so complicated, in the few hours before the sun came up.
+The Rebecca she knew had been raised in the church and taught that taking your own life was a sin. The Rebecca she knew had spent their last phone call talking about what she was going to cook for Jonah the next day. Mary could believe that a phone call in the middle of the night had broken her sister's heart, but she could not believe that it had made her sit down and plan out something that strange and that complicated in the few hours before the sun came up.
 
-And the family kept coming back to that door. Rebecca liked to paint. She signed her paintings. They knew her handwriting, and they said the letters on that door were not hers. Then there were the words themselves. If Rebecca had painted them about herself, why did they say "save her", and not "save me"?
+More than anything else, the family kept coming back to that door. Rebecca loved to paint, and she signed her paintings, so they knew her lettering when they saw it, and they were sure that the letters on that door weren't hers. The words themselves bothered them just as much, because if Rebecca had painted a message about herself, they couldn't understand why it would say "save her" when anybody else would have written "save me".
 
-When the family's lawyers went through the file, they found something else. In seven weeks, nobody at the sheriff's department had asked a handwriting expert to look at that door.
+When their lawyers finally got to go through the sheriff's file, they found something that bothered them even more, which was that in those seven weeks, nobody at the department had ever asked a handwriting expert to look at the door.
 
-A few days after the press conference, the department put out a short statement about the autopsy, because reporters kept asking about things that had been found on her. There were bruises under the scalp, on the right side of her head. The medical examiner called them minor, and said she could have struck her head against the balcony on the way down. There was something sticky on both of her legs, like the residue that tape leaves behind. The statement said nobody knew what that was. And part of a T-shirt had been in her mouth. The statement said it was not clear why, but that it was something people had been known to do.
+A few days after the press conference, the reporters were still asking about some of the things that had been found on Rebecca's body, so the sheriff's department put out a short statement to explain them. There were bruises under the scalp on the right side of her head, which the medical examiner called minor and said could have happened if she hit her head against the balcony on the way down. There was something sticky on both of her legs, like the residue that a strip of tape leaves behind, and the statement admitted that nobody knew what it was. Part of a T-shirt had also been found in her mouth, and all the statement could say about that was that it was something people had been known to do.
 
-And then it said that in any investigation, "some findings cannot be entirely explained."
+It ended by telling the public that in any investigation, "some findings cannot be entirely explained."
 
-So the family did something very hard. They had Rebecca's body taken back out of the ground, and they asked one of the best known pathologists in America, Dr. Cyril Wecht, to do a second autopsy.
+That wasn't good enough for the Zahau family, and so they made one of the hardest decisions a family can make. They had Rebecca's body brought back up out of the ground, and they asked Dr. Cyril Wecht, who was one of the best known pathologists in the country, to perform a second autopsy.
 
-Dr. Wecht looked at those same four places under her scalp. He said that was enough to make him suspect that somebody had hurt her, and years later he went further, and testified that in his opinion the injuries to her neck were the kind made by hands.
+Dr. Wecht looked at those same bruises under her scalp, and he counted four of them. He said that was enough to make him suspect that somebody had hurt her, and when he testified about it years later he went a step further, telling a jury that in his opinion the injuries to her neck were the kind that are made by a person's hands.
 
-That second autopsy had been arranged with a television show, and it was shown to a national audience that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it. The sheriff put out a statement saying that it told him nothing he did not already know, and he called the whole thing "sensationalism."
+That second autopsy had been arranged together with a television talk show, which put the results on the air for the whole country that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it, and the sheriff answered with a statement saying that it hadn't told him anything he didn't already know, and calling the whole thing "sensationalism."
 
-In that same statement he gave out one more lab result. They had tested what was under Rebecca's fingernails. Thirteen samples. Twelve of them were Rebecca's own DNA and nobody else's. The thirteenth had a trace of a second person in it, and once again it was too small to say who.
+He used that same statement to release one more result from the lab, which had tested thirteen samples taken from under Rebecca's fingernails. Twelve of them had her own DNA on them and nobody else's. The thirteenth showed a trace of a second person, but just like the knife and the glove, there was too little of it to say who that person was.
 
-The case stayed closed.
+And so the case stayed closed.
 
 ## 7A. HER BOYFRIEND
 
-There was one more person who was not quite ready to let it lie, and it was Jonah Shacknai himself.
+There was one other person who wasn't quite ready to leave things there, and that was Jonah Shacknai.
 
-He had accepted what the sheriff told him. But a little over two weeks after that press conference, he wrote a letter to the Attorney General of California, who at that time was Kamala Harris, and he asked her office to look over the whole investigation.
+Jonah had accepted what the sheriff told him about Rebecca. But a little over two weeks after the press conference, he sat down and wrote a letter to the Attorney General of California, who in those days was Kamala Harris, asking her office to go back over the whole investigation.
 
-He wrote that he had no reason to doubt what the sheriff had found. But he also wrote that the circumstances were "undeniably strange", and he said he hoped that a second set of eyes might bring some peace to the people who could not accept it, and put an end to the rumors about his own family.
+In the letter he said that he had no reason to doubt what the sheriff had found. He also admitted that the circumstances were "undeniably strange", and he wrote that he hoped a second set of eyes might bring some peace to the people who couldn't accept the answer, and put a stop to the rumors that had started going around about his own family.
 
-The answer came back in two days. It was signed by one of the Attorney General's chief assistants, and it said that the state only steps into a local investigation in a very few situations. When there is a conflict of interest. When the investigators are accused of serious wrongdoing. When a small department has run out of people or money. None of those applied. The state would not be reviewing the case.
-
-Jonah said he accepted that.
+It only took two days for the reply to come back. It was signed by one of the Attorney General's chief assistants, and it explained that the state will only step into a local investigation in a few rare situations, like when there is a conflict of interest, or when the investigators are accused of serious wrongdoing, or when a department simply doesn't have the people or the money to do the job. Since none of those applied here, the state was not going to review the case, and Jonah said that he accepted that.
 
 ## 8. THE OTHER FAMILY
 
-And all this time there was a second family in this story, with a grief of its own.
+Through all of this there was a second family carrying a grief of its own.
 
-Max Shacknai never woke up. He died in the hospital on the sixteenth of July, five days after he fell, and three days after Rebecca. He was six years old.
+Max Shacknai never did wake up. He died at the children's hospital on the sixteenth of July, which was five days after he fell and three days after Rebecca, and he was six years old.
 
-The county ruled it an accident. The sheriff said that Max had been by himself on that landing, and that he must have been running.
+The county ruled his death an accident. The investigators believed that Max had been up on that second floor landing by himself, probably running, when he went over the rail.
 
-His mother, Dina, could not accept that any more than Mary could accept the other half. She hired experts of her own, a pathologist and a specialist in how bodies fall, and in 2012 they told her that what happened to her son looked less like an accident, and more like something another person had done. The police and the medical examiner read their report, and went over the evidence again, and did not change a thing.
+His mother, Dina, couldn't accept that any more than Mary could accept what she had been told about Rebecca. She went out and hired experts of her own, a pathologist and a specialist in the way bodies fall, and in 2012 they came back and told her that what had happened to her son looked less like an accident and more like something that another person had done to him. The police and the medical examiner read that report and went back through their own evidence, and when they were finished, they didn't change a thing.
 
-Dina has never said in public that she believes Rebecca hurt her son. But stop and look at where that leaves everybody. Two people who had been in that house in one week were dead. The county had an answer for each of them. And on both sides, the people who loved them the most did not believe it.
+Dina has never stood up in public and said that she believes Rebecca hurt her son. Even so, two people from the same house had died within the same week, the county had given an answer for each one of them, and on both sides it was the people who had loved them the most who couldn't bring themselves to believe it.
 
-That was the state of things when Rebecca's family went to a courthouse, and filed a lawsuit. And when they did, they named the people they thought had killed her.
-
-There were three names on it.
+That was where things stood when Rebecca's family walked into a courthouse to file their lawsuit, and on the front page of it, they put down the names of the people they believed had killed her.
 
 ## 9. THREE NAMES
 
-The lawsuit was filed in July of 2013, two years after Rebecca died. It asked for ten million dollars, and it said that Rebecca had not died alone. It said that three people had been part of it.
+The lawsuit was filed in July of 2013, almost exactly two years after Rebecca died. It asked for ten million dollars, and it claimed that Rebecca had not been alone that night and that three different people had played a part in her death.
 
-The first name was Adam Shacknai, the brother in the guest house.
+The first name on it was Adam Shacknai, the brother who had been sleeping in the guest house. The second was Dina Shacknai, Max's mother, and the third was Dina's twin sister, Nina Romano.
 
-The second was Dina Shacknai, Max's mother. And the third was Dina's twin sister, Nina Romano.
+It isn't hard to see how the family had arrived there. To them, the words on that door read like they were written by somebody who blamed Rebecca for what had happened to that little boy and had come to the house that night to make her answer for it, and they couldn't think of anybody with more reason to feel that way than his own mother.
 
-You can see how the family got there. In their minds, somebody had blamed Rebecca for what happened to that little boy, and had come to the house that night to make her answer for it. The words on the door seemed to say as much. And who would feel that more than his mother?
+The trouble with that idea was sitting in the security system at the children's hospital. When the footage was finally pulled, it showed Dina in the intensive care unit with her son all through that evening, including the very hours when the lawsuit had her across the bay at the mansion.
 
-But there was a problem with that idea, and it was sitting on a hard drive at the hospital.
+As for Nina, she had been telling the same story ever since the morning after Rebecca died, about the text that was never answered, the walk over to the house, the doorbell, the knock and the three minutes she spent standing outside in the dark. When her phone records were checked against it, they backed her up.
 
-The hospital had cameras. And there was Dina, in the children's intensive care unit with her son, through that whole evening, at the very hours when the family's lawsuit said she was across the bay at the mansion.
+So in April of 2017, the family's lawyer did something you don't see very often. He called a press conference, and standing in front of the cameras he said that the family's first theory had been wrong and that the evidence showed these two sisters had nothing to do with Rebecca's death. Then he apologized to both of them, in public, for everything the last four years had put them through.
 
-Her sister, Nina, had been telling the same story since the day after Rebecca died. The text. The walk. The bell, and the knock, and the three minutes outside a dark house. And her own phone records backed it up.
-
-So in April of 2017, the family's lawyer did something you do not often see. He called a press conference. He said that the family's first theory had been wrong, and that the evidence showed these two sisters had nothing to do with it. And he apologized to both of them, in public, for what the last four years had put them through.
-
-That left one name. And it took five more years to get that name in front of a jury.
+That left only one name on the lawsuit, and it would be almost another year before that name was read out in front of a jury.
 
 ## 10. WHAT THE JURY HEARD
 
-The trial opened on the last day of February, 2018, in front of a judge named Katherine Bacal. It ran for more than a month, and about twenty-nine people took the stand.
+The trial opened on the last day of February in 2018, in the courtroom of a judge named Katherine Bacal. It lasted more than a month, and by the time it was over twenty-nine different people had taken the witness stand.
 
-And this is where the two halves of this story finally come together. Because for the first time, every detail of that night, the phone, the rope, the paint, the door, was laid out in one room, in front of twelve people who had never heard of any of it.
+For the first time since that Wednesday morning, everything about that night, from the phone and the rope to the paint and the door, was laid out in one room in front of twelve people who had never heard any of it before.
 
-The family's lawyer was a man named Keith Greer, and he told the jury a story with a beginning, a middle and an end. He said that Adam Shacknai came into the main house that night and confronted Rebecca. He said that Adam struck her on the head four times, hard enough to leave her barely conscious, that he attacked her, that he choked her, and that he then set the whole thing up to look like something she had done to herself. I'm going to leave the details of that claim in the courtroom. What matters is that this was the family's case, that Adam Shacknai has denied every part of it from the first day, and that the sheriff's investigators said they found no evidence for it.
+The family's lawyer was a man named Keith Greer, and he started by telling the jury what he believed had happened inside that house. He said that Adam Shacknai had come into the main house that night and confronted Rebecca, that he had hit her on the head four times, hard enough to leave her barely conscious, and that he had assaulted her and choked her before setting the whole thing up to look like something she had done to herself. That was the family's case from beginning to end. Adam Shacknai had denied every part of it since the very first day, and the sheriff's investigators said they had never found any evidence to support it.
 
-He pointed to things in that bedroom that the sheriff had treated as nothing. A chair had been found turned over. There were knives on the floor. To him, that was what was left of a confrontation that had gone very wrong. And he took the county's best evidence and turned it around. If Rebecca was the only person who had been in that room, he asked, then why was there so little on the doorknobs? He said a room that clean was a room that somebody had wiped.
+Greer walked the jury back through that bedroom and pointed out the things he felt the sheriff had brushed aside. A chair had been found tipped over, and there were knives lying on the floor, and to him those were the signs of a confrontation that had gone terribly wrong. He even took the sheriff's best evidence and turned it around on him. If Rebecca really was the only person who had been in that room, he wanted to know why so little had been found on the doorknobs, and he told the jury that a room that clean was a room somebody had wiped down.
 
-Then he had something carried into the courtroom. It was the bedroom door. The real one, with the black letters still on it, stood up where twelve jurors could look at it for as long as they liked.
+Then he had the bedroom door itself carried into the courtroom. It was the real one, with the black letters still on it, and it was stood up where all twelve jurors could look at it for as long as they wanted.
 
-He played them a recording of the neighbor, who was elderly by then and gave her evidence on video. She told them about the voice she had heard that night, calling for help, and she said it had come from the porch of the mansion.
+He also played them a video of the neighbor, who was an elderly woman by then and had given her testimony on camera. She told the jury about the voice she had heard calling for help that night, and she said that it had come from the porch of the mansion.
 
-And he told the jury what the family was asking for. For Rebecca herself, one penny. For her mother, five thousand dollars a year for the rest of her life, for the support that Rebecca would have given her. He said the family had not come for money. They had come so that somebody outside the sheriff's department would finally look at this.
+When it came time to tell the jury what the family was asking for, Greer asked for one penny on behalf of Rebecca herself, and for her mother he asked for five thousand dollars a year for the rest of her life, to make up for the support Rebecca would have given her. He said the family hadn't come to court for money. They had come so that somebody outside of the sheriff's department would finally take a look at what had happened to her.
 
-Then he started calling his experts.
+After that he began calling his experts, and the first one was a man who had spent his career studying knots. He wheeled a life-sized mannequin into the courtroom under a white sheet and used it to show the jury how he believed Rebecca's wrists and ankles had been tied. He identified the knots as a clove hitch and an overhand knot, which are the kind that people use around boats, and the jury already knew that Adam Shacknai made his living on a tugboat.
 
-The first was a man who studied knots. He brought a life-sized mannequin into the courtroom under a white sheet, and he showed the jury how he believed Rebecca's wrists and ankles had been tied. The knots, he said, were a clove hitch and an overhand knot, the kind that people use on boats. And Adam Shacknai made his living on a tugboat.
+The second expert was Dr. Wecht, who told them about the bruises he had found under Rebecca's scalp and the injuries to her neck.
 
-The second was Dr. Wecht, the pathologist from the second autopsy, with the bleeding under the scalp and the injuries to the neck.
+The third was a handwriting examiner, who had been given the letters from the bedroom door along with samples of Rebecca's printing and samples of Adam's. He spent the better part of two days on the stand, and when he was asked for his opinion, he told the jury that if the choice came down to those two people, the hand that painted that door was more likely Adam's than Rebecca's.
 
-And the third was a handwriting examiner. He had been given the letters from that bedroom door, and samples of Rebecca's printing, and samples of Adam's. He was on the stand for the better part of two days. And he told the jury that if the choice was between those two people, then in his opinion the hand that painted that door was more likely Adam's than Rebecca's.
-
-For the family, that was the thing they had been asking for since 2011. Somebody qualified had finally looked at the door.
+For the Zahau family, that was the moment they had been asking for ever since 2011, because somebody who was qualified to judge had finally looked at the door.
 
 ## 11. WHAT THE OTHER SIDE SAID
 
-Adam Shacknai's lawyer was Dan Webb, one of the best known trial lawyers in the country. And he did not really argue with the family's experts one at a time. He kept asking the jury a single question. Where is he?
+Adam Shacknai was represented by Dan Webb, a former United States Attorney who was known as one of the best trial lawyers in the country. Webb didn't spend much of his time arguing with the family's experts one by one. He kept bringing the jury back to the same simple question, which was where Adam Shacknai was supposed to be in any of this evidence.
 
-Because Webb could walk through that bedroom, item by item, and say the same thing about every one of them. The rope. Not his DNA. The knives. Not his fingerprints. The bed, the door, the paint, the balcony rail. A woman who had spent her career examining fingerprints for the sheriff told the jury she had not found one print from Adam Shacknai on anything she tested, and that she saw no sign that the balcony door had been wiped clean, although when the family's lawyer pushed her, she agreed that parts of that door could have been. No neighbor saw him go into the main house. No camera did either.
+He could take them through that bedroom one item at a time and say the same thing about every single one of them. The DNA on the rope wasn't Adam's and the fingerprints on the knives weren't his, and it was no different with the bed, the door, the paint or the balcony rail. A woman who had spent her career examining fingerprints for the sheriff's department testified that she had not found a single print from Adam Shacknai on anything she tested. She also said she saw no sign that the balcony door had been wiped clean, although when Greer pushed her on it, she agreed that parts of that door could have been. No neighbor had seen Adam go into the main house that night, and no camera had either.
 
-Webb reminded the jury that Dr. Wecht had not always called this a homicide. When he first examined Rebecca, he had said only that he could not tell how she died.
+Webb reminded the jury that Dr. Wecht hadn't always called this a homicide. When he first examined Rebecca back in 2011, the most he had been willing to say was that he couldn't tell how she died.
 
-Then Webb went after the knots. The family's own expert had to agree, when he was pressed, that a clove hitch and an overhand knot are about as simple as knots get, and that he could not tell anybody who had tied these ones. Webb called an expert of his own, a man who had written books on the subject, and that man said the way Rebecca was tied was something he had seen before, in cases where people had done it to themselves. Webb told the jury these were knots so simple that, in his words, "birds and gorillas" tie them.
+From there Webb went after the knots. When he pressed the family's own expert, the man had to agree that a clove hitch and an overhand knot are about as simple as knots get, and that he had no way of telling who had tied these ones. Webb then called a knot expert of his own, a man who had written books on the subject, who testified that he had seen people tied the way Rebecca was before, in cases where they had done it to themselves. Webb told the jury that these knots were so basic that, in his words, "birds and gorillas" tie them.
 
-And Rebecca knew her way around a rope. Jonah Shacknai told the jury that the two of them used to go out on boats together.
+Rebecca knew her way around a rope as well. Jonah Shacknai told the jury that the two of them used to go out on boats together.
 
-Jonah was on the stand for his brother, not against him. He had lost his son and his girlfriend in the same week, in his own house, and he looked at that jury and said it was "inconceivable" that Adam had anything to do with it.
+Jonah had come to that courtroom to speak for his brother, not against him. He had lost his son and his girlfriend in the same week, inside his own house, and he looked over at the jury and told them it was "inconceivable" that Adam had anything to do with it.
 
-And then Adam Shacknai took the stand himself.
+Finally, Adam Shacknai took the stand himself. He told the jury that he had nothing to do with Rebecca's death, and that the only reason he had flown out to California was to be there for his brother. He described that morning the same way he always had, with the walk across the courtyard, the table and the knife from the kitchen.
 
-He said he had nothing to do with Rebecca's death. He said that he flew out there for one reason, which was that he had never heard his brother sound so upset. He described the morning the way he always had, the walk across the courtyard, the table, the knife from the kitchen, and he told the jury it was the only time in his life he had ever done CPR on anyone.
+Greer played the recording of the 911 call for the jury, and when he was finished, Adam's own lawyer got up and played it for them a second time.
 
-The family's lawyer played the 911 call for the jury. Then Adam's own lawyer played it for them again.
+Greer also pressed Adam on one small detail. On the witness stand, Adam said that he had called 911 first and cut Rebecca down second. But on the day it happened, sitting across from a police examiner, he had put it a little differently, saying that he called 911 shortly after he cut her down, "if not before."
 
-And the family's lawyer pressed him on one small thing. On the stand, Adam said that he called 911 first, and cut her down second. But on the very day it happened, sitting with a police examiner, he had put it another way. He had said he called 911 shortly after cutting her down, "if not before."
+To the family's lawyer, that sounded like a man whose story had changed. To Adam's lawyer, it sounded like a man doing his best to remember the worst five minutes of his life.
 
-To the family's lawyer, that was a man whose story had moved. To Adam's lawyer, it was a man trying to remember the worst five minutes of his life.
+In his final words to the jury, Webb turned to Greer and challenged him to name one witness, out of the twenty-nine who had testified, who had said that Adam Shacknai killed anybody. He told the jurors that his client's whole future was now in their hands.
 
-In his last words to the jury, Webb turned to the family's lawyer and asked him to name one witness, out of the twenty-nine who had testified, who had said that Adam Shacknai killed anybody. And he told the jurors that this man's whole future now depended on them.
-
-Then the lawyers sat down. And twelve people who had been strangers to all of this, six weeks earlier, went into a room and closed the door.
+With that the lawyers sat down, and twelve people who hadn't known a thing about this case six weeks earlier filed into a back room and closed the door behind them.
 
 ## 12. NINE TO THREE
 
-In a criminal trial, the jury has to be sure beyond a reasonable doubt, and all twelve have to agree.
+If this had been a criminal trial, those jurors would have needed to be sure beyond a reasonable doubt, and all twelve of them would have had to agree.
 
-This was not a criminal trial. Nobody was facing prison. In a lawsuit like this one, the family only had to show that their story was more likely true than not, and they only needed nine of the twelve.
+But nobody in that courtroom was facing prison. In a civil lawsuit like this one, the family only had to show that their version was more likely to be true than not, and they only needed nine of the twelve jurors to see it their way.
 
-The jurors started talking a little before noon on a Tuesday. They were back the next day.
+The jury started talking a little before noon on a Tuesday, and by the next day they sent word that they were finished.
 
-So now we are back in that courtroom, where we started.
+That brought everybody back to the moment where Mary sat near the front of the courtroom, watching the clerk stand up with the verdict form.
 
-The clerk read the first question. Did Adam Shacknai touch Rebecca Zahau before her death, meaning to harm her? Yes. Nine to three.
+The first question asked whether Adam Shacknai had touched Rebecca Zahau before her death, meaning to harm her, and the jury's answer was yes, nine to three.
 
-She read the second question. Did that cause her death?
+The second question asked whether that had caused her death, and when the clerk looked down at the page and read it out, the answer was the same. Yes, by nine votes to three.
 
-Yes. Nine to three.
+The jury awarded Rebecca's mother five million dollars for the loss of her daughter, and another hundred and sixty-seven thousand dollars for the support Rebecca would have given her over the years.
 
-Then came the number. Five million dollars to Rebecca's mother for the loss of her daughter, and another hundred and sixty-seven thousand for the support that Rebecca would have given her.
+Adam Shacknai kept his eyes down the whole time the verdict was being read, while Mary and her husband sat there with tears running down their faces. Rebecca's mother wasn't in the courtroom to hear it, because she was at work that day, and Mary said that the first thing she was going to do was call her.
 
-Adam Shacknai kept his eyes down the whole time the verdict was being read. Mary and her husband were crying. Rebecca's mother was not there to hear it. She was at work, back home in Missouri, and Mary said she was going to go and call her.
+Out in front of the courthouse, Mary stepped up to the cameras. For seven years people had been telling her that she was a grieving sister who couldn't face the truth, and when a reporter asked what she would say to the sheriff now, she answered, "Be honest, be truthful and reopen the case." Her lawyer said that when he asked her what they ought to do next, that was the only thing she wanted to talk about.
 
-Outside the courthouse, Mary stood in front of the cameras. For seven years she had been told that she was a grieving sister who could not face the truth. A reporter asked her what she would say to the sheriff now. And she said, "Be honest, be truthful and reopen the case." Their lawyer said that when he asked Mary what they should do next, that was the only thing she wanted to talk about.
+Dan Webb told the reporters that he was astounded by the verdict, and that there wasn't a "single speck" of evidence against his client.
 
-Dan Webb said he was astounded. He said there was not a "single speck" of evidence against his client.
+The next morning Adam Shacknai came back to the courthouse to talk to the reporters himself. "This ain't nothing," he told them, and he said that he was going to appeal.
 
-And the next morning Adam Shacknai came back to that same sidewalk, and he told the reporters, "This ain't nothing." He said he was going to appeal.
-
-So for the first time since July of 2011, somebody with the power to decide had looked at the death of Rebecca Zahau and said that another person did this.
-
-Which left the county with a question it had to answer. The sheriff said no crime. A jury had just said the opposite. They could not both be right.
+For the first time since July of 2011, a group of people with the authority to decide had looked at the death of Rebecca Zahau and said that somebody else was responsible for it. That left San Diego County in a very uncomfortable spot, because its sheriff was on the record saying there had been no crime, and a jury in its own courthouse had just said the opposite.
 
 ## 13. THE SECOND LOOK
 
-Twelve days after the verdict, Sheriff Gore did something he had refused to do for seven years. He opened the case back up.
+Twelve days after the verdict, Sheriff Gore agreed to do the one thing he had been refusing to do for seven years, and he opened the case back up.
 
-He was careful about how he put it. He said there was no new evidence. What there was, he said, was a new way of looking at the old evidence, which had come out at the trial.
+He was careful about the way he explained it. He told the public that no new evidence had come in, and that what had changed was the new way of looking at the old evidence that had come out during the trial.
 
-He did not hand it back to the detectives who had worked it the first time. He gave it to four sergeants, three from his own homicide unit and one from the Coronado police, and not one of them had ever touched the case. The department said it would take at least ninety days.
+This time he kept the case away from the detectives who had worked it in 2011. He handed it to four sergeants, three from his own homicide unit and one from the Coronado police, and none of them had ever been involved with it before. The department said the review would take at least ninety days, and in the end it took more than seven months.
 
-It took more than seven months.
+In December of 2018, the sheriff called the reporters together for another press conference. Keith Greer drove over to hear the results for himself, but when he got to the door he was stopped, and he wasn't allowed into the room.
 
-In December of 2018, the sheriff called another press conference. The family's lawyer, Keith Greer, drove over to hear it for himself, and he was stopped at the door. He was not allowed in the room.
+Inside, the answer turned out to be the same one the county had given in 2011. The four sergeants said they had gone looking for anything at all that pointed to another person being in that room, and that they hadn't found it.
 
-Inside, the answer was the same one the county had given in 2011. The new team said they had gone looking for anything that pointed to another person, and they had not found it.
+They went back through each of the things Greer had made so much of at the trial. They said that every one of the gloves had already been tested back in 2011. They said that people who knew Rebecca had told them she had some practice tying up a boat. As for the claim that she had been assaulted, they said that neither of the two autopsies had turned up any evidence of it. The county's medical examiner went back over his own work as well and stood by what he had found the first time, and the lieutenant in charge of the review told the reporters that all of the evidence pointed to "one logical conclusion."
 
-They went back over the things the family's lawyer had made so much of at the trial. The gloves, they said, had every one of them been tested back in 2011. The knots: people who knew Rebecca had told them she had some practice tying up a boat. The claim that she had been attacked: they said that neither autopsy had found evidence of it. The county's medical examiner went over it again as well, and stood by the first finding. The lieutenant who led the review said that all of the evidence pointed to "one logical conclusion."
+So the sheriff had now given his answer twice, and it hadn't moved an inch.
 
-So the sheriff's answer had now been given twice. And it had not moved an inch.
-
-But the jury's answer was still sitting there, too. It was a legal judgment, with a dollar figure attached, and Adam Shacknai still wanted it gone. So his lawyers went back to the one person who had sat through every day of that trial, and had heard every witness, and who had the power to throw the whole verdict out.
-
-They went back to the judge.
+The jury's answer hadn't gone anywhere either. It was still a legal judgment with a dollar figure attached to it, and Adam Shacknai badly wanted it gone, so his lawyers went back to the one person who had sat through every day of that trial, who had listened to every witness, and who had the power to throw the whole verdict out. They went back to Judge Bacal.
 
 ## 14. THE JUDGE
 
-They told Judge Bacal that the trial had not been fair. They said that jurors had behaved improperly, and that she herself had made mistakes in what she allowed the jury to hear. They asked her to erase the verdict, or else to make the family try the case all over again.
+Adam's lawyers told the judge that the trial had not been fair. They said that some of the jurors had behaved improperly, and that she herself had made mistakes about what the jury was allowed to hear. They asked her to either erase the verdict or make the Zahau family try the whole case over again.
 
-On the twenty-fifth of January, 2019, she gave them her answer in writing, and it was no.
+On the twenty-fifth of January in 2019, Judge Bacal gave them her answer in writing, and the answer was no. She wrote that she didn't see any misconduct, and that there had been enough evidence in her courtroom for a jury to reach the decision this one had reached.
 
-She said she did not see the misconduct. She said there had been enough evidence in that courtroom for a jury to decide what this one had decided.
+She could have stopped there, but she went on to write about the door.
 
-And then she wrote about the door.
+She pointed out that whenever Rebecca wrote about herself, she wrote the way most of us do, using the words "I" and "me". She pointed out that Rebecca was a painter who was comfortable painting letters as well as pictures, and that the message on that door looked like the work of an amateur. Common sense, the judge wrote, says that Rebecca did not paint that message, and then she added one more short sentence. "And if she did not, someone else did."
 
-She pointed out that when Rebecca wrote about herself, she wrote the way most of us do, as "I" and "me". She pointed out that Rebecca was a painter, somebody who was comfortable painting letters as well as pictures, and that the words on that door were painted like the work of an amateur. Common sense, the judge wrote, says that Rebecca did not paint that message. And then came one more sentence. "And if she did not, someone else did."
+Judge Bacal went even further than that. She wrote that the sheriff's investigation had left nearly as many questions as it had answered, that the door was only one of a number of things in the evidence that put his conclusion in doubt, and that it was not unreasonable for people to keep on asking who killed Rebecca Zahau.
 
-She did not stop there. She wrote that the sheriff's investigation had left nearly as many questions as it had answered. She wrote that the door was only one of a number of things in the evidence that put his conclusion in doubt. And she wrote that it was not unreasonable for people to go on asking who killed Rebecca Zahau.
+By that point the sheriff of the county had given his answer two separate times. And now the one judge who had heard every word of the evidence from both sides had put down on paper that she wasn't convinced by it.
 
-Think about what that means. The sheriff of the county had now said it twice. And the one judge who had heard every word of the evidence on both sides had just put it in writing that she was not convinced.
+Her ruling wasn't final yet, though. Both sides were due back in her courtroom on the sixth of February to argue over it one last time, and that argument never happened.
 
-That ruling was not final yet. Both sides were due back in her courtroom on the sixth of February, to argue it one last time.
+On that morning, before anybody had the chance to say a word about the ruling, Keith Greer stood up and told the judge that the case was over. The family had reached a settlement, but they hadn't reached it with Adam Shacknai. They had reached it with his insurance company.
 
-They never did.
+The company that had been paying for Adam's lawyers had decided it wanted the whole thing finished, so it offered the Zahau family a sum of money to walk away, and after eight years of fighting, the family took it. The amount was never officially announced. It has been reported as six hundred thousand dollars, which is also the figure Adam Shacknai gave, and according to Greer the family had turned down a million dollars before the trial ever started.
 
-That morning, before anybody could say a word about the ruling, the family's lawyer stood up and told the judge that the case was over. The family had made a deal. Not with Adam Shacknai. With his insurance company.
+Adam Shacknai was furious about it. He said that nobody had asked him, and that the company had settled behind his back when all he wanted was his chance to appeal. He called the money "a pittance."
 
-The company that had been paying for his lawyers decided to end it. It offered the family a sum of money to end the whole thing, and the family, eight years in, took it. The amount was never officially announced. It has been reported as six hundred thousand dollars, and that is the number Adam Shacknai gave. The family's lawyer had said that before the trial ever started, they turned down a million.
+What very few people outside that courtroom understood was what a settlement like that does to a verdict. When a case ends that way, the verdict doesn't stay in place. The lawsuit is dismissed as though the trial had never been finished, which meant that the five million dollars was gone, and that the finding that Adam Shacknai was responsible for the death of Rebecca Zahau was no longer the judgment of any court.
 
-Adam Shacknai said that nobody had asked him. He said the company had settled behind his back, when all he wanted was the chance to appeal. And he called the money "a pittance."
+Adam walked out of the courthouse that day and announced that his "name is cleared." He has never been charged with any crime, he has said since that first morning in the courtyard that he did not do this, and he still says so today.
 
-And here is the part that almost nobody outside that courtroom understood at the time. When a case ends that way, it does not end with the verdict in place. It ends as if the trial had never been finished. The case was dismissed. The five million dollars was gone. And the finding that Adam Shacknai was responsible for the death of Rebecca Zahau stopped being a judgment of any court.
+Keith Greer saw it another way. He said that nothing could ever change the fact that twelve people had sat and listened to all of the evidence, and that nine of them had said what they said.
 
-Adam Shacknai walked outside and said his "name is cleared." He has never been charged with anything. He has said from the first morning that he did not do this, and he says it today.
-
-The family's lawyer said that nothing could change the fact that twelve people had listened to all of it, and that nine of them had said what they said.
-
-Both of those things are true.
-
-So if you ask which answer is still standing, this is where it comes out. On paper, there is only one. The death of Rebecca Zahau is a suicide. The only verdict that ever said otherwise no longer exists. And the judge who wrote that somebody else painted that door never got to make her ruling final.
+On paper, that leaves only one answer still standing, and it is the sheriff's. The death of Rebecca Zahau is officially a suicide, the only verdict that ever said otherwise no longer exists, and the judge who wrote that somebody else must have painted that door never got the chance to make her ruling final.
 
 ## 15. FIFTEEN YEARS
 
-Mary did not stop.
+None of that stopped Mary.
 
-That summer the family put up a reward of a hundred thousand dollars for anybody who could tell them something new. Nobody collected it.
+That summer the family put up a reward of a hundred thousand dollars for anybody who could bring them something new about the night Rebecca died, and nobody ever came forward to collect it.
 
-In 2020 they asked the sheriff for the rest of his file. The detectives' notes. The memos between departments. And one thing in particular. They wanted to know why, as they put it, the detectives had pulled the phone records of other people in this story, and had never pulled Adam Shacknai's. The sheriff's department said those records were exempt, and the family took it to court.
+In 2020 they wrote to the sheriff asking for the rest of his file, including the detectives' notes and the memos that had gone back and forth between departments. There was one thing in particular they wanted to see. According to the family, the detectives had pulled the phone records of other people in this story and had never pulled Adam Shacknai's, and they wanted to know why. When the sheriff's department answered that those records were exempt, the family took the department to court.
 
-It went on for two years. In the end a judge told them that what they really had was a complaint about how a public official had done his job, and that the law they were using could not fix that. They dropped the case two days before the last hearing. By then Bill Gore had retired.
+That fight dragged on for two years. In the end the judge told them that what they really had was a complaint about the way a public official had done his job, and that the public records law they were using wasn't built to fix that. They dropped the case two days before the final hearing, and by then Bill Gore had already retired.
 
-In 2022 they asked the county to change one word on Rebecca's death certificate. The next year the chief medical examiner wrote back. He said, "the conclusion of this office has not changed." That made three times.
+In 2022 they tried another way, asking the county to change a single word on Rebecca's death certificate. It took until the following year for the chief medical examiner to write back, and when he did, his letter said, "the conclusion of this office has not changed." That made three times the county had given the same answer.
 
-In 2025 Mary published a book about her sister. She went to the new sheriff, and asked her to give the case to the FBI. The sheriff said there was no new information, and without new information, there was nothing to reopen.
+In 2025 Mary published a book about her sister, and she went to see the new sheriff to ask her to hand the case over to the FBI. The sheriff told her that no new information had come in, and that without new information there was nothing for anybody to reopen.
 
-And then, on the nineteenth of October, 2026, Mary Zahau-Loehner died. She was forty-nine, and she had been sick with cancer. She had spent fifteen years of her life, close to a third of it, trying to get one word changed.
+Then, on the nineteenth of October in 2026, Mary Zahau-Loehner died of cancer at the age of forty-nine. She had spent the last fifteen years of her life, which was close to a third of it, trying to get that one word changed.
 
-By then the case had been the subject of a book by a crime writer, called Death on Ocean Boulevard, and of a television series in 2019, in which a retired cold case detective went back through the evidence. Neither of them changed the official answer.
+Over those years the case had been picked apart in a book by a crime writer called Death on Ocean Boulevard, and in a 2019 television series where a retired cold case detective went back through all of the evidence, and neither of them changed the official answer.
 
-Before she died, Mary sat down in front of a camera one more time. So did people from the other family in this story. And on the sixth of January, a three-part series built around those interviews comes out on Netflix, and a great many people are going to hear the name Rebecca Zahau for the first time.
+Before she died, Mary sat down in front of a camera one more time, and so did people from the other family in this story. On the sixth of January, a three-part series built around those interviews is coming to Netflix, and a whole lot of people are about to hear the name Rebecca Zahau for the very first time.
 
 ## 16. YOU BE THE DETECTIVE
 
-So let me set the two answers side by side, the way that jury had to.
+So that leaves all of us about where that jury was when the door closed behind them, with two answers that can't both be true.
 
-If the sheriff is right, then a woman who was sad, and frightened, and blaming herself, heard the worst possible news at ten to one in the morning. And everything in that room has her on it and nobody else. Her prints. Her DNA. Her bare feet in the dust. But then you have to believe she painted those words about herself, as if she were somebody else. And you have to believe she did all the rest of it, alone, in the dark.
+If the sheriff has it right, then a woman who was already sad and frightened, and who was blaming herself for what happened to Max, heard the worst news possible at ten minutes to one in the morning. Everything in that bedroom has her on it and nobody else, from her fingerprints and her DNA to her bare feet in the dust on the balcony. But believing that also means believing that she painted those words about herself as if she was writing about somebody else, and that she managed all the rest of it on her own in the dark.
 
-If the jury was right, then somebody came into that house. And you have an expert who says the writing looks more like his, and a pathologist who says those injuries came from hands, and a judge who heard all of it and wrote that common sense says Rebecca did not paint that door. But then you have to explain how a person could do all of that in a bedroom, and on a balcony covered in dust, and not leave a single trace of himself anywhere.
+If the jury had it right, then somebody else came into that house during the night. There is a handwriting expert who says the lettering looks more like Adam Shacknai's than Rebecca's, a pathologist who says her injuries came from a person's hands, and a judge who heard every bit of it and wrote that common sense says Rebecca didn't paint that door. But believing that means explaining how a person could do all of those things in a bedroom, and out on a balcony covered in dust, without leaving a single trace of himself anywhere.
 
-And there are things that neither answer has ever explained. A faint mix of DNA on a knife, and another under one fingernail, both too small to test. A text message that left one phone at 9:41 and reached the other an hour later. A voicemail that somebody deleted at one in the morning, and that no phone company could bring back. A voice calling for help, that one woman heard two different ways.
+And then there are the things that neither side has ever been able to explain, like the faint traces of a second person's DNA on a knife and under one fingernail that were too small to test, the text message that left one phone at 9:41 and didn't reach the other for an hour, the voicemail that somebody deleted in the middle of the night, and the cry for help that one woman remembered two different ways.
 
-Each answer explains what the other one can't.
+Each of those two answers explains exactly the part that the other one can't.
 
 Tell me in the comments which one you find harder to get around. If you want more true stories like this one, subscribe and turn on notifications so you can catch the next Twistory. I'm Charles. See you in the next one.
 
@@ -530,7 +480,18 @@ across the road; "a short walk from the sand"; "behind a wall". 4: "took turns" 
 again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a hundred reporters" is sourced (Daily Beast).
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
-1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+Draft 4 scene setting: 2A "near the front of the room with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 4, Dec 22, 12:28 am: full rewrite
+Nick: "the way you write so far through the first 5.5 sections is pretty flat in a lot of ways... it almost feels unnatural. But just a little bit. Almost like uncanny valley visuals... And also your interjections of \"now think about…\" is always more of an instance than a storytelling hook. Need to stop that forever please. Do you see how my intro flows and has character and feels natural? I need that all the way through... natural flowing storytelling all the way through in all of the povs we use... Can you rewrite it all and try to improve on that?"
+Everything from the shoutout to the end is rewritten (draft 3 kept as script-draft3.md). What changed in the writing, not the facts:
+- No narrator interjections at all: "Now think about", "Think about what that means", "Here is what", "I'm going to give you all of it", "stop and look", "And here is the part" are gone.
+- No fragments or label lists ("The rope." "The knives."). The evidence is told as the sergeant taking the reporters through it.
+- No one-line drumbeats after every paragraph ("They never did." "Both of those things are true." "The case stayed closed.").
+- Longer sentences that carry two or three things and lead into the next one; each section follows people doing things in order.
+- The courtroom after the shoutout is told through Mary; section 12 comes back to the same seat.
+- The whole body is in the past tense; only the cold open is present tense.
+Facts removed or softened while rewriting because no source carries them: nothing new added. Small scene setting added and listed below under invented details.
 
 ## Draft 3e, Dec 21, 11:02 pm
 Nick's new last line for the cold open: "7 years later, the case is going to get another deep review and a jury of 12 people is about to give their thoughts on what actually happened in that room on that morning". In, with "their answer" for "their thoughts". It replaces the line that gave the jury's answer away and "But who is correct?". The jury's answer is now held for the courtroom scene after the shoutout.

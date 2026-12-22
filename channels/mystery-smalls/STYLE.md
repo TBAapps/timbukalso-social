@@ -33,6 +33,30 @@ girl..."), not as a separate fact the narrator states.
 word; no invented words for a victim, suspect, family member or living named person. Invented small details listed at the
 bottom of the script.
 
+## Added Dec 22 2026 (Nick, on the video 4 script)
+Nick: "the way you write ... is pretty flat in a lot of ways ... it almost feels unnatural. But just a little bit. Almost like
+uncanny valley visuals where something looks just a little bit unnatural in a way that stands out. And also your interjections
+of \"now think about…\" is always more of an instance than a storytelling hook. Need to stop that forever please. Do you see
+how my intro flows and has character and feels natural? I need that all the way through. I'm not saying I need first person
+pov all the way through, I need natural flowing storytelling all the way through in all of the povs we use. So if it's from a
+pov standing back describing things like a documentary, it still needs to feel natural, flow easily, and carry intrigue from
+sentence to sentence."
+
+12. NEVER, in any script: narrator interjections that step out of the story to talk at the viewer. Banned outright: "Now think
+    about", "Think about what that means", "Stop and look at", "Here is what", "Here is the part", "I'm going to give you",
+    "Hold on to that", "Remember that", "You can see how". If the point matters, tell it as part of the story.
+13. What made my drafts read as slightly unnatural (the uncanny valley), and what to do in its place:
+    - Fragments and label lists ("The rope." "The knives.") -> full sentences that say who found what.
+    - A one-line punch after every paragraph ("They never did." "Both of those things are true.") -> let the paragraph end
+      on its last real sentence; a short line only where a person would naturally pause.
+    - Sentences built in threes for rhythm -> say the things once, in the order they happened.
+    - Starting line after line with "And" -> join the thoughts with ordinary connecting words (so, when, while, because, by
+      the time, after that).
+    - The narrator announcing what comes next -> a person in the story doing the next thing.
+14. His cold open for video 4 (004-mansion/script.md, section 1) is the newest model: one person, what catches his eye, what
+    he works out from it, how it lands on him, each sentence handing on to the next.
+15. This holds in every point of view. A stand-back documentary passage still has to sound like somebody telling it.
+
 ## See also
 PLAYBOOK.md (Dec 20 2026): case gate, title and thumbnail rules, the first 60 seconds, segment structure, the two-reveal rule.
 STORYCRAFT.md (Dec 20 2026): two threads, but/therefore, the question ledger, the next-sentence test, sentence rules.

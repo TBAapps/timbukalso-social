@@ -1560,3 +1560,10 @@ Done. The cold open now ends by holding the jury's answer back; the courtroom sc
 ### Dec 21, 11:04 pm: cold open approved
 Nick: "ok that looks good"
 The cold open (his, with the approved fixes and the new last line) is APPROVED. Do not change it. Next: his notes on the rest of script.md (from the shoutout on), then narration.
+
+### Dec 22, 12:28 am: full rewrite for natural flow (script draft 4)
+Nick: "The court room right after the channel shoutout does fit. It works much much better with the backstory of the mansion next. Also, the way you write so far through the first 5.5 sections is pretty flat in a lot of ways. I'm struggling to describe why or find the words to describe it, but it almost feels unnatural. But just a little bit. Almost like uncanny valley visuals where something looks just a little bit unnatural in a way that stands out. And also your interjections of \"now think about…\" is always more of an instance than a storytelling hook. Need to stop that forever please. Do you see how my intro flows and has character and feels natural? I need that all the way through. I'm not saying I need first person pov all the way through, I need natural flowing storytelling all the way through in all of the povs we use. So if it's from a pov standing back describing things like a documentary, it still needs to feel natural, flow easily, and carry intrigue from sentence to sentence. Can you rewrite it all and try to improve on that?"
+Done: script.md DRAFT 4, everything after the cold open rewritten, 8,921 words, about 56 minutes (draft 3 kept as script-draft3.md). Facts unchanged; a few scene details I could not source were taken out again (Memphis, the coffee, the dog being dropped off).
+STANDING RULES added to STYLE.md (12 to 15): no narrator interjections ever ("Now think about" and the like); no fragments, label lists, one-line punches, threes, or strings of "And"; his video 4 cold open is the newest model; it holds in every point of view.
+Read his first sentence as approval of the current order (shoutout, courtroom, then the mansion backstory); asked him to confirm in case he meant "doesn't fit".
+Next: his read of draft 4.
