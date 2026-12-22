@@ -1587,3 +1587,9 @@ More notes expected. Apply each as it comes, send one fresh reading copy when he
 Nick: "This whole paragraph feels rushed or short. And it's like you have written it to where it's supposed to leave people confused about what and why and when and everything" (the eye clinic / gave up her job paragraph). "Also in the next paragraph after that one, you need to change it to say \"…few blocks away, there were only three people inside that big house, Rebecca, Xena and Max.\" And please analyze and understand why I'm making that change and why it's so much better than what you had"
 3. Paragraph rewritten in time order: the clinic, dating about three years before, her part in Max's life, then December 2010 leaving the job and Mary's reason. APPLIED.
 4. His sentence in word for word. APPLIED. Analysis written into STYLE.md as rules 16 and 17.
+
+### Dec 22, 4:54 pm: script draft 5
+Nick: "Ok good, go ahead and insert all changes and review and rewrite the rest of the script based on what you know better now"
+Done: script.md DRAFT 5, 9,265 words, about 58 minutes (draft 4c kept as script-draft4c.md). His four notes are in. Review against style rules 16 and 17 changed: clock order for Tuesday night's calls and texts; the Missouri visit before the press conference; Jonah's letter before the second autopsy (new section 7B); the handwriting point moved to the trial; the years 2019 to 2026 in order; stalling constructions removed; dates said plainly. No facts added.
+Still his to rule on: the shirt sentence (in), the three things left out. Top-of-script planning notes still need tidying before lock.
+Next: he keeps reading; then narration.

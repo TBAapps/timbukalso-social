@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 4c, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+# Twistories 004: script, DRAFT 5, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -126,13 +126,15 @@ Adam Shacknai was Jonah's younger brother, and he worked as a tugboat pilot back
 
 That evening Jonah, Rebecca, Adam and a friend all sat down to dinner together. When it was over Jonah went back to the hospital to be near his son, and Rebecca and Adam drove back to the mansion, where she went into the main house and he went to the guest house across the courtyard. As far as anybody has ever been able to show, the two of them were the only people on the property for the rest of that night.
 
-Rebecca spent a good part of the evening on her phone. She talked to her sister Mary three separate times, and one of those calls went on for almost forty minutes before they said goodnight for the last time at 9:25. Mary said later that Rebecca had spent the call making plans for the next day, when she was going to take some things over to Jonah at the hospital and cook him something to eat. For the next half hour or so Rebecca answered a few text messages, and the last of them went out at seven minutes to ten.
+Rebecca spent a good part of that evening on her phone. She talked to her sister Mary three separate times, and one of those calls went on for almost forty minutes before the two of them said goodnight for the last time at 9:25. Mary said later that Rebecca had spent the call making plans for the next day, when she was going to take some things over to Jonah at the hospital and cook him something to eat.
 
-There was one text that night that she never answered, and it came from Nina. After a long afternoon at the hospital Nina had gone back to her sister's house, which was only about a five minute walk from the mansion, and she still wanted to sit down with Rebecca and hear how Max had fallen. Nina's own phone bill shows that she sent that text at 9:41, but on Rebecca's phone it shows up as arriving about an hour after that, and to this day nobody has been able to explain why.
+A few minutes after that call ended, Nina sent Rebecca a text. Nina had spent the afternoon at the hospital and then gone back to her sister's house, which was only about a five minute walk from the mansion, and she still wanted to sit down with Rebecca and hear how Max had fallen. Her own phone bill shows that text going out at 9:41.
+
+Rebecca was still using her phone at that point, because between 9:44 and 9:53 she answered a few other messages. But she never answered Nina's. On Rebecca's phone, that text doesn't show up as arriving until about an hour after Nina's bill says it was sent, and to this day nobody has been able to explain why.
 
 When no reply came, Nina decided to walk over there herself. By her own account she rang the bell twice and then knocked, and nobody came to the door. The downstairs of the house was dark, Rebecca's car was sitting in the driveway, and the only light she could see was coming from one bedroom on the second floor. She said she stood there for about three minutes before she gave up and walked back home, and the very next day she went to the police and told them all of this herself.
 
-After that, Rebecca's phone sat quiet for about two hours. Then, at ten minutes to one in the morning, somebody picked it up and called its voicemail, and for the next two minutes or so, a message played.
+After that, Rebecca's phone sat quiet for about two hours. Then, at ten minutes to one on Wednesday morning, somebody picked it up and called its voicemail, and for the next two minutes or so, a message played.
 
 ## 5. WEDNESDAY
 
@@ -170,7 +172,9 @@ The man in charge of the investigation was Sheriff Bill Gore, who had spent thir
 
 While everybody waited, his detectives took that bedroom apart. They carried out the rope, the bed and the knives, they took the paint and the brushes, and they took the bedroom door right off its hinges. They went over every inch of that dusty balcony. On the very first day they sat Adam Shacknai down for a lie detector test, and the result came back inconclusive, which means it didn't point one way or the other.
 
-Then on the second of September, Sheriff Gore walked into a room packed with about a hundred reporters and gave them his answer. He told them that Max's fall had been a terrible accident, and that what happened to Rebecca two days later had not been a crime.
+By the end of August they had their answer, and the first people to hear it were Rebecca's family. On August thirty-first, the detectives and the medical examiner flew out to Missouri so that they could sit down with the Zahaus and tell them face to face, and the family didn't accept a word of it.
+
+Two days later, on the second of September, Sheriff Gore walked into a room packed with about a hundred reporters and told everybody else. He told them that Max's fall had been a terrible accident, and that what happened to Rebecca two days later had not been a crime.
 
 One of his sergeants stood up next to a screen and took the reporters through what the lab had found, starting with the rope. There was DNA on the piece that had been around Rebecca's wrists, on the piece around her ankles, on the piece around her neck and on the end that was tied to the bed, and every bit of it had come from Rebecca herself.
 
@@ -194,7 +198,7 @@ Then there was that voicemail at ten minutes to one. According to the detectives
 
 When one of the reporters asked what the words on the door had said, Sheriff Gore wouldn't read them out loud. The most he was willing to say about that message was that it was "not a clear suicide note."
 
-Two days before the press conference, his detectives had flown out to Missouri so that they could sit down with Rebecca's family and tell them all of this face to face, and the family hadn't accepted a word of it. When a reporter brought that up, the sheriff answered, "Sometimes family members hear what they want to hear."
+Before it was over, another reporter brought up the fact that Rebecca's family didn't believe any of this, and the sheriff answered, "Sometimes family members hear what they want to hear."
 
 As far as San Diego County was concerned, that was the end of it. The case had been open for seven weeks, and now it was closed.
 
@@ -206,37 +210,35 @@ The Rebecca she knew had been raised in the church and taught that taking your o
 
 More than anything else, the family kept coming back to that door. Rebecca loved to paint, and she signed her paintings, so they knew her lettering when they saw it, and they were sure that the letters on that door weren't hers. The words themselves bothered them just as much, because if Rebecca had painted a message about herself, they couldn't understand why it would say "save her" when anybody else would have written "save me".
 
-When their lawyers finally got to go through the sheriff's file, they found something that bothered them even more, which was that in those seven weeks, nobody at the department had ever asked a handwriting expert to look at the door.
-
 A few days after the press conference, the reporters were still asking about some of the things that had been found on Rebecca's body, so the sheriff's department put out a short statement to explain them. There were bruises under the scalp on the right side of her head, which the medical examiner called minor and said could have happened if she hit her head against the balcony on the way down. There was something sticky on both of her legs, like the residue that a strip of tape leaves behind, and the statement admitted that nobody knew what it was. Part of a T-shirt had also been found in her mouth, and all the statement could say about that was that it was something people had been known to do.
 
 It ended by telling the public that in any investigation, "some findings cannot be entirely explained."
 
-That wasn't good enough for the Zahau family, and so they made one of the hardest decisions a family can make. They had Rebecca's body brought back up out of the ground, and they asked Dr. Cyril Wecht, who was one of the best known pathologists in the country, to perform a second autopsy.
-
-Dr. Wecht looked at those same bruises under her scalp, and he counted four of them. He said that was enough to make him suspect that somebody had hurt her, and when he testified about it years later he went a step further, telling a jury that in his opinion the injuries to her neck were the kind that are made by a person's hands.
-
-That second autopsy had been arranged together with a television talk show, which put the results on the air for the whole country that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it, and the sheriff answered with a statement saying that it hadn't told him anything he didn't already know, and calling the whole thing "sensationalism."
-
-He used that same statement to release one more result from the lab, which had tested thirteen samples taken from under Rebecca's fingernails. Twelve of them had her own DNA on them and nobody else's. The thirteenth showed a trace of a second person, but just like the knife and the glove, there was too little of it to say who that person was.
-
-And so the case stayed closed.
-
 ## 7A. HER BOYFRIEND
 
-There was one other person who wasn't quite ready to leave things there, and that was Jonah Shacknai.
+Jonah Shacknai wasn't quite ready to leave things there either.
 
-Jonah had accepted what the sheriff told him about Rebecca. But a little over two weeks after the press conference, he sat down and wrote a letter to the Attorney General of California, who in those days was Kamala Harris, asking her office to go back over the whole investigation.
+Jonah had accepted what the sheriff told him about Rebecca. But on September nineteenth, a little over two weeks after the press conference, he sat down and wrote a letter to the Attorney General of California, who in those days was Kamala Harris, asking her office to go back over the whole investigation.
 
 In the letter he said that he had no reason to doubt what the sheriff had found. He also admitted that the circumstances were "undeniably strange", and he wrote that he hoped a second set of eyes might bring some peace to the people who couldn't accept the answer, and put a stop to the rumors that had started going around about his own family.
 
 It only took two days for the reply to come back. It was signed by one of the Attorney General's chief assistants, and it explained that the state will only step into a local investigation in a few rare situations, like when there is a conflict of interest, or when the investigators are accused of serious wrongdoing, or when a department simply doesn't have the people or the money to do the job. Since none of those applied here, the state was not going to review the case, and Jonah said that he accepted that.
 
+## 7B. THE SECOND AUTOPSY
+
+The Zahau family did not accept it, and that fall they made one of the hardest decisions a family can make. They had Rebecca's body brought back up out of the ground, and they asked Dr. Cyril Wecht, who was one of the best known pathologists in the country, to perform a second autopsy.
+
+Dr. Wecht looked at those same bruises under her scalp, and he counted four of them. He said that was enough to make him suspect that somebody had hurt her, and when he testified about it years later he went a step further, telling a jury that in his opinion the injuries to her neck were the kind that are made by a person's hands.
+
+That second autopsy had been arranged together with a television talk show, which put the results on the air for the whole country in November of 2011. Nobody from the sheriff's office or the medical examiner's office had been in the room for it, and the sheriff answered with a statement saying that it hadn't told him anything he didn't already know, and calling the whole thing "sensationalism."
+
+He used that same statement to release one more result from the lab, which had tested thirteen samples taken from under Rebecca's fingernails. Twelve of them had her own DNA on them and nobody else's. The thirteenth showed a trace of a second person, but just like the knife and the glove, there was too little of it to say who that person was, and the case stayed closed.
+
 ## 8. THE OTHER FAMILY
 
-Through all of this there was a second family carrying a grief of its own.
+All through those same months, there was a second family carrying a grief of its own.
 
-Max Shacknai never did wake up. He died at the children's hospital on the sixteenth of July, which was five days after he fell and three days after Rebecca, and he was six years old.
+Max Shacknai never did wake up. He died at the children's hospital on July sixteenth of 2011, five days after his fall and three days after Rebecca was found, and he was only six years old.
 
 The county ruled his death an accident. The investigators believed that Max had been up on that second floor landing by himself, probably running, when he went over the rail.
 
@@ -282,13 +284,13 @@ After that he began calling his experts, and the first one was a man who had spe
 
 The second expert was Dr. Wecht, who told them about the bruises he had found under Rebecca's scalp and the injuries to her neck.
 
-The third was a handwriting examiner, who had been given the letters from the bedroom door along with samples of Rebecca's printing and samples of Adam's. He spent the better part of two days on the stand, and when he was asked for his opinion, he told the jury that if the choice came down to those two people, the hand that painted that door was more likely Adam's than Rebecca's.
+The third expert was there because of something the family's lawyers had noticed when they went through the sheriff's file. In all seven weeks of the 2011 investigation, nobody at the department had ever asked a handwriting expert to look at that door, so the family had gone out and hired one themselves. He had been given the letters from the bedroom door along with samples of Rebecca's printing and samples of Adam's. He spent the better part of two days on the stand, and when he was asked for his opinion, he told the jury that if the choice came down to those two people, the hand that painted that door was more likely Adam's than Rebecca's.
 
 For the Zahau family, that was the moment they had been asking for ever since 2011, because somebody who was qualified to judge had finally looked at the door.
 
 ## 11. WHAT THE OTHER SIDE SAID
 
-Adam Shacknai was represented by Dan Webb, a former United States Attorney who was known as one of the best trial lawyers in the country. Webb didn't spend much of his time arguing with the family's experts one by one. He kept bringing the jury back to the same simple question, which was where Adam Shacknai was supposed to be in any of this evidence.
+Adam Shacknai was represented by Dan Webb, a former United States Attorney who was known as one of the best trial lawyers in the country. Webb didn't spend much of his time arguing with the family's experts one by one. He kept asking the jury to show him where Adam Shacknai was in any of this evidence.
 
 He could take them through that bedroom one item at a time and say the same thing about every single one of them. The DNA on the rope wasn't Adam's and the fingerprints on the knives weren't his, and it was no different with the bed, the door, the paint or the balcony rail. A woman who had spent her career examining fingerprints for the sheriff's department testified that she had not found a single print from Adam Shacknai on anything she tested. She also said she saw no sign that the balcony door had been wiped clean, although when Greer pushed her on it, she agreed that parts of that door could have been. No neighbor had seen Adam go into the main house that night, and no camera had either.
 
@@ -364,7 +366,7 @@ On the twenty-fifth of January in 2019, Judge Bacal gave them her answer in writ
 
 She could have stopped there, but she went on to write about the door.
 
-She pointed out that whenever Rebecca wrote about herself, she wrote the way most of us do, using the words "I" and "me". She pointed out that Rebecca was a painter who was comfortable painting letters as well as pictures, and that the message on that door looked like the work of an amateur. Common sense, the judge wrote, says that Rebecca did not paint that message, and then she added one more short sentence. "And if she did not, someone else did."
+She pointed out that whenever Rebecca wrote about herself, she wrote the way most of us do, using the words "I" and "me". She pointed out that Rebecca was a painter who was comfortable painting letters as well as pictures, and that the message on that door looked like the work of an amateur. Common sense, the judge wrote, says that Rebecca did not paint that message. "And if she did not," she went on, "someone else did."
 
 Judge Bacal went even further than that. She wrote that the sheriff's investigation had left nearly as many questions as it had answered, that the door was only one of a number of things in the evidence that put his conclusion in doubt, and that it was not unreasonable for people to keep on asking who killed Rebecca Zahau.
 
@@ -390,23 +392,21 @@ On paper, that leaves only one answer still standing, and it is the sheriff's. T
 
 None of that stopped Mary.
 
-That summer the family put up a reward of a hundred thousand dollars for anybody who could bring them something new about the night Rebecca died, and nobody ever came forward to collect it.
+In the summer of 2019, a few months after the settlement, the family put up a reward of a hundred thousand dollars for anybody who could bring them something new about the night Rebecca died. Nobody ever came forward to collect it. That same year a television series followed a retired cold case detective as he went back through all of the evidence, and it didn't change the official answer either.
 
-In 2020 they wrote to the sheriff asking for the rest of his file, including the detectives' notes and the memos that had gone back and forth between departments. There was one thing in particular they wanted to see. According to the family, the detectives had pulled the phone records of other people in this story and had never pulled Adam Shacknai's, and they wanted to know why. When the sheriff's department answered that those records were exempt, the family took the department to court.
+In 2020 the family wrote to the sheriff asking for the rest of his file, including the detectives' notes and the memos that had gone back and forth between departments. There was one thing in particular they wanted to see. According to the family, the detectives had pulled the phone records of other people in this story and had never pulled Adam Shacknai's, and they wanted to know why. When the sheriff's department answered that those records were exempt, the family took the department to court.
 
-That fight dragged on for two years. In the end the judge told them that what they really had was a complaint about the way a public official had done his job, and that the public records law they were using wasn't built to fix that. They dropped the case two days before the final hearing, and by then Bill Gore had already retired.
+That fight dragged on for two years, and while it did, a crime writer published a whole book about the case called Death on Ocean Boulevard. In the summer of 2022 the judge told the family that what they really had was a complaint about the way a public official had done his job, and that the public records law they were using wasn't built to fix that. They dropped the case two days before the final hearing, and by then Bill Gore had already retired.
 
-In 2022 they tried another way, asking the county to change a single word on Rebecca's death certificate. It took until the following year for the chief medical examiner to write back, and when he did, his letter said, "the conclusion of this office has not changed." That made three times the county had given the same answer.
+Later in 2022 they tried another way, asking the county to change a single word on Rebecca's death certificate. It took until the following year for the chief medical examiner to write back, and when he did, his letter said, "the conclusion of this office has not changed." That made three times the county had given the same answer.
 
-In 2025 Mary published a book about her sister, and she went to see the new sheriff to ask her to hand the case over to the FBI. The sheriff told her that no new information had come in, and that without new information there was nothing for anybody to reopen.
+In 2025 Mary published a book of her own about her sister, and she went to see the new sheriff to ask her to hand the case over to the FBI. The sheriff told her that no new information had come in, and that without new information there was nothing for anybody to reopen.
 
 Then, on the nineteenth of October in 2026, Mary Zahau-Loehner died of cancer at the age of forty-nine. She had spent the last fifteen years of her life, which was close to a third of it, trying to get that one word changed.
 
-Over those years the case had been picked apart in a book by a crime writer called Death on Ocean Boulevard, and in a 2019 television series where a retired cold case detective went back through all of the evidence, and neither of them changed the official answer.
+The mansion itself is still there on Ocean Boulevard. Jonah Shacknai sold it within a few months of that week in July of 2011, to a group of investors, for a reported nine million dollars, which was close to four million less than he had paid for it. The new owners remodeled it from top to bottom and put it back up for sale, and it has gone on and off the market at least six times since then, at prices as high as almost eighteen million dollars.
 
-The mansion itself is still there on Ocean Boulevard. Jonah Shacknai sold it within a few months of that week in July, to a group of investors, for a reported nine million dollars, which was close to four million less than he had paid for it. The new owners remodeled it from top to bottom and put it back up for sale, and it has gone on and off the market at least six times since then, at prices as high as almost eighteen million dollars.
-
-Before she died, Mary sat down in front of a camera one more time, and so did people from the other family in this story. On the sixth of January, a three-part series built around those interviews is coming to Netflix, and a whole lot of people are about to hear the name Rebecca Zahau for the very first time.
+Before she died, Mary sat down in front of a camera one more time, and so did people from the other family in this story. On the sixth of January, just two weeks from now, a three-part series built around those interviews is coming to Netflix, and a whole lot of people are about to hear the name Rebecca Zahau for the very first time.
 
 ## 16. YOU BE THE DETECTIVE
 
@@ -482,6 +482,14 @@ again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
 Draft 4 scene setting: 12 "a seat near the front with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 5, Dec 22, 4:54 pm
+Nick: "Ok good, go ahead and insert all changes and review and rewrite the rest of the script based on what you know better now". His four reading notes are in. The rest was reviewed against style rules 16 and 17 and changed where it broke them:
+- Time order. Tuesday night's calls and texts now run in clock order (9:25, 9:41, 9:44 to 9:53). The detectives' trip to Missouri (Aug 31) now comes before the press conference (Sept 2). Jonah's letter (Sept 19) now comes before the second autopsy (November), which is its own section 7B. The years after the settlement run in order from 2019 to 2026, and the house and the Netflix date close them.
+- The point that nobody asked a handwriting expert in 2011 moved to the trial, where it explains why the family hired one.
+- Stalling constructions removed ("There was one other person ..., and that was", "which was that", "then she added one more short sentence").
+- Dates said plainly where a section jumps in time.
+Draft 4c kept as script-draft4c.md.
 
 ## Draft 4c, Dec 22, 4:31 pm
 Nick: "I think we have a missed opportunity to give even more back story on the mansion. We only have a very small amount but we could double or triple the amount while still being interesting if there is more to know". Section 3 now opens with the history of the house (Spreckels, the 1906 earthquake, the three lots, Albright and the steel-reinforced concrete, the 1910 wedding present, the guest house, Ellis to 1967, out of the family in 1970, the prices, Jonah's purchase). Section 15 says what became of the house.
