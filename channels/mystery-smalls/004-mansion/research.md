@@ -148,3 +148,19 @@ official answer for its own loss.
 5. Judge Bacal's written reasons, January 2019.
 6. YouTube demand check: view counts on existing Zahau videos (browser).
 7. Lesser-known details list, at least eight, each with a source.
+
+## Research passes 2 and 3 (Dec 21 2026): corrections and additions
+Full source list with T-numbers is at the bottom of script.md. Points that CORRECT pass 1 or earlier drafts:
+- Pass 1's "two deaths in one house in three days" is wrong. Max fell July 11; Rebecca died July 13; Max died July 16.
+- Judge Bacal's "And if she did not, someone else did." is from her WRITTEN tentative ruling of Jan 25 2019 and is about who painted the door. She also wrote that the investigation left almost as many unanswered questions as it answered, and that the door was one of numerous pieces of circumstantial evidence putting the sheriff's conclusion into question. (Times of San Diego, Mar 23 2021)
+- Verdict day: Mary Zahau-Loehner and her husband Doug Loehner were in court and cried; Pari Zahau was at work; Adam Shacknai looked down throughout. Award: $5 million noneconomic plus $167,000 lost support. (NBC San Diego; Courthouse News)
+- Jonah Shacknai's letter to Attorney General Harris is dated Sept 19 2011; the refusal, from Chief Assistant AG Dane Gillette, came two days later (narrow circumstances: conflict of interest, gross misconduct, lack of resources). He wrote that he had no reason to doubt the findings and called the circumstances "undeniably strange".
+- Nina Romano (CBS8 interview): flew in the night of July 11, picked up at the airport by Rebecca; July 12 at the hospital 4 to 9 pm; text sent 9:41 pm by her bill, shown as received about an hour later on Rebecca's records; walked to the mansion, rang twice, knocked, saw Rebecca's car and one upstairs light, there about three minutes; told police next day. Interviewed again in 2018 by a state Department of Justice agent.
+- Sisters dropped: press conference Apr 20 2017; Keith Greer said the first theory was wrong and apologised publicly; Dina was in the PICU at Rady Children's all evening; Nina's insurer had negotiated her release earlier.
+- Sheriff's Sept 6 2011 release: minor bruises on the right scalp (could have struck the balcony); tape-like residue about an inch across on each lower leg, significance unclear; part of the T-shirt had been in her mouth; "cannot be entirely explained".
+- Sheriff's Nov 15 2011 statement: 13 fingernail samples, 12 hers alone, one with a second contributor too slight to identify; "sensationalism".
+- 2018 review: directed Apr 16 2018 (no new evidence, new analysis from the trial); four sergeants (three sheriff's homicide, one Coronado PD), none on the original case; "at least 90 days"; concluded Nov 30; briefing Dec 7.
+- Settlement: reported as $600,000, against Adam Shacknai's wishes; a $1 million offer before trial was rejected (per Greer).
+- Records suit: requests Mar 2 and May 13 2020 (the second about why Adam Shacknai's phone records were not obtained); suit July 16 2020; dropped July 2022 two days before the merits hearing.
+- Bill Gore: 32 years in the FBI, assistant director; sheriff from 2009; retired Feb 3 2022.
+- The sheriff's case page holds every release and three photo albums: https://www.sdsheriff.gov/bureaus/media-relations/common-questions/coronado-death-investigation

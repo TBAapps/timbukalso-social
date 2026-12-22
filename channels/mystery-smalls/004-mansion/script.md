@@ -1,10 +1,11 @@
-# Twistories 004: script, DRAFT 2, Dec 21 2026 (not locked; waiting for Nick's notes)
+# Twistories 004: script, DRAFT 3, Dec 21 2026 (complete draft for Nick to read; not locked)
 
-Nick on draft 1 (5:34 pm): "extend with real material. lets provide all of the detail possible. Our title says \"Everything that you can know\" so make sure we fulfill that." Draft 1 is kept as script-draft1.md. Draft 2 adds the sheriff's full evidence list, the scene as the detectives recorded it, Jonah Shacknai's request to the state, more of both sides at the trial, and the detail of the 2018 review.
+Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
-Working title: The Spreckels Mansion Case: Police Said No Crime. A Jury Disagreed.
+Titles for the test: The Spreckels Mansion Case: Police Said No Crime. A Jury Disagreed. / Everything You Can Know About The Rebecca Zahau Spreckels Mansion Case
+Thumbnail: "SOLVED?" with the real door, the mansion, "2011: NO CRIME", "2018: JURY DISAGREES" (cork and paper).
 Voice: Bill. Host and narrator: Charles. Cold open in the present tense, the rest in the past tense.
-Care rules: officially a suicide, so no method detail beyond "found hanging, and bound", said once; nothing of it is ever
+Care rules: officially a suicide, so no method detail beyond "found hanging, and bound", said once (plus one sentence on the shirt, flagged for Nick); nothing of it is ever
 drawn. Adam Shacknai is a living man who was never charged: every claim about him is attributed, and his denial sits beside
 it. Dina Shacknai and Nina Romano: accused, then dropped. Max: a few plain sentences, no injury detail. The trial's assault
 allegation: one sentence, no detail. We never say which answer is right. No spoken line is invented for anyone.
@@ -41,13 +42,13 @@ voicemail plays on her phone, and by morning she is dead. THEREFORE the sheriff 
 on everything, THEREFORE he says no crime. BUT her family says none of it sounds like her, THEREFORE they dig, exhume and
 sue. BUT two of the three people they sue were provably elsewhere, THEREFORE one name is left. THEREFORE a trial, BUT with
 no physical evidence against him, AND YET nine of twelve jurors say he was responsible. THEREFORE the sheriff reviews the
-case, BUT reaches the same answer. THEREFORE the man asks the judge to throw the verdict out, BUT she refuses and says she
-doubts the official answer, BUT before that becomes final his insurer settles, THEREFORE the verdict is erased.
+case, BUT reaches the same answer. THEREFORE the man asks the judge to throw the verdict out, BUT she refuses and writes
+that common sense says Rebecca did not paint the door, BUT before that becomes final his insurer settles, THEREFORE the verdict is erased.
 
 The two reveals
 1. Given in the title: the sheriff and a jury reached opposite answers.
-2. Held to section 14: the only verdict that ever blamed anyone no longer exists, and the judge who heard the case said she
-   doubted the official answer.
+2. Held to section 14: the only verdict that ever blamed anyone no longer exists, and the judge who heard the case wrote
+   that she did not think Rebecca painted that door.
 
 ## 0. NOTE (spoken and on screen, about 8 seconds)
 
@@ -55,11 +56,15 @@ This story involves a death that was officially ruled a suicide, and the death o
 
 ## 1. COLD OPEN
 
-It's April of 2018, in a courtroom in downtown San Diego, and twelve jurors are about to say out loud the exact opposite of what the county sheriff has been saying for almost seven years.
+In the summer of 2011, in a mansion by the ocean in Coronado, California, somebody painted seven words on a bedroom door.
 
-The case is the death of a woman named Rebecca Zahau, at the Spreckels Mansion in Coronado, in the summer of 2011. The sheriff looked at it for seven weeks back then, and he told the cameras there was no crime. Nobody was ever arrested. Nobody was ever charged.
+She saved him. Can you save her.
 
-But her mother and her sister never believed him. So they did the only thing left that a family can do. They sued, and they waited, and now here they are, while a clerk stands up with a sheet of paper in her hand.
+A woman who lived in that house was found dead in the courtyard that same morning. Her name was Rebecca Zahau. The county sheriff looked at it for seven weeks, and he told the cameras there was no crime. Nobody was ever arrested. Nobody was ever charged.
+
+And now it's April of 2018, in a courtroom in downtown San Diego, and twelve jurors are about to say out loud the exact opposite of what that sheriff has been saying for almost seven years.
+
+Because her mother and her sister never believed him. So they did the only thing left that a family can do. They sued, and they waited, and now her sister Mary is sitting in the front of that courtroom, while a clerk stands up with a sheet of paper in her hand.
 
 The jury had two questions to answer. They were out for less than a day.
 
@@ -95,9 +100,11 @@ Jonah got the call at the gym, and he ran home, and by the time he came through 
 
 Max was still alive when they carried him out. They took him first to the small hospital there on the island, and then across the bay to the children's hospital in San Diego. But he was hurt very badly. And of all the people who loved that little boy, Rebecca was the only adult who had been in the house when it happened.
 
+That night Max's aunt flew in from northern California. Her name was Nina, and she was the twin sister of Max's mother. It was Rebecca who drove to the airport to pick her up. Nina said later that the first thing she did, when she got into that car, was ask Rebecca what had happened. And she said she never felt that she got an answer.
+
 ## 4. TUESDAY
 
-From that morning on, the family more or less lived at the hospital. Max's father was there. Max's mother, Dina, who was Jonah's ex-wife, was there, and so was her twin sister, Nina. They waited for a doctor to walk in with good news.
+From that morning on, the family more or less lived at the hospital. Max's father was there. Max's mother, Dina, who was Jonah's ex-wife, was there, and so was her sister Nina. They waited for a doctor to walk in with good news.
 
 Rebecca went back and forth. On Tuesday she drove to a kennel to arrange for somebody to look after the dog, so that she could spend more time at the hospital, and the people at the kennel remembered her, because she was crying.
 
@@ -111,7 +118,11 @@ Rebecca went into the main house. Adam went to the guest house. And as far as an
 
 Rebecca spent a good part of the evening on her phone. She talked to her sister Mary three times, and one of those calls went on for almost forty minutes. The last one ended at 9:25. Mary said afterwards that Rebecca had been making plans for the next day. She was going to take some things over to Jonah at the hospital, and fix him something to eat.
 
-Between 9:44 and 9:53 she sent and answered a few texts. At 10:48 another text came in, from Max's aunt, Nina. Rebecca never answered that one.
+Between 9:44 and 9:53 she sent and answered a few texts.
+
+There was one more text that night, and it came from Nina. She had spent the afternoon at the hospital, and she was back at her sister's house, which was about a five minute walk from the mansion. She still wanted to talk to Rebecca about how Max had fallen. Nina's own phone bill says she sent that text at 9:41. Rebecca's phone shows it arriving about an hour later than that, and nobody has ever explained the difference. Either way, Rebecca never answered it.
+
+So Nina walked over. By her own account, she rang the bell twice, and she knocked. Nobody came to the door. The downstairs was dark. Rebecca's car was in the driveway, and there was one light on, in a bedroom upstairs. Nina said she was there for about three minutes, and then she walked home. She told the police all of this herself, the very next day.
 
 And then the phone was quiet for two hours.
 
@@ -153,7 +164,7 @@ SHE SAVED HIM. CAN YOU SAVE HER.
 
 Now think about what a detective is looking at on that first morning. A woman is dead, and she has been tied hand and foot. There is a strange message on a door. And there is exactly one other person on the property, who says he found her.
 
-Most people, hearing that, think they know how the next part goes. And for seven weeks, the sheriff of San Diego County, a former FBI man named Bill Gore, said nothing in public at all.
+Most people, hearing that, think they know how the next part goes. And for seven weeks, the sheriff of San Diego County, a man named Bill Gore, who had spent thirty-two years in the FBI before he ever ran for sheriff, gave no answer in public at all.
 
 His detectives took the mansion apart. They took the rope, and the bed, and the bedroom door. They took two kitchen knives that were lying on the floor of that bedroom, and a tube of black paint, and two paintbrushes. They went over the balcony, which had a layer of dust on it. They gave Adam Shacknai a lie detector test that same day, and it came back inconclusive, which is to say it showed nothing one way or the other.
 
@@ -199,23 +210,31 @@ And the family kept coming back to that door. Rebecca liked to paint. She signed
 
 When the family's lawyers went through the file, they found something else. In seven weeks, nobody at the sheriff's department had asked a handwriting expert to look at that door.
 
-A few days after the press conference, the department put out a short statement about the autopsy, because reporters kept asking about marks that had been found on her. It explained most of them. And then it said that in any investigation, "some findings cannot be entirely explained."
+A few days after the press conference, the department put out a short statement about the autopsy, because reporters kept asking about things that had been found on her. There were bruises under the scalp, on the right side of her head. The medical examiner called them minor, and said she could have struck her head against the balcony on the way down. There was something sticky on both of her legs, like the residue that tape leaves behind. The statement said nobody knew what that was. And part of a T-shirt had been in her mouth. The statement said it was not clear why, but that it was something people had been known to do.
+
+And then it said that in any investigation, "some findings cannot be entirely explained."
 
 So the family did something very hard. They had Rebecca's body taken back out of the ground, and they asked one of the best known pathologists in America, Dr. Cyril Wecht, to do a second autopsy.
 
-Dr. Wecht found four places under her scalp where there had been bleeding. He said that was enough to make him suspect that somebody had hurt her, and years later he went further, and testified that in his opinion the injuries to her neck were the kind made by hands.
+Dr. Wecht looked at those same four places under her scalp. He said that was enough to make him suspect that somebody had hurt her, and years later he went further, and testified that in his opinion the injuries to her neck were the kind made by hands.
 
-The county's medical examiner had seen those same marks under the scalp. His answer was that they were shallow, and that she could have struck her head against the balcony on the way down.
+That second autopsy had been arranged with a television show, and it was shown to a national audience that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it. The sheriff put out a statement saying that it told him nothing he did not already know, and he called the whole thing "sensationalism."
 
-That second autopsy had been arranged with a television show, and it was shown to a national audience that November. Nobody from the sheriff's office or the medical examiner's office had been in the room for it. The sheriff put out a statement saying that it told him nothing he did not already know, and he called the whole thing "sensationalism." The case stayed closed.
+In that same statement he gave out one more lab result. They had tested what was under Rebecca's fingernails. Thirteen samples. Twelve of them were Rebecca's own DNA and nobody else's. The thirteenth had a trace of a second person in it, and once again it was too small to say who.
+
+The case stayed closed.
 
 ## 7A. HER BOYFRIEND
 
 There was one more person who was not quite ready to let it lie, and it was Jonah Shacknai himself.
 
-He had accepted what the sheriff told him. But eighteen days after that press conference, he wrote a letter to the Attorney General of California, who at that time was Kamala Harris, and he asked her office to look over the whole investigation. He said that he did not doubt the findings. He said he hoped a second set of eyes might bring some comfort to the people who did.
+He had accepted what the sheriff told him. But a little over two weeks after that press conference, he wrote a letter to the Attorney General of California, who at that time was Kamala Harris, and he asked her office to look over the whole investigation.
 
-The answer came back the very next day. The state would not be reviewing the case.
+He wrote that he had no reason to doubt what the sheriff had found. But he also wrote that the circumstances were "undeniably strange", and he said he hoped that a second set of eyes might bring some peace to the people who could not accept it, and put an end to the rumors about his own family.
+
+The answer came back in two days. It was signed by one of the Attorney General's chief assistants, and it said that the state only steps into a local investigation in a very few situations. When there is a conflict of interest. When the investigators are accused of serious wrongdoing. When a small department has run out of people or money. None of those applied. The state would not be reviewing the case.
+
+Jonah said he accepted that.
 
 ## 8. THE OTHER FAMILY
 
@@ -245,11 +264,11 @@ You can see how the family got there. In their minds, somebody had blamed Rebecc
 
 But there was a problem with that idea, and it was sitting on a hard drive at the hospital.
 
-The hospital had cameras. And when the lawyers went through the recordings, there was Dina, walking the halls of the children's hospital, at the very hours when the family's lawsuit said she was across the bay at the mansion.
+The hospital had cameras. And there was Dina, in the children's intensive care unit with her son, through that whole evening, at the very hours when the family's lawsuit said she was across the bay at the mansion.
 
-Her sister, Nina, had told the police from the start that she did go to the mansion that evening. She said she wanted to talk to Rebecca, that nobody came to the door, and that she left. And there was that text on Rebecca's phone at 10:48, the one that was never answered, which was Nina, trying to reach her, just as she had said.
+Her sister, Nina, had been telling the same story since the day after Rebecca died. The text. The walk. The bell, and the knock, and the three minutes outside a dark house. And her own phone records backed it up.
 
-So the family did something you do not often see. They took both sisters off the lawsuit, and they said they were sorry.
+So in April of 2017, the family's lawyer did something you do not often see. He called a press conference. He said that the family's first theory had been wrong, and that the evidence showed these two sisters had nothing to do with it. And he apologized to both of them, in public, for what the last four years had put them through.
 
 That left one name. And it took five more years to get that name in front of a jury.
 
@@ -323,9 +342,11 @@ She read the second question. Did that cause her death?
 
 Yes. Nine to three.
 
-Then came the number. The jury said that Adam Shacknai owed Rebecca's mother a little over five million dollars.
+Then came the number. Five million dollars to Rebecca's mother for the loss of her daughter, and another hundred and sixty-seven thousand for the support that Rebecca would have given her.
 
-Outside the courthouse, Mary stood in front of the cameras. For seven years she had been told that she was a grieving sister who could not face the truth. A reporter asked her what she would say to the sheriff now. And she said, "Be honest, be truthful and reopen the case."
+Adam Shacknai kept his eyes down the whole time the verdict was being read. Mary and her husband were crying. Rebecca's mother was not there to hear it. She was at work, back home in Missouri, and Mary said she was going to go and call her.
+
+Outside the courthouse, Mary stood in front of the cameras. For seven years she had been told that she was a grieving sister who could not face the truth. A reporter asked her what she would say to the sheriff now. And she said, "Be honest, be truthful and reopen the case." Their lawyer said that when he asked Mary what they should do next, that was the only thing she wanted to talk about.
 
 Dan Webb said he was astounded. He said there was not a "single speck" of evidence against his client.
 
@@ -339,15 +360,17 @@ Which left the county with a question it had to answer. The sheriff said no crim
 
 Twelve days after the verdict, Sheriff Gore did something he had refused to do for seven years. He opened the case back up.
 
-He did not hand it back to the detectives who had worked it the first time. He gave it to a team who had never touched it, and he told them to start from the beginning, with everything the first team had, and with everything that had come out at the trial.
+He was careful about how he put it. He said there was no new evidence. What there was, he said, was a new way of looking at the old evidence, which had come out at the trial.
 
-They took eight months.
+He did not hand it back to the detectives who had worked it the first time. He gave it to four sergeants, three from his own homicide unit and one from the Coronado police, and not one of them had ever touched the case. The department said it would take at least ninety days.
+
+It took more than seven months.
 
 In December of 2018, the sheriff called another press conference. The family's lawyer, Keith Greer, drove over to hear it for himself, and he was stopped at the door. He was not allowed in the room.
 
 Inside, the answer was the same one the county had given in 2011. The new team said they had gone looking for anything that pointed to another person, and they had not found it.
 
-They went back over the things the family's lawyer had made so much of at the trial. The gloves, they said, had every one of them been tested back in 2011. The knots: people who knew Rebecca had told them she had some practice tying up a boat. The claim that she had been attacked: they said that neither autopsy had found evidence of it. The county's chief medical examiner read the file again as well, and wrote that the first finding had been "correctly concluded." The lieutenant who led the review said that all of the evidence pointed to "one logical conclusion."
+They went back over the things the family's lawyer had made so much of at the trial. The gloves, they said, had every one of them been tested back in 2011. The knots: people who knew Rebecca had told them she had some practice tying up a boat. The claim that she had been attacked: they said that neither autopsy had found evidence of it. The county's medical examiner went over it again as well, and stood by the first finding. The lieutenant who led the review said that all of the evidence pointed to "one logical conclusion."
 
 So the sheriff's answer had now been given twice. And it had not moved an inch.
 
@@ -359,11 +382,17 @@ They went back to the judge.
 
 They told Judge Bacal that the trial had not been fair. They said that jurors had behaved improperly, and that she herself had made mistakes in what she allowed the jury to hear. They asked her to erase the verdict, or else to make the family try the case all over again.
 
-In January of 2019, she gave them her answer in writing, and it was no.
+On the twenty-fifth of January, 2019, she gave them her answer in writing, and it was no.
 
-She said she did not see the misconduct. She said there had been enough evidence in that courtroom for a jury to decide what this one had decided. And then she went a step further than she had to. She said that, having heard all of it, she doubted that Rebecca Zahau had taken her own life. And she wrote, "And if she did not, someone else did."
+She said she did not see the misconduct. She said there had been enough evidence in that courtroom for a jury to decide what this one had decided.
 
-Think about what that means. The sheriff of the county had now said it twice. And the one judge who had heard every word of the evidence on both sides had just put it in writing that she did not think he was right.
+And then she wrote about the door.
+
+She pointed out that when Rebecca wrote about herself, she wrote the way most of us do, as "I" and "me". She pointed out that Rebecca was a painter, somebody who was comfortable painting letters as well as pictures, and that the words on that door were painted like the work of an amateur. Common sense, the judge wrote, says that Rebecca did not paint that message. And then came one more sentence. "And if she did not, someone else did."
+
+She did not stop there. She wrote that the sheriff's investigation had left nearly as many questions as it had answered. She wrote that the door was only one of a number of things in the evidence that put his conclusion in doubt. And she wrote that it was not unreasonable for people to go on asking who killed Rebecca Zahau.
+
+Think about what that means. The sheriff of the county had now said it twice. And the one judge who had heard every word of the evidence on both sides had just put it in writing that she was not convinced.
 
 That ruling was not final yet. Both sides were due back in her courtroom on the sixth of February, to argue it one last time.
 
@@ -371,7 +400,9 @@ They never did.
 
 That morning, before anybody could say a word about the ruling, the family's lawyer stood up and told the judge that the case was over. The family had made a deal. Not with Adam Shacknai. With his insurance company.
 
-The company had decided it was done paying for lawyers. It offered the family a sum of money to end the whole thing, and the family, eight years in, took it. Adam Shacknai said that nobody had asked him. He told reporters it was about six hundred thousand dollars, and he called that "a pittance."
+The company that had been paying for his lawyers decided to end it. It offered the family a sum of money to end the whole thing, and the family, eight years in, took it. The amount was never officially announced. It has been reported as six hundred thousand dollars, and that is the number Adam Shacknai gave. The family's lawyer had said that before the trial ever started, they turned down a million.
+
+Adam Shacknai said that nobody had asked him. He said the company had settled behind his back, when all he wanted was the chance to appeal. And he called the money "a pittance."
 
 And here is the part that almost nobody outside that courtroom understood at the time. When a case ends that way, it does not end with the verdict in place. It ends as if the trial had never been finished. The case was dismissed. The five million dollars was gone. And the finding that Adam Shacknai was responsible for the death of Rebecca Zahau stopped being a judgment of any court.
 
@@ -381,7 +412,7 @@ The family's lawyer said that nothing could change the fact that twelve people h
 
 Both of those things are true.
 
-So if you ask which answer is still standing, this is where it comes out. On paper, there is only one. The death of Rebecca Zahau is a suicide. The only verdict that ever said otherwise no longer exists. And the judge who doubted the official answer never got to make her ruling final.
+So if you ask which answer is still standing, this is where it comes out. On paper, there is only one. The death of Rebecca Zahau is a suicide. The only verdict that ever said otherwise no longer exists. And the judge who wrote that somebody else painted that door never got to make her ruling final.
 
 ## 15. FIFTEEN YEARS
 
@@ -389,7 +420,9 @@ Mary did not stop.
 
 That summer the family put up a reward of a hundred thousand dollars for anybody who could tell them something new. Nobody collected it.
 
-They went to court to make the sheriff hand over his whole file, every photograph and every report. A judge told them that what they really had was a complaint about how a public official had done his job, and that the law they were using could not fix that. They let it go.
+In 2020 they asked the sheriff for the rest of his file. The detectives' notes. The memos between departments. And one thing in particular. They wanted to know why, as they put it, the detectives had pulled the phone records of other people in this story, and had never pulled Adam Shacknai's. The sheriff's department said those records were exempt, and the family took it to court.
+
+It went on for two years. In the end a judge told them that what they really had was a complaint about how a public official had done his job, and that the law they were using could not fix that. They dropped the case two days before the last hearing. By then Bill Gore had retired.
 
 In 2022 they asked the county to change one word on Rebecca's death certificate. The next year the chief medical examiner wrote back. He said, "the conclusion of this office has not changed." That made three times.
 
@@ -407,9 +440,9 @@ So let me set the two answers side by side, the way that jury had to.
 
 If the sheriff is right, then a woman who was sad, and frightened, and blaming herself, heard the worst possible news at ten to one in the morning. And everything in that room has her on it and nobody else. Her prints. Her DNA. Her bare feet in the dust. But then you have to believe she painted those words about herself, as if she were somebody else. And you have to believe she did all the rest of it, alone, in the dark.
 
-If the jury was right, then somebody came into that house. And you have an expert who says the writing looks more like his, and a pathologist who says those injuries came from hands, and a judge who heard all of it and had her doubts. But then you have to explain how a person could do all of that in a bedroom, and on a balcony covered in dust, and not leave a single trace of himself anywhere.
+If the jury was right, then somebody came into that house. And you have an expert who says the writing looks more like his, and a pathologist who says those injuries came from hands, and a judge who heard all of it and wrote that common sense says Rebecca did not paint that door. But then you have to explain how a person could do all of that in a bedroom, and on a balcony covered in dust, and not leave a single trace of himself anywhere.
 
-And there are things that neither answer has ever explained. A faint mix of DNA on a knife, from at least two people, too small to test. A voicemail that somebody deleted at one in the morning, and that no phone company could bring back. A voice calling for help, that one woman heard two different ways.
+And there are things that neither answer has ever explained. A faint mix of DNA on a knife, and another under one fingernail, both too small to test. A text message that left one phone at 9:41 and reached the other an hour later. A voicemail that somebody deleted at one in the morning, and that no phone company could bring back. A voice calling for help, that one woman heard two different ways.
 
 Each answer explains what the other one can't.
 
@@ -436,8 +469,17 @@ T15 Sheriff's evidence slides, 2011 (scene as recorded; full test results; boot 
 T16 Sheriff's 2018 review slides (neighbor on video, "help me, help me" from the porch; Nina Romano interviewed by a state agent; phone notes; review closed Nov 30 2018)
 T17 Oxygen evidence article (large knife: mixed DNA from at least two people, too little to test; gloves; Lt. Williams on boat knots and on the autopsies; Wecht cross-examined on changing his opinion; print examiner on cross)
 T18 Courthouse News, closing arguments (door brought into court; overturned chair; wiped-room argument; one penny and $5,000 a year; Webb's challenge about the 29 witnesses)
-T19 Wikipedia (Jonah Shacknai's Sept 20 2011 request to the Attorney General, declined the next day; her background; chief medical examiner's Nov 2018 "correctly concluded"; the two books). To be re-sourced.
-T20 Sheriff's release, Nov 15 2011 (second autopsy; "sensationalism")
+T19 Wikipedia (her background; the two books). The Attorney General letter and reply are now sourced to T21.
+T20 Sheriff's release, Nov 15 2011 (second autopsy; "sensationalism"; fingernail samples: 12 of 13 hers alone)
+T21 Jonah Shacknai's letter of Sept 19 2011 (sheriff's site; NBC, Fox, ABC: "undeniably strange", no reason to doubt) and the reply of Sept 21 from Chief Assistant Attorney General Dane Gillette (Phoenix New Times, NBC San Diego, IBTimes)
+T22 Sheriff's release, Sept 6 2011, read in full (scalp bruises, tape-like residue on both legs, the shirt, "cannot be entirely explained")
+T23 Sheriff's release Dec 6 2018 and statement Apr 16 2018 (four sergeants, none on the first case; "at least 90 days"; no new evidence, new analysis)
+T24 Times of San Diego, Mar 23 2021 (Judge Bacal's written tentative ruling of Jan 25 2019, quoted; the records requests of 2020; settlement reported as $600,000)
+T25 CBS8, interview with Nina Romano (airport pick-up; text at 9:41 on her bill, an hour later on Rebecca's; the walk, bell, knock, one light, three minutes; told police next day)
+T26 Coronado Times, Apr 26 2017, and NBC San Diego (press conference Apr 20 2017; Greer's public apology; Dina in the PICU; hospital cameras)
+T27 NBC San Diego and Courthouse News, verdict day (Adam looked down throughout; Mary and Doug Loehner cried; Pari Zahau at work; $5 million plus $167,000)
+T28 Sheriff's own biography page and KPBS (Gore: 32 years in the FBI); Winston & Strawn (Dan Webb, former U.S. Attorney)
+T29 Caitlin Rother's site, July 2022 (records suit dropped two days before the hearing; insurer settled against Adam Shacknai's wishes); InsuranceNewsNet / Union-Tribune (a $1 million offer rejected before trial)
 Sections: 1 and 12: T1, T2, S7. 3: S3, S5, S8, T4, Oxygen. 4: S3, S10, NBC7 timeline, ID Crimefeed. 5: S5, S6, S10, S13, T4, T10, S8.
 6: S4, S5, T9, T10, T11, S8. 7: S3, S4, S5, T10, T11. 8: S1, S3, S12. 9: S5, S8, S12. 10: S7, T3, T5, T6. 11: S6, S7, T4, T5, T7, T8.
 13: S8, T11, T13. 14: S9, T12. 15: S1, S11, T14.
@@ -452,9 +494,10 @@ Sections: 1 and 12: T1, T2, S7. 3: S3, S5, S8, T4, Oxygen. 4: S3, S10, NBC7 time
 - Adam Shacknai: "if not before" (T8); "This ain't nothing" (T1); "a pittance" and "name is cleared" (T12)
 - Mary Zahau-Loehner: "Be honest, be truthful and reopen the case" (T1)
 - Lt. Rich Williams: "one logical conclusion" (S8)
-- Judge Bacal: "And if she did not, someone else did." (S9)
+- Judge Bacal, written tentative ruling, Jan 25 2019: "And if she did not, someone else did." (T24). It refers to the message on the door.
+- Jonah Shacknai's letter: "undeniably strange" (T21)
 - Chief Medical Examiner Campman: "the conclusion of this office has not changed" (S1)
-- Sheriff's release, Nov 15 2011: "sensationalism" (T20). Chief Medical Examiner Wagner, Nov 2018: "correctly concluded" (T19)
+- Sheriff's release, Nov 15 2011: "sensationalism" (T20)
 No spoken line is invented. Everything else people said is reported, not quoted.
 
 ## Invented small details (too small to matter if wrong)
@@ -463,19 +506,34 @@ across the road; "a short walk from the sand"; "behind a wall". 4: "took turns" 
 again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a hundred reporters" is sourced (Daily Beast).
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
-12: "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+1: "sitting in the front of that courtroom". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
 
-## Open before locking
-- "A former FBI man" (Sheriff Gore): true as far as I know, not yet in the research file. Source it or cut it.
-- Dan Webb as "one of the best known trial lawyers in the country": source it or soften it.
-- Nina Romano's account of her visit to the mansion (wanted to talk, no answer, left): research.md has it only in outline. Re-read S8 slides before recording.
-- "They said they were sorry" (the family's apology to Dina and Nina): from S12; confirm the wording.
-- Whether Adam Shacknai and Rebecca's mother were in the courtroom when the verdict was read. The cold open does not say so.
-- The judge's doubt: AP reports that she "expressed skepticism" and quotes "And if she did not, someone else did." Whether that was in the written ruling or said from the bench is not confirmed; section 14 says "she wrote". Check the ruling PDF (KGTV links it).
-- The settlement figure is Adam Shacknai's own number; the terms were confidential.
-- "Three times": 2011 (sheriff), 2018 (review), 2023 (medical examiner).
-- Left OUT on purpose, for Nick to rule on since the title promises everything: Rebecca's 2009 shoplifting plea in Arizona (not relevant to how she died, and it reads as a smear on a dead woman); the sheriff's step-by-step account of how he believes she did it and the height figure shown at trial (method detail); the details of the trial's assault claim.
-- T19 facts rest on Wikipedia and need a primary source before recording: the Attorney General letter and reply, "eighteen days", "correctly concluded".
-- "In the hill country of the Chin people" and "churchgoing": Falam is in the Chin Hills and she was raised Protestant; wording is mine.
-- The television series (Oxygen, 2019) and the book (Caitlin Rother, 2021) are described, not named in full, in section 15. Name them or not: Nick's call.
-- Length: 6639 words of narration, roughly 41 minutes at Bill's pace (about 160 words a minute). Still short of 50. What is left to add is the trial day by day (local TV coverage not yet read) and the 2019 outside review of the polygraph.
+## What changed in draft 3 (every open check from draft 2, taken to a source)
+- The judge's sentence. CORRECTED. "And if she did not, someone else did." is from her written ruling of Jan 25 2019, and it is about who painted the door, not a general statement that she doubted suicide. Section 14 now says exactly what she wrote, and adds her other points (the investigation left nearly as many questions as it answered; not unreasonable to go on asking who killed Rebecca).
+- Who was in the courtroom. CORRECTED. Mary and her husband were there; Rebecca's mother was at work. The cold open no longer puts the mother in the room.
+- The Attorney General letter. CORRECTED. Dated Sept 19 2011 (not 18 days after), answered two days later by a chief assistant, with the reasons given.
+- Nina Romano's visit. FILLED IN from her own interview: the text, the one-hour gap between the two phone records, the walk, three minutes at a dark house, told police next day. The 10:48 time is gone (her bill says 9:41; Rebecca's record shows about an hour later).
+- The apology. CONFIRMED and dated: press conference Apr 20 2017, public apology by the family's lawyer.
+- Sheriff Gore and the FBI. CONFIRMED: 32 years.
+- Dan Webb. CONFIRMED as a former U.S. Attorney and widely described as a leading trial lawyer; wording kept.
+- The settlement figure. Now given as "reported as six hundred thousand dollars", never officially announced, with the earlier $1 million offer.
+- The 2018 review. Detail added from the sheriff's own releases: four sergeants, "at least ninety days", more than seven months.
+- "Correctly concluded" (medical examiner, 2018). The sheriff's site would not open that one document, so the quote is CUT and the script says only that the medical examiner stood by the finding.
+- "Three times": 2011 (sheriff), 2018 (review), 2023 (medical examiner). Stands.
+- New facts added: the fingernail samples; the sticky residue on her legs; the records fight over Adam Shacknai's phone records; who cried and who looked down at the verdict.
+
+## For Nick to rule on
+- INCLUDED, one sentence each, easy to cut: that part of a T-shirt had been in her mouth (section 7, from the sheriff's own release). It is in nearly all coverage and both sides argue about it, and the title promises everything. It is the one detail that goes past "found hanging, and bound".
+- LEFT OUT: her 2009 shoplifting plea in Arizona (nothing to do with how she died; reads as a smear on a dead woman).
+- LEFT OUT: the sheriff's step-by-step account of how he believes she did it, and the height figure (method detail; age-restriction risk).
+- LEFT OUT: the details of the assault claim made at trial (named in one sentence in section 10).
+- The book (Caitlin Rother, 2021) is named by title; the 2019 television series (Oxygen) is described, not named.
+- Photos: the real door (photo 16) should be on screen during the first lines of the cold open.
+
+## Still unconfirmed (small)
+- "One logical conclusion" (Lt. Williams, Dec 2018) comes from news coverage of the briefing, not from the written release.
+- "In the hill country of the Chin people" and "churchgoing": Falam is in the Chin Hills and she was raised Protestant; the wording is mine.
+- The exact time Nina Romano's text reached Rebecca's phone: 10:41 in her interview, 10:48 in the 2011 phone-record coverage. The script says "about an hour later".
+
+## Length
+7470 words of narration, about 47 minutes at Bill's pace (roughly 160 words a minute).

@@ -1515,3 +1515,16 @@ Next: Nick's script notes.
 
 ### Dec 21, 7:29 pm
 Nick: "its the real door". Photo 16 confirmed as the real door, not the recreation. Thumbnails stand as built.
+
+### Dec 21, 7:30 pm: script draft 3 (complete draft)
+Nick: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read"
+Done. script.md is now DRAFT 3, 7,470 words, about 47 minutes (draft 2 kept as script-draft2.md). Every open check was taken to a source. Corrections that mattered:
+- The judge's "someone else did" line is about who painted the door (written ruling, Jan 25 2019), not a general doubt about suicide. Section 14 rewritten to say exactly what she wrote.
+- Rebecca's mother was not in court for the verdict (at work). Cold open fixed.
+- Attorney General letter: Sept 19 2011, refused two days later; "eighteen days" removed.
+- Nina Romano's visit told from her own account; the 10:48 time removed.
+- "Correctly concluded" cut (document would not open); settlement given as "reported".
+Added: the door in the first lines (matches the thumbnail), Nina's arrival and visit, the fingernail samples, the leg residue, the verdict room, the detail of the review, the judge's full reasoning, the records fight over phone records.
+For Nick to rule on (listed at the bottom of the script): one sentence on the shirt is IN; the shoplifting plea, the sheriff's step-by-step method account and the assault detail are OUT.
+Research passes 2 and 3 written into research.md.
+Next: Nick reads draft 3 and sends notes; then narration.
