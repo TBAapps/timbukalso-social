@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 4, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+# Twistories 004: script, DRAFT 4b, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -82,21 +82,7 @@ And seven years later, this case is going to get another deep review, and a jury
 
 But before we get to the rest of the story, welcome to Twistories. My name is Charles, and I'm the guy behind the channel. This is the very best channel for stories of true crime, mysteries and strange disappearances, told with all of the twists and turns. If that is your kind of story, like, subscribe and hit that bell so you don't miss the next one.
 
-Now, let's get back to it, because that jury is about to walk back into the courtroom.
-
-## 2A. THE COURTROOM
-
-By April of 2018, Mary Zahau-Loehner had been waiting almost seven years to sit in that courtroom in downtown San Diego.
-
-Mary was the older sister of the young woman from the courtyard, whose name was Rebecca Zahau, and from the day the sheriff closed the case, her and her mother had refused to believe that Rebecca had done this to herself. Nobody had ever been arrested for it and nobody had ever been charged, so the two of them had done the one thing a family in that position still can do, which was to hire a lawyer and take the man they blamed to civil court.
-
-The trial had gone on for more than a month, and the jury had needed less than a day to make up its mind. Now Mary sat near the front of the room with her husband beside her, watching the clerk stand up with the verdict form in her hand.
-
-There were two questions on that form. The clerk read out the first one, which asked whether the man on trial had touched Rebecca Zahau before she died, meaning to harm her, and then she read out the jury's answer, which was yes, by a vote of nine to three.
-
-The second question asked whether that was what had caused her death. The clerk looked down at the page to read the answer, and
-
-But to understand what was written on that page, and how twelve strangers ended up being the ones to decide it, the story has to go back to where it really began, which was two days before Officer Langlais climbed those stairs, on an ordinary Monday morning at the mansion.
+Now, let's get back to it. To make sense of what Officer Langlais found in that bedroom, we need to go back two days, to an ordinary Monday morning at the mansion.
 
 ## 3. MONDAY
 
@@ -104,7 +90,7 @@ The house that Langlais pulled up to had been standing on Ocean Boulevard for mo
 
 In the summer of 2011 it belonged to a man named Jonah Shacknai, who ran a drug company in Arizona and had bought the mansion four years earlier as a place to spend his summers. That July he was staying there with his six-year-old son, Max, and with his girlfriend, Rebecca.
 
-Rebecca Zahau was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final a few months earlier, in February.
+Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final a few months earlier, in February.
 
 For years Rebecca had worked as a technician in an eye clinic, but by that summer she had been with Jonah for about three years, and the December before she had given up her job. Her sister Mary said later that a big part of the reason was Max. Rebecca was the one who drove him to his soccer games, and when it was time for breakfast, Rebecca was the one he wanted making it.
 
@@ -322,11 +308,11 @@ But nobody in that courtroom was facing prison. In a civil lawsuit like this one
 
 The jury started talking a little before noon on a Tuesday, and by the next day they sent word that they were finished.
 
-That brought everybody back to the moment where Mary sat near the front of the courtroom, watching the clerk stand up with the verdict form.
+When the courtroom filled back up, Mary took a seat near the front with her husband beside her. She had been waiting almost seven years for this, and now she watched the clerk stand up with the verdict form in her hand. There were two questions on it.
 
 The first question asked whether Adam Shacknai had touched Rebecca Zahau before her death, meaning to harm her, and the jury's answer was yes, nine to three.
 
-The second question asked whether that had caused her death, and when the clerk looked down at the page and read it out, the answer was the same. Yes, by nine votes to three.
+The second question asked whether that had caused her death, and when the clerk read it out, the answer was the same. Yes, by nine votes to three.
 
 The jury awarded Rebecca's mother five million dollars for the loss of her daughter, and another hundred and sixty-seven thousand dollars for the support Rebecca would have given her over the years.
 
@@ -480,7 +466,10 @@ across the road; "a short walk from the sand"; "behind a wall". 4: "took turns" 
 again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a hundred reporters" is sourced (Daily Beast).
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
-Draft 4 scene setting: 2A "near the front of the room with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+Draft 4 scene setting: 12 "a seat near the front with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 4b, Dec 22, 12:42 am
+Nick: "I meant it doesn't fit and that going from channel shoutout to mansion background feels better". The courtroom scene after the shoutout (2A) is REMOVED. The video now goes cold open, shoutout, Monday at the mansion. The courtroom is told once, in full, in section 12. The cut-off verdict hook is gone with it; the cold open's last line (the jury about to give its answer) is what carries that question to section 12.
 
 ## Draft 4, Dec 22, 12:28 am: full rewrite
 Nick: "the way you write so far through the first 5.5 sections is pretty flat in a lot of ways... it almost feels unnatural. But just a little bit. Almost like uncanny valley visuals... And also your interjections of \"now think about…\" is always more of an instance than a storytelling hook. Need to stop that forever please. Do you see how my intro flows and has character and feels natural? I need that all the way through... natural flowing storytelling all the way through in all of the povs we use... Can you rewrite it all and try to improve on that?"

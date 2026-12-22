@@ -1567,3 +1567,7 @@ Done: script.md DRAFT 4, everything after the cold open rewritten, 8,921 words, 
 STANDING RULES added to STYLE.md (12 to 15): no narrator interjections ever ("Now think about" and the like); no fragments, label lists, one-line punches, threes, or strings of "And"; his video 4 cold open is the newest model; it holds in every point of view.
 Read his first sentence as approval of the current order (shoutout, courtroom, then the mansion backstory); asked him to confirm in case he meant "doesn't fit".
 Next: his read of draft 4.
+
+### Dec 22, 12:42 am: courtroom after the shoutout removed
+Nick: "Oh I'm sorry yes I meant it doesn't fit and that going from channel shoutout to mansion background feels better"
+Done (script draft 4b): section 2A removed. Order is now cold open, shoutout, Monday at the mansion. The courtroom is told once, in section 12, with Mary taking her seat there. The top-of-script planning notes still describe the old cut-off verdict hook and need tidying before lock.
