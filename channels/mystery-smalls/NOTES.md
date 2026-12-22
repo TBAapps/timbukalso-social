@@ -1500,3 +1500,8 @@ A "POLICE SAID NO CRIME" + red "A JURY DISAGREED", front aerial of the house cir
 B "WHO WROTE THIS?" door photo left, the door's wording on a white note, red "PAINTED ON HER DOOR", Charles right.
 C "CASE CLOSED?" house photo with the door photo overlapping, "2011: NO CRIME" / "2018: JURY DISAGREES", Charles left.
 Waiting for his pick; then cork and paper finals.
+
+### Dec 21, 7:22 to 7:24 pm: thumbnail direction
+Nick: "do you want the image of the door with the writing? its in the sheriff images. I kind of think maybe C is the best option but something other than \"Case Closed?\"" then "ok its in the folder now. hmmm maybe we just put \"SOLVED?\" in the upper left corner?"
+Done: door-with-writing photo saved as photos/16-bedroom-door-writing.jpg. Option C rebuilt with the real door (large, left of centre), the mansion on the right, "2011: NO CRIME" and "2018: JURY DISAGREES", Charles bottom left, headline "SOLVED?" upper left. Cork and paper built, plus a "WHO WROTE THIS?" headline pair for comparison. Builders: thumbnail-tools/v4.py and v4c.py. Mock-ups sent in chat.
+Waiting: his pick of headline and finish.

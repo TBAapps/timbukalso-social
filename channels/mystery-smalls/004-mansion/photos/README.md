@@ -25,3 +25,7 @@ Credit line for the description: "Scene photographs and diagrams: San Diego Coun
 
 Still needed, no real photo yet: the courtroom (drawing), the three family members and lawyers (generic cartoon faces),
 a map of Coronado (OpenStreetMap), the documents (sheriff's releases, the verdict form, the judge's ruling).
+
+Added Dec 21, 7:24 pm: 16-bedroom-door-writing (805 x 1035, from the 2018 review album): the bedroom door with the painted
+message readable. Use for the door reveal in section 5 and in the thumbnail. Crop off the bottom-left corner, where the red
+rope shows. Confirm with Nick that this is the album's "writing on door" photo and not the sheriff's "recreation".
