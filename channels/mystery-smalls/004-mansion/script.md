@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 4b, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+# Twistories 004: script, DRAFT 4c, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -86,9 +86,21 @@ Now, let's get back to it. To make sense of what Officer Langlais found in that 
 
 ## 3. MONDAY
 
-The house that Langlais pulled up to had been standing on Ocean Boulevard for more than a hundred years. It was built in 1908 for a sugar millionaire named John D. Spreckels, just down the road from the famous old Hotel del Coronado, and people in town had called it the Spreckels Mansion ever since. Behind its wall there was a main house, a courtyard, a guest house and rooms for a caretaker, and from the front windows you could watch the waves come in.
+The house that Langlais pulled up to had been standing on Ocean Boulevard for more than a hundred years, and the man who built it had once owned just about everything you could see from its front steps.
 
-In the summer of 2011 it belonged to a man named Jonah Shacknai, who ran a drug company in Arizona and had bought the mansion four years earlier as a place to spend his summers. That July he was staying there with his six-year-old son, Max, and with his girlfriend, Rebecca.
+His name was John D. Spreckels, and he came from a San Francisco family that had made an enormous fortune in sugar. By the early 1900s he had bought up so much of Coronado that he more or less controlled the whole peninsula. He owned the famous Hotel del Coronado down the road, he owned the streetcars that ran through San Diego, and he owned two of the city's newspapers.
+
+Then in 1906 the great earthquake hit San Francisco, and after living through it, Spreckels moved his family down to San Diego for good. When it came time to build himself a house at the beach, he could have had any piece of land in town, so he set aside three of his very best oceanfront lots, which came to nearly half an acre, and he sent for his favorite architect, a man from Los Angeles named Harrison Albright.
+
+Albright gave him a house with the clean, simple lines of an Italian villa and a red tile roof, and he built it out of concrete reinforced with steel, which almost nobody was doing for a family home in those days. It was finished in 1908, and from the front of it you could look out over the beach to Point Loma and the Coronado Islands and watch the ships go by until the sun went down.
+
+Spreckels didn't end up staying there very long. He built himself an even bigger mansion on the bay side of the island, and in 1910 he handed the beach house to his son Claus and Claus's new bride, Ellis, as a wedding present. It was Claus who later added a guest house on the far side of the courtyard, and Ellis went on living in that home for the rest of her life, until she passed away in 1967.
+
+The house finally left the Spreckels family in 1970, and over the next few decades, as Coronado turned into one of the most expensive beach towns in the country, its price climbed right along with it. In 1986 it sold for less than two million dollars. By 2005 it was on the market for almost seventeen million.
+
+The man who bought it in March of 2007, for twelve and three quarter million dollars, was Jonah Shacknai. Jonah had founded a drug company in Arizona called Medicis, and he wanted the mansion as a place for his family to spend their summers. By then it had grown to twenty-seven rooms, and the city had named it a historic landmark, which meant that the outside of it was supposed to stay looking the way it always had.
+
+So in the summer of 2011, a little more than a hundred years after it was built, the old Spreckels beach house had a new family in it. Jonah was staying there that July with his six-year-old son, Max, and with his girlfriend, Rebecca.
 
 Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, and that divorce had only become final a few months earlier, in February.
 
@@ -392,6 +404,8 @@ Then, on the nineteenth of October in 2026, Mary Zahau-Loehner died of cancer at
 
 Over those years the case had been picked apart in a book by a crime writer called Death on Ocean Boulevard, and in a 2019 television series where a retired cold case detective went back through all of the evidence, and neither of them changed the official answer.
 
+The mansion itself is still there on Ocean Boulevard. Jonah Shacknai sold it within a few months of that week in July, to a group of investors, for a reported nine million dollars, which was close to four million less than he had paid for it. The new owners remodeled it from top to bottom and put it back up for sale, and it has gone on and off the market at least six times since then, at prices as high as almost eighteen million dollars.
+
 Before she died, Mary sat down in front of a camera one more time, and so did people from the other family in this story. On the sixth of January, a three-part series built around those interviews is coming to Netflix, and a whole lot of people are about to hear the name Rebecca Zahau for the very first time.
 
 ## 16. YOU BE THE DETECTIVE
@@ -439,6 +453,7 @@ T25 CBS8, interview with Nina Romano (airport pick-up; text at 9:41 on her bill,
 T26 Coronado Times, Apr 26 2017, and NBC San Diego (press conference Apr 20 2017; Greer's public apology; Dina in the PICU; hospital cameras)
 T27 NBC San Diego and Courthouse News, verdict day (Adam looked down throughout; Mary and Doug Loehner cried; Pari Zahau at work; $5 million plus $167,000)
 T28 Sheriff's own biography page and KPBS (Gore: 32 years in the FBI); Winston & Strawn (Dan Webb, former U.S. Attorney)
+T30 The house: Coronado Historical Association field guide by Bruce Linder (via Patch) and its Harrison Albright page; San Diego Reader, Oct 10 2019; NBC San Diego (2017 listing); KPBS and Patch (2013 listing; 1986 and 2005 prices); PCAD and the 2007 sale release ($12.75 million, March 2007, 27 rooms); Wikipedia on John D. Spreckels. "A red tile roof" is from the sheriff's aerial photo and the preservation group's description.
 T29 Caitlin Rother's site, July 2022 (records suit dropped two days before the hearing; insurer settled against Adam Shacknai's wishes); InsuranceNewsNet / Union-Tribune (a $1 million offer rejected before trial)
 Sections: 1 and 12: T1, T2, S7. 3: S3, S5, S8, T4, Oxygen. 4: S3, S10, NBC7 timeline, ID Crimefeed. 5: S5, S6, S10, S13, T4, T10, S8.
 6: S4, S5, T9, T10, T11, S8. 7: S3, S4, S5, T10, T11. 8: S1, S3, S12. 9: S5, S8, S12. 10: S7, T3, T5, T6. 11: S6, S7, T4, T5, T7, T8.
@@ -467,6 +482,9 @@ again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
 Draft 4 scene setting: 12 "a seat near the front with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 4c, Dec 22, 4:31 pm
+Nick: "I think we have a missed opportunity to give even more back story on the mansion. We only have a very small amount but we could double or triple the amount while still being interesting if there is more to know". Section 3 now opens with the history of the house (Spreckels, the 1906 earthquake, the three lots, Albright and the steel-reinforced concrete, the 1910 wedding present, the guest house, Ellis to 1967, out of the family in 1970, the prices, Jonah's purchase). Section 15 says what became of the house.
 
 ## Draft 4b, Dec 22, 12:42 am
 Nick: "I meant it doesn't fit and that going from channel shoutout to mansion background feels better". The courtroom scene after the shoutout (2A) is REMOVED. The video now goes cold open, shoutout, Monday at the mansion. The courtroom is told once, in full, in section 12. The cut-off verdict hook is gone with it; the cold open's last line (the jury about to give its answer) is what carries that question to section 12.

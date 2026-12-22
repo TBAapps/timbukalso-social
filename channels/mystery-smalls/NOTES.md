@@ -1571,3 +1571,8 @@ Next: his read of draft 4.
 ### Dec 22, 12:42 am: courtroom after the shoutout removed
 Nick: "Oh I'm sorry yes I meant it doesn't fit and that going from channel shoutout to mansion background feels better"
 Done (script draft 4b): section 2A removed. Order is now cold open, shoutout, Monday at the mansion. The courtroom is told once, in section 12, with Mary taking her seat there. The top-of-script planning notes still describe the old cut-off verdict hook and need tidying before lock.
+
+### Dec 22, 4:31 pm: more backstory on the mansion
+Nick: "I think we have a missed opportunity to give even more back story on the mansion. We only have a very small amount but we could double or triple the amount while still being interesting if there is more to know"
+Done (script draft 4c): the mansion history went from about 60 words to about 430. New facts, all sourced (T30): Spreckels controlled Coronado, owned the Hotel del Coronado, the streetcars and two newspapers; moved after the 1906 earthquake; three oceanfront lots, nearly half an acre; Harrison Albright; Italian Renaissance style; steel-reinforced concrete; finished 1908; wedding present to Claus and Ellis in 1910; guest house added by Claus; Ellis there until 1967; out of the family 1970; sold 1986 under $1.7 million; listed 2005 at $16.9 million; Jonah Shacknai March 2007, $12.75 million, 27 rooms; historic status. Section 15 adds what became of it: sold within months for a reported $9 million, remodeled, on and off the market six times, up to $17.9 million.
+Left out: the 2008 fight over a facade remodel (the preservation group's page does not name the owner).
