@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 3, Dec 21 2026 (complete draft for Nick to read; not locked)
+# Twistories 004: script, DRAFT 3b, Dec 21 2026 (complete draft for Nick to read; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -56,31 +56,55 @@ This story involves a death that was officially ruled a suicide, and the death o
 
 ## 1. COLD OPEN
 
-In the summer of 2011, in a mansion by the ocean in Coronado, California, somebody painted seven words on a bedroom door.
+It's a quarter to seven in the morning, and a 911 call has just come in from a mansion on the beach.
+
+A police officer pulls up out front. It's one of the biggest houses in Coronado, California. Twenty-seven rooms, with the ocean right across the street. And officers from his department were at this same address just two days ago, for a little boy.
+
+He goes around to the courtyard in back. There is a man on the grass, and beside him, on the ground, is a young woman. And there is nothing anybody can do for her now.
+
+The officer looks up. Right above them is a balcony on the second floor. And hanging down from its iron railing is a length of bright red rope.
+
+He goes inside, and he climbs the stairs.
+
+The rope comes in through the balcony doors. It runs across the carpet of a bedroom, and it's tied to the leg of the bed. The bed has been dragged away from the wall. And on the floor next to it are two kitchen knives, a paintbrush, and a tube of black paint.
+
+Then he turns around. And he sees the door.
+
+Somebody has painted on it, in black capital letters. Seven words.
 
 She saved him. Can you save her.
 
-A woman who lived in that house was found dead in the courtyard that same morning. Her name was Rebecca Zahau. The county sheriff looked at it for seven weeks, and he told the cameras there was no crime. Nobody was ever arrested. Nobody was ever charged.
+Seven weeks from now, the sheriff is going to stand in front of the cameras and say that no crime happened in this room.
 
-And now it's April of 2018, in a courtroom in downtown San Diego, and twelve jurors are about to say out loud the exact opposite of what that sheriff has been saying for almost seven years.
-
-Because her mother and her sister never believed him. So they did the only thing left that a family can do. They sued, and they waited, and now her sister Mary is sitting in the front of that courtroom, while a clerk stands up with a sheet of paper in her hand.
-
-The jury had two questions to answer. They were out for less than a day.
-
-The clerk reads the first question. Did he touch Rebecca Zahau, before she died, meaning to harm her?
-
-The answer is yes. Nine votes to three.
-
-She reads the second question. Did that cause her death?
-
-And the clerk looks down at the page, and
+And seven years from now, twelve jurors are going to look at everything he looked at, and say that one did.
 
 ## 2. CHARLES
 
 But before we get to the rest of the story, welcome to Twistories. My name is Charles, and I'm the guy behind the channel. This is the very best channel for stories of true crime, mysteries and strange disappearances, told with all of the twists and turns. If that is your kind of story, like, subscribe and hit that bell so you don't miss the next one.
 
-Now, this is a case where two groups of serious people looked at the very same night and came away with two different answers. So I'm going to walk you through all of it, everything that is on the public record, what the sheriff found and what the jury heard, and I'm not going to tell you which one to believe. To do that, we have to go back to a Monday morning, in a house by the ocean.
+Now, this is a case where two groups of serious people looked at the very same night and came away with two different answers. So I'm going to walk you through all of it, everything that is on the public record, what the sheriff found and what the jury heard, and I'm not going to tell you which one to believe. Let's start with that jury.
+
+## 2A. THE COURTROOM
+
+April of 2018. A courtroom in downtown San Diego.
+
+The woman from that courtyard was named Rebecca Zahau. Nobody was ever arrested for her death. Nobody was ever charged. The sheriff closed the case in seven weeks.
+
+Her mother and her sister never believed him. So they did the only thing left that a family can do. They sued. And they waited almost seven years for this morning.
+
+Her sister Mary is sitting at the front of the room. A clerk stands up, with a sheet of paper in her hand.
+
+The jury had two questions to answer. They were out for less than a day.
+
+The clerk reads the first one. Did he touch Rebecca Zahau, before she died, meaning to harm her?
+
+The answer is yes. Nine votes to three.
+
+She reads the second one. Did that cause her death?
+
+And the clerk looks down at the page, and
+
+To understand what she read next, and how twelve people ended up in that room at all, we have to go back to the beginning. Two days before that 911 call. A Monday morning, in a house by the ocean.
 
 ## 3. MONDAY
 
@@ -506,7 +530,10 @@ across the road; "a short walk from the sand"; "behind a wall". 4: "took turns" 
 again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a hundred reporters" is sourced (Daily Beast).
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
-1: "sitting in the front of that courtroom". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+1: the officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 3b, Dec 21, 10:13 pm
+Nick on the opening: "feels flat. is there a way to make it a pov scene? th eintro part feels like it should be after the channel shoutout not the hook to get viewers to keep watching". Done: the cold open is now a present-tense scene, the first officer walking into the house and finding the door, in the style of his own cold opens for videos 2 and 3. The courtroom moved to after the shoutout as 2A.
 
 ## What changed in draft 3 (every open check from draft 2, taken to a source)
 - The judge's sentence. CORRECTED. "And if she did not, someone else did." is from her written ruling of Jan 25 2019, and it is about who painted the door, not a general statement that she doubted suicide. Section 14 now says exactly what she wrote, and adds her other points (the investigation left nearly as many questions as it answered; not unreasonable to go on asking who killed Rebecca).

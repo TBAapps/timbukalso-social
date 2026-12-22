@@ -1528,3 +1528,9 @@ Added: the door in the first lines (matches the thumbnail), Nina's arrival and v
 For Nick to rule on (listed at the bottom of the script): one sentence on the shirt is IN; the shoplifting plea, the sheriff's step-by-step method account and the assault detail are OUT.
 Research passes 2 and 3 written into research.md.
 Next: Nick reads draft 3 and sends notes; then narration.
+
+### Dec 21, 10:13 pm: cold open rewritten as a scene
+Nick: "hmm reading the intro. feels flat. is there a way to make it a pov scene? th eintro part feels like it should be after the channel shoutout not the hook to get viewers to keep watching"
+Done (script.md draft 3b): new cold open is a present-tense scene, the first police officer arriving after the 911 call, the courtyard, the red rope, up the stairs, the bedroom, then the door and its seven words; it ends on the two answers (sheriff in seven weeks, jury in seven years). The courtroom scene moved to after the shoutout as section 2A and still cuts off at "and". The officer's path is staged; what he sees is from the sheriff's record (listed under invented details).
+Lesson: his cold opens are scenes with a person in them, in the present tense, with no explaining. Summary belongs after the shoutout.
+Next: his notes on the rest.
