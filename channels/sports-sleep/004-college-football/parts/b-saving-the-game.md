@@ -10,7 +10,7 @@ So, on the ninth of October, nineteen-oh-five, Roosevelt invited the leaders of 
 
 The men agreed. They promised to play fair, and to cut down on the brutal stuff.
 
-[art t09b: a cold, gray late-autumn afternoon at a college football game in 1905, the stands half full of somber spectators in dark coats, a doctor in a bowler hat kneeling beside a player lying on the muddy field, teammates standing quietly around them]
+[art p06: real photo. Franklin Field, Philadelphia, Army vs. Navy, about 1905]
 
 But promises weren't enough. The nineteen-oh-five season was just as rough as the ones before it. By the end of that fall, the count was around eighteen or nineteen deaths again, and many more serious injuries. A few colleges, including Columbia, decided to drop football completely.
 
@@ -98,7 +98,7 @@ Notre Dame and Dorais and Rockne didn't invent the forward pass. Other teams had
 
 ## Two hundred and twenty-two to nothing
 
-[art t14a: a sunny October afternoon in Atlanta in 1916, a small crowd in straw hats and light coats watching a lopsided football game, a team in gold and white running freely through a much smaller team, an old scoreboard with very large numbers on one side]
+[art p07: real photo. the real Georgia Tech 222, Cumberland 0 scoreboard, 1916]
 
 Before we leave those early years, there's one more game worth remembering, just for how strange it was.
 

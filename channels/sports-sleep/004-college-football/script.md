@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 004: The History of College Football
 
-Draft 1 for Nick's review. About 27,332 spoken words, which is roughly 3 hours 10 minutes at the voice pace of video 002. 201 drawings.
+Draft 1 (with photos) for Nick's review. About 27,332 spoken words, which is roughly 3 hours 10 minutes at the voice pace of video 002. 175 drawings and 45 real photos (free, from Wikimedia Commons; credits in the photo list).
 One story told in order, from the first game in 1869 to Indiana's undefeated title, then a closing section on rivalries, traditions, bands, mascots and bowl season. Rockne has a section but is kept light, so a Rockne video still works later.
 Same fireplace intro and "Back by the fire" ending as 002. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Names are spelled normally here; respellings for the voice are in pronounce.json.
@@ -93,11 +93,15 @@ By the eighteen eighties and eighteen nineties, college football had become a bi
 
 Every year, on Thanksgiving Day, Yale and Princeton would play in New York City. And it became one of the great social occasions of the whole year. Tens of thousands of people came. Wealthy families rode to the game in fancy carriages decorated with ribbons, in the orange and black of Princeton, or the dark blue of Yale. It was said that some New York churches moved their Thanksgiving services earlier in the day, so their congregations could make it to the kickoff.
 
+[art p02: real photo. crowds at a Yale-Princeton game, about 1900]
+
 The best players became famous. People in towns and cities who'd never been anywhere near a college followed the games in their newspapers.
+
+[art p55: real photo. fans going to the Yale game at Princeton, 1910]
 
 And slowly, football began to spread out, beyond the old eastern colleges. To Michigan, and Minnesota, and Chicago. To the South, and out to the West. In the eighteen nineties, at a brand new college called the University of Chicago, a young coach named Amos Alonzo Stagg was inventing new plays almost every week. In Ann Arbor, Michigan's team was getting stronger every year.
 
-[art t05b: a sunny Thanksgiving Day football game at a crowded old wooden stadium in the 1890s, thousands of fans in long coats and bowler hats, players in canvas jackets and long socks in a massive pile in the middle of the field, banners of orange and black and dark blue waving from the grandstand]
+[art p01: real photo. Frederic Remington painting, Touchdown, Yale vs. Princeton, Thanksgiving Day 1890]
 
 But there was a problem growing too. A serious one.
 
@@ -115,11 +119,11 @@ So, around eighteen ninety-four, the Gallaudet quarterback, a young man named Pa
 
 It worked so well that other teams started doing it too, even teams that didn't use sign language. Today, it's called the huddle. Every team at every level in America does it, before almost every single play. And it started at a little college for the deaf.
 
-[art t06b: Harvard Stadium in Boston in 1903, a brand new horseshoe of gray concrete arches and columns, looking almost like an ancient Roman arena, standing beside the Charles River on a clear autumn day, a crowd beginning to gather]
+[art p04: real photo. Harvard Stadium, Harvard vs. Yale, 1903]
 
 In nineteen-oh-three, Harvard built a new football stadium beside the Charles River, in Boston. It was made of reinforced concrete, a new building material at the time, and shaped like a horseshoe, with rows of tall arches all around the outside, like the old Colosseum in Rome. It was the first great permanent concrete stadium in America. People were amazed by it. And it's still there today, still used for football, more than a hundred and twenty years later.
 
-[art t06c: an elderly football coach with white hair and wire-rimmed glasses, wearing an old-fashioned sweater and a flat cap, standing on the edge of a practice field on a sunny afternoon, seen from behind, a group of young players in leather helmets in front of him]
+[art t06b: an elderly football coach with white hair and wire-rimmed glasses, wearing an old-fashioned sweater and a flat cap, standing on the edge of a practice field on a sunny afternoon, seen from behind, a group of young players in leather helmets in front of him]
 
 And at the University of Chicago, the young coach we met a little while ago, Amos Alonzo Stagg, kept inventing. He's given credit for a long list of things. Early tackling dummies. Ways of sending a player in motion before the snap. Numbers on players' jerseys, so the fans could tell who was who. And the letter jacket, with the big school letter on the front, that students still wear today.
 
@@ -145,6 +149,8 @@ In those days, the forward pass didn't exist. You couldn't throw the ball forwar
 
 In eighteen ninety-two, at the Harvard-Yale game, Harvard unveiled a play called the flying wedge. The Harvard players got a running start, from way back, and formed a huge V shape, like a flock of geese, arms locked, with the ball carrier tucked safely inside. And they crashed into the Yale players at full speed.
 
+[art p05: real photo. an early 1890s game, players charging together in a mass]
+
 It worked. And soon everyone was doing it, and other plays like it. Mass plays, they were called. Big groups of men slamming into each other, again and again, with the ball somewhere in the middle. The flying wedge itself was banned just two years later. But the mass plays went on.
 
 [art t08b: a quiet old wooden locker room in the 1890s, a few battered leather helmets and canvas jackets hanging on hooks, a wooden bench, a single window letting in late afternoon light]
@@ -167,7 +173,7 @@ So, on the ninth of October, nineteen-oh-five, Roosevelt invited the leaders of 
 
 The men agreed. They promised to play fair, and to cut down on the brutal stuff.
 
-[art t09b: a cold, gray late-autumn afternoon at a college football game in 1905, the stands half full of somber spectators in dark coats, a doctor in a bowler hat kneeling beside a player lying on the muddy field, teammates standing quietly around them]
+[art p06: real photo. Franklin Field, Philadelphia, Army vs. Navy, about 1905]
 
 But promises weren't enough. The nineteen-oh-five season was just as rough as the ones before it. By the end of that fall, the count was around eighteen or nineteen deaths again, and many more serious injuries. A few colleges, including Columbia, decided to drop football completely.
 
@@ -255,7 +261,7 @@ Notre Dame and Dorais and Rockne didn't invent the forward pass. Other teams had
 
 ## Two hundred and twenty-two to nothing
 
-[art t14a: a sunny October afternoon in Atlanta in 1916, a small crowd in straw hats and light coats watching a lopsided football game, a team in gold and white running freely through a much smaller team, an old scoreboard with very large numbers on one side]
+[art p07: real photo. the real Georgia Tech 222, Cumberland 0 scoreboard, 1916]
 
 Before we leave those early years, there's one more game worth remembering, just for how strange it was.
 
@@ -285,9 +291,11 @@ The game had been such a mismatch that the Tournament of Roses decided football 
 
 But on New Year's Day, nineteen-sixteen, they tried football again. Washington State played Brown, and won, fourteen to nothing. And this time it stuck.
 
+[art p09: real photo. the Rose Bowl being dug out of the Arroyo Seco with horse teams, 1922]
+
 The game grew so popular that the town built a brand new stadium for it, a huge bowl in a quiet valley called the Arroyo Seco, with the mountains rising behind. It was finished in nineteen twenty-two. And because it was shaped like a bowl, people started calling the stadium the Rose Bowl, and the game the Rose Bowl too.
 
-[art t15c: the Rose Bowl stadium in Pasadena seen from high above on a clear New Year's afternoon, the great oval bowl packed with people, the green field glowing in the sun, the San Gabriel Mountains behind it, palm trees and small houses around the arroyo]
+[art p08: real photo. aerial view of the Rose Bowl in the Arroyo Seco with the San Gabriel Mountains]
 
 It's still there, and the game is still played there almost every year. People call it the Granddaddy of Them All. Because it was the first bowl game. All the bowl games that came after it, every one of them, followed the path that Pasadena started on that afternoon in nineteen-oh-two.
 
@@ -299,7 +307,11 @@ The nineteen twenties were the golden age of college football. After the First W
 
 And the colleges started building stadiums. Enormous ones.
 
+[art p10: real photo. the new Yale Bowl, 1914]
+
 Yale had built the Yale Bowl back in nineteen-fourteen, a giant bowl dug right into the ground, the biggest stadium in America at the time. After the war, everyone wanted one. Ohio State built a huge double-decked horseshoe beside the Olentangy River in Columbus. Illinois built Memorial Stadium in honor of its students who'd died in the war. Stanford, and California, and the Los Angeles Coliseum.
+
+[art p13: real photo. Michigan Stadium packed for Ohio State on opening day, 1927]
 
 And at Michigan, Fielding Yost, who by then had become the school's athletic director, built Michigan Stadium in nineteen twenty-seven. Like the Yale Bowl, it was dug right down into a hollow in the earth, so from outside it looks surprisingly small. But inside, it just keeps going down, row after row after row. They'd make it bigger and bigger over the years. Today, more than a hundred thousand people fill it on fall Saturdays. They call it the Big House.
 
@@ -323,6 +335,8 @@ So in October of nineteen twenty-one, Centre came back to Harvard Stadium. Both 
 
 And early in the third quarter, Bo McMillin took the ball, cut back across the field, slipped past one tackler after another, and ran about thirty yards for a touchdown. Centre's defense held on for the rest of the game. Centre six, Harvard nothing.
 
+[art p14: real photo. C6H0 still painted on a building at Centre College]
+
 It was one of the biggest upsets in the history of the sport. A chemistry professor at Centre joked afterward that Harvard had been poisoned, by an impossible chemical formula. C six, H nothing. The students painted it on everything in Danville. And they painted it on a building on campus, where you can still see it today.
 
 [art t17c: a small train station in a Kentucky town at night in 1921, crowds of townspeople with lanterns and torches gathered on the platform to welcome a train arriving, a big painted banner on the station wall, the whole town lit up and celebrating]
@@ -335,9 +349,13 @@ And that wasn't even the end of Centre's season. Over the holidays, they went do
 
 Texas A and M was a big underdog. And as the game went on, the Aggies started running out of players. One after another got hurt. Their coach, Dana Bible, looked down his bench and saw that he barely had enough men left to finish the game.
 
+[art p15: real photo. the Twelfth Man statue of E. King Gill at Texas A&M]
+
 Up in the press box, there was a student named E. King Gill. He'd played football for A and M earlier, before switching to basketball. That day, he was up in the press box, helping the reporters figure out who was who. Coach Bible called him down to the field. Gill put on the uniform of an injured player, under the stands. And then he stood on the sideline, the rest of the game, ready to go in, if his team needed him.
 
 As it turned out, he never had to play. Texas A and M won the game, twenty-two to fourteen. But as the story is told in College Station, Gill said he had simply stood ready, in case his team needed him.
+
+[art p54: real photo. Home of the 12th Man sign over the Texas A&M student section]
 
 And that became the Twelfth Man. Ever since, the students at Texas A and M have stood for the entire game, every game, to show that they're ready too, just like King Gill was, if the team ever needs them. There's a statue of him outside their stadium today. And the whole student section, tens of thousands of them, still stands, from the opening kickoff to the very last play.
 
@@ -405,6 +423,8 @@ And Johnny Mack Brown, the halfback, was so handsome, and so famous after that g
 
 There's one more Rockne story that everybody knows.
 
+[art p16: real photo. Notre Dame's Cartier Field in autumn 1920]
+
 Back in nineteen-twenty, Notre Dame had a wonderful player named George Gipp. He could run, and pass, and kick. The story goes that Rockne first noticed him when he saw a student in street clothes on campus, casually drop-kicking a football an incredible distance, just for fun.
 
 In December of nineteen-twenty, just weeks after his final game, George Gipp became very sick, and died. He was only twenty-five years old.
@@ -448,6 +468,8 @@ By the nineteen thirties, the country had fallen into the Great Depression. Time
 And the warm-weather cities had noticed how much attention the Rose Bowl brought to Pasadena every New Year's Day. They wanted some of that too.
 
 So on New Year's Day, nineteen thirty-five, two new bowl games were played for the first time. In Miami, the Orange Bowl. And in New Orleans, the Sugar Bowl. Out in El Paso, Texas, the Sun Bowl started up that same winter. And two years later, in Dallas, came the first Cotton Bowl.
+
+[art p17: real photo. old postcard of the Sugar Bowl stadium, New Orleans]
 
 The names came from the things each place was proud of. Oranges in Florida. Sugar cane in Louisiana. Sunshine in El Paso. And cotton in Texas.
 
@@ -505,7 +527,7 @@ For years afterward, a lot of people called it the greatest college football gam
 
 ## Seven blocks of granite
 
-[art t27a: the Polo Grounds in upper Manhattan, New York, on a cold autumn afternoon in the 1930s, a long, horseshoe-shaped old ballpark with tall green grandstands, packed with a big crowd in fedoras and overcoats, a football game on the field, the city skyline beyond]
+[art p18: real photo. Fordham football at Yankee Stadium, 1940]
 
 In those same years, one of the best teams in the country played its big games in New York City, in the old baseball parks, the Polo Grounds and Yankee Stadium. It was Fordham, a Jesuit university in the Bronx.
 
@@ -513,7 +535,7 @@ Fordham's offensive line was so tough, and so hard to move, that the school's pu
 
 In nineteen thirty-six, the line was coached by a young assistant named Frank Leahy, who would go on to become one of the greatest coaches Notre Dame ever had. And one of the linemen, playing guard, was a short, stocky, intense young man from Brooklyn, about five foot eight. His name was Vince Lombardi.
 
-[art t27b: a group of seven young linemen in old leather helmets and dark maroon jerseys crouching in a line on a muddy practice field on an autumn afternoon, seen from behind and a little to the side, an old stone college building with a Gothic tower in the distance]
+[art t27a: a group of seven young linemen in old leather helmets and dark maroon jerseys crouching in a line on a muddy practice field on an autumn afternoon, seen from behind and a little to the side, an old stone college building with a Gothic tower in the distance]
 
 Fordham was nearly unbeatable. Three years in a row, they played Pittsburgh, another great team, at the Polo Grounds. And three years in a row, the game ended in a tie. Nothing to nothing. Nothing to nothing. And nothing to nothing again. In nineteen thirty-six, Fordham was in line for a trip to the Rose Bowl. But they were tied by Georgia late in the season, and then lost to their city rival, NYU, by a single point, and the invitation never came.
 
@@ -565,7 +587,7 @@ For people all over the country, with sons and brothers and husbands off fightin
 
 ## Nothing to nothing
 
-[art t31a: Yankee Stadium on a cold, clear November afternoon in 1946, the huge triple-decked stands completely full, more than seventy thousand people in heavy coats and hats, a mass of cadets in gray uniforms in one section, a football field across the infield, the city skyline beyond]
+[art p19: real photo. opening kickoff, Army vs. Notre Dame, Yankee Stadium, 1946]
 
 The war ended in nineteen forty-five. And the next fall, on the ninth of November, nineteen forty-six, Army played Notre Dame again, at Yankee Stadium.
 
@@ -573,7 +595,7 @@ Army was number one, and hadn't lost in twenty-five games. Notre Dame was number
 
 More than seventy-four thousand people packed into Yankee Stadium. Millions more listened on the radio. Between the two teams, there were four players who would win the Heisman Trophy at some point. Blanchard and Davis for Army. And for Notre Dame, the quarterback Johnny Lujack, and a big freshman end named Leon Hart.
 
-[art t31b: a hard-fought football game in the mud at Yankee Stadium in 1946, players in black and gold and in navy blue piled up at the line of scrimmage, the ball carrier stopped short, the huge crowd watching in tense silence]
+[art t31a: a hard-fought football game in the mud at Yankee Stadium in 1946, players in black and gold and in navy blue piled up at the line of scrimmage, the ball carrier stopped short, the huge crowd watching in tense silence]
 
 And the game was a struggle. Both defenses were magnificent. Army drove the ball into Notre Dame territory and was stopped. Notre Dame drove the ball and was stopped. Late in the game, Doc Blanchard broke into the open, and it looked like he was going to score, and Johnny Lujack, the Notre Dame quarterback, chased him down and tackled him, one on one.
 
@@ -583,7 +605,7 @@ Nobody won. And people still talked about it for years. Some said it was the gre
 
 Notre Dame finished the season ranked number one, and was named national champion. Army finished second.
 
-[art t31c: the empty Yankee Stadium at dusk after the 1946 game, the stands slowly emptying, scraps of paper blowing across the field, lights coming on in the apartment buildings of the Bronx beyond]
+[art t31b: the empty Yankee Stadium at dusk after the 1946 game, the stands slowly emptying, scraps of paper blowing across the field, lights coming on in the apartment buildings of the Bronx beyond]
 
 College football was coming into a new age now. The soldiers were coming home. Many of them went to college on the GI Bill, which paid their way. The campuses were full again, and so were the stadiums. And there was a new invention arriving in living rooms all across the country, one that would change college football forever.
 
@@ -591,7 +613,7 @@ Television.
 
 ## The Snow Bowl
 
-[art t32a: Ohio Stadium in Columbus on November 25, 1950, in the middle of a howling blizzard, the field buried in deep snow, snowbanks piled along the sidelines, the yard lines invisible, a crowd bundled in blankets in the stands barely visible through the swirling snow]
+[art p20: real photo. Snow Bowl 1950 postcard, Ohio Stadium buried in snow]
 
 Before we come to the fifties, there's one more game from nineteen fifty that people in Ohio and Michigan still talk about.
 
@@ -599,7 +621,7 @@ On the Saturday after Thanksgiving, nineteen fifty, Michigan went to Columbus to
 
 The snow came down sideways. The wind howled. The temperature was down around ten degrees. The field was covered in snow, so deep that you couldn't see the yard lines, and at times, you couldn't even see the goal posts. Neither coach really wanted to play. But the game went ahead anyway. And somehow, tens of thousands of people still came out to watch.
 
-[art t32b: two football teams lined up in deep snow in a blizzard, one in scarlet and one in dark blue, both caked white with snow, a punter in the backfield kicking the ball high into the swirling snow, the crowd behind almost hidden by the storm]
+[art t32a: two football teams lined up in deep snow in a blizzard, one in scarlet and one in dark blue, both caked white with snow, a punter in the backfield kicking the ball high into the swirling snow, the crowd behind almost hidden by the storm]
 
 It wasn't really football. Nobody could hold onto the ball, or throw it, or run with it. So both teams decided that the best thing to do was just to punt, and hope the other team fumbled. Sometimes they punted on first down.
 
@@ -821,7 +843,7 @@ After the game, President Nixon went down to the Texas locker room, and presente
 
 ## The Ten Year War
 
-[art t44a: Ohio Stadium in Columbus on a cold, gray November afternoon, the huge double-decked horseshoe packed with fans in scarlet and gray, the Ohio State marching band in its dark uniforms forming giant looping letters on the field, snow flurries in the air]
+[art p12: real photo. Ohio Stadium from the air, the band on the field, mid-century postcard]
 
 There are a lot of great rivalries in college football. But many people believe the biggest of them all is Michigan against Ohio State.
 
@@ -829,7 +851,7 @@ The two schools are only about a three-hour drive apart, in two states that have
 
 The two football teams have played each other every year for more than a century now, at the end of the regular season. They call it The Game, just like Harvard and Yale do.
 
-[art t44b: a stocky football coach in a scarlet baseball cap and a short-sleeved white shirt standing on a sideline in the cold, arms crossed, scowling at the field, seen from behind and to the side, his breath steaming, players in scarlet and gray in front of him]
+[art t44a: a stocky football coach in a scarlet baseball cap and a short-sleeved white shirt standing on a sideline in the cold, arms crossed, scowling at the field, seen from behind and to the side, his breath steaming, players in scarlet and gray in front of him]
 
 For twenty-eight years, Ohio State's coach was Woody Hayes. He was gruff, and stubborn, and he loved history, and he believed in running the football. His teams ran the ball straight ahead, over and over. People called it three yards and a cloud of dust. He hated Michigan so much that, the story goes, once, when his car was running low on gas while driving through Michigan, he refused to stop and fill up until he crossed back into Ohio, because he didn't want to give a single dollar to the state of Michigan.
 
@@ -837,7 +859,7 @@ In nineteen sixty-eight, Ohio State won the national championship, and beat Mich
 
 And the next year, Michigan hired a new coach. He was a younger man who had played for Woody Hayes in college, and then coached under him at Ohio State. His name was Bo Schembechler.
 
-[art t44c: Michigan Stadium on a cold, gray November afternoon in 1969, the enormous bowl packed with more than a hundred thousand fans in maize and blue, a team in blue jerseys and winged helmets lining up against a team in white with scarlet trim, the band's maize and blue uniforms visible in the stands]
+[art p22: real photo. aerial view of Michigan Stadium, Michigan vs. Ohio State, November 22, 1969]
 
 In nineteen sixty-nine, Ohio State came to Ann Arbor undefeated, ranked number one, and a lot of people were calling them one of the greatest college teams ever. Michigan had already lost twice.
 
@@ -893,7 +915,11 @@ Every December, the best Black college teams would meet in Florida, in a game ca
 
 The biggest of them all started in nineteen seventy-four. Grambling and Southern, the two great Black college programs of Louisiana, had been playing each other for years. That year, they moved their game to New Orleans, on Thanksgiving weekend, and gave it a new name. The Bayou Classic.
 
+[art p24: real photo. Grambling's Tiger Marching Band in the stands]
+
 More than seventy-six thousand people came to that first one, at the old Tulane Stadium. Later, the game moved into the Superdome. And it's been played there on Thanksgiving weekend nearly every year since. In nineteen ninety-one, it became the first game between two Black colleges ever shown nationally on one of the big television networks.
+
+[art p25: real photo. Southern University's Human Jukebox band]
 
 And at the Bayou Classic, a lot of people will tell you, the game is only half of it. The other half is the bands. At halftime, the Grambling band and the Southern band, the one people call the Human Jukebox, face off across the field. Hundreds of musicians and dancers on each side, in bright uniforms, playing as loud as they can, with drum lines and high-stepping drum majors, all trying to outdo each other. They call it the Battle of the Bands. And some fans come mostly for that.
 
@@ -931,7 +957,7 @@ Nebraska went on to win the national championship again that year. And Johnny Ro
 
 ## New Year's Eve, nineteen seventy-three
 
-[art t49a: old Tulane Stadium in New Orleans on a cold, damp New Year's Eve night in 1973, the steel stands packed with more than eighty-five thousand fans in crimson and in navy and gold, a light mist under the stadium lights, the field slick and shining]
+[art p26: real photo. Tulane Stadium at night, December 1973]
 
 Strangely enough, Alabama and Notre Dame, two of the most famous programs in the country, had never played each other. Not once. Until the last night of nineteen seventy-three.
 
@@ -941,7 +967,7 @@ Early on, a Notre Dame freshman named Al Hunter returned a kickoff ninety-three 
 
 Notre Dame drove back down the field and kicked a short field goal. Twenty-four to twenty-three, Notre Dame, with a little over four minutes left.
 
-[art t49b: a quarterback in a white jersey standing in his own end zone on a slick field at night, lofting a pass high toward the sideline, a tight end in white running alone down the sideline in front of a bench of players in crimson, the crowd watching tensely]
+[art t49a: a quarterback in a white jersey standing in his own end zone on a slick field at night, lofting a pass high toward the sideline, a tight end in white running alone down the sideline in front of a bench of players in crimson, the crowd watching tensely]
 
 Then Alabama punted, and pinned Notre Dame back at its own goal line. Notre Dame ran twice and got nowhere. It was third down and long, with the ball just a few yards from their own end zone, and about two minutes left. Everyone expected Notre Dame to run it one more time, and then punt.
 
@@ -1301,13 +1327,13 @@ For the first time, number one had played number two at the end of the season, o
 
 ## Florida State and Nebraska
 
-[art t69a: Doak Campbell Stadium in Tallahassee, Florida, on a warm autumn evening in the 1990s, the brick stadium glowing under the lights, fans in garnet and gold doing a rhythmic chopping motion with their arms, tall pine trees and Spanish moss outside the stadium]
+[art p30: real photo. Doak Campbell Stadium, Florida State]
 
 The nineteen nineties belonged, more than anyone, to two programs.
 
 One was Florida State, and its coach, Bobby Bowden. Bowden was a kind, funny, white-haired man from Alabama, who loved his players and loved a trick play. He'd taken over Florida State in the nineteen seventies, when it was a small-time program, and turned it into one of the best in the country. For fourteen straight seasons, from nineteen eighty-seven to two thousand, Florida State finished in the top five of the polls. No program had ever done that before. They won the national championship in nineteen ninety-three, and again in nineteen ninety-nine, when they were ranked number one every single week of the season, from the very first poll to the very last.
 
-[art t69b: Memorial Stadium in Lincoln, Nebraska, on a bright, cold autumn afternoon in the mid-1990s, the stands a solid sea of red, the flat plains of Nebraska stretching away beyond the stadium under a big blue sky, red balloons rising into the air]
+[art t69a: Memorial Stadium in Lincoln, Nebraska, on a bright, cold autumn afternoon in the mid-1990s, the stands a solid sea of red, the flat plains of Nebraska stretching away beyond the stadium under a big blue sky, red balloons rising into the air]
 
 The other was Nebraska, and Tom Osborne. The same Tom Osborne who had gone for two, and lost, against Miami back in nineteen eighty-four.
 
@@ -1443,7 +1469,7 @@ She said yes.
 
 ## The Horror
 
-[art t78a: Michigan Stadium on a warm, sunny September afternoon in 2007, the enormous bowl filled with more than a hundred thousand fans in maize and blue, a small group of fans in black and gold celebrating wildly in one corner, players in black and gold leaping on the field]
+[art p35: real photo. Michigan Stadium scoreboard]
 
 That fall, there was one more shock. On the first day of the two thousand seven season, Michigan, ranked fifth in the country, opened at home, in front of nearly a hundred and ten thousand people, against Appalachian State. A small school from the mountains of North Carolina, from a lower division of college football.
 
@@ -1453,7 +1479,7 @@ Appalachian State won, thirty-four to thirty-two, blocking a Michigan field goal
 
 ## The Promise
 
-[art t79a: Ben Hill Griffin Stadium in Gainesville, Florida, on a hot, humid September evening, the steep stands packed with fans in orange and blue, tall palm trees and the brick buildings of campus beyond, the stadium lights coming on as the sun sets]
+[art p31: real photo. Ben Hill Griffin Stadium at night, Gainesville]
 
 That same fall, in two thousand seven, as we heard a little earlier, a sophomore won the Heisman Trophy for the first time.
 
@@ -1461,7 +1487,7 @@ He was a big, strong quarterback at the University of Florida named Tim Tebow. H
 
 He'd already been part of a national championship team as a freshman, coming in as the backup in short-yardage situations. And in two thousand seven, as a sophomore, he won the Heisman.
 
-[art t79b: an empty press conference room after a football game late at night, a single microphone on a small table in front of a blue and orange backdrop, folding chairs scattered and empty, a few cameras on tripods still standing at the back of the room]
+[art t79a: an empty press conference room after a football game late at night, a single microphone on a small table in front of a blue and orange backdrop, folding chairs scattered and empty, a few cameras on tripods still standing at the back of the room]
 
 The next fall, in September of two thousand eight, Florida lost at home to Ole Miss, thirty-one to thirty. Florida had been one of the favorites to win it all, and Ole Miss wasn't even ranked. After the game, Tebow came into the press conference, with tears in his eyes. And he made a promise.
 
@@ -1471,7 +1497,7 @@ Florida didn't lose again that year. They won every game the rest of the way, an
 
 ## Saban
 
-[art t80a: Bryant-Denny Stadium in Tuscaloosa on a bright, hot autumn afternoon, the enormous stadium packed with more than a hundred thousand fans in crimson and white, a tall statue-lined walkway leading up to the stadium gates, live oak trees outside]
+[art p32: real photo. Bryant-Denny Stadium, Tuscaloosa]
 
 In January of two thousand seven, Alabama hired a new head coach. A short, intense, hard-working man from the coal country of West Virginia named Nick Saban.
 
@@ -1479,7 +1505,7 @@ Alabama hadn't won a national championship since the early nineteen nineties. It
 
 Saban didn't talk much about winning. He talked about something he called the process. Doing every little thing the right way, every single day. In practice, in the weight room, in the classroom, in the film room. He said if you took care of all the little things, the winning would take care of itself.
 
-[art t80b: a quiet football practice field on a sweltering summer morning in Alabama, players in practice jerseys running drills in neat rows, a short coach in a straw hat and a windbreaker watching closely from the side, heat shimmering in the air, pine trees beyond]
+[art t80a: a quiet football practice field on a sweltering summer morning in Alabama, players in practice jerseys running drills in neat rows, a short coach in a straw hat and a windbreaker watching closely from the side, heat shimmering in the air, pine trees beyond]
 
 His second season, Alabama went undefeated in the regular season. His third season, two thousand nine, Alabama won the national championship. Then again in two thousand eleven, and two thousand twelve. And again in two thousand fifteen, and two thousand seventeen, and two thousand twenty.
 
@@ -1501,7 +1527,7 @@ Newton won the Heisman a couple of weeks later. And Auburn went on to beat Orego
 
 ## The Kick Six
 
-[art t82a: Jordan-Hare Stadium in Auburn, Alabama, on a cold, clear late-November evening in 2013, the stands packed with fans in orange and navy blue, the stadium lights bright, the field glowing green]
+[art p29: real photo. Jordan-Hare Stadium from the air]
 
 But even Saban's Alabama couldn't win them all. And one of its losses is among the most famous endings in the history of sports.
 
@@ -1511,7 +1537,7 @@ In two thousand thirteen, Alabama was number one, and the two-time defending nat
 
 It was tied, twenty-eight to twenty-eight, in the last seconds. Alabama had the ball, and the clock ran down to zero. Overtime, it seemed. But Saban asked the officials to look again, and they put one second back on the clock.
 
-[art t82b: a long field goal attempt sailing toward the goal posts at night under bright stadium lights, the ball falling short, a single defender in navy blue waiting under it in the back of the end zone, the crowd in orange holding its breath]
+[art t82a: a long field goal attempt sailing toward the goal posts at night under bright stadium lights, the ball falling short, a single defender in navy blue waiting under it in the back of the end zone, the crowd in orange holding its breath]
 
 So Alabama tried a very long field goal, fifty-seven yards, to win it. And Auburn's coach had put one of his fastest players, a cornerback named Chris Davis, way back in the end zone, just in case the kick fell short.
 
@@ -1521,7 +1547,7 @@ And he started running.
 
 He ran up the left sideline. The Alabama players were kickers and big linemen, mostly, and not ready to tackle anybody. Davis had blockers in front of him. And he ran, and ran, and nobody could catch him, all the way, a hundred and nine yards, to the other end zone.
 
-[art t82c: a stadium erupting at night, thousands of fans in orange and navy blue pouring down from the stands and flooding onto the field in a wave, a player in a navy jersey lost somewhere in the middle of the joyful crowd]
+[art t82b: a stadium erupting at night, thousands of fans in orange and navy blue pouring down from the stands and flooding onto the field in a wave, a player in a navy jersey lost somewhere in the middle of the joyful crowd]
 
 Auburn won, thirty-four to twenty-eight, on the last play of the game. The Auburn fans poured down out of the stands and onto the field, by the thousands, until you couldn't see the grass anymore. People called it the Kick Six. Some people, the ones who were there, said the stadium shook.
 
@@ -1605,7 +1631,7 @@ On the twenty-eighth of November, at Missouri, she kicked off to start the secon
 
 A lot of people missed the old ways. Other people thought the changes were long overdue. Either way, college football was becoming something new.
 
-[art t87d: Sanford Stadium in Athens, Georgia, on a warm early-autumn evening, the stands packed with fans in red and black, the famous privet hedges running along the edge of the field, the old brick buildings of campus visible beyond the open end of the stadium]
+[art p34: real photo. Sanford Stadium at dusk, Athens]
 
 Through all of those changes, new champions kept rising. And some of them were Saban's own former assistants.
 
@@ -1613,7 +1639,7 @@ Kirby Smart had played at Georgia, and then coached under Saban at Alabama for y
 
 In the two thousand twenty-one season, Georgia had one of the best defenses anyone had seen in years. They lost only one game, to Alabama, in the SEC championship game. But then, a month later, they played Alabama again, for the national championship. And this time, Georgia won, thirty-three to eighteen. Forty-one years of waiting, over. The next year, they won it all again, beating TCU in the title game by the biggest margin ever, sixty-five to seven.
 
-[art t87e: Michigan Stadium in Ann Arbor on a cold, gray November afternoon, the giant bowl filled with more than a hundred thousand fans in maize and blue, snow flurries drifting down through the air, the field bright green below]
+[art t87d: Michigan Stadium in Ann Arbor on a cold, gray November afternoon, the giant bowl filled with more than a hundred thousand fans in maize and blue, snow flurries drifting down through the air, the field bright green below]
 
 And in the two thousand twenty-three season, Michigan, coached by one of its own former quarterbacks, Jim Harbaugh, went fifteen and nothing. In the playoff, at the Rose Bowl, they beat Alabama in overtime. And then they beat Washington for the national championship, Michigan's first in more than twenty-five years.
 
@@ -1651,7 +1677,7 @@ The losingest program in college football was the national champion. And in Bloo
 
 ## The Little Brown Jug
 
-[art t90a: an old ceramic and earthenware water jug, tan and brown, sitting on a wooden shelf in a quiet trophy case, painted with faded scores in maize and blue and in maroon and gold, soft light falling on it]
+[art p37: real photo. the Little Brown Jug held by Michigan players]
 
 Now that we've come all the way to the present day, let's take a little while, here at the end, to talk about some of the things that make college football what it is. The traditions. The little things that have lasted for generations.
 
@@ -1661,13 +1687,13 @@ Back in nineteen-oh-three, Fielding Yost's Point-a-Minute Michigan team went to 
 
 The game ended in a tie, six to six, after the Minnesota fans rushed onto the field near the end. And in all the excitement, Michigan left its water jug behind.
 
-[art t90b: an old wooden stadium in Minneapolis on a cold afternoon in 1903, the crowd pouring onto the field at the end of a game, a forgotten water jug sitting alone beside a wooden bench on the sideline]
+[art t90a: an old wooden stadium in Minneapolis on a cold afternoon in 1903, the crowd pouring onto the field at the end of a game, a forgotten water jug sitting alone beside a wooden bench on the sideline]
 
 The Minnesota custodian found it, and kept it. And when Michigan wrote to ask for it back, Minnesota wrote back and said, more or less, that if Michigan wanted it, they'd have to come and win it.
 
 And that's what the two teams have been playing for ever since. The Little Brown Jug. It's painted with the scores of all their games, and the winner takes it home. It's the oldest trophy game in college football.
 
-[art t90c: a collection of strange and wonderful rivalry trophies arranged on a long wooden table, a big wooden axe, an old bronze pig statue, a weathered old bell, a wooden barrel, and an oak bucket, all softly lit]
+[art p38: real photo. Wisconsin players carrying Paul Bunyan's Axe]
 
 Since then, dozens of rivalries have added their own trophies. Some of them are wonderful. Minnesota and Wisconsin play for a giant axe, called Paul Bunyan's Axe, and the winning team runs to the goal posts and pretends to chop them down. Minnesota and Iowa play for a bronze pig, named Floyd of Rosedale. Purdue and Indiana play for an old Oaken Bucket. Notre Dame and USC play for a shillelagh, a club of Irish oak decorated with jeweled heads. Ole Miss and Mississippi State play for a golden egg, in a game called the Egg Bowl.
 
@@ -1693,7 +1719,7 @@ It's been stolen a few more times since then, by both sides. But it's always com
 
 ## Neutral ground
 
-[art t92a: the State Fair of Texas in Dallas on a bright October morning, a midway full of rides and food stands and a giant Ferris wheel, crowds of fans in burnt orange and in crimson walking together toward an old art deco stadium at the edge of the fairgrounds]
+[art p40: real photo. the State Fair of Texas and the Cotton Bowl from above]
 
 Some of the great rivalries aren't played on either team's campus at all.
 
@@ -1701,11 +1727,11 @@ Every October, Texas and Oklahoma meet in Dallas, at the old Cotton Bowl stadium
 
 The winner gets a trophy called the Golden Hat. It's a big gold ten-gallon cowboy hat, sitting on a wooden base. After the game, the winning players pass it around, and put it on their heads, and grin.
 
-[art t92b: a big stadium beside a wide river in Jacksonville, Florida, on a warm late-October afternoon, the stands split down the middle between fans in orange and blue and fans in red and black, boats anchored in the river beyond, a mild blue sky]
+[art t92a: a big stadium beside a wide river in Jacksonville, Florida, on a warm late-October afternoon, the stands split down the middle between fans in orange and blue and fans in red and black, boats anchored in the river beyond, a mild blue sky]
 
 Florida and Georgia play their game in Jacksonville, Florida, almost halfway between the two schools. They've played there nearly every year since nineteen thirty-three. For a weekend, the whole city fills up with fans in orange and blue, and in red and black. People park campers by the river for days. Lately, while Jacksonville rebuilds its stadium, the game has been traveling to other cities for a little while. But it's planned to come back home to the river.
 
-[art t92c: a small, old college stadium in eastern Pennsylvania on a cold, gray November afternoon, stone and brick college buildings on the hill behind, bare trees, a modest crowd bundled in maroon and white on one side and brown and white on the other]
+[art p41: real photo. Lafayette College football, 1901]
 
 And the rivalry that's been played more than any other in college football isn't between two big schools at all. It's in eastern Pennsylvania, between two small colleges only about a dozen miles apart, Lafayette and Lehigh.
 
@@ -1759,6 +1785,8 @@ At Ohio State, the band spells out the word Ohio across the field, in big loopin
 
 At Texas A and M, the band marches in such tight, perfect military formations that the lines seem to cross through each other without anyone colliding. At Southern University and Florida A and M and the other historically Black colleges, as we heard earlier, the bands dance as well as they play, and many fans come to the games as much to see the band as to see the football.
 
+[art p42: real photo. Purdue's World's Largest Drum on the field]
+
 At Purdue, the band has a bass drum so enormous that it has to be rolled around on wheels. They call it the World's Largest Drum, and it's been booming at Purdue games for about a hundred years.
 
 And at Stanford, as we know, the band will march onto the field a few seconds early, now and then.
@@ -1769,11 +1797,19 @@ And at Stanford, as we know, the band will march onto the field a few seconds ea
 
 And then there are the mascots. Some of them are students in big furry costumes. But some of them are real.
 
-At the University of Colorado, a real buffalo named Ralphie, a big, shaggy female, runs around the field before every home game and at halftime, with a team of student handlers running alongside her as fast as they can. At Georgia, there's a white English bulldog named Uga, who sits in his own air-conditioned doghouse on the sidelines. There have been a long line of Ugas, every one of them descended from the first. At Texas, there's a huge longhorn steer named Bevo. At LSU, there's a real tiger, named Mike, who lives in a big habitat right on campus, next to the stadium, with trees and a pond and a waterfall. At Oklahoma, a little covered wagon called the Sooner Schooner, pulled by two white ponies named Boomer and Sooner, races across the field after every touchdown. At Tennessee, a bluetick coonhound named Smokey howls on the sidelines. And at the Air Force Academy, falcons swoop over the stadium.
+At the University of Colorado, a real buffalo named Ralphie, a big, shaggy female, runs around the field before every home game and at halftime, with a team of student handlers running alongside her as fast as they can. At Georgia, there's a white English bulldog named Uga, who sits in his own air-conditioned doghouse on the sidelines. There have been a long line of Ugas, every one of them descended from the first.
+
+[art p44: real photo. Bevo the longhorn]
+
+At Texas, there's a huge longhorn steer named Bevo. At LSU, there's a real tiger, named Mike, who lives in a big habitat right on campus, next to the stadium, with trees and a pond and a waterfall.
+
+[art p45: real photo. the Sooner Schooner and its ponies racing across the field]
+
+At Oklahoma, a little covered wagon called the Sooner Schooner, pulled by two white ponies named Boomer and Sooner, races across the field after every touchdown. At Tennessee, a bluetick coonhound named Smokey howls on the sidelines. And at the Air Force Academy, falcons swoop over the stadium.
 
 ## When the stadium shakes
 
-[art t97a: Tiger Stadium in Baton Rouge, Louisiana, on a warm October night, the huge steep stands packed and roaring under the lights, fans in purple and gold, a thin haze of humid air drifting through the stadium lights]
+[art p33: real photo. Tiger Stadium at night, with the tiger statue]
 
 Some stadiums are so loud, people say, that you can feel it in your chest. And at least one of them, according to the legend, was loud enough to shake the earth.
 
@@ -1781,17 +1817,17 @@ In Baton Rouge, at Louisiana State, they play their games at night. Tiger Stadiu
 
 On a Saturday night in October of nineteen eighty-eight, LSU was losing to Auburn, ranked fourth in the country, six to nothing, with less than two minutes left. LSU had the ball near the goal line. It was fourth down. And their quarterback, Tommy Hodson, threw a pass to the back of the end zone, to a running back named Eddie Fuller. Touchdown. LSU won, seven to six.
 
-[art t97b: a quiet science building on a college campus early on a Sunday morning, a long seismograph drum in a small lab, the paper showing a tall burst of jagged lines in the middle of a calm, flat record, soft morning light through the window]
+[art t97a: a quiet science building on a college campus early on a Sunday morning, a long seismograph drum in a small lab, the paper showing a tall burst of jagged lines in the middle of a calm, flat record, soft morning light through the window]
 
 The crowd went wild. And the next morning, a man who worked for the state geological survey went into a lab on campus to check the seismograph, the machine that records earthquakes. And there, at the moment of the touchdown, the needle had jumped.
 
 Whether it was really the crowd, nobody can say for certain. But in Louisiana, it's been the Earthquake Game ever since.
 
-[art t97c: a big old brick stadium in Madison, Wisconsin, on a cold, clear autumn afternoon, the student section in the stands a blur of red and white as thousands of students jump up and down together, the state capitol dome visible in the distance]
+[art p47: real photo. Jump Around, Camp Randall Stadium, 2014]
 
 At Wisconsin, the stadium shakes on purpose. Ever since nineteen ninety-eight, between the third and fourth quarters of every home game, they play an old hip-hop song called Jump Around. And the whole student section, tens of thousands of them, jumps up and down, all at once. You can see the upper deck move. Once, in two thousand three, after some construction work, the university worried about the stadium and stopped playing the song. The students were so upset that, after a single game, the song was back.
 
-[art t97d: a tall, modern children's hospital building rising right beside a big college football stadium in Iowa City on a sunny September afternoon, the top floors made of glass, the stands below full of fans in black and gold all turned toward the hospital, waving]
+[art t97b: a tall, modern children's hospital building rising right beside a big college football stadium in Iowa City on a sunny September afternoon, the top floors made of glass, the stands below full of fans in black and gold all turned toward the hospital, waving]
 
 And at the University of Iowa, there's a tradition that's not loud at all.
 
@@ -1801,7 +1837,7 @@ At the first game that fall, they did. Tens of thousands of people, players and 
 
 ## Saturdays
 
-[art t98a: a big grove of tall old oak trees on a college campus on a warm fall morning before a football game, the shade below filled with white tents, and under the tents, folding tables covered with tablecloths, candelabras, silver trays of food, and fans in red and blue dresses and blazers]
+[art p48: real photo. the Grove at Ole Miss]
 
 And on game days, the campuses turn into something like a festival.
 
@@ -1809,17 +1845,21 @@ Long before kickoff, the fans arrive. They set up tents in the parking lots, and
 
 At Tennessee, the stadium sits right on the bank of the Tennessee River. And hundreds of fans come by boat, and tie up along the river, in a long floating party they call the Vol Navy.
 
-[art t98b: a small college town in Missouri on a bright October afternoon in 1911, a crowd of alumni in their best old-fashioned coats and hats walking down a tree-lined main street toward the campus, bunting and banners on the storefronts, autumn leaves on the ground]
+[art t98a: a small college town in Missouri on a bright October afternoon in 1911, a crowd of alumni in their best old-fashioned coats and hats walking down a tree-lined main street toward the campus, bunting and banners on the storefronts, autumn leaves on the ground]
 
 And every fall, each school has one Saturday that's a little more special than the rest. Homecoming. Several schools say they had the first one, and it's hard to know for sure. But one of the best stories comes from the University of Missouri. In nineteen eleven, before a big game against Kansas, the football coach there invited all the old graduates to come home, back to campus, for the game. Thousands of them did. There was a parade, and a rally, and the old grads walked around campus, remembering. And the idea spread all across the country. Today, almost every college, and every high school, has a homecoming, with a parade, and a dance, and a game.
 
-[art t98c: a tall library building on a college campus on a sunny autumn afternoon, one whole side covered with a huge colorful stone mosaic of a robed figure with both arms raised high, the top of a football stadium visible just in front of it, the sky clear and blue]
+[art p49: real photo. the Word of Life mural, Hesburgh Library, Notre Dame]
 
 At Notre Dame, there's a library just beyond the north end of the stadium. On the side of it is a huge stone mosaic, well over a hundred feet tall, of a figure with both arms raised high in the air. It's called the Word of Life. But from the stands, it looks exactly like a referee signaling a touchdown. And so, everyone calls it Touchdown Jesus.
 
-[art t98d: a big hill at the end of a football stadium in Clemson, South Carolina, on a sunny fall afternoon, a team in orange jerseys running down the hill toward the field all at once, past a small rock on a pedestal at the top, the stands full of fans in orange cheering, a cannon smoking]
+[art t98b: a big hill at the end of a football stadium in Clemson, South Carolina, on a sunny fall afternoon, a team in orange jerseys running down the hill toward the field all at once, past a small rock on a pedestal at the top, the stands full of fans in orange cheering, a cannon smoking]
 
-At Clemson, in South Carolina, the team gathers at the top of a hill at one end of the stadium, before the game. At the top of the hill, there's a small rock, brought from Death Valley, in California, years ago. Each player touches the rock for luck. Then a cannon fires, and the whole team comes running down the hill at once, into the stadium. One famous announcer called it the most exciting twenty-five seconds in college football.
+At Clemson, in South Carolina, the team gathers at the top of a hill at one end of the stadium, before the game.
+
+[art p50: real photo. Howard's Rock, Clemson]
+
+At the top of the hill, there's a small rock, brought from Death Valley, in California, years ago. Each player touches the rock for luck. Then a cannon fires, and the whole team comes running down the hill at once, into the stadium. One famous announcer called it the most exciting twenty-five seconds in college football.
 
 ## Bowl season
 
@@ -1839,13 +1879,19 @@ And for a lot of people at home, a bowl game playing quietly on the television d
 
 ## Army and Navy
 
-[art t100a: a big stadium in Philadelphia on a cold, clear December afternoon, the stands divided between thousands of cadets in long gray coats on one side and thousands of midshipmen in navy blue on the other, standing in perfect rows, a flyover of jets high above in a pale winter sky]
+[art p52: real photo. Army vs. Navy at the Polo Grounds, 1916]
 
 And every December, after almost all the other regular-season games are over, Army and Navy play each other, just as they've been doing since eighteen ninety.
 
-Before the game, the cadets of West Point and the midshipmen of the Naval Academy march onto the field, in their uniforms, in long perfect rows, thousands of them. The President of the United States often comes, and sits on one side for the first half, and then walks across the field at halftime, to sit with the other side.
+[art p53: real photo. cadets lined up at the Army-Navy game, Franklin Field, 1911]
 
-[art t100b: two football teams standing together in front of a crowd of uniformed students after a game, one team in black and gold, the other in navy and gold, all of them with helmets off, standing still and facing the stands in the late afternoon light]
+Before the game, the cadets of West Point and the midshipmen of the Naval Academy march onto the field, in their uniforms, in long perfect rows, thousands of them.
+
+[art p51: real photo. West Point cadets at the Army-Navy game, 2013]
+
+The President of the United States often comes, and sits on one side for the first half, and then walks across the field at halftime, to sit with the other side.
+
+[art t100a: two football teams standing together in front of a crowd of uniformed students after a game, one team in black and gold, the other in navy and gold, all of them with helmets off, standing still and facing the stands in the late afternoon light]
 
 And at the end of the game, something special happens. Both teams, the winners and the losers, walk over and stand together in front of the losing team's students, while the band plays the losing school's alma mater, the school song. Then they all walk over to the winning team's students, and stand together for that school's song. Winners sing second. Every player on the field wants to sing second.
 

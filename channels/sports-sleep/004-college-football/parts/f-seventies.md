@@ -64,7 +64,7 @@ After the game, President Nixon went down to the Texas locker room, and presente
 
 ## The Ten Year War
 
-[art t44a: Ohio Stadium in Columbus on a cold, gray November afternoon, the huge double-decked horseshoe packed with fans in scarlet and gray, the Ohio State marching band in its dark uniforms forming giant looping letters on the field, snow flurries in the air]
+[art p12: real photo. Ohio Stadium from the air, the band on the field, mid-century postcard]
 
 There are a lot of great rivalries in college football. But many people believe the biggest of them all is Michigan against Ohio State.
 
@@ -72,7 +72,7 @@ The two schools are only about a three-hour drive apart, in two states that have
 
 The two football teams have played each other every year for more than a century now, at the end of the regular season. They call it The Game, just like Harvard and Yale do.
 
-[art t44b: a stocky football coach in a scarlet baseball cap and a short-sleeved white shirt standing on a sideline in the cold, arms crossed, scowling at the field, seen from behind and to the side, his breath steaming, players in scarlet and gray in front of him]
+[art t44a: a stocky football coach in a scarlet baseball cap and a short-sleeved white shirt standing on a sideline in the cold, arms crossed, scowling at the field, seen from behind and to the side, his breath steaming, players in scarlet and gray in front of him]
 
 For twenty-eight years, Ohio State's coach was Woody Hayes. He was gruff, and stubborn, and he loved history, and he believed in running the football. His teams ran the ball straight ahead, over and over. People called it three yards and a cloud of dust. He hated Michigan so much that, the story goes, once, when his car was running low on gas while driving through Michigan, he refused to stop and fill up until he crossed back into Ohio, because he didn't want to give a single dollar to the state of Michigan.
 
@@ -80,7 +80,7 @@ In nineteen sixty-eight, Ohio State won the national championship, and beat Mich
 
 And the next year, Michigan hired a new coach. He was a younger man who had played for Woody Hayes in college, and then coached under him at Ohio State. His name was Bo Schembechler.
 
-[art t44c: Michigan Stadium on a cold, gray November afternoon in 1969, the enormous bowl packed with more than a hundred thousand fans in maize and blue, a team in blue jerseys and winged helmets lining up against a team in white with scarlet trim, the band's maize and blue uniforms visible in the stands]
+[art p22: real photo. aerial view of Michigan Stadium, Michigan vs. Ohio State, November 22, 1969]
 
 In nineteen sixty-nine, Ohio State came to Ann Arbor undefeated, ranked number one, and a lot of people were calling them one of the greatest college teams ever. Michigan had already lost twice.
 
@@ -136,7 +136,11 @@ Every December, the best Black college teams would meet in Florida, in a game ca
 
 The biggest of them all started in nineteen seventy-four. Grambling and Southern, the two great Black college programs of Louisiana, had been playing each other for years. That year, they moved their game to New Orleans, on Thanksgiving weekend, and gave it a new name. The Bayou Classic.
 
+[art p24: real photo. Grambling's Tiger Marching Band in the stands]
+
 More than seventy-six thousand people came to that first one, at the old Tulane Stadium. Later, the game moved into the Superdome. And it's been played there on Thanksgiving weekend nearly every year since. In nineteen ninety-one, it became the first game between two Black colleges ever shown nationally on one of the big television networks.
+
+[art p25: real photo. Southern University's Human Jukebox band]
 
 And at the Bayou Classic, a lot of people will tell you, the game is only half of it. The other half is the bands. At halftime, the Grambling band and the Southern band, the one people call the Human Jukebox, face off across the field. Hundreds of musicians and dancers on each side, in bright uniforms, playing as loud as they can, with drum lines and high-stepping drum majors, all trying to outdo each other. They call it the Battle of the Bands. And some fans come mostly for that.
 
@@ -174,7 +178,7 @@ Nebraska went on to win the national championship again that year. And Johnny Ro
 
 ## New Year's Eve, nineteen seventy-three
 
-[art t49a: old Tulane Stadium in New Orleans on a cold, damp New Year's Eve night in 1973, the steel stands packed with more than eighty-five thousand fans in crimson and in navy and gold, a light mist under the stadium lights, the field slick and shining]
+[art p26: real photo. Tulane Stadium at night, December 1973]
 
 Strangely enough, Alabama and Notre Dame, two of the most famous programs in the country, had never played each other. Not once. Until the last night of nineteen seventy-three.
 
@@ -184,7 +188,7 @@ Early on, a Notre Dame freshman named Al Hunter returned a kickoff ninety-three 
 
 Notre Dame drove back down the field and kicked a short field goal. Twenty-four to twenty-three, Notre Dame, with a little over four minutes left.
 
-[art t49b: a quarterback in a white jersey standing in his own end zone on a slick field at night, lofting a pass high toward the sideline, a tight end in white running alone down the sideline in front of a bench of players in crimson, the crowd watching tensely]
+[art t49a: a quarterback in a white jersey standing in his own end zone on a slick field at night, lofting a pass high toward the sideline, a tight end in white running alone down the sideline in front of a bench of players in crimson, the crowd watching tensely]
 
 Then Alabama punted, and pinned Notre Dame back at its own goal line. Notre Dame ran twice and got nowhere. It was third down and long, with the ball just a few yards from their own end zone, and about two minutes left. Everyone expected Notre Dame to run it one more time, and then punt.
 

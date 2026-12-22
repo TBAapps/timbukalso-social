@@ -1,6 +1,6 @@
 ## The Little Brown Jug
 
-[art t90a: an old ceramic and earthenware water jug, tan and brown, sitting on a wooden shelf in a quiet trophy case, painted with faded scores in maize and blue and in maroon and gold, soft light falling on it]
+[art p37: real photo. the Little Brown Jug held by Michigan players]
 
 Now that we've come all the way to the present day, let's take a little while, here at the end, to talk about some of the things that make college football what it is. The traditions. The little things that have lasted for generations.
 
@@ -10,13 +10,13 @@ Back in nineteen-oh-three, Fielding Yost's Point-a-Minute Michigan team went to 
 
 The game ended in a tie, six to six, after the Minnesota fans rushed onto the field near the end. And in all the excitement, Michigan left its water jug behind.
 
-[art t90b: an old wooden stadium in Minneapolis on a cold afternoon in 1903, the crowd pouring onto the field at the end of a game, a forgotten water jug sitting alone beside a wooden bench on the sideline]
+[art t90a: an old wooden stadium in Minneapolis on a cold afternoon in 1903, the crowd pouring onto the field at the end of a game, a forgotten water jug sitting alone beside a wooden bench on the sideline]
 
 The Minnesota custodian found it, and kept it. And when Michigan wrote to ask for it back, Minnesota wrote back and said, more or less, that if Michigan wanted it, they'd have to come and win it.
 
 And that's what the two teams have been playing for ever since. The Little Brown Jug. It's painted with the scores of all their games, and the winner takes it home. It's the oldest trophy game in college football.
 
-[art t90c: a collection of strange and wonderful rivalry trophies arranged on a long wooden table, a big wooden axe, an old bronze pig statue, a weathered old bell, a wooden barrel, and an oak bucket, all softly lit]
+[art p38: real photo. Wisconsin players carrying Paul Bunyan's Axe]
 
 Since then, dozens of rivalries have added their own trophies. Some of them are wonderful. Minnesota and Wisconsin play for a giant axe, called Paul Bunyan's Axe, and the winning team runs to the goal posts and pretends to chop them down. Minnesota and Iowa play for a bronze pig, named Floyd of Rosedale. Purdue and Indiana play for an old Oaken Bucket. Notre Dame and USC play for a shillelagh, a club of Irish oak decorated with jeweled heads. Ole Miss and Mississippi State play for a golden egg, in a game called the Egg Bowl.
 
@@ -42,7 +42,7 @@ It's been stolen a few more times since then, by both sides. But it's always com
 
 ## Neutral ground
 
-[art t92a: the State Fair of Texas in Dallas on a bright October morning, a midway full of rides and food stands and a giant Ferris wheel, crowds of fans in burnt orange and in crimson walking together toward an old art deco stadium at the edge of the fairgrounds]
+[art p40: real photo. the State Fair of Texas and the Cotton Bowl from above]
 
 Some of the great rivalries aren't played on either team's campus at all.
 
@@ -50,11 +50,11 @@ Every October, Texas and Oklahoma meet in Dallas, at the old Cotton Bowl stadium
 
 The winner gets a trophy called the Golden Hat. It's a big gold ten-gallon cowboy hat, sitting on a wooden base. After the game, the winning players pass it around, and put it on their heads, and grin.
 
-[art t92b: a big stadium beside a wide river in Jacksonville, Florida, on a warm late-October afternoon, the stands split down the middle between fans in orange and blue and fans in red and black, boats anchored in the river beyond, a mild blue sky]
+[art t92a: a big stadium beside a wide river in Jacksonville, Florida, on a warm late-October afternoon, the stands split down the middle between fans in orange and blue and fans in red and black, boats anchored in the river beyond, a mild blue sky]
 
 Florida and Georgia play their game in Jacksonville, Florida, almost halfway between the two schools. They've played there nearly every year since nineteen thirty-three. For a weekend, the whole city fills up with fans in orange and blue, and in red and black. People park campers by the river for days. Lately, while Jacksonville rebuilds its stadium, the game has been traveling to other cities for a little while. But it's planned to come back home to the river.
 
-[art t92c: a small, old college stadium in eastern Pennsylvania on a cold, gray November afternoon, stone and brick college buildings on the hill behind, bare trees, a modest crowd bundled in maroon and white on one side and brown and white on the other]
+[art p41: real photo. Lafayette College football, 1901]
 
 And the rivalry that's been played more than any other in college football isn't between two big schools at all. It's in eastern Pennsylvania, between two small colleges only about a dozen miles apart, Lafayette and Lehigh.
 
@@ -108,6 +108,8 @@ At Ohio State, the band spells out the word Ohio across the field, in big loopin
 
 At Texas A and M, the band marches in such tight, perfect military formations that the lines seem to cross through each other without anyone colliding. At Southern University and Florida A and M and the other historically Black colleges, as we heard earlier, the bands dance as well as they play, and many fans come to the games as much to see the band as to see the football.
 
+[art p42: real photo. Purdue's World's Largest Drum on the field]
+
 At Purdue, the band has a bass drum so enormous that it has to be rolled around on wheels. They call it the World's Largest Drum, and it's been booming at Purdue games for about a hundred years.
 
 And at Stanford, as we know, the band will march onto the field a few seconds early, now and then.
@@ -118,11 +120,19 @@ And at Stanford, as we know, the band will march onto the field a few seconds ea
 
 And then there are the mascots. Some of them are students in big furry costumes. But some of them are real.
 
-At the University of Colorado, a real buffalo named Ralphie, a big, shaggy female, runs around the field before every home game and at halftime, with a team of student handlers running alongside her as fast as they can. At Georgia, there's a white English bulldog named Uga, who sits in his own air-conditioned doghouse on the sidelines. There have been a long line of Ugas, every one of them descended from the first. At Texas, there's a huge longhorn steer named Bevo. At LSU, there's a real tiger, named Mike, who lives in a big habitat right on campus, next to the stadium, with trees and a pond and a waterfall. At Oklahoma, a little covered wagon called the Sooner Schooner, pulled by two white ponies named Boomer and Sooner, races across the field after every touchdown. At Tennessee, a bluetick coonhound named Smokey howls on the sidelines. And at the Air Force Academy, falcons swoop over the stadium.
+At the University of Colorado, a real buffalo named Ralphie, a big, shaggy female, runs around the field before every home game and at halftime, with a team of student handlers running alongside her as fast as they can. At Georgia, there's a white English bulldog named Uga, who sits in his own air-conditioned doghouse on the sidelines. There have been a long line of Ugas, every one of them descended from the first.
+
+[art p44: real photo. Bevo the longhorn]
+
+At Texas, there's a huge longhorn steer named Bevo. At LSU, there's a real tiger, named Mike, who lives in a big habitat right on campus, next to the stadium, with trees and a pond and a waterfall.
+
+[art p45: real photo. the Sooner Schooner and its ponies racing across the field]
+
+At Oklahoma, a little covered wagon called the Sooner Schooner, pulled by two white ponies named Boomer and Sooner, races across the field after every touchdown. At Tennessee, a bluetick coonhound named Smokey howls on the sidelines. And at the Air Force Academy, falcons swoop over the stadium.
 
 ## When the stadium shakes
 
-[art t97a: Tiger Stadium in Baton Rouge, Louisiana, on a warm October night, the huge steep stands packed and roaring under the lights, fans in purple and gold, a thin haze of humid air drifting through the stadium lights]
+[art p33: real photo. Tiger Stadium at night, with the tiger statue]
 
 Some stadiums are so loud, people say, that you can feel it in your chest. And at least one of them, according to the legend, was loud enough to shake the earth.
 
@@ -130,17 +140,17 @@ In Baton Rouge, at Louisiana State, they play their games at night. Tiger Stadiu
 
 On a Saturday night in October of nineteen eighty-eight, LSU was losing to Auburn, ranked fourth in the country, six to nothing, with less than two minutes left. LSU had the ball near the goal line. It was fourth down. And their quarterback, Tommy Hodson, threw a pass to the back of the end zone, to a running back named Eddie Fuller. Touchdown. LSU won, seven to six.
 
-[art t97b: a quiet science building on a college campus early on a Sunday morning, a long seismograph drum in a small lab, the paper showing a tall burst of jagged lines in the middle of a calm, flat record, soft morning light through the window]
+[art t97a: a quiet science building on a college campus early on a Sunday morning, a long seismograph drum in a small lab, the paper showing a tall burst of jagged lines in the middle of a calm, flat record, soft morning light through the window]
 
 The crowd went wild. And the next morning, a man who worked for the state geological survey went into a lab on campus to check the seismograph, the machine that records earthquakes. And there, at the moment of the touchdown, the needle had jumped.
 
 Whether it was really the crowd, nobody can say for certain. But in Louisiana, it's been the Earthquake Game ever since.
 
-[art t97c: a big old brick stadium in Madison, Wisconsin, on a cold, clear autumn afternoon, the student section in the stands a blur of red and white as thousands of students jump up and down together, the state capitol dome visible in the distance]
+[art p47: real photo. Jump Around, Camp Randall Stadium, 2014]
 
 At Wisconsin, the stadium shakes on purpose. Ever since nineteen ninety-eight, between the third and fourth quarters of every home game, they play an old hip-hop song called Jump Around. And the whole student section, tens of thousands of them, jumps up and down, all at once. You can see the upper deck move. Once, in two thousand three, after some construction work, the university worried about the stadium and stopped playing the song. The students were so upset that, after a single game, the song was back.
 
-[art t97d: a tall, modern children's hospital building rising right beside a big college football stadium in Iowa City on a sunny September afternoon, the top floors made of glass, the stands below full of fans in black and gold all turned toward the hospital, waving]
+[art t97b: a tall, modern children's hospital building rising right beside a big college football stadium in Iowa City on a sunny September afternoon, the top floors made of glass, the stands below full of fans in black and gold all turned toward the hospital, waving]
 
 And at the University of Iowa, there's a tradition that's not loud at all.
 
@@ -150,7 +160,7 @@ At the first game that fall, they did. Tens of thousands of people, players and 
 
 ## Saturdays
 
-[art t98a: a big grove of tall old oak trees on a college campus on a warm fall morning before a football game, the shade below filled with white tents, and under the tents, folding tables covered with tablecloths, candelabras, silver trays of food, and fans in red and blue dresses and blazers]
+[art p48: real photo. the Grove at Ole Miss]
 
 And on game days, the campuses turn into something like a festival.
 
@@ -158,17 +168,21 @@ Long before kickoff, the fans arrive. They set up tents in the parking lots, and
 
 At Tennessee, the stadium sits right on the bank of the Tennessee River. And hundreds of fans come by boat, and tie up along the river, in a long floating party they call the Vol Navy.
 
-[art t98b: a small college town in Missouri on a bright October afternoon in 1911, a crowd of alumni in their best old-fashioned coats and hats walking down a tree-lined main street toward the campus, bunting and banners on the storefronts, autumn leaves on the ground]
+[art t98a: a small college town in Missouri on a bright October afternoon in 1911, a crowd of alumni in their best old-fashioned coats and hats walking down a tree-lined main street toward the campus, bunting and banners on the storefronts, autumn leaves on the ground]
 
 And every fall, each school has one Saturday that's a little more special than the rest. Homecoming. Several schools say they had the first one, and it's hard to know for sure. But one of the best stories comes from the University of Missouri. In nineteen eleven, before a big game against Kansas, the football coach there invited all the old graduates to come home, back to campus, for the game. Thousands of them did. There was a parade, and a rally, and the old grads walked around campus, remembering. And the idea spread all across the country. Today, almost every college, and every high school, has a homecoming, with a parade, and a dance, and a game.
 
-[art t98c: a tall library building on a college campus on a sunny autumn afternoon, one whole side covered with a huge colorful stone mosaic of a robed figure with both arms raised high, the top of a football stadium visible just in front of it, the sky clear and blue]
+[art p49: real photo. the Word of Life mural, Hesburgh Library, Notre Dame]
 
 At Notre Dame, there's a library just beyond the north end of the stadium. On the side of it is a huge stone mosaic, well over a hundred feet tall, of a figure with both arms raised high in the air. It's called the Word of Life. But from the stands, it looks exactly like a referee signaling a touchdown. And so, everyone calls it Touchdown Jesus.
 
-[art t98d: a big hill at the end of a football stadium in Clemson, South Carolina, on a sunny fall afternoon, a team in orange jerseys running down the hill toward the field all at once, past a small rock on a pedestal at the top, the stands full of fans in orange cheering, a cannon smoking]
+[art t98b: a big hill at the end of a football stadium in Clemson, South Carolina, on a sunny fall afternoon, a team in orange jerseys running down the hill toward the field all at once, past a small rock on a pedestal at the top, the stands full of fans in orange cheering, a cannon smoking]
 
-At Clemson, in South Carolina, the team gathers at the top of a hill at one end of the stadium, before the game. At the top of the hill, there's a small rock, brought from Death Valley, in California, years ago. Each player touches the rock for luck. Then a cannon fires, and the whole team comes running down the hill at once, into the stadium. One famous announcer called it the most exciting twenty-five seconds in college football.
+At Clemson, in South Carolina, the team gathers at the top of a hill at one end of the stadium, before the game.
+
+[art p50: real photo. Howard's Rock, Clemson]
+
+At the top of the hill, there's a small rock, brought from Death Valley, in California, years ago. Each player touches the rock for luck. Then a cannon fires, and the whole team comes running down the hill at once, into the stadium. One famous announcer called it the most exciting twenty-five seconds in college football.
 
 ## Bowl season
 
@@ -188,13 +202,19 @@ And for a lot of people at home, a bowl game playing quietly on the television d
 
 ## Army and Navy
 
-[art t100a: a big stadium in Philadelphia on a cold, clear December afternoon, the stands divided between thousands of cadets in long gray coats on one side and thousands of midshipmen in navy blue on the other, standing in perfect rows, a flyover of jets high above in a pale winter sky]
+[art p52: real photo. Army vs. Navy at the Polo Grounds, 1916]
 
 And every December, after almost all the other regular-season games are over, Army and Navy play each other, just as they've been doing since eighteen ninety.
 
-Before the game, the cadets of West Point and the midshipmen of the Naval Academy march onto the field, in their uniforms, in long perfect rows, thousands of them. The President of the United States often comes, and sits on one side for the first half, and then walks across the field at halftime, to sit with the other side.
+[art p53: real photo. cadets lined up at the Army-Navy game, Franklin Field, 1911]
 
-[art t100b: two football teams standing together in front of a crowd of uniformed students after a game, one team in black and gold, the other in navy and gold, all of them with helmets off, standing still and facing the stands in the late afternoon light]
+Before the game, the cadets of West Point and the midshipmen of the Naval Academy march onto the field, in their uniforms, in long perfect rows, thousands of them.
+
+[art p51: real photo. West Point cadets at the Army-Navy game, 2013]
+
+The President of the United States often comes, and sits on one side for the first half, and then walks across the field at halftime, to sit with the other side.
+
+[art t100a: two football teams standing together in front of a crowd of uniformed students after a game, one team in black and gold, the other in navy and gold, all of them with helmets off, standing still and facing the stands in the late afternoon light]
 
 And at the end of the game, something special happens. Both teams, the winners and the losers, walk over and stand together in front of the losing team's students, while the band plays the losing school's alma mater, the school song. Then they all walk over to the winning team's students, and stand together for that school's song. Winners sing second. Every player on the field wants to sing second.
 

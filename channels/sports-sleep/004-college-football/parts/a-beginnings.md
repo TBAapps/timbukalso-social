@@ -86,11 +86,15 @@ By the eighteen eighties and eighteen nineties, college football had become a bi
 
 Every year, on Thanksgiving Day, Yale and Princeton would play in New York City. And it became one of the great social occasions of the whole year. Tens of thousands of people came. Wealthy families rode to the game in fancy carriages decorated with ribbons, in the orange and black of Princeton, or the dark blue of Yale. It was said that some New York churches moved their Thanksgiving services earlier in the day, so their congregations could make it to the kickoff.
 
+[art p02: real photo. crowds at a Yale-Princeton game, about 1900]
+
 The best players became famous. People in towns and cities who'd never been anywhere near a college followed the games in their newspapers.
+
+[art p55: real photo. fans going to the Yale game at Princeton, 1910]
 
 And slowly, football began to spread out, beyond the old eastern colleges. To Michigan, and Minnesota, and Chicago. To the South, and out to the West. In the eighteen nineties, at a brand new college called the University of Chicago, a young coach named Amos Alonzo Stagg was inventing new plays almost every week. In Ann Arbor, Michigan's team was getting stronger every year.
 
-[art t05b: a sunny Thanksgiving Day football game at a crowded old wooden stadium in the 1890s, thousands of fans in long coats and bowler hats, players in canvas jackets and long socks in a massive pile in the middle of the field, banners of orange and black and dark blue waving from the grandstand]
+[art p01: real photo. Frederic Remington painting, Touchdown, Yale vs. Princeton, Thanksgiving Day 1890]
 
 But there was a problem growing too. A serious one.
 
@@ -108,11 +112,11 @@ So, around eighteen ninety-four, the Gallaudet quarterback, a young man named Pa
 
 It worked so well that other teams started doing it too, even teams that didn't use sign language. Today, it's called the huddle. Every team at every level in America does it, before almost every single play. And it started at a little college for the deaf.
 
-[art t06b: Harvard Stadium in Boston in 1903, a brand new horseshoe of gray concrete arches and columns, looking almost like an ancient Roman arena, standing beside the Charles River on a clear autumn day, a crowd beginning to gather]
+[art p04: real photo. Harvard Stadium, Harvard vs. Yale, 1903]
 
 In nineteen-oh-three, Harvard built a new football stadium beside the Charles River, in Boston. It was made of reinforced concrete, a new building material at the time, and shaped like a horseshoe, with rows of tall arches all around the outside, like the old Colosseum in Rome. It was the first great permanent concrete stadium in America. People were amazed by it. And it's still there today, still used for football, more than a hundred and twenty years later.
 
-[art t06c: an elderly football coach with white hair and wire-rimmed glasses, wearing an old-fashioned sweater and a flat cap, standing on the edge of a practice field on a sunny afternoon, seen from behind, a group of young players in leather helmets in front of him]
+[art t06b: an elderly football coach with white hair and wire-rimmed glasses, wearing an old-fashioned sweater and a flat cap, standing on the edge of a practice field on a sunny afternoon, seen from behind, a group of young players in leather helmets in front of him]
 
 And at the University of Chicago, the young coach we met a little while ago, Amos Alonzo Stagg, kept inventing. He's given credit for a long list of things. Early tackling dummies. Ways of sending a player in motion before the snap. Numbers on players' jerseys, so the fans could tell who was who. And the letter jacket, with the big school letter on the front, that students still wear today.
 
@@ -137,6 +141,8 @@ He took it. And in that game, he picked up a fumble and ran it in for a touchdow
 In those days, the forward pass didn't exist. You couldn't throw the ball forward at all. So the only way to move it was to run it. And teams figured out that the best way to run it was to put as many big men as possible in front of the ball carrier, all at once.
 
 In eighteen ninety-two, at the Harvard-Yale game, Harvard unveiled a play called the flying wedge. The Harvard players got a running start, from way back, and formed a huge V shape, like a flock of geese, arms locked, with the ball carrier tucked safely inside. And they crashed into the Yale players at full speed.
+
+[art p05: real photo. an early 1890s game, players charging together in a mass]
 
 It worked. And soon everyone was doing it, and other plays like it. Mass plays, they were called. Big groups of men slamming into each other, again and again, with the ball somewhere in the middle. The flying wedge itself was banned just two years later. But the mass plays went on.
 

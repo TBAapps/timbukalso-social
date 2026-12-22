@@ -38,13 +38,13 @@ For the first time, number one had played number two at the end of the season, o
 
 ## Florida State and Nebraska
 
-[art t69a: Doak Campbell Stadium in Tallahassee, Florida, on a warm autumn evening in the 1990s, the brick stadium glowing under the lights, fans in garnet and gold doing a rhythmic chopping motion with their arms, tall pine trees and Spanish moss outside the stadium]
+[art p30: real photo. Doak Campbell Stadium, Florida State]
 
 The nineteen nineties belonged, more than anyone, to two programs.
 
 One was Florida State, and its coach, Bobby Bowden. Bowden was a kind, funny, white-haired man from Alabama, who loved his players and loved a trick play. He'd taken over Florida State in the nineteen seventies, when it was a small-time program, and turned it into one of the best in the country. For fourteen straight seasons, from nineteen eighty-seven to two thousand, Florida State finished in the top five of the polls. No program had ever done that before. They won the national championship in nineteen ninety-three, and again in nineteen ninety-nine, when they were ranked number one every single week of the season, from the very first poll to the very last.
 
-[art t69b: Memorial Stadium in Lincoln, Nebraska, on a bright, cold autumn afternoon in the mid-1990s, the stands a solid sea of red, the flat plains of Nebraska stretching away beyond the stadium under a big blue sky, red balloons rising into the air]
+[art t69a: Memorial Stadium in Lincoln, Nebraska, on a bright, cold autumn afternoon in the mid-1990s, the stands a solid sea of red, the flat plains of Nebraska stretching away beyond the stadium under a big blue sky, red balloons rising into the air]
 
 The other was Nebraska, and Tom Osborne. The same Tom Osborne who had gone for two, and lost, against Miami back in nineteen eighty-four.
 
@@ -180,7 +180,7 @@ She said yes.
 
 ## The Horror
 
-[art t78a: Michigan Stadium on a warm, sunny September afternoon in 2007, the enormous bowl filled with more than a hundred thousand fans in maize and blue, a small group of fans in black and gold celebrating wildly in one corner, players in black and gold leaping on the field]
+[art p35: real photo. Michigan Stadium scoreboard]
 
 That fall, there was one more shock. On the first day of the two thousand seven season, Michigan, ranked fifth in the country, opened at home, in front of nearly a hundred and ten thousand people, against Appalachian State. A small school from the mountains of North Carolina, from a lower division of college football.
 
@@ -190,7 +190,7 @@ Appalachian State won, thirty-four to thirty-two, blocking a Michigan field goal
 
 ## The Promise
 
-[art t79a: Ben Hill Griffin Stadium in Gainesville, Florida, on a hot, humid September evening, the steep stands packed with fans in orange and blue, tall palm trees and the brick buildings of campus beyond, the stadium lights coming on as the sun sets]
+[art p31: real photo. Ben Hill Griffin Stadium at night, Gainesville]
 
 That same fall, in two thousand seven, as we heard a little earlier, a sophomore won the Heisman Trophy for the first time.
 
@@ -198,7 +198,7 @@ He was a big, strong quarterback at the University of Florida named Tim Tebow. H
 
 He'd already been part of a national championship team as a freshman, coming in as the backup in short-yardage situations. And in two thousand seven, as a sophomore, he won the Heisman.
 
-[art t79b: an empty press conference room after a football game late at night, a single microphone on a small table in front of a blue and orange backdrop, folding chairs scattered and empty, a few cameras on tripods still standing at the back of the room]
+[art t79a: an empty press conference room after a football game late at night, a single microphone on a small table in front of a blue and orange backdrop, folding chairs scattered and empty, a few cameras on tripods still standing at the back of the room]
 
 The next fall, in September of two thousand eight, Florida lost at home to Ole Miss, thirty-one to thirty. Florida had been one of the favorites to win it all, and Ole Miss wasn't even ranked. After the game, Tebow came into the press conference, with tears in his eyes. And he made a promise.
 

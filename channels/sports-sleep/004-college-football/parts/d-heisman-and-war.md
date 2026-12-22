@@ -8,6 +8,8 @@ And the warm-weather cities had noticed how much attention the Rose Bowl brought
 
 So on New Year's Day, nineteen thirty-five, two new bowl games were played for the first time. In Miami, the Orange Bowl. And in New Orleans, the Sugar Bowl. Out in El Paso, Texas, the Sun Bowl started up that same winter. And two years later, in Dallas, came the first Cotton Bowl.
 
+[art p17: real photo. old postcard of the Sugar Bowl stadium, New Orleans]
+
 The names came from the things each place was proud of. Oranges in Florida. Sugar cane in Louisiana. Sunshine in El Paso. And cotton in Texas.
 
 New Year's Day became something special. Families would gather, still a little tired from the night before, and listen on the radio, and later watch on television, as one bowl game after another was played, from morning until night, all across the warm parts of the country.
@@ -64,7 +66,7 @@ For years afterward, a lot of people called it the greatest college football gam
 
 ## Seven blocks of granite
 
-[art t27a: the Polo Grounds in upper Manhattan, New York, on a cold autumn afternoon in the 1930s, a long, horseshoe-shaped old ballpark with tall green grandstands, packed with a big crowd in fedoras and overcoats, a football game on the field, the city skyline beyond]
+[art p18: real photo. Fordham football at Yankee Stadium, 1940]
 
 In those same years, one of the best teams in the country played its big games in New York City, in the old baseball parks, the Polo Grounds and Yankee Stadium. It was Fordham, a Jesuit university in the Bronx.
 
@@ -72,7 +74,7 @@ Fordham's offensive line was so tough, and so hard to move, that the school's pu
 
 In nineteen thirty-six, the line was coached by a young assistant named Frank Leahy, who would go on to become one of the greatest coaches Notre Dame ever had. And one of the linemen, playing guard, was a short, stocky, intense young man from Brooklyn, about five foot eight. His name was Vince Lombardi.
 
-[art t27b: a group of seven young linemen in old leather helmets and dark maroon jerseys crouching in a line on a muddy practice field on an autumn afternoon, seen from behind and a little to the side, an old stone college building with a Gothic tower in the distance]
+[art t27a: a group of seven young linemen in old leather helmets and dark maroon jerseys crouching in a line on a muddy practice field on an autumn afternoon, seen from behind and a little to the side, an old stone college building with a Gothic tower in the distance]
 
 Fordham was nearly unbeatable. Three years in a row, they played Pittsburgh, another great team, at the Polo Grounds. And three years in a row, the game ended in a tie. Nothing to nothing. Nothing to nothing. And nothing to nothing again. In nineteen thirty-six, Fordham was in line for a trip to the Rose Bowl. But they were tied by Georgia late in the season, and then lost to their city rival, NYU, by a single point, and the invitation never came.
 
@@ -124,7 +126,7 @@ For people all over the country, with sons and brothers and husbands off fightin
 
 ## Nothing to nothing
 
-[art t31a: Yankee Stadium on a cold, clear November afternoon in 1946, the huge triple-decked stands completely full, more than seventy thousand people in heavy coats and hats, a mass of cadets in gray uniforms in one section, a football field across the infield, the city skyline beyond]
+[art p19: real photo. opening kickoff, Army vs. Notre Dame, Yankee Stadium, 1946]
 
 The war ended in nineteen forty-five. And the next fall, on the ninth of November, nineteen forty-six, Army played Notre Dame again, at Yankee Stadium.
 
@@ -132,7 +134,7 @@ Army was number one, and hadn't lost in twenty-five games. Notre Dame was number
 
 More than seventy-four thousand people packed into Yankee Stadium. Millions more listened on the radio. Between the two teams, there were four players who would win the Heisman Trophy at some point. Blanchard and Davis for Army. And for Notre Dame, the quarterback Johnny Lujack, and a big freshman end named Leon Hart.
 
-[art t31b: a hard-fought football game in the mud at Yankee Stadium in 1946, players in black and gold and in navy blue piled up at the line of scrimmage, the ball carrier stopped short, the huge crowd watching in tense silence]
+[art t31a: a hard-fought football game in the mud at Yankee Stadium in 1946, players in black and gold and in navy blue piled up at the line of scrimmage, the ball carrier stopped short, the huge crowd watching in tense silence]
 
 And the game was a struggle. Both defenses were magnificent. Army drove the ball into Notre Dame territory and was stopped. Notre Dame drove the ball and was stopped. Late in the game, Doc Blanchard broke into the open, and it looked like he was going to score, and Johnny Lujack, the Notre Dame quarterback, chased him down and tackled him, one on one.
 
@@ -142,7 +144,7 @@ Nobody won. And people still talked about it for years. Some said it was the gre
 
 Notre Dame finished the season ranked number one, and was named national champion. Army finished second.
 
-[art t31c: the empty Yankee Stadium at dusk after the 1946 game, the stands slowly emptying, scraps of paper blowing across the field, lights coming on in the apartment buildings of the Bronx beyond]
+[art t31b: the empty Yankee Stadium at dusk after the 1946 game, the stands slowly emptying, scraps of paper blowing across the field, lights coming on in the apartment buildings of the Bronx beyond]
 
 College football was coming into a new age now. The soldiers were coming home. Many of them went to college on the GI Bill, which paid their way. The campuses were full again, and so were the stadiums. And there was a new invention arriving in living rooms all across the country, one that would change college football forever.
 

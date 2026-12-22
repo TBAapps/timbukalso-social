@@ -1,6 +1,6 @@
 ## The Snow Bowl
 
-[art t32a: Ohio Stadium in Columbus on November 25, 1950, in the middle of a howling blizzard, the field buried in deep snow, snowbanks piled along the sidelines, the yard lines invisible, a crowd bundled in blankets in the stands barely visible through the swirling snow]
+[art p20: real photo. Snow Bowl 1950 postcard, Ohio Stadium buried in snow]
 
 Before we come to the fifties, there's one more game from nineteen fifty that people in Ohio and Michigan still talk about.
 
@@ -8,7 +8,7 @@ On the Saturday after Thanksgiving, nineteen fifty, Michigan went to Columbus to
 
 The snow came down sideways. The wind howled. The temperature was down around ten degrees. The field was covered in snow, so deep that you couldn't see the yard lines, and at times, you couldn't even see the goal posts. Neither coach really wanted to play. But the game went ahead anyway. And somehow, tens of thousands of people still came out to watch.
 
-[art t32b: two football teams lined up in deep snow in a blizzard, one in scarlet and one in dark blue, both caked white with snow, a punter in the backfield kicking the ball high into the swirling snow, the crowd behind almost hidden by the storm]
+[art t32a: two football teams lined up in deep snow in a blizzard, one in scarlet and one in dark blue, both caked white with snow, a punter in the backfield kicking the ball high into the swirling snow, the crowd behind almost hidden by the storm]
 
 It wasn't really football. Nobody could hold onto the ball, or throw it, or run with it. So both teams decided that the best thing to do was just to punt, and hope the other team fumbled. Sometimes they punted on first down.
 

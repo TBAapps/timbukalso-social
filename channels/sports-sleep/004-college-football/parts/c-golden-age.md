@@ -16,9 +16,11 @@ The game had been such a mismatch that the Tournament of Roses decided football 
 
 But on New Year's Day, nineteen-sixteen, they tried football again. Washington State played Brown, and won, fourteen to nothing. And this time it stuck.
 
+[art p09: real photo. the Rose Bowl being dug out of the Arroyo Seco with horse teams, 1922]
+
 The game grew so popular that the town built a brand new stadium for it, a huge bowl in a quiet valley called the Arroyo Seco, with the mountains rising behind. It was finished in nineteen twenty-two. And because it was shaped like a bowl, people started calling the stadium the Rose Bowl, and the game the Rose Bowl too.
 
-[art t15c: the Rose Bowl stadium in Pasadena seen from high above on a clear New Year's afternoon, the great oval bowl packed with people, the green field glowing in the sun, the San Gabriel Mountains behind it, palm trees and small houses around the arroyo]
+[art p08: real photo. aerial view of the Rose Bowl in the Arroyo Seco with the San Gabriel Mountains]
 
 It's still there, and the game is still played there almost every year. People call it the Granddaddy of Them All. Because it was the first bowl game. All the bowl games that came after it, every one of them, followed the path that Pasadena started on that afternoon in nineteen-oh-two.
 
@@ -30,7 +32,11 @@ The nineteen twenties were the golden age of college football. After the First W
 
 And the colleges started building stadiums. Enormous ones.
 
+[art p10: real photo. the new Yale Bowl, 1914]
+
 Yale had built the Yale Bowl back in nineteen-fourteen, a giant bowl dug right into the ground, the biggest stadium in America at the time. After the war, everyone wanted one. Ohio State built a huge double-decked horseshoe beside the Olentangy River in Columbus. Illinois built Memorial Stadium in honor of its students who'd died in the war. Stanford, and California, and the Los Angeles Coliseum.
+
+[art p13: real photo. Michigan Stadium packed for Ohio State on opening day, 1927]
 
 And at Michigan, Fielding Yost, who by then had become the school's athletic director, built Michigan Stadium in nineteen twenty-seven. Like the Yale Bowl, it was dug right down into a hollow in the earth, so from outside it looks surprisingly small. But inside, it just keeps going down, row after row after row. They'd make it bigger and bigger over the years. Today, more than a hundred thousand people fill it on fall Saturdays. They call it the Big House.
 
@@ -54,6 +60,8 @@ So in October of nineteen twenty-one, Centre came back to Harvard Stadium. Both 
 
 And early in the third quarter, Bo McMillin took the ball, cut back across the field, slipped past one tackler after another, and ran about thirty yards for a touchdown. Centre's defense held on for the rest of the game. Centre six, Harvard nothing.
 
+[art p14: real photo. C6H0 still painted on a building at Centre College]
+
 It was one of the biggest upsets in the history of the sport. A chemistry professor at Centre joked afterward that Harvard had been poisoned, by an impossible chemical formula. C six, H nothing. The students painted it on everything in Danville. And they painted it on a building on campus, where you can still see it today.
 
 [art t17c: a small train station in a Kentucky town at night in 1921, crowds of townspeople with lanterns and torches gathered on the platform to welcome a train arriving, a big painted banner on the station wall, the whole town lit up and celebrating]
@@ -66,9 +74,13 @@ And that wasn't even the end of Centre's season. Over the holidays, they went do
 
 Texas A and M was a big underdog. And as the game went on, the Aggies started running out of players. One after another got hurt. Their coach, Dana Bible, looked down his bench and saw that he barely had enough men left to finish the game.
 
+[art p15: real photo. the Twelfth Man statue of E. King Gill at Texas A&M]
+
 Up in the press box, there was a student named E. King Gill. He'd played football for A and M earlier, before switching to basketball. That day, he was up in the press box, helping the reporters figure out who was who. Coach Bible called him down to the field. Gill put on the uniform of an injured player, under the stands. And then he stood on the sideline, the rest of the game, ready to go in, if his team needed him.
 
 As it turned out, he never had to play. Texas A and M won the game, twenty-two to fourteen. But as the story is told in College Station, Gill said he had simply stood ready, in case his team needed him.
+
+[art p54: real photo. Home of the 12th Man sign over the Texas A&M student section]
 
 And that became the Twelfth Man. Ever since, the students at Texas A and M have stood for the entire game, every game, to show that they're ready too, just like King Gill was, if the team ever needs them. There's a statue of him outside their stadium today. And the whole student section, tens of thousands of them, still stands, from the opening kickoff to the very last play.
 
@@ -135,6 +147,8 @@ And Johnny Mack Brown, the halfback, was so handsome, and so famous after that g
 [art t21a: Yankee Stadium on a cold, gray November afternoon in 1928, the huge triple-decked grandstand packed with fans in dark overcoats and hats, a football field laid out across the infield, Army cadets in gray filling one section of the stands]
 
 There's one more Rockne story that everybody knows.
+
+[art p16: real photo. Notre Dame's Cartier Field in autumn 1920]
 
 Back in nineteen-twenty, Notre Dame had a wonderful player named George Gipp. He could run, and pass, and kick. The story goes that Rockne first noticed him when he saw a student in street clothes on campus, casually drop-kicking a football an incredible distance, just for fun.
 

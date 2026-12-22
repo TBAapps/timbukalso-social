@@ -1,6 +1,6 @@
 ## Saban
 
-[art t80a: Bryant-Denny Stadium in Tuscaloosa on a bright, hot autumn afternoon, the enormous stadium packed with more than a hundred thousand fans in crimson and white, a tall statue-lined walkway leading up to the stadium gates, live oak trees outside]
+[art p32: real photo. Bryant-Denny Stadium, Tuscaloosa]
 
 In January of two thousand seven, Alabama hired a new head coach. A short, intense, hard-working man from the coal country of West Virginia named Nick Saban.
 
@@ -8,7 +8,7 @@ Alabama hadn't won a national championship since the early nineteen nineties. It
 
 Saban didn't talk much about winning. He talked about something he called the process. Doing every little thing the right way, every single day. In practice, in the weight room, in the classroom, in the film room. He said if you took care of all the little things, the winning would take care of itself.
 
-[art t80b: a quiet football practice field on a sweltering summer morning in Alabama, players in practice jerseys running drills in neat rows, a short coach in a straw hat and a windbreaker watching closely from the side, heat shimmering in the air, pine trees beyond]
+[art t80a: a quiet football practice field on a sweltering summer morning in Alabama, players in practice jerseys running drills in neat rows, a short coach in a straw hat and a windbreaker watching closely from the side, heat shimmering in the air, pine trees beyond]
 
 His second season, Alabama went undefeated in the regular season. His third season, two thousand nine, Alabama won the national championship. Then again in two thousand eleven, and two thousand twelve. And again in two thousand fifteen, and two thousand seventeen, and two thousand twenty.
 
@@ -30,7 +30,7 @@ Newton won the Heisman a couple of weeks later. And Auburn went on to beat Orego
 
 ## The Kick Six
 
-[art t82a: Jordan-Hare Stadium in Auburn, Alabama, on a cold, clear late-November evening in 2013, the stands packed with fans in orange and navy blue, the stadium lights bright, the field glowing green]
+[art p29: real photo. Jordan-Hare Stadium from the air]
 
 But even Saban's Alabama couldn't win them all. And one of its losses is among the most famous endings in the history of sports.
 
@@ -40,7 +40,7 @@ In two thousand thirteen, Alabama was number one, and the two-time defending nat
 
 It was tied, twenty-eight to twenty-eight, in the last seconds. Alabama had the ball, and the clock ran down to zero. Overtime, it seemed. But Saban asked the officials to look again, and they put one second back on the clock.
 
-[art t82b: a long field goal attempt sailing toward the goal posts at night under bright stadium lights, the ball falling short, a single defender in navy blue waiting under it in the back of the end zone, the crowd in orange holding its breath]
+[art t82a: a long field goal attempt sailing toward the goal posts at night under bright stadium lights, the ball falling short, a single defender in navy blue waiting under it in the back of the end zone, the crowd in orange holding its breath]
 
 So Alabama tried a very long field goal, fifty-seven yards, to win it. And Auburn's coach had put one of his fastest players, a cornerback named Chris Davis, way back in the end zone, just in case the kick fell short.
 
@@ -50,7 +50,7 @@ And he started running.
 
 He ran up the left sideline. The Alabama players were kickers and big linemen, mostly, and not ready to tackle anybody. Davis had blockers in front of him. And he ran, and ran, and nobody could catch him, all the way, a hundred and nine yards, to the other end zone.
 
-[art t82c: a stadium erupting at night, thousands of fans in orange and navy blue pouring down from the stands and flooding onto the field in a wave, a player in a navy jersey lost somewhere in the middle of the joyful crowd]
+[art t82b: a stadium erupting at night, thousands of fans in orange and navy blue pouring down from the stands and flooding onto the field in a wave, a player in a navy jersey lost somewhere in the middle of the joyful crowd]
 
 Auburn won, thirty-four to twenty-eight, on the last play of the game. The Auburn fans poured down out of the stands and onto the field, by the thousands, until you couldn't see the grass anymore. People called it the Kick Six. Some people, the ones who were there, said the stadium shook.
 
@@ -134,7 +134,7 @@ On the twenty-eighth of November, at Missouri, she kicked off to start the secon
 
 A lot of people missed the old ways. Other people thought the changes were long overdue. Either way, college football was becoming something new.
 
-[art t87d: Sanford Stadium in Athens, Georgia, on a warm early-autumn evening, the stands packed with fans in red and black, the famous privet hedges running along the edge of the field, the old brick buildings of campus visible beyond the open end of the stadium]
+[art p34: real photo. Sanford Stadium at dusk, Athens]
 
 Through all of those changes, new champions kept rising. And some of them were Saban's own former assistants.
 
@@ -142,7 +142,7 @@ Kirby Smart had played at Georgia, and then coached under Saban at Alabama for y
 
 In the two thousand twenty-one season, Georgia had one of the best defenses anyone had seen in years. They lost only one game, to Alabama, in the SEC championship game. But then, a month later, they played Alabama again, for the national championship. And this time, Georgia won, thirty-three to eighteen. Forty-one years of waiting, over. The next year, they won it all again, beating TCU in the title game by the biggest margin ever, sixty-five to seven.
 
-[art t87e: Michigan Stadium in Ann Arbor on a cold, gray November afternoon, the giant bowl filled with more than a hundred thousand fans in maize and blue, snow flurries drifting down through the air, the field bright green below]
+[art t87d: Michigan Stadium in Ann Arbor on a cold, gray November afternoon, the giant bowl filled with more than a hundred thousand fans in maize and blue, snow flurries drifting down through the air, the field bright green below]
 
 And in the two thousand twenty-three season, Michigan, coached by one of its own former quarterbacks, Jim Harbaugh, went fifteen and nothing. In the playoff, at the Rose Bowl, they beat Alabama in overtime. And then they beat Washington for the national championship, Michigan's first in more than twenty-five years.
 
