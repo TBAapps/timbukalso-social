@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 3c, Dec 21 2026 (complete draft for Nick to read; not locked)
+# Twistories 004: script, DRAFT 3d, Dec 21 2026 (complete draft for Nick to read; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -56,11 +56,11 @@ This story involves a death that was officially ruled a suicide, and the death o
 
 ## 1. COLD OPEN
 
-(Written by Nick, Dec 21, 10:51 pm. His wording, kept as written; only spelling fixed for the voice. Style model for the rest of the script.)
+(Written by Nick, Dec 21, 10:51 pm. His wording. Changes he approved at 11:00 pm: Langlais himself was at the earlier call; "runs"; "one chilling message". Style model for the rest of the script.)
 
-On a warm summer morning, 2011, Officer Langlais pulls up to a Coronado, California mansion at around 7am. He gets out of his squad car, looks up and sees a huge property in front of him. It has 27 rooms, a guest house, and across the street the morning tide of the ocean gently run up along the beach.
+On a warm summer morning, 2011, Officer Langlais pulls up to a Coronado, California mansion at around 7am. He gets out of his squad car, looks up and sees a huge property in front of him. It has 27 rooms, a guest house, and across the street the morning tide of the ocean gently runs up along the beach.
 
-This wasn't the first time an officer was at this house in recent days. Just 2 days ago another officer from Langlais' same department had been sent out for a little boy.
+This wasn't the first time Langlais had been to this house in recent days. Just 2 days ago, he had been sent out to this same address for a little boy.
 
 Langlais takes a deep breath, gathers himself, and then heads around back to the courtyard. As he turns the corner he sees a man standing on the courtyard grass. And next to him on the ground, a young woman. But there is nothing that anybody can do for her now.
 
@@ -68,7 +68,7 @@ In his peripheral vision, something catches his eye from the second floor balcon
 
 He heads inside, climbs the stairs to the second floor and heads into the room that has the balcony he was just looking at. Upon entering the room, he sees that same red rope tied around the leg of the bed and then running across the floor of the room, out of the balcony doors. He notices the bed has been dragged a little bit away from the wall and then sees next to the bed on the floor, there are 2 kitchen knives, a paint brush, and a tube of black paint.
 
-He turns around, and sees the white bedroom door and realizes what the brush and paint was there for. On the door he reads a one chilling message. Seven words. Thick black and all capital letters.
+He turns around, and sees the white bedroom door and realizes what the brush and paint was there for. On the door he reads one chilling message. Seven words. Thick black and all capital letters.
 
 "She saved him. Can you save her."
 
@@ -532,7 +532,10 @@ across the road; "a short walk from the sand"; "behind a wall". 4: "took turns" 
 again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a hundred reporters" is sourced (Daily Beast).
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
-1: the officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 3d, Dec 21, 11:00 pm
+Nick: "yes if he was there both days then yes say that in the script, thats stronger. for #2 keep everything i put in, its nothing bad, just small scene setting pieces. correct everything I made mistakes on in #3. I needed a way to wrap it up while leaving viewers curious for whats to come. It almost feels like it wraps up with how we have it at the end". Applied. The officer's feelings and route stay, by his decision (small scene setting). The closing line is still open: his "But who is correct?" stays in until he picks.
 
 ## Draft 3c, Dec 21, 10:51 pm
 The cold open is now Nick's own, word for word (spelling only: "infront", "periferal", "back paint", "tthe", "infact"). Four points raised with him, none changed without his say: (1) Langlais himself was one of the officers at Max's fall two days earlier, so "another officer" undersells it; (2) Langlais is a real, living, named officer, and "takes a deep breath, gathers himself" and "send an uneasy feel through his body" are feelings he never described, and his route through the house is staged; (3) two small wording slips the voice will read aloud ("the morning tide ... gently run", "a one chilling message"); (4) "But who is correct?" is a narrator question, which our own rules dropped as a hook.
