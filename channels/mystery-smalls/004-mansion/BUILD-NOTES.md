@@ -16,3 +16,14 @@
 - Names for Nick to check by ear: Zahau, Shacknai, Spreckels, Wecht, Bacal, Nalepa, Loehner, Medicis, Albright.
 - PICTURES: real photos from the sheriff are in photos/ (see photos/README.md). Drawings not started.
 - Thumbnails: thumbnails/thumb-solved-door-{cork,paper}-1920x1080.jpg (final).
+- ART, first test batch (Dec 22, 10:35 pm, $1.12): google/nano-banana-2.1/edit, 16:9, 2K, style references from
+  003-boulder/art/ref/. In new/ (not in the repo), ids in new/batch1.json. Cast sheets (front and back view): c_lang
+  (Officer Langlais), c_jonah, c_adam, c_mary, c_nina (also Dina, her twin: same face, different clothes), c_gore, c_greer,
+  c_webb, c_rebecca_back (seen ONLY from behind: long black hair, white top, jeans). Places: m_court, m_front, m_bed,
+  m_stair, m_courtroom, m_press, m_hosp. Sent to Nick as two sheets for a look before the big batches.
+  To fix before use: m_bed (wallpaper, quilt and suitcase are wrong: the real room has plain walls, pale carpet, a bed with
+  a white wooden frame; redo from photo 06/12); c_webb (white-haired man in a suit reads a little like a known politician:
+  redraw with a different head); m_hosp (vending machine shows product shapes: make the panels plain); m_court and others
+  have a cream margin (video engine trims it).
+  RULES for this video: Rebecca is never drawn with a face (from behind or far away); Max is never drawn with a face; nothing
+  from the scene itself is drawn (the real evidence photos carry that); real people get ordinary cartoon faces, not likenesses.

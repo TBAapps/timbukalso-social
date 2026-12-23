@@ -1646,3 +1646,6 @@ Nick: "give me the full story audio for me to review while you work on the image
 Done: 20 chunks with Bill, 57.0 minutes. One chunk (c07) was declined by the voice model's content checker: the paragraph listing step by step what the sheriff believes Rebecca did. I reworded that paragraph (script draft 6d: the detectives believe she did every part of it herself; no sequence) and recorded it again; it went through. Told Nick, since the paragraph was written at his request, and since YouTube's own rules on suicide content point the same way.
 Review copy sent: "Twistories 004 full narration v1.mp3" (57 min). Build notes started: 004-mansion/BUILD-NOTES.md.
 Next: his notes on the audio (names especially); pictures.
+
+### Dec 22, 10:35 pm: first drawings (test batch)
+16 test drawings made and looked at: 9 cast sheets and 7 places (list and fixes in 004-mansion/BUILD-NOTES.md). Sent to Nick as "Twistories 004 cast test.jpg" and "Twistories 004 places test.jpg" with the full narration. Asked him to confirm the approach before the big batches: Rebecca only from behind plus her real portrait; Max never with a face; real evidence photos for the scene; ordinary cartoon faces for everyone else.
