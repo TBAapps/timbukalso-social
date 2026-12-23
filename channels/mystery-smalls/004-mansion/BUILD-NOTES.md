@@ -70,3 +70,6 @@
   orange top; bearded man denim shirt; Asian woman ponytail teal blouse.
 - Also redone: 29 x_airport_nina (car was wrong), 52 x_police (people too big), 96 x_knot_close (now a clove hitch, which is
   what the script says; the old drawing was not).
+- Dec 22, 11:25 pm, Nick: "90, 102, 103 all have the person talking standing behind the gate in the court not infront of the judge".
+  Redone with the lawyer on the open floor in front of the bench, between the two tables, turned to the jury. When adding a
+  speaking lawyer to the master, always say: middle of the open floor in front of the judge's bench, far forward of the railing.
