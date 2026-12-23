@@ -73,10 +73,11 @@ Built but not in the lineup (Nick didn't pick them): `versus` ("Underworld or Au
 - End: "FOLLOW + SUBSCRIBE FOR DAILY PRITTERS!" + logo + "Play free on the App Store". Captions: "Follow for a new Pritter every day!" on TikTok, "Subscribe for a new Pritter every day!" on YouTube.
 - Pond (1.0) Pritters until 2.0 is live. Never the Guardians or the story ending. No giveaways (on hold).
 
-## DOS Horse Racing: "Pick your horse!" (Nick approved Dec 3; DOS YouTube only)
-DOS DAILY LINEUP from Sun Dec 6 (Nick, Dec 3): 3 races + 2 rankings a day, Central time.
-**RACES ARE DOS YOUTUBE ONLY (Nick, Dec 19): TikTok kept flagging them. The DOS TikTok gets the two rankings a day and no races.**
-11:00 AM Race 1 · 1:00 PM ranking · 3:00 PM Race 2 · 6:00 PM ranking · 8:00 PM Race 3.
+## DOS Horse Racing: "Pick your horse!" (STOPPED; kept for reference)
+**DOS IS TIKTOK ONLY (Nick, Dec 23): nothing goes to the DOS YouTube channel. The DOS TikTok gets 2 rankings a day,
+1:00 PM and 6:00 PM Central, and no races (TikTok kept flagging them, Nick Dec 19). Don't make or post races unless Nick
+says so. The highest race ID ever made is 73 (use it for newlists.py --last-race).**
+Old lineup (Dec 3 to Dec 22): 11:00 AM Race 1 · 1:00 PM ranking · 3:00 PM Race 2 · 6:00 PM ranking · 8:00 PM Race 3.
 ```
 python3 dos.py --race 13 --label 1 --out dos-race-13-r1.mp4   # DOS_DIR = a clone of TBAapps/dos-horses (assets + horse names)
 ```
@@ -104,14 +105,14 @@ away a guessing answer:
 - tier: video length minus 4000 (the finished tier board)
 Check the frame before scheduling (ffmpeg -ss <s> -i clip.mp4 -frames:v 1 cover.png). YouTube ignores this field.
 
-## DOS "Rank these horse names!" (dosrank.py; Nick approved Dec 3; 2 a day, 1:00 PM and 6:00 PM)
+## DOS "Rank these horse names!" (dosrank.py; Nick approved Dec 3; 2 a day, 1:00 PM and 6:00 PM, DOS TikTok only)
 python3 dosrank.py --names "<Nick's ranking, best first>" --seed <list id> --out clips/<date>/dos-rank-<list id>.mp4
 About 30 s: hook, 10 s to read the 5 names, they drop to a tray, the board pops up, #5/#4/#3 fly up one at a time,
 #1 and #2 fly up together, then the header turns into a flashing cyan "WHERE DID WE GO WRONG?" with a boxed
 "ARE THERE ANY OTHER GOOD RACE HORSE NAMES WE SHOULD ADD TO THE GAME?", then the ending.
 THE ORDER ALWAYS COMES FROM NICK. The lists live in tools/dos-rankings.json: only lists with a "ranking" can be made;
-set "used" to the post date when you schedule one. If there aren't enough ranked lists for a slot, post an extra race
-in that slot instead (never invent a ranking). Keep at least 20 unranked lists waiting: make them with
+set "used" to the post date when you schedule one. If there aren't enough ranked lists for a slot, leave that slot
+empty and tell Nick (never invent a ranking, never post a race instead). Keep at least 20 unranked lists waiting: make them with
 python3 newlists.py --count <n> --last-race <highest race ID made> and list them in Needs Nick so he can rank them.
 Names can be reused (Nick, Dec 5), but never next to a name they were already shown with in a ranking list or a race;
 newlists.py checks that (past races are recorded in "race_fields") and skips the names in "skip_names" (only Ornery Gypsy, Nick Dec 5; only Nick adds names there).
