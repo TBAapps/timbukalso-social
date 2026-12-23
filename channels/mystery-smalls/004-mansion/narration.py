@@ -16,7 +16,7 @@ def paragraphs():
         out.append((sec, b))
     return out
 def tts(t):
-    t = t.replace('7am', '7 a.m.').replace('call or text 988', 'call or text nine eight eight')
+    t = t.replace('7am.', '7 a.m.').replace('7am', '7 a.m.').replace('call or text 988', 'call or text nine eight eight')
     return t
 def chunks(maxc=2900, minc=2000):
     ps = paragraphs(); res = []; cur = []; n = 0

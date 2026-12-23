@@ -1649,3 +1649,9 @@ Next: his notes on the audio (names especially); pictures.
 
 ### Dec 22, 10:35 pm: first drawings (test batch)
 16 test drawings made and looked at: 9 cast sheets and 7 places (list and fixes in 004-mansion/BUILD-NOTES.md). Sent to Nick as "Twistories 004 cast test.jpg" and "Twistories 004 places test.jpg" with the full narration. Asked him to confirm the approach before the big batches: Rebecca only from behind plus her real portrait; Max never with a face; real evidence photos for the scene; ordinary cartoon faces for everyone else.
+
+### Dec 22, 10:21 pm: audio notes and the go for all images
+Nick: "there needs to be a good pause between the warning to start and the start of the story. that change is good to get the audio voice to read it. the audio is too big to be able to listen to here in the chat so please split it in 2 so I can listen in chat. make sure i have the audio to listen to before you start the images again and then do all of the images so I can see them all and make all fixes you identify before showing me the images. I need you to do a careful review of the images to ensure its all natural and good"
+Done: 2.5 s pause after the warning (c00 cut at 15.03 s into audio/c00_note.mp3 and audio/c00_story.mp3; the video build must use these two with the pause). Narration sent as two files (28 and 29 min, 64k). The reworded sheriff paragraph is APPROVED ("that change is good").
+RULE: audio for chat review goes in files under about 15 MB.
+Now: ALL images. Make them all, review each enlarged, fix everything found, only then show him. He did not object to the cast approach or the look in the test sheets.
