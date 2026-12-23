@@ -73,3 +73,18 @@
 - Dec 22, 11:25 pm, Nick: "90, 102, 103 all have the person talking standing behind the gate in the court not infront of the judge".
   Redone with the lawyer on the open floor in front of the bench, between the two tables, turned to the jury. When adding a
   speaking lawyer to the master, always say: middle of the open floor in front of the judge's bench, far forward of the railing.
+
+## The build (Dec 22-23)
+- Nick, Dec 22 11:47 pm: "Ok these are fine. Go ahead and make the whole video now and then we will work on thumbnails".
+- Timings: every chunk's character times saved in audio/raw/cNN.json (read from the fal jobs by request id). prep_audio.py makes
+  the clips the video uses (c00a note, c00b cold open + Charles, c01..c19).
+- plan.py = the shot list (391 shots, 165 pictures, average 8.8 s). video.py = the 003 engine with: picture lookup in several
+  folders, the sheriff's photographs shown as prints on the paper (PHOTOS), a 2.5 s pause after the note, notes at 'r'/'l' and
+  hand-placed notes ('xy', used for the three names). make_title.py = the title card. sheets_video.py = contact sheets, one
+  frame per shot. captions.py = captions-en.srt. posting.md = titles, description with chapters, settings.
+- Checked on ten contact sheets before rendering. Fixed from that check: shots of 1 to 2 s lengthened; the faint line diagram
+  (p13) swapped for the sheriff's bedroom slide (p12); the three name notes were stacked over the middle portrait, now one
+  under each; a third use of the newsroom drawing swapped out.
+- Render: `seq 0 5 | xargs -P 2 -I{} python3 video.py part {} 6 _part{}.mp4`, then `python3 video.py join 6`. About 45 minutes.
+- The narration says the Netflix series arrives "just two weeks from now" (Jan 6): if the video posts after about Dec 30,
+  that line needs a re-record of c19.
