@@ -57,3 +57,16 @@
   wrapped or from its blank side); no readable lettering; x_dinner has four people because the script says "and a friend".
 - Not yet done: Nick's review of the sheets; shot plan against the script (some scenes may still be missing once the
   timeline is laid out); Charles drawings for the shoutout and the ending.
+
+## Courtroom rule after Nick's review (Dec 22, 11:09 pm)
+- Nick: "soooo many courtroom images are very inconsistent and some are terribly unnatural"; "12 jurors not 10"; "make sure all
+  jurors are consistent never changing in gender, color, clothes".
+- Fix: art/ref/m_trial.jpg is now the ONE trial master (judge, twelve fixed jurors, lawyers, spectators). Every wide courtroom
+  drawing is an edit of it ("keep the first image exactly... add only..."). art/ref/jury.jpg is the close-up of the same
+  twelve; use it for any jury close-up or the jury room. Never generate a courtroom from text again.
+- The twelve, back row L-R: grey-haired man tan cardigan; Black woman curly hair mustard blouse; young blond man blue shirt;
+  woman long dark hair red top; bald Black man glasses grey jacket; woman blonde bob cream sweater. Front row L-R: Asian man
+  glasses green sweater; white-haired woman lilac cardigan; man black hair moustache checked shirt; young Black woman braids
+  orange top; bearded man denim shirt; Asian woman ponytail teal blouse.
+- Also redone: 29 x_airport_nina (car was wrong), 52 x_police (people too big), 96 x_knot_close (now a clove hitch, which is
+  what the script says; the old drawing was not).

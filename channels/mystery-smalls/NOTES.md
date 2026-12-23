@@ -1661,3 +1661,8 @@ Now: ALL images. Make them all, review each enlarged, fix everything found, only
 - Done: 140 scene drawings made, each looked at on sheets, about 30 redone or corrected (list in 004-mansion/BUILD-NOTES.md). Sent Nick 18 numbered contact sheets in story order.
 - Waiting on Nick: notes on the drawings (by number) and on the two-part narration.
 - Next: his fixes shown to him first; then timings, shot plan, build.
+
+### Dec 22, 11:09 pm: Nick's notes on the video 4 drawings
+- His words: "pic 29 airport nina - the car is not right. where did the door go?"; "pic 52 x police - why are the people so much bigger than they should be?"; "pic 96 knot close - just checking, is the accurate to the style of knot they said it was?"; "oh wow soooo many courtroom images are very inconsistent and some are terribly unnatural... just go back and make sure every image of the courtroom is natural, clean, and consistent. then the rest is ok".
+- Done: 29, 52, 96 redrawn; all courtroom drawings rebuilt from one trial master with twelve fixed jurors (rule in 004-mansion/BUILD-NOTES.md). Redos shown to him on three "fixes" sheets; not in the video until he says so.
+- Lesson: any place that appears more than twice gets a populated master first, and scenes are edits of it.
