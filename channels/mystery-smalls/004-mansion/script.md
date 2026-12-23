@@ -1,4 +1,7 @@
-# Twistories 004: script, DRAFT 6b, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+# Twistories 004: script, DRAFT 6c (content settled Dec 22, 10:00 pm; narration test next), Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+
+NOTE: the planning section below (thread map, question ledger, outline) was written for draft 1 and still describes a courtroom cold open that no longer exists. The narration sections are the script; the planning section is history.
+
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -561,6 +564,9 @@ Nick on the opening: "feels flat. is there a way to make it a pov scene? th eint
 - "Correctly concluded" (medical examiner, 2018). The sheriff's site would not open that one document, so the quote is CUT and the script says only that the medical examiner stood by the finding.
 - "Three times": 2011 (sheriff), 2018 (review), 2023 (medical examiner). Stands.
 - New facts added: the fingernail samples; the sticky residue on her legs; the records fight over Adam Shacknai's phone records; who cried and who looked down at the verdict.
+
+## Ruled by Nick, Dec 22, 10:00 pm: "leave all 3 decisions as is"
+The shirt sentence stays in. The 2009 shoplifting plea stays out. The detail of the assault claim stays out.
 
 ## For Nick to rule on
 - INCLUDED, one sentence each, easy to cut: that part of a T-shirt had been in her mouth (section 7, from the sheriff's own release). It is in nearly all coverage and both sides argue about it, and the title promises everything. It is the one detail that goes past "found hanging, and bound".

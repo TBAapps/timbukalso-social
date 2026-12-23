@@ -1626,3 +1626,7 @@ Done (draft 6b): placed in section 7 right after the family's "save her / save m
 
 ### Dec 22, 9:58 pm
 Nick: "I think you can not even say that the sheriff hasn't explained in public". Sentence cut. The paragraph ends on "...would have had no reason to write that he had been saved."
+
+### Dec 22, 10:00 pm: last three decisions
+Nick: "leave all 3 decisions as is". The shirt sentence stays in; the shoplifting plea and the assault detail stay out. Script content is settled at draft 6c (10,093 words, about 63 minutes).
+Next: a short narration test of the cold open with Bill to check the names (Zahau, Shacknai, Langlais, Spreckels, Wecht, Bacal), then his go before the full narration batch.
