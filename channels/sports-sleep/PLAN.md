@@ -35,3 +35,15 @@ Results after launch: Super Bowl video 93 views (26 the night before), every-tea
 - 2 has real free photos for the oldest teams (pre-1931 founding years, e.g. Packers, Bears/Staleys, Cardinals). Source log per image.
 - 5 is mostly real photos (1920s, public domain).
 - Every drawing goes on a contact sheet for Nick before it goes in the video.
+
+## Change (Nick, Dec 22 2026 afternoon)
+
+- 004 college football: posted and scheduled.
+- 005 is now "The 20 Greatest NFL Games Ever" instead of playoff moments. 20 games, no Super Bowls (001 tells those), told in
+  order from 1958 to 2022. Each game runs as long as its story needs (Nick: don't force 10 to 15 minutes if it can go 20 to 25);
+  5 hours or more is fine.
+- Drawing rule learned on 004: any play on the field is drawn from behind the play (yard lines across the picture, each team on
+  its own side of the ball).
+- 005 script draft 1 done Dec 22: 20 games plus fireplace intro and "Back by the fire" close, about 26,300 spoken words
+  (about 3 h 15 min at 004's pace), 214 drawing cues, no real photos. Games checked against pro-football-reference box
+  scores and the Wikipedia game articles; unverified details cut or marked "the story goes". New names added to pronounce.json.
