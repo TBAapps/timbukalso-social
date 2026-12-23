@@ -1601,3 +1601,21 @@ In the script (reading note 5): the marriage and the overlap, with a plain sente
 
 ### Dec 22, 6:53 pm
 Nick on the marriage passage: "ok that works." Approved. He is still reading the rest of draft 5; next is his remaining notes, then narration.
+
+### Dec 22, 9:39 pm: Nick's eleven notes on draft 5 (all applied; script draft 6)
+His notes, in his words:
+1. "which meant that the outside of it was supposed to stay looking the way it always had." - "does this have any relevance later? if not, lets cut it out." CUT (with the landmark clause).
+2. The marriage lines: "this is poorly written. sounds like by that summer when she was married in 2002, not by july 2011. just rewrite this section to make it much higher quality writing. also does it flow well into the next paragraph?" REWRITTEN as four short paragraphs in life order (Burma, Bible college, Neil, Arizona and the clinic, Jonah, the divorce, Max, leaving the job).
+3. Mary's line: his exact wording in ("telling her about how she was planning to take some things over to Jonah at the hospital the next day and cook him something to eat").
+4. "Nina's own phone bill". DONE.
+5. The one-hour text gap: "I would like to spend some time discussing theories as to why this could have happened or what people said in order to dismiss this as a clue". ADDED at the end of part 4: why it matters, time zones ruled out, delayed delivery, Nina doubting the timestamp, the 2018 review's line, and the witness who picked out Dina.
+6. "so the police heard the message before it was deleted?" NO. Rewritten: no detective heard it; all that is known comes from Jonah; records show only the 12:50 access.
+7. "but we don't know she was the one who listened to it?" Correct. Rewritten: the records cannot say who held the phone; the sheriff believes it was her.
+8. Remove "and not just one". DONE.
+9. Polygraph accuracy: paragraph ADDED.
+10. "we need to describe WHAT they actually belive happened, not beating around the bush." ADDED: suicide stated plainly, then the sheriff's account in summary, time of death about 3 am.
+11. The ending: "what two answers is it refering to? I see 4 unexplained pieces". REWRITTEN: one paragraph says what each answer cannot account for; the unexplained items follow as their own paragraph.
+"the rest is good."
+Corrections forced by the phone-record source (CBS8): last call with Mary BEGAN 9:25; long call 27 minutes, not almost forty; the 9:44 to 9:53 texts were with Mary; Nina's text logged 10:41.
+Length now 9,981 words, about 62 minutes.
+LESSONS: say plainly what an authority concluded; never write as if a fact is known when the record only supports "somebody"; when he asks "does this have relevance later", a detail that pays nothing off gets cut.

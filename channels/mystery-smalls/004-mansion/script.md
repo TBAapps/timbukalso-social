@@ -1,4 +1,4 @@
-# Twistories 004: script, DRAFT 5, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
+# Twistories 004: script, DRAFT 6, Dec 22 2026 (full rewrite for natural flow; cold open is Nick's and approved; not locked)
 
 Nick, 7:30 pm: "revise it all as needed first and make sure any and all remaining research that is still open gets done so this can be the complete script for me to read". Draft 3 does that: every open check from draft 2 was taken to a source and the script corrected where the source said something different (list at the bottom, "What changed in draft 3"). The door is now in the first lines, to match the thumbnail. Drafts 1 and 2 are kept as script-draft1.md and script-draft2.md.
 
@@ -98,13 +98,17 @@ Spreckels didn't end up staying there very long. He built himself an even bigger
 
 The house finally left the Spreckels family in 1970, and over the next few decades, as Coronado turned into one of the most expensive beach towns in the country, its price climbed right along with it. In 1986 it sold for less than two million dollars. By 2005 it was on the market for almost seventeen million.
 
-The man who bought it in March of 2007, for twelve and three quarter million dollars, was Jonah Shacknai. Jonah had founded a drug company in Arizona called Medicis, and he wanted the mansion as a place for his family to spend their summers. By then it had grown to twenty-seven rooms, and the city had named it a historic landmark, which meant that the outside of it was supposed to stay looking the way it always had.
+The man who bought it in March of 2007, for twelve and three quarter million dollars, was Jonah Shacknai. Jonah had founded a drug company in Arizona called Medicis, and he wanted the mansion as a place for his family to spend their summers. By then it had grown to twenty-seven rooms.
 
 So in the summer of 2011, a little more than a hundred years after it was built, the old Spreckels beach house had a new family in it. Jonah was staying there that July with his six-year-old son, Max, and with his girlfriend, Rebecca.
 
-Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She had been born in Burma and raised in a churchgoing family, and she had lived in Nepal and in Germany before she came to the United States about ten years earlier, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri. She had been married once before, to a man named Neil, who she met at a Bible college in Austria when she was still in her teens. The two of them were married in 2002. By that summer she had been seeing Jonah for two or three years, but her divorce from Neil had only become final in February of 2011, just five months before any of this happened. Nothing on the public record says when her and Neil actually separated, so there is no way to know how long that marriage had really been over before the paperwork caught up.
+Rebecca Zahau, the young woman Langlais would find in that courtyard, was thirty-two years old, and she was small, only about five foot three and a hundred pounds. She was born in Burma and raised in a churchgoing family, and by the time she was grown she had lived in Nepal and in Germany as well. As a teenager she went off to a Bible college in Austria, and that was where she met a man named Neil Nalepa.
 
-Rebecca had worked for years as a technician at an eye clinic, and she was still working there when her and Jonah started dating. Over the two or three years they were together, she became a big part of his son's life too. She was the one who drove Max to his soccer games, and when it was time for breakfast in the morning, she was the one he wanted making it. Then in December of 2010, about seven months before that July at the mansion, Rebecca left her job at the clinic, and her sister Mary said later that a big part of the reason was so she could be there for Max.
+Rebecca and Neil got married in 2002 and made their home in Arizona, where she went to work as a technician at an eye clinic, while her parents and most of her brothers and sisters ended up settling in Saint Joseph, Missouri.
+
+She was still married to Neil, and still working at that clinic, when she started seeing Jonah Shacknai, sometime around 2008 or 2009. Nothing on the public record says when her and Neil actually separated, so there is no way to know whether that marriage was already over by then. What the record does show is that their divorce didn't become final until February of 2011, which was only five months before any of this happened.
+
+Over the two or three years that Rebecca and Jonah were together, she became a big part of his son's life too. She was the one who drove Max to his soccer games, and when it was time for breakfast in the morning, she was the one he wanted making it. Then in December of 2010, about seven months before that July at the mansion, Rebecca left her job at the clinic, and her sister Mary said later that a big part of the reason was so she could be there for Max.
 
 That week Rebecca also had her teenage sister, Xena, staying with her on a visit from Missouri. So on the morning of Monday, July eleventh, while Jonah was working out at a gym a few blocks away, there were only three people inside that big house, Rebecca, Xena and Max.
 
@@ -126,25 +130,31 @@ Adam Shacknai was Jonah's younger brother, and he worked as a tugboat pilot back
 
 That evening Jonah, Rebecca, Adam and a friend all sat down to dinner together. When it was over Jonah went back to the hospital to be near his son, and Rebecca and Adam drove back to the mansion, where she went into the main house and he went to the guest house across the courtyard. As far as anybody has ever been able to show, the two of them were the only people on the property for the rest of that night.
 
-Rebecca spent a good part of that evening on her phone. She talked to her sister Mary three separate times, and one of those calls went on for almost forty minutes before the two of them said goodnight for the last time at 9:25. Mary said later that Rebecca had spent the call making plans for the next day, when she was going to take some things over to Jonah at the hospital and cook him something to eat.
+Rebecca spent a good part of that evening on her phone. She talked to her sister Mary three separate times, and the longest of those calls went on for almost half an hour. The last one started at 9:25. Mary said later that Rebecca had spent the call telling her about how she was planning to take some things over to Jonah at the hospital the next day and cook him something to eat.
 
-A few minutes after that call ended, Nina sent Rebecca a text. Nina had spent the afternoon at the hospital and then gone back to her sister's house, which was only about a five minute walk from the mansion, and she still wanted to sit down with Rebecca and hear how Max had fallen. Her own phone bill shows that text going out at 9:41.
+A little while after that, Nina sent Rebecca a text. Nina had spent the afternoon at the hospital and then gone back to her sister's house, which was only about a five minute walk from the mansion, and she still wanted to sit down with Rebecca and hear how Max had fallen. Nina's own phone bill shows that text going out at 9:41.
 
-Rebecca was still using her phone at that point, because between 9:44 and 9:53 she answered a few other messages. But she never answered Nina's. On Rebecca's phone, that text doesn't show up as arriving until about an hour after Nina's bill says it was sent, and to this day nobody has been able to explain why.
+Rebecca was still using her phone at that point, because between 9:44 and 9:53 she was texting back and forth with Mary. But she never answered Nina. On Rebecca's phone, that text doesn't show up as arriving until 10:41, exactly one hour after Nina's bill says it was sent.
 
-When no reply came, Nina decided to walk over there herself. By her own account she rang the bell twice and then knocked, and nobody came to the door. The downstairs of the house was dark, Rebecca's car was sitting in the driveway, and the only light she could see was coming from one bedroom on the second floor. She said she stood there for about three minutes before she gave up and walked back home, and the very next day she went to the police and told them all of this herself.
+Nina said she waited until five minutes to ten, and when no reply had come, she decided to walk over there herself. By her own account she rang the bell twice and then knocked, and nobody came to the door. The downstairs of the house was dark, Rebecca's car was sitting in the driveway, and the only light she could see was coming from one bedroom on the second floor. She said she stood there for about three minutes before she gave up and walked back home, and the very next day she went to the police and told them all of this herself.
+
+That missing hour between the two phone records has never been explained by anybody official, and it matters more than it might sound. If Nina's bill is right, her text went out while Rebecca was still awake and texting with her sister, and Rebecca just didn't answer it. If the time on Rebecca's phone is right, the text didn't arrive until long after Nina says she had already walked over, knocked on the door and gone home.
+
+The first thing most people reach for is time zones, because a gap of exactly sixty minutes looks a lot like one clock being set an hour off from another. But both phones were in California that night, and even though Rebecca's phone came from Arizona, Arizona and California keep the same time in July. Another possibility is that the message was simply held up on its way, which can happen when a phone is switched off or can't find a signal, although that would make landing on exactly one hour a pretty big coincidence. Nina herself has said that she doesn't trust the time on Rebecca's records. And when the sheriff's department went back over the whole case years later, it didn't try to explain the gap at all. It simply noted that Nina's text supported the account she had been giving since the day after.
+
+There was one more loose end from Nina's walk to the mansion. According to the lawyer who was representing the Zahau family at the time, a witness had seen a woman at the house at around twenty past ten that night. When that witness was later asked who it was, the woman they picked out wasn't Nina. It was Nina's twin sister, Dina, the mother of Max.
 
 After that, Rebecca's phone sat quiet for about two hours. Then, at ten minutes to one on Wednesday morning, somebody picked it up and called its voicemail, and for the next two minutes or so, a message played.
 
 ## 5. WEDNESDAY
 
-The message was from Jonah, who had called from the hospital in the middle of the night.
+The message was from Jonah, who had called from the hospital at around half past midnight.
 
-Years later, sitting on a witness stand, he said that he had been in tears when he made that call, because the doctors had just told him that even if Max lived, he was never going to walk or talk again. The sheriff's detectives remembered it a little differently. In their version, the message told Rebecca that Max's condition was grave and that he was going to die.
+No detective ever got to hear it. Whoever listened to that message deleted it the same night, and the investigators were never able to recover it, so everything that is known about what it said comes from Jonah himself. Going on what he told them, the sheriff's detectives said the message let Rebecca know that Max's condition was grave and that he was going to die. When Jonah described it years later on a witness stand, he put it a little differently. He said he had been in tears when he made the call, because the doctors had just told him that even if Max lived, he was never going to walk or talk again.
 
-Nobody will ever be able to check which of them had it right, because the message was deleted that same night, and the phone company was never able to get it back.
+The phone records can't settle it either way. They show Rebecca's phone dialing its own voicemail at 12:50 and staying on the line for two minutes, but they don't show who left the message, because, as the phone company explained it, a call that goes straight to voicemail never shows up on the bill. The lawyer for the Zahau family pointed out that the sheriff's whole conclusion was resting on a message that nobody else had ever heard.
 
-So that voicemail is the last thing anybody can say for certain about Rebecca Zahau while she was alive. It was ten minutes to one, she was by herself in a dark house, and she had just listened to the worst news she could have heard about a little boy who had been in her care.
+Those records also can't say whose hand was holding the phone. The sheriff has always believed that it was Rebecca, alone in that dark house, listening to the worst news she could have heard about a little boy who had been in her care. If he is right, then that call is the last thing she is known to have done. But all anybody can say for certain is that at ten minutes to one that morning, somebody picked up her phone and listened.
 
 At some point during that night, a woman who lived close by heard somebody calling out for help. When the police first talked to her in 2011, she told them it had sounded like teenagers fooling around down on the sidewalk. By the time she told the story again years later, for a courtroom, she remembered the voice coming from up on the porch of the mansion.
 
@@ -158,7 +168,7 @@ Adam said that he ran into the kitchen for a knife, dragged a table across the c
 
 That was the scene Officer Langlais walked into a few minutes later. Rebecca had been hanging from that second floor balcony at the back of the house, with nothing on, and her ankles had been tied together and her wrists had been tied behind her back.
 
-The detectives from the sheriff's homicide unit arrived a little after nine o'clock, and they went through the bedroom upstairs and wrote down every single thing exactly as they found it. The rope ran from the leg of the bed, across the carpet and out through the balcony doors. One side of the bed had been pulled away from the wall. The two kitchen knives lying on the floor were a big one and a small one, there turned out to be two paintbrushes and not just one, and the tube of black paint was sitting underneath a plastic bag.
+The detectives from the sheriff's homicide unit arrived a little after nine o'clock, and they went through the bedroom upstairs and wrote down every single thing exactly as they found it. The rope ran from the leg of the bed, across the carpet and out through the balcony doors. One side of the bed had been pulled away from the wall. The two kitchen knives lying on the floor were a big one and a small one, there turned out to be two paintbrushes, and the tube of black paint was sitting underneath a plastic bag.
 
 Out on the balcony, they noticed that the tiles and the top of the iron railing were covered in a fine layer of dust, and that somebody had left marks in it.
 
@@ -172,9 +182,13 @@ The man in charge of the investigation was Sheriff Bill Gore, who had spent thir
 
 While everybody waited, his detectives took that bedroom apart. They carried out the rope, the bed and the knives, they took the paint and the brushes, and they took the bedroom door right off its hinges. They went over every inch of that dusty balcony. On the very first day they sat Adam Shacknai down for a lie detector test, and the result came back inconclusive, which means it didn't point one way or the other.
 
+Lie detector tests have never been as dependable as they look on television. The people who give them say they get it right about nine times out of ten, but when the National Academy of Sciences reviewed the research in 2003, it found the science behind them was weak and said there was no good reason to expect a polygraph to be extremely accurate. In most American courtrooms the results can't even be used as evidence unless both sides agree to it. So an inconclusive test told the detectives nothing about Adam Shacknai, one way or the other.
+
 By the end of August they had their answer, and the first people to hear it were Rebecca's family. On August thirty-first, the detectives and the medical examiner flew out to Missouri so that they could sit down with the Zahaus and tell them face to face, and the family didn't accept a word of it.
 
-Two days later, on the second of September, Sheriff Gore walked into a room packed with about a hundred reporters and told everybody else. He told them that Max's fall had been a terrible accident, and that what happened to Rebecca two days later had not been a crime.
+Two days later, on the second of September, Sheriff Gore walked into a room packed with about a hundred reporters and told everybody else. He told them that Max's fall had been a terrible accident, and that Rebecca Zahau had taken her own life.
+
+What the detectives believed had happened in that bedroom was this. Sometime after she listened to that voicemail, Rebecca painted the message on the door. She tied one end of the rope to the leg of the bed, bound her own ankles, put the other end around her neck, and then bound her own wrists behind her back. Then she went out onto the balcony and over the railing by herself. They put the time of her death at around three o'clock in the morning, about two hours after the voicemail, and they said that nobody else had been in the room.
 
 One of his sergeants stood up next to a screen and took the reporters through what the lab had found, starting with the rope. There was DNA on the piece that had been around Rebecca's wrists, on the piece around her ankles, on the piece around her neck and on the end that was tied to the bed, and every bit of it had come from Rebecca herself.
 
@@ -256,7 +270,7 @@ The lawsuit was filed in July of 2013, almost exactly two years after Rebecca di
 
 The first name on it was Adam Shacknai, the brother who had been sleeping in the guest house. The second was Dina Shacknai, Max's mother, and the third was Dina's twin sister, Nina Romano.
 
-It isn't hard to see how the family had arrived there. To them, the words on that door read like they were written by somebody who blamed Rebecca for what had happened to that little boy and had come to the house that night to make her answer for it, and they couldn't think of anybody with more reason to feel that way than his own mother.
+It isn't hard to see how the family had arrived there. To them, the words on that door read like they were written by somebody who blamed Rebecca for what had happened to that little boy and had come to the house that night to make her answer for it, and they couldn't think of anybody with more reason to feel that way than his own mother. They also had that witness, who said the woman standing at the door of the mansion that night had been Dina.
 
 The trouble with that idea was sitting in the security system at the children's hospital. When the footage was finally pulled, it showed Dina in the intensive care unit with her son all through that evening, including the very hours when the lawsuit had her across the bay at the mansion.
 
@@ -418,9 +432,9 @@ If the sheriff has it right, then a woman who was already sad and frightened, an
 
 If the jury had it right, then somebody else came into that house during the night. There is a handwriting expert who says the lettering looks more like Adam Shacknai's than Rebecca's, a pathologist who says her injuries came from a person's hands, and a judge who heard every bit of it and wrote that common sense says Rebecca didn't paint that door. But believing that means explaining how a person could do all of those things in a bedroom, and out on a balcony covered in dust, without leaving a single trace of himself anywhere.
 
-And then there are the things that neither side has ever been able to explain, like the faint traces of a second person's DNA on a knife and under one fingernail that were too small to test, the text message that left one phone at 9:41 and didn't reach the other for an hour, the voicemail that somebody deleted in the middle of the night, and the cry for help that one woman remembered two different ways.
+So the sheriff's answer accounts for everything that was found in that bedroom, but it has never been able to account for the door. The jury's answer accounts for the door, but it has never been able to put another person in that bedroom.
 
-Each of those two answers explains exactly the part that the other one can't.
+And a few things have never fit neatly into either one of them, like the faint traces of a second person's DNA on a knife and under one fingernail that were too small to test, the text message that left one phone at 9:41 and didn't reach the other until 10:41, the voicemail that somebody deleted in the middle of the night, and the cry for help that one woman remembered two different ways.
 
 Tell me in the comments which one you find harder to get around. If you want more true stories like this one, subscribe and turn on notifications so you can catch the next Twistory. I'm Charles. See you in the next one.
 
@@ -455,6 +469,7 @@ T25 CBS8, interview with Nina Romano (airport pick-up; text at 9:41 on her bill,
 T26 Coronado Times, Apr 26 2017, and NBC San Diego (press conference Apr 20 2017; Greer's public apology; Dina in the PICU; hospital cameras)
 T27 NBC San Diego and Courthouse News, verdict day (Adam looked down throughout; Mary and Doug Loehner cried; Pari Zahau at work; $5 million plus $167,000)
 T28 Sheriff's own biography page and KPBS (Gore: 32 years in the FBI); Winston & Strawn (Dan Webb, former U.S. Attorney)
+T32 CBS8, "Records reveal final cell phone calls to Rebecca Zahau" (three calls with Mary, the last BEGAN 9:25; a 27 minute call; texts with Mary 9:44 to 9:53; Nina's text logged 10:41; voicemail accessed 12:50 for two minutes; detectives never heard it and would not confirm who left it; Mary told it was Jonah, about 12:30; AT&T on why no incoming voicemail is logged; attorney Anne Bremner; estimated time of death about two hours later). CBS8 Nina Romano interview (9:41 on her bill, 10:41 on Rebecca's, time zones ruled out, she waited until 9:55; a witness placed a woman at the house about 10:20 and later identified her as Dina, per Bremner). American Psychological Association and National Academy of Sciences (2003) on polygraphs.
 T31 Oxygen, "Who was Rebecca Zahau?", citing the San Diego Union-Tribune (met Neil Nalepa at a Bible college in Austria in her late teens; dating Jonah while still legally married; Neil's "It's out of character"); Wikipedia (married 2002, dating from 2008); Daily Beast, July 27 2011 (about two years; former boss on why she quit).
 T30 The house: Coronado Historical Association field guide by Bruce Linder (via Patch) and its Harrison Albright page; San Diego Reader, Oct 10 2019; NBC San Diego (2017 listing); KPBS and Patch (2013 listing; 1986 and 2005 prices); PCAD and the 2007 sale release ($12.75 million, March 2007, 27 rooms); Wikipedia on John D. Spreckels. "A red tile roof" is from the sheriff's aerial photo and the preservation group's description.
 T29 Caitlin Rother's site, July 2022 (records suit dropped two days before the hearing; insurer settled against Adam Shacknai's wishes); InsuranceNewsNet / Union-Tribune (a $1 million offer rejected before trial)
@@ -485,6 +500,11 @@ again". 5: "a dark house"; "he looked up". 6: "took the mansion apart"; "about a
 9: "sitting on a hard drive"; "walking the halls". 10: "twelve people who had never heard of any of it". 11: "Where is he?" is
 my summary of the defence, not a quote; "the worst five minutes of his life" is my wording of the defence's point.
 Draft 4 scene setting: 12 "a seat near the front with her husband beside her"; 3 "from the front windows you could watch the waves come in"; 6 the sergeant "stood up next to a screen", the door taken "right off its hinges"; 9 "when the footage was finally pulled". 1: Nick's cold open names Officer Marc Langlais (real; at the mansion that morning and at Max's fall two days earlier). His route through the house, "takes a deep breath, gathers himself" and "an uneasy feel through his body" are invented scene setting, kept by Nick's decision. Earlier note on my staged version follows. The officer in the cold open is staged. Coronado police did answer the 911 call (6:48 am) and had been to the house two days earlier, and everything he sees is from the sheriff's record (the rope from the balcony rail to the bed leg, the bed pulled from the wall, two knives, a brush, the paint tube, the door), but which officer walked where, and in what order, is mine. "A man on the grass" is Adam Shacknai, who had cut her down and tried CPR; he is not named or described there on purpose. 2A: "sitting at the front of the room". 3: Nina "never felt that she got an answer" is my summary of her account. 12: "back home in Missouri" (the source says only that she was at work); "that same sidewalk". 13: "drove over"; "stopped at the door". 14: "stood up". 15: "close to a third of it".
+
+## Draft 6, Dec 22, 9:39 pm: Nick's eleven notes
+All applied (list in NOTES.md and in chat). Draft 5 kept as script-draft5.md. Corrections the new source forced: the last call with Mary BEGAN at 9:25 (not ended); the long call was 27 minutes (not almost forty); the 9:44 to 9:53 texts were with Mary; Nina's text is logged at 10:41 exactly; the police never heard the voicemail.
+Analysis that is mine and not reported anywhere: the two possible explanations for the one-hour gap (a clock an hour off; a delayed delivery) and the sentence about why the gap matters. The time-zone point, Nina doubting the timestamp, and the 2018 review's line are sourced.
+The sheriff's account of what he believes she did is now in, at summary level (Nick: "we need to describe WHAT they actually belive happened, not beating around the bush"). That settles the left-out item about the sheriff's sequence: summary in, measurements out.
 
 ## Draft 5, Dec 22, 4:54 pm
 Nick: "Ok good, go ahead and insert all changes and review and rewrite the rest of the script based on what you know better now". His four reading notes are in. The rest was reviewed against style rules 16 and 17 and changed where it broke them:
@@ -540,7 +560,7 @@ Nick on the opening: "feels flat. is there a way to make it a pov scene? th eint
 ## For Nick to rule on
 - INCLUDED, one sentence each, easy to cut: that part of a T-shirt had been in her mouth (section 7, from the sheriff's own release). It is in nearly all coverage and both sides argue about it, and the title promises everything. It is the one detail that goes past "found hanging, and bound".
 - LEFT OUT: her 2009 shoplifting plea in Arizona (nothing to do with how she died; reads as a smear on a dead woman).
-- LEFT OUT: the sheriff's step-by-step account of how he believes she did it, and the height figure (method detail; age-restriction risk).
+- NOW IN (Nick, Dec 22): what the sheriff believes she did, told once in summary in section 6. Still out: the measurements.
 - LEFT OUT: the details of the assault claim made at trial (named in one sentence in section 10).
 - The book (Caitlin Rother, 2021) is named by title; the 2019 television series (Oxygen) is described, not named.
 - Photos: the real door (photo 16) should be on screen during the first lines of the cold open.
