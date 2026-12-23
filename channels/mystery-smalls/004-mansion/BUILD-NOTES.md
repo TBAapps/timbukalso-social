@@ -27,3 +27,12 @@
   have a cream margin (video engine trims it).
   RULES for this video: Rebecca is never drawn with a face (from behind or far away); Max is never drawn with a face; nothing
   from the scene itself is drawn (the real evidence photos carry that); real people get ordinary cartoon faces, not likenesses.
+- ART PIPELINE (Dec 22, late): `getart.py reg <submit reply file> names...` records request ids in new/pending.json;
+  fal search_request_history (endpoint google/nano-banana-2.1/edit, limit 40-60, include_payloads true, saved to file) then
+  `getart.py pull <file>` downloads only OUR ids into new/ and keeps the prompts in art-prompts.json; `getart.py sheet names`
+  makes 8-up check sheets in /tmp. Single-person references are in art/ref/ (lang jonah adam mary nina gore greer webb judge
+  wecht serg det reb max) and place references m_*.png; they are used through raw.githubusercontent URLs.
+  Batches so far: 1 (cast, places), 2 (more cast, fixed bedroom and hospital), A (cold open, house history, family life),
+  B (Monday and Tuesday). Planned next: C Tuesday night and Wednesday; D seven weeks and the press conference; E sister,
+  statement, letter, second autopsy; F other family, lawsuit, three names, trial opens; G experts, defence, verdict;
+  H after the verdict, review, judge, settlement; I later years and the ending. About 144 scene drawings in all.
