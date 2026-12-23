@@ -1619,3 +1619,7 @@ His notes, in his words:
 Corrections forced by the phone-record source (CBS8): last call with Mary BEGAN 9:25; long call 27 minutes, not almost forty; the 9:44 to 9:53 texts were with Mary; Nina's text logged 10:41.
 Length now 9,981 words, about 62 minutes.
 LESSONS: say plainly what an authority concluded; never write as if a fact is known when the record only supports "somebody"; when he asks "does this have relevance later", a detail that pays nothing off gets cut.
+
+### Dec 22, 9:56 pm: Nick's own question
+Nick: "ok yes this is all good, but also add in my own question somewhere... If she had listened to the phone message that supposedly said that Max is not likely to make it, why would she write \"She saved him\" on the door? She had just heard that Max was not saved. I think this question fits good either when talking about the voicemail or the door note, but we have to already have explained both of those clues before being able to get to that question"
+Done (draft 6b): placed in section 7 right after the family's "save her / save me" point, told as a problem with the sheriff's own timeline (no narrator question), and echoed in one clause in the closing section. Draft 6 otherwise approved ("this is all good").
