@@ -1,6 +1,0 @@
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part0.mp4'
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part1.mp4'
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part2.mp4'
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part3.mp4'
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part4.mp4'
-file '/home/claude/timbukalso-social/channels/mystery-smalls/004-mansion/_part5.mp4'
