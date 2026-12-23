@@ -36,3 +36,9 @@
   B (Monday and Tuesday). Planned next: C Tuesday night and Wednesday; D seven weeks and the press conference; E sister,
   statement, letter, second autopsy; F other family, lawsuit, three names, trial opens; G experts, defence, verdict;
   H after the verdict, review, judge, settlement; I later years and the ending. About 144 scene drawings in all.
+- Review log (Dec 22-23): batches 1, 2, A, B looked at on sheets. Accepted so far: all of batch 2, A, B except x_clinic v1
+  (her profile showed) and x_ambulance v1 (a covered shape on a stretcher read as a body): both redrawn in batch D.
+  Batch C (Tuesday night, Wednesday) and D (seven weeks, press conference, lab) submitted, not yet reviewed.
+  Still to submit: E sister/statement/letter/second autopsy; F other family, lawsuit, three names, trial opens; G experts,
+  defence, verdict; H after the verdict, review, judge, settlement; I later years and the ending (scene lists were planned
+  in the session; rebuild them from the script sections if this is picked up cold).
