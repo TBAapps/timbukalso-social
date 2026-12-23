@@ -1637,3 +1637,6 @@ One paid test: Bill (eleven-v4, stability 0.35) reading Nick's cold open, 2:11, 
 ### Dec 22, 10:02 to 10:05 pm: how to say Langlais
 Nick asked how Langlais is pronounced; I could not confirm it. He then pasted a line (not his own research; source unverified) saying San Diego broadcasts say "luhng-GLAY". Note: the 10News report I read earlier did not name the officer at all. "lang-GLAY" is still the standard reading of the name, so going with it unless he hears otherwise.
 Made a four-way name test with Bill (Langlais / Lang-glay / Lahnglay / Lung-glay) for him to pick the spelling that sounds right.
+
+### Dec 22, 10:08 pm
+Nick on the name test: "1 is the best". Langlais stays spelled as written in the voice text. Waiting for his go on the full narration (first big paid batch on video 4) and his view of Bill's pace on the cold open test.
