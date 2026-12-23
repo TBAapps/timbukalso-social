@@ -1,0 +1,219 @@
+[
+ {
+  "chunk": "c00",
+  "chars": 2742,
+  "words": 527,
+  "sections": [
+   "0",
+   "1",
+   "2"
+  ],
+  "sha256": "84ebd5c7dad49321bfec37e53c0a7ce5e73f643f2f13261dfd24aad96f640261",
+  "first": "This story involves a death that was officially ruled a suic"
+ },
+ {
+  "chunk": "c01",
+  "chars": 2620,
+  "words": 496,
+  "sections": [
+   "3"
+  ],
+  "sha256": "7d1e03f42d3d6aeff1d7a9d976751bceef7c451cc6b0447afa0156b377229b80",
+  "first": "The house that Langlais pulled up to had been standing on Oc"
+ },
+ {
+  "chunk": "c02",
+  "chars": 2597,
+  "words": 495,
+  "sections": [
+   "3"
+  ],
+  "sha256": "d098a5671ddf79567cbafb968d045d6fab5a0aca656ce65d8aab5ace2ffd0e02",
+  "first": "Rebecca Zahau, the young woman Langlais would find in that c"
+ },
+ {
+  "chunk": "c03",
+  "chars": 2624,
+  "words": 506,
+  "sections": [
+   "3",
+   "4"
+  ],
+  "sha256": "b371e1a85cafc1f1f9b5aff8e85910023c0470f796460056fef637506cd6445f",
+  "first": "That same night Max's aunt Nina, who was the twin sister of "
+ },
+ {
+  "chunk": "c04",
+  "chars": 2713,
+  "words": 498,
+  "sections": [
+   "4",
+   "5"
+  ],
+  "sha256": "69b2a2b90f5f1edd8300387afdb4d9b28f7ed5888f27b962b09d9b657ec3a3fa",
+  "first": "Rebecca was still using her phone at that point, because bet"
+ },
+ {
+  "chunk": "c05",
+  "chars": 2479,
+  "words": 471,
+  "sections": [
+   "5"
+  ],
+  "sha256": "485c47994fbd0216adc8ffd27f50443841fbbdfe68be1bccb3befc15ffd9d128",
+  "first": "No detective ever got to hear it. Whoever listened to that m"
+ },
+ {
+  "chunk": "c06",
+  "chars": 2537,
+  "words": 485,
+  "sections": [
+   "5",
+   "6"
+  ],
+  "sha256": "024caf7e4ee71494facf9dc1e3990fc3b7663d39a4cdaa593fa48657d3538d71",
+  "first": "Adam said that he ran into the kitchen for a knife, dragged "
+ },
+ {
+  "chunk": "c07",
+  "chars": 2482,
+  "words": 467,
+  "sections": [
+   "6"
+  ],
+  "sha256": "b86b1ff4e9a96fd90c03ff0438491b0080f8680c485f7a9ba1a39ed06d06f2ca",
+  "first": "Lie detector tests have never been as dependable as they loo"
+ },
+ {
+  "chunk": "c08",
+  "chars": 2771,
+  "words": 524,
+  "sections": [
+   "6"
+  ],
+  "sha256": "262ba4e5cc68f9bbf525e9deb492fafdd97b3231fb51f2044ef3a27f836a519c",
+  "first": "The marks in the dust out on the balcony turned out to be th"
+ },
+ {
+  "chunk": "c09",
+  "chars": 2783,
+  "words": 513,
+  "sections": [
+   "6",
+   "7",
+   "7A"
+  ],
+  "sha256": "e27c9651e0a473d856b0018cec545838edf15972c878d867b3e44e3e9d058182",
+  "first": "As far as San Diego County was concerned, that was the end o"
+ },
+ {
+  "chunk": "c10",
+  "chars": 2843,
+  "words": 521,
+  "sections": [
+   "8",
+   "7A",
+   "7B"
+  ],
+  "sha256": "b42bb43a63ac09ade44118db6864d3f70824edfdcc30d245c9c809c3f0f0e3fc",
+  "first": "Jonah had accepted what the sheriff told him about Rebecca. "
+ },
+ {
+  "chunk": "c11",
+  "chars": 2698,
+  "words": 498,
+  "sections": [
+   "8",
+   "9"
+  ],
+  "sha256": "9d9c11eff2e41bef91eab9b6caa797a1a29455b488939e356103bf608a529554",
+  "first": "The county ruled his death an accident. The investigators be"
+ },
+ {
+  "chunk": "c12",
+  "chars": 2627,
+  "words": 497,
+  "sections": [
+   "9",
+   "10"
+  ],
+  "sha256": "cebadb5e43633ed06ddb013cce242687f50f6d321a98fd4680a022e9f6f405dc",
+  "first": "So in April of 2017, the family's lawyer did something you d"
+ },
+ {
+  "chunk": "c13",
+  "chars": 2849,
+  "words": 530,
+  "sections": [
+   "10",
+   "11"
+  ],
+  "sha256": "f39dae7edfd640a56a40b4f193a357102bed78bf9d7e910e1ddecc234a57c1fb",
+  "first": "When it came time to tell the jury what the family was askin"
+ },
+ {
+  "chunk": "c14",
+  "chars": 2675,
+  "words": 509,
+  "sections": [
+   "11",
+   "12"
+  ],
+  "sha256": "fe74bc3a935f78d3bca10dfc5747cc97c9056979c7f09f404f52261a0cb667ed",
+  "first": "Webb reminded the jury that Dr. Wecht hadn't always called t"
+ },
+ {
+  "chunk": "c15",
+  "chars": 2866,
+  "words": 535,
+  "sections": [
+   "12",
+   "13"
+  ],
+  "sha256": "a138c0df7d6a4907f457cc31cecae28db6d3297f87a50a4963ccdda27adbcefd",
+  "first": "But nobody in that courtroom was facing prison. In a civil l"
+ },
+ {
+  "chunk": "c16",
+  "chars": 2497,
+  "words": 469,
+  "sections": [
+   "13",
+   "14"
+  ],
+  "sha256": "d87ec2ed3c2797b485c8185fbe99b83f856ca7f5b3eb90c5c8b32aea4022e01b",
+  "first": "This time he kept the case away from the detectives who had "
+ },
+ {
+  "chunk": "c17",
+  "chars": 2724,
+  "words": 496,
+  "sections": [
+   "14"
+  ],
+  "sha256": "4c69f884951285e926a18d76ab0c3b8f8343e3f622d479bf802b68772ea7f1dd",
+  "first": "She pointed out that whenever Rebecca wrote about herself, s"
+ },
+ {
+  "chunk": "c18",
+  "chars": 2721,
+  "words": 496,
+  "sections": [
+   "14",
+   "15"
+  ],
+  "sha256": "cf47660f7d0725b984576fc46621c1a42b4f6d38403f63c3459aa820e5e7bc05",
+  "first": "Keith Greer saw it another way. He said that nothing could e"
+ },
+ {
+  "chunk": "c19",
+  "chars": 2911,
+  "words": 550,
+  "sections": [
+   "15",
+   "16"
+  ],
+  "sha256": "a7b88f33f02fd0794bb29edfa00a9640da345291e013894037b1c3f829d5e3c8",
+  "first": "The mansion itself is still there on Ocean Boulevard. Jonah "
+ }
+]

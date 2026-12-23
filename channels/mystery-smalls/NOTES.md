@@ -1640,3 +1640,9 @@ Made a four-way name test with Bill (Langlais / Lang-glay / Lahnglay / Lung-glay
 
 ### Dec 22, 10:08 pm
 Nick on the name test: "1 is the best". Langlais stays spelled as written in the voice text. Waiting for his go on the full narration (first big paid batch on video 4) and his view of Bill's pace on the cold open test.
+
+### Dec 22, 10:08 to 10:25 pm: full narration recorded
+Nick: "give me the full story audio for me to review while you work on the images"
+Done: 20 chunks with Bill, 57.0 minutes. One chunk (c07) was declined by the voice model's content checker: the paragraph listing step by step what the sheriff believes Rebecca did. I reworded that paragraph (script draft 6d: the detectives believe she did every part of it herself; no sequence) and recorded it again; it went through. Told Nick, since the paragraph was written at his request, and since YouTube's own rules on suicide content point the same way.
+Review copy sent: "Twistories 004 full narration v1.mp3" (57 min). Build notes started: 004-mansion/BUILD-NOTES.md.
+Next: his notes on the audio (names especially); pictures.
