@@ -1630,3 +1630,6 @@ Nick: "I think you can not even say that the sheriff hasn't explained in public"
 ### Dec 22, 10:00 pm: last three decisions
 Nick: "leave all 3 decisions as is". The shirt sentence stays in; the shoplifting plea and the assault detail stay out. Script content is settled at draft 6c (10,093 words, about 63 minutes).
 Next: a short narration test of the cold open with Bill to check the names (Zahau, Shacknai, Langlais, Spreckels, Wecht, Bacal), then his go before the full narration batch.
+
+### Dec 22, 10:05 pm: voice test
+One paid test: Bill (eleven-v4, stability 0.35) reading Nick's cold open, 2:11, sent to him as "Twistories 004 cold open voice test.mp3" (kept in /home/claude/v4audio, not in the repo). Asked him to check how Bill says Langlais, and to give the go for the full narration. Names to check in the full read: Zahau, Shacknai, Spreckels, Wecht, Bacal, Nalepa, Loehner.
