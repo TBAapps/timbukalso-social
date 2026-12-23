@@ -776,7 +776,7 @@
         "Dizzy Underdog",
         "Gallant Fox"
       ],
-      "used": null
+      "used": "2026-12-24"
     },
     {
       "id": 44,
@@ -794,7 +794,7 @@
         "Lay It All Out",
         "Ivory Gambit"
       ],
-      "used": null
+      "used": "2026-12-24"
     },
     {
       "id": 45,
@@ -812,7 +812,7 @@
         "One Count",
         "Social Outreach"
       ],
-      "used": null
+      "used": "2026-12-25"
     },
     {
       "id": 46,
@@ -830,7 +830,7 @@
         "Roman Brother",
         "Pink Diamond"
       ],
-      "used": null
+      "used": "2026-12-25"
     },
     {
       "id": 47,
@@ -848,7 +848,7 @@
         "Windswept Cascade",
         "Priced Out"
       ],
-      "used": null
+      "used": "2026-12-26"
     },
     {
       "id": 48,
@@ -866,7 +866,7 @@
         "On Demand",
         "Pool Party"
       ],
-      "used": null
+      "used": "2026-12-26"
     },
     {
       "id": 49,
@@ -1999,6 +1999,78 @@
       "Danger Zone",
       "Jack on the Rocks",
       "Delicate Destruction"
+    ],
+    "65": [
+      "Printing Press",
+      "Rusty Bike",
+      "Stuck In A Pickle",
+      "Phoning It In",
+      "Buddy Brown",
+      "Money Mitch"
+    ],
+    "66": [
+      "Poppin Bottles",
+      "War Horse",
+      "Sunburnt Marauder",
+      "Luminescence",
+      "Pirates Booty",
+      "Desert Moon"
+    ],
+    "67": [
+      "Sunburnt Marauder",
+      "Painted Cyclone",
+      "New State",
+      "Steel Betty",
+      "Campfire Story",
+      "Jackknife"
+    ],
+    "68": [
+      "Funny Business",
+      "Battered Jubilee",
+      "True Intentions",
+      "Last Hope",
+      "Sting Ray",
+      "Sing It Again"
+    ],
+    "69": [
+      "Paper Weight",
+      "Real Silk",
+      "Hourglass Figure",
+      "American Gangster",
+      "Lightning Speed",
+      "Written Narrative"
+    ],
+    "70": [
+      "Crimson Tide",
+      "Lonesome Pride",
+      "French Kiss",
+      "The Finn",
+      "Miss Corona",
+      "Backhanded Compliment"
+    ],
+    "71": [
+      "The Finn",
+      "Rowdy Rocket",
+      "Rose Crystal",
+      "Techno Bug",
+      "Golden Race",
+      "Pumpernickel"
+    ],
+    "72": [
+      "Pirate Treasure",
+      "So Misunderstood",
+      "Professor Dan",
+      "Feral Rebel",
+      "Buddy Brown",
+      "Weary Vanguard"
+    ],
+    "73": [
+      "Hazy Renegade",
+      "Pure Innocence",
+      "Warranted Success",
+      "Feisty",
+      "Clown Car",
+      "Timely Arrival"
     ]
   }
 }
