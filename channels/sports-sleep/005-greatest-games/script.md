@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 20 Greatest NFL Games Ever
 
-Draft 1 for Nick's review. About 26,279 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
+Draft 1 for Nick's review. About 26,312 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
 Twenty games in order, from the 1958 Colts-Giants overtime game to the 2022 Bills-Chiefs "13 seconds" game. No Super Bowls (the first video tells those). Each game runs as long as its story needs.
 Same fireplace intro and "Back by the fire" ending as 004. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Every play drawing is written from behind the play, looking down the field toward the far end zone. Names are spelled normally here; respellings for the voice are in pronounce.json.
@@ -14,6 +14,8 @@ Welcome to Sports Stories for Sleep. This is the right place to be for anyone tr
 This video is all about the twenty greatest games in the history of the National Football League. Not the Super Bowls. We've told those stories on another night. These are the other ones. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
 
 We'll go in order, starting in New York City in nineteen fifty-eight, and finishing in Kansas City, not very long ago. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
+
+And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
 
 So get comfortable, and let's settle in.
 

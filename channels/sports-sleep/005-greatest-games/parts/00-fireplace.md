@@ -8,6 +8,8 @@ This video is all about the twenty greatest games in the history of the National
 
 We'll go in order, starting in New York City in nineteen fifty-eight, and finishing in Kansas City, not very long ago. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
 
+And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
+
 So get comfortable, and let's settle in.
 
 [the fire stays on low under the whole video]
