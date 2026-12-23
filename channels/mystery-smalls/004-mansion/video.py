@@ -320,8 +320,8 @@ def ends(a, b, out='/tmp/ends'):
 
 def part(i, n, out):
     R = Renderer(); N = int(END * FPS); f0, f1 = N * i // n, N * (i + 1) // n
-    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '22', '-maxrate', '1250k', '-bufsize', '2500k',
-                          '-preset', 'veryfast', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
+    p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-crf', '21', '-maxrate', os.environ.get('VRATE', '1250k'), '-bufsize', '2500k',
+                          '-preset', os.environ.get('VPRESET', 'veryfast'), '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
     for k in range(f0, f1): p.stdin.write(R.frame(k / FPS).tobytes())
     p.stdin.close(); p.wait()
 

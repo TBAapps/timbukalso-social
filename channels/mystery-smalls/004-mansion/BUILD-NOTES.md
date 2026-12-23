@@ -88,3 +88,7 @@
 - Render: `seq 0 5 | xargs -P 2 -I{} python3 video.py part {} 6 _part{}.mp4`, then `python3 video.py join 6`. About 45 minutes.
 - The narration says the Netflix series arrives "just two weeks from now" (Jan 6): if the video posts after about Dec 30,
   that line needs a re-record of c19.
+- Dec 23: files sent in chat or saved to Nick's computer are capped at 400 MB each. The first render (veryfast, 1250k, 580 MB)
+  was too big, so the upload file is a second render: `VRATE=760k VPRESET=medium` on the same parts command, audio at 128k,
+  387 MB. Compared side by side with the first render: no visible difference. Saved to
+  C:\Users\nickn\Desktop\Twistories\ with the captions file. Use these settings from the start for any video over 45 minutes.

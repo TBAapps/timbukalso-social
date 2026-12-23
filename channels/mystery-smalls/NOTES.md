@@ -1673,3 +1673,4 @@ Now: ALL images. Make them all, review each enlarged, fix everything found, only
 - Built "Twistories 004 The Spreckels Mansion Case v1.mp4": 57:37, 391 shots (drawings, 13 of the sheriff's photographs, Charles), captions and posting sheet (004-mansion/posting.md). Checked on contact sheets before rendering and on frames from the finished file.
 - He has not yet given notes on the narration; the cut uses the recording as it is.
 - Next: his notes on the cut, then thumbnails (his words), then Shorts with both post kits.
+- Dec 23, 11:18 am, Nick: "ok yes please save the full cut to the folder". Saved "Twistories 004 The Spreckels Mansion Case v1.mp4" (one file, 387 MB) and "Twistories 004 captions-en.srt" to his Desktop\Twistories folder (he granted write access). Still waiting on his notes on the cut; thumbnails after that.
