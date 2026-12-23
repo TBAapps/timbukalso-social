@@ -1633,3 +1633,7 @@ Next: a short narration test of the cold open with Bill to check the names (Zaha
 
 ### Dec 22, 10:05 pm: voice test
 One paid test: Bill (eleven-v4, stability 0.35) reading Nick's cold open, 2:11, sent to him as "Twistories 004 cold open voice test.mp3" (kept in /home/claude/v4audio, not in the repo). Asked him to check how Bill says Langlais, and to give the go for the full narration. Names to check in the full read: Zahau, Shacknai, Spreckels, Wecht, Bacal, Nalepa, Loehner.
+
+### Dec 22, 10:02 to 10:05 pm: how to say Langlais
+Nick asked how Langlais is pronounced; I could not confirm it. He then pasted a line (not his own research; source unverified) saying San Diego broadcasts say "luhng-GLAY". Note: the 10News report I read earlier did not name the officer at all. "lang-GLAY" is still the standard reading of the name, so going with it unless he hears otherwise.
+Made a four-way name test with Bill (Langlais / Lang-glay / Lahnglay / Lung-glay) for him to pick the spelling that sounds right.
