@@ -1598,3 +1598,6 @@ Next: he keeps reading; then narration.
 Nick: "Did Rebecca start dating him even while she was married? When did she separate crime Neil?" then "Ok that all is good to add, I just know people will say \"wait, so was she cheating on Neil or were they separated and the divorce took a long time?\""
 Found: married Neil Nalepa in 2002 (met at a Bible college in Austria in her late teens); began dating Jonah about two years before her death by one account, 2008 by another, while still legally married; divorce final February 2011. NO source gives the date they separated. Neil told the Union-Tribune he would not believe she took her own life: "It's out of character."
 In the script (reading note 5): the marriage and the overlap, with a plain sentence that the record does not say when they separated, which answers the viewer's question honestly; "about three years" changed to "two or three years"; Neil's doubt added after Mary's in section 7. How she and Jonah met is left out (sources disagree: at her job, or through friends).
+
+### Dec 22, 6:53 pm
+Nick on the marriage passage: "ok that works." Approved. He is still reading the rest of draft 5; next is his remaining notes, then narration.
