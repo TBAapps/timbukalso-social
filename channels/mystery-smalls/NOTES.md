@@ -1667,3 +1667,9 @@ Now: ALL images. Make them all, review each enlarged, fix everything found, only
 - Done: 29, 52, 96 redrawn; all courtroom drawings rebuilt from one trial master with twelve fixed jurors (rule in 004-mansion/BUILD-NOTES.md). Redos shown to him on three "fixes" sheets; not in the video until he says so.
 - Lesson: any place that appears more than twice gets a populated master first, and scenes are edits of it.
 - Dec 22, 11:25 pm, Nick on the courtroom redos: "Ok close. 90, 102, 103 all have the person talking standing behind the gate in the court not infront of the judge". Redone (lawyer now on the open floor in front of the bench) and shown on fixes sheet 5. Waiting for his OK on the drawings and his notes on the narration.
+
+### Dec 22, 11:47 pm to Dec 23: video 4 first full cut
+- Nick: "Ok these are fine. Go ahead and make the whole video now and then we will work on thumbnails".
+- Built "Twistories 004 The Spreckels Mansion Case v1.mp4": 57:37, 391 shots (drawings, 13 of the sheriff's photographs, Charles), captions and posting sheet (004-mansion/posting.md). Checked on contact sheets before rendering and on frames from the finished file.
+- He has not yet given notes on the narration; the cut uses the recording as it is.
+- Next: his notes on the cut, then thumbnails (his words), then Shorts with both post kits.
