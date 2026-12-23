@@ -1655,3 +1655,9 @@ Nick: "there needs to be a good pause between the warning to start and the start
 Done: 2.5 s pause after the warning (c00 cut at 15.03 s into audio/c00_note.mp3 and audio/c00_story.mp3; the video build must use these two with the pause). Narration sent as two files (28 and 29 min, 64k). The reworded sheriff paragraph is APPROVED ("that change is good").
 RULE: audio for chat review goes in files under about 15 MB.
 Now: ALL images. Make them all, review each enlarged, fix everything found, only then show him. He did not object to the cast approach or the look in the test sheets.
+
+### Dec 22, late: video 4 drawings, full set
+- Nick's instruction (10:21 pm): "do all of the images so I can see them all and make all fixes you identify before showing me the images. I need you to do a careful review of the images to ensure its all natural and good".
+- Done: 140 scene drawings made, each looked at on sheets, about 30 redone or corrected (list in 004-mansion/BUILD-NOTES.md). Sent Nick 18 numbered contact sheets in story order.
+- Waiting on Nick: notes on the drawings (by number) and on the two-part narration.
+- Next: his fixes shown to him first; then timings, shot plan, build.

@@ -42,3 +42,18 @@
   Still to submit: E sister/statement/letter/second autopsy; F other family, lawsuit, three names, trial opens; G experts,
   defence, verdict; H after the verdict, review, judge, settlement; I later years and the ending (scene lists were planned
   in the session; rebuild them from the script sections if this is picked up cold).
+
+## Drawings: full set made and checked (Dec 22, late)
+- 140 scene drawings, accepted copies in art/scenes/*.jpg (2K, jpg q93). Story order is the ORDER list in sheets.py;
+  `python3 sheets.py <folder>` rebuilds the 18 contact sheets Nick was sent. Prompts are in art-prompts.json.
+- Faults found in my own review and fixed before Nick saw anything (first versions in art/rejected/):
+  x_clinic (her profile showed), x_ambulance (covered shape on a stretcher), x_witness (too many lit windows),
+  x_phone_reb (black and white), x_gloves (stains that could read as blood), x_lab_paint (muddled), x_maxroom (looked like
+  the balcony bedroom), x_wecht_xray (skull film, replaced by x_wecht_read), x_three_board (all smiling), x_mary_bench
+  (empty courtroom), x_judge_bench (no colour), x_insurer and x_examiner (looked like the sheriff), x_booktable (Mary as the
+  shopper), x_mary_signing (no colour), x_review_team (photos on the table), and eleven courtroom drawings where the bench
+  was empty or the judge was a man (corrected by an edit pass that changed only the judge; inputs in art/fix/).
+- Checked: Rebecca, Max and Xena only ever from behind; nothing from the scene drawn (balcony always empty, door only
+  wrapped or from its blank side); no readable lettering; x_dinner has four people because the script says "and a friend".
+- Not yet done: Nick's review of the sheets; shot plan against the script (some scenes may still be missing once the
+  timeline is laid out); Charles drawings for the shoutout and the ending.
