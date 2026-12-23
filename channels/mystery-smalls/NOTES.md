@@ -1676,3 +1676,10 @@ Now: ALL images. Make them all, review each enlarged, fix everything found, only
 - Dec 23, 11:18 am, Nick: "ok yes please save the full cut to the folder". Saved "Twistories 004 The Spreckels Mansion Case v1.mp4" (one file, 387 MB) and "Twistories 004 captions-en.srt" to his Desktop\Twistories folder (he granted write access). Still waiting on his notes on the cut; thumbnails after that.
 - Dec 23, 12:38 pm, Nick: "ok what about thumbnail? and post doc? I'll get it scheduled now". Gave him the two finished "SOLVED?" thumbnails (cork, paper) and a copy-ready posting sheet (004-mansion/posting-sheet.txt), in chat and in his Desktop\Twistories folder. Flagged that the narrator's "just two weeks from now" (Netflix, Jan 6) only fits a public date of about Dec 21 to 26. He uploads and schedules himself.
 - After it is scheduled: Shorts from video 4 with both post kits; channel trailer still open.
+
+### Dec 23, 2:15 pm: video 4 is posted; Shorts
+- Nick: "We need a few good shirts to post for this one. It's posted and ready on yt" (shirts = Shorts).
+- Done: 004-mansion/short.py (from 003's). Six Shorts cut straight from the long video's narration and pictures, no new recording, each with a TikTok copy: 1 the door (2:14, his cold open), 2 she saved him (1:01), 3 the voicemail (2:03), 4 the missing hour (1:43), 5 the judge (1:17), 6 two answers (2:06). All checked on contact sheets and on frames from the finished files; about -16 LUFS.
+- Chosen so that none says how she died or uses the word suicide, and none turns on the verdict against Adam Shacknai alone (only "two answers" names him, with both sides).
+- Post kits: 004-mansion/youtube-shorts-post.md and tiktok-post.md, also given to him in chat as copyable text.
+- Possible further Shorts if he wants more (each would need care or a new hook line): the knots ("birds and gorillas"), the lie detector, the verdict, the settlement that wiped the verdict.
