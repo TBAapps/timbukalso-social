@@ -1,6 +1,6 @@
 ## The Sea of Hands
 
-[art t: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
+[art t: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild, overcast December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
 
 Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home, in Oakland, California, on the twenty-first of December, nineteen seventy-four.
 
@@ -40,6 +40,8 @@ That spring, a brand new professional football league had started up, called the
 
 So everybody knew that, after this season, the great Dolphins team would be broken up. If they were going to win three Super Bowls in a row, it had to be now. Before the game, a lot of people said that this playoff game in Oakland, between the two best teams in football, was really the Super Bowl. Whoever won would probably win it all.
 
+And the Raiders had a little extra confidence. Earlier that season, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
+
 [art t: a left-handed quarterback in a black jersey with silver trim and a silver helmet standing calmly in the pocket with the ball cocked behind his ear, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in black blocking defenders in white jerseys with aqua trim]
 
 And the Raiders had a new weapon now.
@@ -54,7 +56,7 @@ He threw to a thin, quiet, nervous receiver named Fred Biletnikoff, who wasn't f
 
 [art t: the inside of a big concrete football stadium in Oakland on a mild December afternoon in 1974, seen from high in the stands, the packed crowd in silver and black waving flags and banners, the green field below, the hills beyond the rim]
 
-More than fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was a California December day, mild compared with the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
+Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was an overcast California December day, about fifty-three degrees, mild compared with the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
 
 The Raiders kicked off to start the game.
 
@@ -92,7 +94,7 @@ But the Dolphins came right back. It took them just four plays. With a little ov
 
 Miami twenty-six, Oakland twenty-one.
 
-[art t: a big concrete stadium in Oakland late on a mild December afternoon, the crowd in silver and black standing nervously, many with their hands clasped, the lowering sun casting long shadows across the green field, seen from the field level looking up into the stands]
+[art t: a big concrete stadium in Oakland late on a mild December afternoon, the crowd in silver and black standing nervously, many with their hands clasped, the gray late-afternoon light over the green field, seen from the field level looking up into the stands]
 
 Two minutes and eight seconds left. The Raiders got the ball back, on their own thirty-two-yard line. Sixty-eight yards from the end zone.
 
@@ -100,7 +102,7 @@ They needed a touchdown. A field goal wouldn't do it. And the Dolphins knew it. 
 
 Kenny Stabler walked into the huddle. And the story goes that he looked around at his teammates, and his big offensive linemen, Gene Upshaw and Art Shell, and he was perfectly calm, as if they were in the middle of a practice.
 
-[art t: a left-handed quarterback in a black jersey throwing a quick pass toward the sideline, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a thin receiver in black cutting out toward the sideline ahead of a defender in white, the late sun throwing long shadows]
+[art t: a left-handed quarterback in a black jersey throwing a quick pass toward the sideline, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a thin receiver in black cutting out toward the sideline ahead of a defender in white, the gray late-afternoon light]
 
 He started throwing. To Biletnikoff, eighteen yards. To Biletnikoff again, twenty yards. Short, quick, careful passes. The Dolphins were playing deep, trying to keep everything in front of them, and Stabler kept finding the empty spaces underneath.
 
@@ -114,9 +116,9 @@ First down, at the Miami eight-yard line. Eight yards from the Super Bowl, or at
 
 [art t: a left-handed quarterback in a black jersey being dragged down from behind by a big defensive end in a white jersey wrapping up his legs, the quarterback falling forward as he flips the ball into the air, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, a crowd of players in the end zone]
 
-The ball was snapped. Stabler dropped back and looked to the end zone for Biletnikoff. But Biletnikoff was covered.
+The ball was snapped. Stabler took a long drop, seven steps back. He looked to his right, to the end zone, for Biletnikoff. But Biletnikoff had two Dolphins on him.
 
-He looked to his left. Nothing. And then he felt someone grab him from behind.
+He looked to his left, for his fullback, Marv Hubbard. Nothing. The Miami pass rush was coming from the right, pushing him forward. And then he felt someone grab him from behind.
 
 It was a big Miami defensive end named Vern Den Herder. He'd come around the edge, and he dove at Stabler's legs and wrapped them up. Stabler stumbled forward. He was going down. If he went down with the ball, the clock would keep running, and with no timeouts left, the Raiders might never get another play off.
 
@@ -132,15 +134,19 @@ And when Stabler's pass came floating down, Davis was surrounded. There were thr
 
 Somehow, in the middle of all those arms, Clarence Davis got his hands on it. And then the Dolphins were pulling at it, and pulling at him, and hitting him. And he just held on, and held on, and wrestled the ball away from all of them, and fell to the ground with it, clutched to his chest, in the end zone.
 
-The official threw his arms up.
+The ball had come down right near the big painted letters in the end zone that spelled out OAKLAND. And the official threw his arms up.
 
-Touchdown. Oakland twenty-eight, Miami twenty-six. Twenty-four seconds left.
+Touchdown.
+
+On the Raiders' radio, their announcer, Bill King, was shouting at the top of his lungs. Touchdown, Raiders!
+
+Old George Blanda came out to kick the extra point. And holding the ball for him, the way he did every week, was Kenny Stabler. Oakland twenty-eight, Miami twenty-six. About twenty-five seconds left.
 
 [art t: a big concrete stadium in Oakland erupting with joy in the late afternoon light, fans in silver and black leaping and hugging and throwing things in the air, seen from the field, players in black jerseys piling on top of each other in the end zone below]
 
 The Oakland Coliseum shook like it had never shaken before.
 
-Miami got the ball back, with just a few seconds left, and the Raiders stopped them. And the game was over.
+Miami got the ball back, with just a few seconds left. Bob Griese threw one more pass, and the Raiders' linebacker, Phil Villapiano, intercepted it. And the game was over.
 
 The Dolphins' run as champions was over. They'd never get to try for that third Super Bowl in a row. That spring, Csonka and Kiick and Warfield packed their bags and left for the new league, and the great Dolphins team was never quite the same.
 
@@ -148,7 +154,13 @@ The Dolphins' run as champions was over. They'd never get to try for that third 
 
 Up in the broadcast booth, Curt Gowdy had been calling big games for decades. He'd seen World Series, and championship games, and Olympics. And when it was over, he said it was the greatest game he had ever seen.
 
-The play became known as the Sea of Hands. And Clarence Davis, the running back with the hands of wood, had made one of the most famous catches in the history of football.
+A sportswriter for the Oakland Tribune, Dave Newhouse, wrote that Davis had caught the ball in a sea of hands. And that's what everyone has called it ever since. The Sea of Hands.
+
+Nobody could quite believe who'd caught it. The Raiders' big guard, Gene Upshaw, laughed afterward that Stabler had thrown it to the guy with the worst hands on the team. One of the Dolphins said that it was probably the only catch Clarence Davis ever made in his career. Phil Villapiano, his own teammate, joked that Davis couldn't catch a cold.
+
+Clarence Davis just smiled. He said it was the grace of God, and a little luck. And he said he'd simply outwrestled the other guys for it.
+
+Fred Biletnikoff, the man who'd been double-covered, said that in a game like that, somebody was always going to show up and make the one big play. That day, it was Clarence Davis.
 
 Afterward, Stabler was asked about the pass, and about throwing the ball up for grabs into a crowd like that while he was falling down. And he shrugged, the way he always did, and said something like this. Anybody can catch the easy one. You've got to make the hard catch.
 
@@ -170,6 +182,6 @@ Clarence Davis was right in the middle of that, too. A quiet man, with supposedl
 
 [art t: a big concrete stadium in Oakland at dusk after a game, the stands emptying, the last light glowing orange over the hills of the East Bay, a few fans in silver and black lingering at the railing, looking down at the empty green field]
 
-That evening in Oakland, the sun went down over the bay, and the fans in silver and black drove home happy. John Madden had finally beaten the Dolphins. And Ken Stabler had done it the way he'd do so many times over the years, at the last possible second, in some strange, impossible way.
+That evening in Oakland, the gray day faded into night over the bay, and the fans in silver and black drove home happy. John Madden had finally beaten the Dolphins. And Ken Stabler had done it the way he'd do so many times over the years, at the last possible second, in some strange, impossible way.
 
 He'll come back into our story again, a little later tonight. With an even stranger play.
