@@ -314,7 +314,7 @@ One of the people watching on television, the story goes, was a young man from T
 
 Weeb Ewbank, the round little coach of the Colts, would go on to coach those New York Jets. And ten years later, in the third Super Bowl ever played, his Jets would beat, of all teams, the Baltimore Colts.
 
-Vince Lombardi went to Green Bay, and Tom Landry went to Dallas. And, as we'll see in a little while, they'd meet again, on the coldest day anybody could remember.
+Vince Lombardi went to Green Bay, and Tom Landry went to Dallas. And nine years later, they'd meet again, on the coldest day anybody could remember.
 
 Bert Bell, the commissioner, didn't live to see much of it. He died less than a year later, of a heart attack, in the stands at a football game, watching the sport he'd helped to build.
 
@@ -328,4 +328,4 @@ But in Baltimore, they didn't think about any of that. In Baltimore, it was simp
 
 That night, in the row houses of Baltimore, with their white marble steps, people stayed up late, talking about Johnny Unitas, and Raymond Berry, and the Horse running through that hole in the dusk.
 
-Football had become a television sport. And all the rest of the games we'll talk about tonight happened in the world that one December afternoon in the Bronx helped to make.
+Football had become a television sport. And every one of the other great games in these stories happened in the world that one December afternoon in the Bronx helped to make.

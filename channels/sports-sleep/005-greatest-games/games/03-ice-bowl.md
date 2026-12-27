@@ -2,7 +2,7 @@
 
 [art t03a: a small Wisconsin town at dawn on a bitterly cold New Year's Eve morning in 1967, modest wooden houses with smoke rising straight up from their chimneys, snowbanks along the streets, frost on every window, an old football stadium sitting low and quiet at the edge of town, a pale pink sky]
 
-Nine years after that afternoon in Yankee Stadium, the two young assistant coaches from the Giants' sideline were the two most famous coaches in football. And on the last day of nineteen sixty-seven, they met again, for the championship of the National Football League.
+Nine years after that afternoon in Yankee Stadium, the two young assistant coaches from the Giants' sideline that day, Vince Lombardi and Tom Landry, were the two most famous coaches in football. And on the last day of nineteen sixty-seven, they met again, for the championship of the National Football League.
 
 Vince Lombardi was coaching the Green Bay Packers. Tom Landry was coaching the Dallas Cowboys. And the game was in Green Bay, Wisconsin, on the thirty-first of December, New Year's Eve.
 
@@ -228,7 +228,7 @@ In the other locker room, it was quiet. The Cowboys had come so close again. Two
 
 Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he'd expected Starr to roll out, and either run or throw, depending on what he saw. He called the sneak a dumb call. And then he added, with a little smile, that now it was a great play.
 
-But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. Remember that. We'll come back to it later tonight.
+But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. That's how Monday Night Football found one of its most famous voices.
 
 [art t03u: a big stadium in Miami on a warm sunny January afternoon in 1968, palm trees outside, fans in short sleeves and sunglasses, a football field in bright green with players in dark green and gold and players in white and silver lined up, seen from high in the stands]
 
