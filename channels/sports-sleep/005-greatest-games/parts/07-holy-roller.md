@@ -4,7 +4,7 @@
 
 We said that Kenny Stabler would come back into our story. Here he is again, four years later, on a warm September afternoon in nineteen seventy-eight, in San Diego, California.
 
-This one wasn't a playoff game. It was only the second week of the season, on a hot, humid Sunday. For most of the afternoon, it was just an ordinary football game. But the very last play of it was one of the strangest plays in the history of the sport. So strange, in fact, that the NFL had to change its rules because of it.
+This one wasn't a playoff game. It was only the second week of the season, on a warm, sunny Sunday, in the seventies, in front of a sellout crowd of about fifty-two thousand. For most of the afternoon, it was just an ordinary football game. But the very last play of it was one of the strangest plays in the history of the sport. So strange, in fact, that the NFL had to change its rules because of it.
 
 [art t: a crowded locker room after a championship game in January 1977, players in black jerseys with silver trim laughing and spraying each other, a big, rumpled coach being lifted onto his players' shoulders, a gleaming silver trophy held up in the middle of it all]
 
@@ -22,7 +22,7 @@ Remember that. It's going to matter.
 
 [art t: a stocky, gray-templed veteran running back in a black jersey with silver trim lowering his shoulder into a pile of defenders at the goal line, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, linemen straining all around him]
 
-And then there was Pete Banaszak. Banaszak was a running back from a little town in northern Wisconsin. He'd been with the Raiders for a long, long time, since nineteen sixty-six. He wasn't fast, and he wasn't a star. But whenever the Raiders needed one yard, at the goal line, or on fourth down, they'd give the ball to Pete Banaszak, and he'd put his head down and get it. In that Super Bowl the Raiders won, he'd scored two touchdowns.
+And then there was Pete Banaszak. Banaszak was a running back from a little town in northern Wisconsin. He'd been with the Raiders for a long, long time, since nineteen sixty-six. He wasn't fast, and he wasn't a star. But whenever the Raiders needed one yard, at the goal line, or on fourth down, they'd give the ball to Pete Banaszak, and he'd put his head down and get it. In that Super Bowl the Raiders won, he'd scored two touchdowns. He and Kenny Stabler were roommates on the road. And Banaszak liked to tell a story about John Madden. On Sundays, Madden would take five or six of his players to church with him before games. He must have had a reason, Banaszak said.
 
 So when the nineteen seventy-eight season began, the Raiders were still one of the best teams in football. Stabler was still the Snake. Casper was still the Ghost. Banaszak was still there. And the Raiders were still the Raiders. A rough, tough, colorful bunch that a lot of other teams didn't want. Just win, baby.
 
@@ -30,9 +30,9 @@ So when the nineteen seventy-eight season began, the Raiders were still one of t
 
 Their opponents that day were the San Diego Chargers.
 
-The Chargers were rivals of the Raiders, in the same division. They'd been trying to beat Oakland for years, and they almost never did. But they had a young team on the rise, and a young quarterback with a strong arm named Dan Fouts. And on that hot September afternoon, in the sunshine and the haze, with the palm trees drooping outside the stadium, the Chargers played the Raiders tough.
+The Chargers were rivals of the Raiders, in the same division. They'd been trying to beat Oakland for years, and they almost never did. Their quarterback said later that they just didn't beat the Raiders very often, and this was their chance. But they had a young team on the rise, and a young quarterback with a strong arm named Dan Fouts. And on that hot September afternoon, in the sunshine and the haze, with the palm trees drooping outside the stadium, the Chargers played the Raiders tough.
 
-By the second quarter, the Chargers were ahead, thirteen to seven. They added a touchdown in the fourth quarter. The Raiders scored a touchdown of their own, late. And with just ten seconds left in the game, the Chargers were still ahead, twenty to fourteen.
+Dave Casper had a big day, five catches for a hundred yards and a touchdown. But by halftime, the Chargers were ahead, thirteen to seven. They added a touchdown in the fourth quarter. The Raiders scored a touchdown of their own, late. And with just ten seconds left in the game, the Chargers were still ahead, twenty to fourteen.
 
 But the Raiders had the ball. On the Chargers' fourteen-yard line.
 
@@ -40,7 +40,7 @@ They needed a touchdown. Fourteen yards. And there was time for one more play, m
 
 [art t: a quarterback in a white jersey with silver and black trim dropping back to pass on a hazy, warm afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a linebacker in a light blue jersey breaking through the line toward him, the stadium full and bright]
 
-Stabler took the snap, and dropped back to pass. He looked for someone to throw to. And a Chargers linebacker named Woodrow Lowe came charging in and grabbed him, at about the twenty-four-yard line.
+Stabler took the snap, and dropped back to pass. He looked for someone to throw to. And a Chargers linebacker named Woodrow Lowe came charging in and grabbed him, clamping his arms around him, at about the twenty-four-yard line. Lowe said later that, for one second, he thought he was the hero of the game.
 
 Stabler was going down. If he went down with the ball, the clock would run out, and the game would be over. The Raiders would lose.
 
@@ -76,6 +76,10 @@ The time on the clock had run out. Raiders twenty, Chargers twenty. And the Raid
 
 Raiders twenty-one, Chargers twenty.
 
+Out on the field, John Madden, big John Madden, was standing out there in the middle of it all, waiting to see if the officials would really let it count. On the Raiders' radio, their announcer, Bill King, was beside himself. He called it the most zany, unbelievable, absolutely impossible dream of a play. And he said Madden ought to get his big behind off the field before the officials changed their minds.
+
+And on the sideline, the Chargers' famous mascot, a man in a big chicken costume known as the San Diego Chicken, clutched his chest and fell over backward, as if he were having a heart attack.
+
 [art t: a crowd of players in light blue jerseys standing around a referee on a sunny field, waving their arms and pointing, while players in white with silver and black trim walk happily toward their sideline, a referee in stripes calmly holding up his hand]
 
 The Chargers' players were furious. They surrounded the officials, pointing at the end zone, shouting. Their fans couldn't believe it either. The whole stadium was booing, in the hot afternoon sun.
@@ -90,7 +94,7 @@ The Raiders started calling the play the Holy Roller. The Chargers and their fan
 
 And here's the thing. They were right.
 
-For many years afterward, Kenny Stabler always said it was a fumble. That the ball had just slipped out of his hand, as Woodrow Lowe was dragging him down. But many years later, in two thousand eight, in an interview with NFL Films, he was asked whether he could convince anyone that he hadn't flipped it forward on purpose. And Stabler smiled that sly smile of his. And he said, no, he couldn't convince you of that. Because he did.
+For many years afterward, Kenny Stabler always said it was a fumble. That the ball had just slipped out of his hand, as Woodrow Lowe was dragging him down. But many years later, in two thousand eight, in an interview with NFL Films, he was asked whether he could convince anyone that he hadn't flipped it forward on purpose. And Stabler smiled that sly smile of his. And he said, no, he couldn't convince you of that. Because he did. And besides, he said, what else was he going to do with it?
 
 Pete Banaszak admitted he'd shoveled it forward on purpose too. And Dave Casper said he'd known exactly what he was doing. If he'd fallen on it at the one-yard line or the two, he said, the game would have been over. So he kicked it along.
 
