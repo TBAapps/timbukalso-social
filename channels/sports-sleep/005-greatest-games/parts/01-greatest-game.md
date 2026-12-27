@@ -28,7 +28,7 @@ Unitas had a story of his own. He'd grown up in Pittsburgh, and played college f
 
 So Johnny Unitas went home, and took a job on a construction crew, and played quarterback on the weekends for a semi-pro team in Pittsburgh, on rough, rocky fields, for about six dollars a game. The story goes that the Colts found out about him from a letter, and then signed him after a phone call that cost them about eighty-five cents. Three years later, he was the best quarterback in the world.
 
-His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. At night, he studied film at home. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be.
+His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be. Then Berry went home and studied film, long into the night.
 
 That practice was about to pay off.
 

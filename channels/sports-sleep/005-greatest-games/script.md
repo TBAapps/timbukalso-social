@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 20 Greatest NFL Games Ever
 
-Draft 1 for Nick's review. About 26,379 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
+Draft 1 for Nick's review. About 26,383 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
 Twenty games in order, from the 1958 Colts-Giants overtime game to the 2022 Bills-Chiefs "13 seconds" game. No Super Bowls (the first video tells those). Each game runs as long as its story needs.
 Same fireplace intro and "Back by the fire" ending as 004. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Every play drawing is written from behind the play, looking down the field toward the far end zone. Names are spelled normally here; respellings for the voice are in pronounce.json.
@@ -51,7 +51,7 @@ Unitas had a story of his own. He'd grown up in Pittsburgh, and played college f
 
 So Johnny Unitas went home, and took a job on a construction crew, and played quarterback on the weekends for a semi-pro team in Pittsburgh, on rough, rocky fields, for about six dollars a game. The story goes that the Colts found out about him from a letter, and then signed him after a phone call that cost them about eighty-five cents. Three years later, he was the best quarterback in the world.
 
-His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. At night, he studied film at home. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be.
+His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be. Then Berry went home and studied film, long into the night.
 
 That practice was about to pay off.
 
