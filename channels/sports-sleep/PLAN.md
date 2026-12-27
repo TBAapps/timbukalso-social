@@ -62,3 +62,4 @@ Results after launch: Super Bowl video 93 views (26 the night before), every-tea
 - Nick on draft 1: too summary-like; wants A+++ storytelling, informative and interesting, length no object. Full rewrite
   under way, game by game, with fresh research for each.
 - 005 splits into two videos: Part 1 = games 1-10 (1958-1982), Part 2 = games 11-20 (1987-2022).
+- Dec 27: games 6-10 got the deeper research pass, and games 11-20 were researched and rewritten the same way (several sources per game, every added detail checked). Part 2 files moved to 005-greatest-games/parts2/. build_script.py now builds script-part1.md (intro, games 1-10, Part 1 close pointing ahead to Part 2) and script-part2.md (Part 2 intro pointing back to Part 1 and to the Super Bowl video, games 11-20, close). Art cues renumber per part; past 26 cues in a game they run on as za, zb. Part 1 is about 4h25m, Part 2 about 2h36m at 004 pace.

@@ -1,6 +1,6 @@
 ## The Ice Bowl
 
-[art t: a small Wisconsin town at dawn on a bitterly cold New Year's Eve morning in 1967, modest wooden houses with smoke rising straight up from their chimneys, snowbanks along the streets, frost on every window, an old football stadium sitting low and quiet at the edge of town, a pale pink sky]
+[art t02a: a small Wisconsin town at dawn on a bitterly cold New Year's Eve morning in 1967, modest wooden houses with smoke rising straight up from their chimneys, snowbanks along the streets, frost on every window, an old football stadium sitting low and quiet at the edge of town, a pale pink sky]
 
 Nine years after that afternoon in Yankee Stadium, the two young assistant coaches from the Giants' sideline were the two most famous coaches in football. And on the last day of nineteen sixty-seven, they met again, for the championship of the National Football League.
 
@@ -10,7 +10,7 @@ Green Bay is a small city on the shore of a bay off Lake Michigan, a place of pa
 
 The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, a few years later it was named after him. Lambeau Field.
 
-[art t: a tired old football team in dark green and gold practicing on a muddy field in the late 1950s, a few dozen players running drills under a gray sky, seen from a distance, empty wooden bleachers along one side, bare trees and small houses beyond]
+[art t02b: a tired old football team in dark green and gold practicing on a muddy field in the late 1950s, a few dozen players running drills under a gray sky, seen from a distance, empty wooden bleachers along one side, bare trees and small houses beyond]
 
 When Vince Lombardi arrived in Green Bay, in nineteen fifty-nine, the Packers were the worst team in football. The year before he came, they'd won one game. One. They'd lost ten. The players were used to losing, and the town was used to it too.
 
@@ -20,7 +20,7 @@ He took a backup quarterback named Bart Starr, who'd been picked in the seventee
 
 By nineteen sixty-seven, the Packers had won the NFL championship four times in six years. They'd won the very first Super Bowl, the January before. They'd won the championship in nineteen sixty-five, and again in sixty-six. If they won this game, it would be three in a row. Nobody had done that since the league started playing championship games.
 
-[art t: a Dallas football practice field in bright sunshine in 1967, players in white jerseys with blue trim running drills, a tall, lean coach in a narrow-brimmed hat watching from the side with his arms folded, seen from behind, flat Texas land and a big sky beyond]
+[art t02c: a Dallas football practice field in bright sunshine in 1967, players in white jerseys with blue trim running drills, a tall, lean coach in a narrow-brimmed hat watching from the side with his arms folded, seen from behind, flat Texas land and a big sky beyond]
 
 The Dallas Cowboys were the opposite of the Packers in almost every way.
 
@@ -32,7 +32,7 @@ Because the Cowboys had been here before. The year before, they'd played the Pac
 
 All year long, the Cowboys had been thinking about that. People had started calling them Next Year's Champions, because they were always so close. They wanted another chance. And they got it. Only this time, they'd have to come to Green Bay.
 
-[art t: the inside of a small 1960s Wisconsin kitchen before sunrise, frost thick on the window over the sink, a man in a flannel shirt looking out at a thermometer nailed to the window frame outside, a percolator coffee pot on the stove, snow-covered yard beyond]
+[art t02d: the inside of a small 1960s Wisconsin kitchen before sunrise, frost thick on the window over the sink, a man in a flannel shirt looking out at a thermometer nailed to the window frame outside, a percolator coffee pot on the stove, snow-covered yard beyond]
 
 The day before the game, the weather in Green Bay was cold, but nothing unusual for Wisconsin in winter.
 
@@ -50,7 +50,7 @@ All over Green Bay, people walked to their kitchen windows, and looked at the th
 
 But they didn't call it off. The league had never called off a championship game, and it wasn't going to start now.
 
-[art t: an old football stadium in Green Bay on a brutally cold sunny afternoon in 1967, the low wooden and concrete stands packed with fans bundled in heavy parkas, snowmobile suits, hunting caps with ear flaps, scarves over their faces and blankets over their laps, clouds of breath rising over the crowd, a hard pale blue sky]
+[art t02e: an old football stadium in Green Bay on a brutally cold sunny afternoon in 1967, the low wooden and concrete stands packed with fans bundled in heavy parkas, snowmobile suits, hunting caps with ear flaps, scarves over their faces and blankets over their laps, clouds of breath rising over the crowd, a hard pale blue sky]
 
 By the time the game began, a little after one in the afternoon, it was still thirteen below. And the wind was blowing across the field. With the wind, it felt like forty or fifty degrees below zero.
 
@@ -60,7 +60,7 @@ And still, the people came. More than fifty thousand of them. They came in snowm
 
 Their breath rose up out of the stands in a great, slow cloud, and hung over the stadium like fog.
 
-[art t: a football field in the bitter cold, groundskeepers in heavy parkas rolling up a long canvas tarp, steam rising faintly from the bare grass underneath it, frost already forming at the edges, the empty stands and a pale sun low in the sky]
+[art t02f: a football field in the bitter cold, groundskeepers in heavy parkas rolling up a long canvas tarp, steam rising faintly from the bare grass underneath it, frost already forming at the edges, the empty stands and a pale sun low in the sky]
 
 Vince Lombardi thought he had a secret weapon. That fall, the Packers had installed something brand new under the field at Lambeau. A web of electric heating cables, buried under the grass, like a giant electric blanket, to keep the ground from freezing. It had cost a great deal of money.
 
@@ -70,7 +70,7 @@ The grounds crew had covered the field with a tarp overnight. When they pulled t
 
 Some of the Cowboys always suspected that Lombardi had turned the heating off on purpose, to make the field as hard as possible for the team from Texas. Nobody ever proved it. In Green Bay, people just called the heating system Lombardi's Folly.
 
-[art t: a cramped old wooden press box high above a frozen football stadium in 1967, sportswriters and broadcasters in heavy overcoats and hats sitting at long counters with typewriters and microphones, frost on the inside of the big windows, the bright frozen field far below]
+[art t02g: a cramped old wooden press box high above a frozen football stadium in 1967, sportswriters and broadcasters in heavy overcoats and hats sitting at long counters with typewriters and microphones, frost on the inside of the big windows, the bright frozen field far below]
 
 The cold got into everything.
 
@@ -82,7 +82,7 @@ A college marching band from La Crosse had come to play at halftime. Their instr
 
 Up in the broadcast booth, which was open to the air, the man doing the commentary for CBS television was Frank Gifford, the old Giants running back from that game in Yankee Stadium. He'd set a cup of hot coffee down in front of him, with a little something extra in it to help keep him warm. A few minutes later, it had frozen solid. And Gifford said, on the air, that he was going to take a bite of his coffee.
 
-[art t: football players warming up on a frozen field before a game in 1967, players in dark green jerseys wearing gloves and players in white jerseys with blue trim with bare hands, steam rising from their breath, seen from a distance across the field, the packed bundled crowd behind them]
+[art t02h: football players warming up on a frozen field before a game in 1967, players in dark green jerseys wearing gloves and players in white jerseys with blue trim with bare hands, steam rising from their breath, seen from a distance across the field, the packed bundled crowd behind them]
 
 On the Dallas sideline, there was a problem with the gloves.
 
@@ -90,7 +90,7 @@ The Cowboys' defensive line coach, a tough old former player named Ernie Stautne
 
 Bob Hayes, the World's Fastest Human, had grown up in Florida. He'd hardly ever seen snow. And he was so cold that, whenever the play wasn't a pass to him, he jammed his hands down the front of his pants to keep them warm. The Packers noticed right away. If Hayes had his hands in his pants, the play was a run, and he wasn't going to catch anything. If his hands were out, it was a pass. He was telling them the play before every snap.
 
-[art t: a quarterback in a dark green jersey and gold helmet dropping back to pass on a frozen field in the bitter cold, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in green blocking defenders in white, a receiver in green running down the far side, clouds of breath over the line]
+[art t02i: a quarterback in a dark green jersey and gold helmet dropping back to pass on a frozen field in the bitter cold, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in green blocking defenders in white, a receiver in green running down the far side, clouds of breath over the line]
 
 The game started. And for a while, it looked like the Packers would run away with it.
 
@@ -104,7 +104,7 @@ In the second quarter, Starr dropped back to pass, and the Dallas linemen came c
 
 A little later, the Packers' safety, Willie Wood, waited to catch a Dallas punt. The ball came down, and it bounced right off his frozen hands. The Cowboys recovered, and kicked a field goal. At halftime, it was fourteen to ten. The Packers' big lead was almost gone.
 
-[art t: a punt bouncing off the hands of a player in a dark green jersey on a frozen football field, players in white jerseys with blue trim racing in to recover it, the field glazed and shiny with ice in patches, the bundled crowd in the stands behind]
+[art t02j: a punt bouncing off the hands of a player in a dark green jersey on a frozen football field, players in white jerseys with blue trim racing in to recover it, the field glazed and shiny with ice in patches, the bundled crowd in the stands behind]
 
 At halftime, in the locker rooms, the players thawed out their hands and feet as best they could. Some of the Packers had frostbite on their fingers and toes. Bart Starr's fingers were frostbitten. The Packers' great middle linebacker, Ray Nitschke, a bald, fierce, gap-toothed man who was gentle as a kitten off the field, had frostbite on his feet so bad that his toenails fell off afterward. On the Dallas side, George Andrie and Willie Townes and others had frostbite too. Willie Townes's hands would hurt him for the rest of his life.
 
@@ -112,7 +112,7 @@ The third quarter was a long, slow, freezing struggle. Neither team could move t
 
 On the sidelines, the players huddled around little heaters and stamped their feet, wrapped up in long, hooded capes. In the stands, people were passing around thermoses and flasks and pulling their blankets tighter. The sun was getting lower. The shadow of the stadium was creeping across the field.
 
-[art t: football players on a frozen sideline in 1967 seen from behind, huddled together in long heavy hooded capes, some crouched around a small glowing sideline heater, clouds of breath rising, the frozen white field beyond them and the packed stands on the far side]
+[art t02k: football players on a frozen sideline in 1967 seen from behind, huddled together in long heavy hooded capes, some crouched around a small glowing sideline heater, clouds of breath rising, the frozen white field beyond them and the packed stands on the far side]
 
 Then, on the very first play of the fourth quarter, the Cowboys pulled a surprise. Their halfback, Dan Reeves, had come to the huddle with an idea, and their quarterback, Don Meredith, liked it.
 
@@ -120,7 +120,7 @@ Reeves took a pitch and started running to his left, like it was an ordinary swe
 
 Dallas seventeen, Green Bay fourteen.
 
-[art t: a long halfback option pass in the bitter cold seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the frozen picture, a halfback in white with blue trim throwing the ball deep, a lone receiver in white racing ahead of defenders in dark green, the stands packed with bundled fans]
+[art t02l: a long halfback option pass in the bitter cold seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the frozen picture, a halfback in white with blue trim throwing the ball deep, a lone receiver in white racing ahead of defenders in dark green, the stands packed with bundled fans]
 
 The stadium went quiet. The Cowboys, the team from the warm Texas sunshine, were leading in the frozen north. And with every minute that went by, the field got harder, and colder, and slicker.
 
@@ -132,7 +132,7 @@ Sixty-eight yards to go. On a sheet of ice. In the coldest weather anyone had ev
 
 In the huddle, Bart Starr looked around at them. He was calm, the way he always was. And the Packers went to work.
 
-[art t: a football huddle on a frozen field late in the afternoon, eleven players in dark green jerseys and gold helmets standing close together with their arms around each other, steam rising from them in the cold, seen from a distance, the low winter sun casting long shadows across the ice]
+[art t02m: a football huddle on a frozen field late in the afternoon, eleven players in dark green jerseys and gold helmets standing close together with their arms around each other, steam rising from them in the cold, seen from a distance, the low winter sun casting long shadows across the ice]
 
 Starr didn't try anything fancy. His running back, Donny Anderson, had noticed something during the game. The Cowboys' linebackers kept dropping way back, to help cover the Packers' receivers. That left the short spaces near the line of scrimmage open. So Starr threw little passes, out to his running backs, just a few yards from the line.
 
@@ -152,7 +152,7 @@ Then a mistake. The Packers tried a trick play of their own, with Anderson runni
 
 Now they needed nineteen yards for a first down.
 
-[art t: a running back in a dark green jersey catching a short pass near the line of scrimmage on a frozen field, seen from behind the quarterback looking down the field toward the far end zone and its goal posts, the white yard lines running across the icy picture, linebackers in white dropping back in coverage far downfield, the late afternoon light low and gold]
+[art t02n: a running back in a dark green jersey catching a short pass near the line of scrimmage on a frozen field, seen from behind the quarterback looking down the field toward the far end zone and its goal posts, the white yard lines running across the icy picture, linebackers in white dropping back in coverage far downfield, the late afternoon light low and gold]
 
 Starr went right back to Anderson. A short pass, twelve yards. Then another one, nine yards. A first down, at the Dallas thirty.
 
@@ -168,7 +168,7 @@ Which left a hole, right where Bob Lilly had been.
 
 Chuck Mercein took the handoff, and ran straight up the middle, through the empty space, all the way down to the three-yard line. Mercein said afterward that, if the ground hadn't been ice, he might have scored. Years later, Bart Starr called that play, the sucker play to Mercein, the best play he ever called.
 
-[art t: a fullback in a dark green jersey and gold helmet running through a gap in the middle of the line on a frozen field, seen from behind the play looking toward the far end zone and its goal posts, the yard lines running across the icy picture, a huge defender in white drawn away to the side following a pulling lineman, the dark crowd in the stands rising]
+[art t02o: a fullback in a dark green jersey and gold helmet running through a gap in the middle of the line on a frozen field, seen from behind the play looking toward the far end zone and its goal posts, the yard lines running across the icy picture, a huge defender in white drawn away to the side following a pulling lineman, the dark crowd in the stands rising]
 
 Down to the three. Less than a minute left.
 
@@ -182,7 +182,7 @@ Sixteen seconds left. It was third down, less than a yard from the goal line. Th
 
 They called it. And Bart Starr jogged over to the sideline to talk to Vince Lombardi.
 
-[art t: a coach in a long dark overcoat and a fur hat standing on a frozen sideline in 1967, talking with his quarterback in a dark green jersey, both seen from behind, their breath steaming together in the cold air, players and the packed stands blurred in the background]
+[art t02p: a coach in a long dark overcoat and a fur hat standing on a frozen sideline in 1967, talking with his quarterback in a dark green jersey, both seen from behind, their breath steaming together in the cold air, players and the packed stands blurred in the background]
 
 Here's what everybody in the stadium was thinking. If the Packers ran the ball again, and didn't make it, the clock would keep running. With no timeouts left, they'd never get another play off in time. The game would be over, and they'd lose. The safe thing was to throw a pass. If a pass fell incomplete, the clock would stop, and then they could kick a field goal, tie the game, and go to overtime.
 
@@ -194,7 +194,7 @@ Win it or lose it, right now. And get out of the cold.
 
 A few seconds later, one of the Packers' assistant coaches asked Lombardi what play they were running. And Lombardi said, Damned if I know.
 
-[art t: a quarterback sneak at the goal line seen from behind the offense, looking toward the end zone and goal posts, the white yard lines running across the frozen picture, the quarterback in a dark green jersey diving forward behind his center and guard as they drive a big defender in white backward, the end zone just ahead, the stands packed and the sky turning gold]
+[art t02q: a quarterback sneak at the goal line seen from behind the offense, looking toward the end zone and goal posts, the white yard lines running across the frozen picture, the quarterback in a dark green jersey diving forward behind his center and guard as they drive a big defender in white backward, the end zone just ahead, the stands packed and the sky turning gold]
 
 Starr went back to the huddle, and he called a play called Thirty-one Wedge. It was supposed to be a handoff to the fullback, Chuck Mercein. But Starr didn't tell anybody he was going to keep the ball himself. Not even Mercein.
 
@@ -208,7 +208,7 @@ And it was a touchdown. Green Bay twenty, Dallas seventeen. Thirteen seconds lef
 
 Years later, Starr tried to describe what that last play felt like, down in the middle of that pile of big men, in the bitter cold. He said all he could hear was breathing. And all he could see was steam.
 
-[art t: a frozen football stadium erupting at dusk in 1967, thousands of fans in parkas and hunting caps on their feet with their arms raised, scarves and blankets flying, clouds of breath and steam rising up over the crowd into the golden winter light]
+[art t02r: a frozen football stadium erupting at dusk in 1967, thousands of fans in parkas and hunting caps on their feet with their arms raised, scarves and blankets flying, clouds of breath and steam rising up over the crowd into the golden winter light]
 
 The frozen crowd went wild. They jumped up and down in their snowmobile suits and threw their blankets in the air.
 
@@ -216,13 +216,13 @@ Dallas had time for two desperate passes. Both fell incomplete. And the game was
 
 The Green Bay Packers had won their third championship in a row.
 
-[art t: a crowded old wooden locker room after a championship game in 1967, steam rising from the showers, players in dark green and gold sitting on benches with their heads bowed, some crying, others hugging, a coach in a long overcoat standing in the middle of them, seen from the doorway]
+[art t02s: a crowded old wooden locker room after a championship game in 1967, steam rising from the showers, players in dark green and gold sitting on benches with their heads bowed, some crying, others hugging, a coach in a long overcoat standing in the middle of them, seen from the doorway]
 
 In the Packers' locker room afterward, a lot of the players cried. These were tough, hard men, and they cried. Jerry Kramer stood in front of the television cameras and talked about Vince Lombardi, the man who'd yelled at him and pushed him and driven him for nine years. And Kramer said that a lot of people said things about Lombardi, but that the players understood him. And then he said, This is one beautiful man.
 
 Jerry Kramer had been keeping a diary all season long, for a book. He'd been writing down everything that happened, every practice and every game, all year. And now the book had an ending better than anyone could have written. It came out the next year, called Instant Replay, and it became a best seller. And the picture of Kramer and Bowman driving Jethro Pugh backward, with Bart Starr diving in behind them, became one of the most famous pictures in football.
 
-[art t: a team plane on a frozen airport runway at dusk, its windows lit, football players in long overcoats with their collars turned up walking slowly toward it across the icy tarmac, their breath steaming, the sky deep blue and orange]
+[art t02t: a team plane on a frozen airport runway at dusk, its windows lit, football players in long overcoats with their collars turned up walking slowly toward it across the icy tarmac, their breath steaming, the sky deep blue and orange]
 
 In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on. About the only joke anybody made came from George Andrie, who said that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
 
@@ -230,7 +230,7 @@ Tom Landry, as always, kept his feelings mostly to himself. Years later, he said
 
 But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. Remember that. We'll come back to it later tonight.
 
-[art t: a big stadium in Miami on a warm sunny January afternoon in 1968, palm trees outside, fans in short sleeves and sunglasses, a football field in bright green with players in dark green and gold and players in white and silver lined up, seen from high in the stands]
+[art t02u: a big stadium in Miami on a warm sunny January afternoon in 1968, palm trees outside, fans in short sleeves and sunglasses, a football field in bright green with players in dark green and gold and players in white and silver lined up, seen from high in the stands]
 
 Two weeks later, the Packers flew down to Miami, where it was warm and sunny, and won the second Super Bowl, against the Oakland Raiders.
 
@@ -238,7 +238,7 @@ And then, a few weeks after that, Vince Lombardi announced that he was stepping 
 
 He coached one more season, a couple of years later, in Washington. And then he got sick, and in the fall of nineteen seventy, he died. He was only fifty-seven years old. The next Super Bowl, the trophy they handed to the winners had a new name. The Vince Lombardi Trophy. It still does. Every year, the team that wins the Super Bowl lifts up Vince Lombardi's trophy.
 
-[art t: an old football stadium in a small Wisconsin town late on a winter night, the field white with frost and empty, the stands dark, a single light glowing in a building beside the stadium, small houses with lit windows and smoking chimneys all around, stars bright in a clear freezing sky]
+[art t02v: an old football stadium in a small Wisconsin town late on a winter night, the field white with frost and empty, the stands dark, a single light glowing in a building beside the stadium, small houses with lit windows and smoking chimneys all around, stars bright in a clear freezing sky]
 
 People started calling that game the Ice Bowl. And over the years, an awful lot more people have said they were there that day than could ever have fit in the stadium.
 

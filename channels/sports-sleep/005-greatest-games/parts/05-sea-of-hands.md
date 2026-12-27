@@ -1,6 +1,6 @@
 ## The Sea of Hands
 
-[art t: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild, overcast December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
+[art t05a: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild, overcast December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
 
 Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home, in Oakland, California, on the twenty-first of December, nineteen seventy-four.
 
@@ -8,13 +8,13 @@ Oakland sits across the bay from San Francisco. In those days, people from San F
 
 And the Raiders were different from every other team in football.
 
-[art t: a man with slicked-back hair in a white jacket and dark sunglasses standing alone on a football sideline in the 1970s, seen from behind and to the side, his arms folded, watching his team in silver and black practice on a sunny field, the Oakland hills beyond]
+[art t05b: a man with slicked-back hair in a white jacket and dark sunglasses standing alone on a football sideline in the 1970s, seen from behind and to the side, his arms folded, watching his team in silver and black practice on a sunny field, the Oakland hills beyond]
 
 They were run by a man named Al Davis. Davis was from Brooklyn, and he wore white and black, and he slicked his hair back, and he talked fast and thought faster. He was smart and stubborn and secretive, and he believed in one thing more than anything else. Winning. He liked to say it in three words. Just win, baby.
 
 Davis didn't care if his players were polite, or if they'd gotten into trouble somewhere else, or if other teams had thrown them away. If they could play, he wanted them. And so the Raiders became a home for rough, tough, colorful players that nobody else knew what to do with. They wore silver and black. They hit hard. Their fans were loud and rowdy and fiercely loyal. People called them the bad boys of football. And the Raiders kind of liked that.
 
-[art t: a big, rumpled football coach in a short-sleeved shirt pacing a sideline with his arms out, his mouth open in the middle of a shout, seen from behind and to the side, players in silver helmets and black jerseys along the bench, the packed concrete stadium beyond]
+[art t05c: a big, rumpled football coach in a short-sleeved shirt pacing a sideline with his arms out, his mouth open in the middle of a shout, seen from behind and to the side, players in silver helmets and black jerseys along the bench, the packed concrete stadium beyond]
 
 Their coach was John Madden, the big, rumpled man you met at the Immaculate Reception. He was still young, still in his thirties, still waving his arms on the sideline. His players loved him, because he treated them like grown men. He didn't have a lot of rules. He used to say he had three. Be on time. Pay attention. And play like hell when I tell you to.
 
@@ -24,7 +24,7 @@ Year after year, the Raiders were one of the best teams in football. And year af
 
 And the year before, in nineteen seventy-three, the team that had beaten them for the championship of their conference was the team they'd face today. The Miami Dolphins.
 
-[art t: a big, muscular fullback in an aqua jersey and white helmet running hard with the ball, his head down, defenders hanging off him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a stadium full of fans]
+[art t05d: a big, muscular fullback in an aqua jersey and white helmet running hard with the ball, his head down, defenders hanging off him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a stadium full of fans]
 
 The Dolphins, by now, were champions. Remember the young team that won the longest game, on Christmas Day, three years before? Since then, they'd won the Super Bowl two years in a row. And in one of those seasons, nineteen seventy-two, they hadn't lost a single game. Seventeen wins, no losses. The only perfect season in the history of the NFL.
 
@@ -32,7 +32,7 @@ They still had Don Shula on the sideline, and Bob Griese at quarterback, and Lar
 
 No team had ever won three Super Bowls in a row. The Dolphins were trying to be the first.
 
-[art t: three football players in aqua jerseys sitting together at a long table in front of microphones and photographers' flashbulbs at a press conference in 1974, seen from the back of the room, reporters with notepads crowded in front of them]
+[art t05e: three football players in aqua jerseys sitting together at a long table in front of microphones and photographers' flashbulbs at a press conference in 1974, seen from the back of the room, reporters with notepads crowded in front of them]
 
 And this was going to be their last chance, all together.
 
@@ -42,7 +42,7 @@ So everybody knew that, after this season, the great Dolphins team would be brok
 
 And the Raiders had a little extra confidence. Earlier that season, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
 
-[art t: a left-handed quarterback in a black jersey with silver trim and a silver helmet standing calmly in the pocket with the ball cocked behind his ear, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in black blocking defenders in white jerseys with aqua trim]
+[art t05f: a left-handed quarterback in a black jersey with silver trim and a silver helmet standing calmly in the pocket with the ball cocked behind his ear, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in black blocking defenders in white jerseys with aqua trim]
 
 And the Raiders had a new weapon now.
 
@@ -54,7 +54,7 @@ He'd played his college football for the great Bear Bryant, at the University of
 
 He threw to a thin, quiet, nervous receiver named Fred Biletnikoff, who wasn't fast, but who ran perfect patterns, and who smeared his hands and his socks and his uniform with a sticky, gooey substance called Stickum, so the ball would cling to him. Biletnikoff caught just about everything. And he threw to Cliff Branch, who'd been a track star in college, and who was one of the fastest men in football.
 
-[art t: the inside of a big concrete football stadium in Oakland on a mild December afternoon in 1974, seen from high in the stands, the packed crowd in silver and black waving flags and banners, the green field below, the hills beyond the rim]
+[art t05g: the inside of a big concrete football stadium in Oakland on a mild December afternoon in 1974, seen from high in the stands, the packed crowd in silver and black waving flags and banners, the green field below, the hills beyond the rim]
 
 Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was an overcast California December day, about fifty-three degrees, mild compared with the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
 
@@ -62,7 +62,7 @@ The Raiders kicked off to start the game.
 
 And on the very first play, the game blew up.
 
-[art t: a kickoff returner in an aqua jersey and white helmet racing up the sideline with the ball, seen from behind him looking toward the far end zone and its goal posts, the white yard lines running across the picture, players in black diving and missing, the stadium packed with fans]
+[art t05h: a kickoff returner in an aqua jersey and white helmet racing up the sideline with the ball, seen from behind him looking toward the far end zone and its goal posts, the white yard lines running across the picture, players in black diving and missing, the stadium packed with fans]
 
 A Miami rookie named Nat Moore caught the opening kickoff, deep in his own territory. And he ran. Straight up the field, then cutting toward the sideline, past one Raider, then another. Eighty-nine yards, all the way to the other end zone.
 
@@ -72,7 +72,7 @@ The Coliseum went quiet. Here we go again, some of the Raiders' fans must have t
 
 But the Raiders didn't panic. Stabler kept throwing. In the second quarter, he threw a thirty-one-yard touchdown pass to his receiver Charlie Smith, to tie it. Then the Dolphins kicked a field goal, and at halftime it was Miami ten, Oakland seven.
 
-[art t: a thin wide receiver in a black jersey with silver trim catching a pass in the end zone, the ball sticking to his gloveless hands, seen from behind the play out on the field looking toward the goal posts, a defender in white a step behind him, fans in silver and black behind the end zone leaping up]
+[art t05i: a thin wide receiver in a black jersey with silver trim catching a pass in the end zone, the ball sticking to his gloveless hands, seen from behind the play out on the field looking toward the goal posts, a defender in white a step behind him, fans in silver and black behind the end zone leaping up]
 
 From there, it went back and forth, all afternoon, like two great boxers trading punches.
 
@@ -80,7 +80,7 @@ In the third quarter, Stabler threw a touchdown pass to Fred Biletnikoff. Biletn
 
 Then Bob Griese threw a touchdown pass to Paul Warfield, sixteen yards. The two-point conversion hadn't come to the NFL yet, and the Dolphins' extra point failed. Then the Dolphins kicked a long field goal, forty-six yards. Nineteen to fourteen, Miami, going into the last few minutes.
 
-[art t: a very fast receiver in a black jersey with silver trim getting up off the grass with the ball after a diving catch deep down the field and starting to run again, seen from behind the play looking toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in white just starting to turn back toward him]
+[art t05j: a very fast receiver in a black jersey with silver trim getting up off the grass with the ball after a diving catch deep down the field and starting to run again, seen from behind the play looking toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in white just starting to turn back toward him]
 
 And then, with about four and a half minutes left, Stabler dropped back and threw deep, as far as he could, to his fastest receiver, Cliff Branch.
 
@@ -94,7 +94,7 @@ But the Dolphins came right back. It took them just four plays. With a little ov
 
 Miami twenty-six, Oakland twenty-one.
 
-[art t: a big concrete stadium in Oakland late on a mild December afternoon, the crowd in silver and black standing nervously, many with their hands clasped, the gray late-afternoon light over the green field, seen from the field level looking up into the stands]
+[art t05k: a big concrete stadium in Oakland late on a mild December afternoon, the crowd in silver and black standing nervously, many with their hands clasped, the gray late-afternoon light over the green field, seen from the field level looking up into the stands]
 
 Two minutes and eight seconds left. The Raiders got the ball back, on their own thirty-two-yard line. Sixty-eight yards from the end zone.
 
@@ -102,7 +102,7 @@ They needed a touchdown. A field goal wouldn't do it. And the Dolphins knew it. 
 
 Kenny Stabler walked into the huddle. And the story goes that he looked around at his teammates, and his big offensive linemen, Gene Upshaw and Art Shell, and he was perfectly calm, as if they were in the middle of a practice.
 
-[art t: a left-handed quarterback in a black jersey throwing a quick pass toward the sideline, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a thin receiver in black cutting out toward the sideline ahead of a defender in white, the gray late-afternoon light]
+[art t05l: a left-handed quarterback in a black jersey throwing a quick pass toward the sideline, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a thin receiver in black cutting out toward the sideline ahead of a defender in white, the gray late-afternoon light]
 
 He started throwing. To Biletnikoff, eighteen yards. To Biletnikoff again, twenty yards. Short, quick, careful passes. The Dolphins were playing deep, trying to keep everything in front of them, and Stabler kept finding the empty spaces underneath.
 
@@ -114,7 +114,7 @@ The Raiders called their last timeout. There were thirty-five seconds left.
 
 First down, at the Miami eight-yard line. Eight yards from the Super Bowl, or at least from the next step on the way.
 
-[art t: a left-handed quarterback in a black jersey being dragged down from behind by a big defensive end in a white jersey wrapping up his legs, the quarterback falling forward as he flips the ball into the air, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, a crowd of players in the end zone]
+[art t05m: a left-handed quarterback in a black jersey being dragged down from behind by a big defensive end in a white jersey wrapping up his legs, the quarterback falling forward as he flips the ball into the air, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, a crowd of players in the end zone]
 
 The ball was snapped. Stabler took a long drop, seven steps back. He looked to his right, to the end zone, for Biletnikoff. But Biletnikoff had two Dolphins on him.
 
@@ -126,7 +126,7 @@ So as he fell, just before his knees hit the grass, Ken Stabler flipped the ball
 
 Toward Clarence Davis.
 
-[art t: a crowd of football players in the end zone, three defenders in white jerseys with aqua trim and a running back in a black jersey all leaping with their arms raised for the same falling football, a dozen hands reaching up together, seen from behind the play out on the field looking toward the goal posts, fans behind the end zone rising to their feet]
+[art t05n: a crowd of football players in the end zone, three defenders in white jerseys with aqua trim and a running back in a black jersey all leaping with their arms raised for the same falling football, a dozen hands reaching up together, seen from behind the play out on the field looking toward the goal posts, fans behind the end zone rising to their feet]
 
 Now, Clarence Davis was a fine running back. He was strong, and tough, and he ran hard. But he was not known for his hands. Some of his own teammates teased him that he had hands of wood. When the Raiders wanted somebody to catch a pass, Clarence Davis was usually not the first man they thought of.
 
@@ -142,7 +142,7 @@ On the Raiders' radio, their announcer, Bill King, was shouting at the top of hi
 
 Old George Blanda came out to kick the extra point. And holding the ball for him, the way he did every week, was Kenny Stabler. Oakland twenty-eight, Miami twenty-six. About twenty-five seconds left.
 
-[art t: a big concrete stadium in Oakland erupting with joy in the late afternoon light, fans in silver and black leaping and hugging and throwing things in the air, seen from the field, players in black jerseys piling on top of each other in the end zone below]
+[art t05o: a big concrete stadium in Oakland erupting with joy in the late afternoon light, fans in silver and black leaping and hugging and throwing things in the air, seen from the field, players in black jerseys piling on top of each other in the end zone below]
 
 The Oakland Coliseum shook like it had never shaken before.
 
@@ -150,7 +150,7 @@ Miami got the ball back, with just a few seconds left. Bob Griese threw one more
 
 The Dolphins' run as champions was over. They'd never get to try for that third Super Bowl in a row. That spring, Csonka and Kiick and Warfield packed their bags and left for the new league, and the great Dolphins team was never quite the same.
 
-[art t: a quiet, dim locker room after a game in 1974, football players in aqua jerseys sitting on benches with their heads down, helmets on the floor, a square-jawed coach in a short-sleeved white shirt standing silently near the door, seen from the back of the room]
+[art t05p: a quiet, dim locker room after a game in 1974, football players in aqua jerseys sitting on benches with their heads down, helmets on the floor, a square-jawed coach in a short-sleeved white shirt standing silently near the door, seen from the back of the room]
 
 Up in the broadcast booth, Curt Gowdy had been calling big games for decades. He'd seen World Series, and championship games, and Olympics. And when it was over, he said it was the greatest game he had ever seen.
 
@@ -164,13 +164,13 @@ Fred Biletnikoff, the man who'd been double-covered, said that in a game like th
 
 Afterward, Stabler was asked about the pass, and about throwing the ball up for grabs into a crowd like that while he was falling down. And he shrugged, the way he always did, and said something like this. Anybody can catch the easy one. You've got to make the hard catch.
 
-[art t: a running back in a black jersey with silver trim running through a wide hole in the line on a sunny day in a huge stadium, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in purple jerseys diving and missing, a packed crowd in the stands]
+[art t05q: a running back in a black jersey with silver trim running through a wide hole in the line on a sunny day in a huge stadium, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in purple jerseys diving and missing, a packed crowd in the stands]
 
 The Raiders didn't win the Super Bowl that year. The next week, they lost to the Pittsburgh Steelers, Franco Harris's Steelers, on their way to their first Super Bowl title.
 
 But two years later, the Raiders finally did it. They won the Super Bowl, against the Minnesota Vikings. And Clarence Davis was one of the stars of that game too. He ran for a hundred and thirty-seven yards, and helped bring John Madden and Al Davis and the Raiders their first championship, after all those years of losing the big ones.
 
-[art t: a college football stadium in Birmingham, Alabama, on a warm September evening in 1970, packed with fans in crimson, a team in cardinal and gold jerseys running onto the field, the lights glowing, seen from high in the stands]
+[art t05r: a college football stadium in Birmingham, Alabama, on a warm September evening in 1970, packed with fans in crimson, a team in cardinal and gold jerseys running onto the field, the lights glowing, seen from high in the stands]
 
 Clarence Davis had a story of his own, too, from long before that day in Oakland.
 
@@ -180,7 +180,7 @@ It was a famous game. Alabama's team that day didn't have a single Black player 
 
 Clarence Davis was right in the middle of that, too. A quiet man, with supposedly bad hands, who kept turning up right in the middle of history.
 
-[art t: a big concrete stadium in Oakland at dusk after a game, the stands emptying, the last light glowing orange over the hills of the East Bay, a few fans in silver and black lingering at the railing, looking down at the empty green field]
+[art t05s: a big concrete stadium in Oakland at dusk after a game, the stands emptying, the last light glowing orange over the hills of the East Bay, a few fans in silver and black lingering at the railing, looking down at the empty green field]
 
 That evening in Oakland, the gray day faded into night over the bay, and the fans in silver and black drove home happy. John Madden had finally beaten the Dolphins. And Ken Stabler had done it the way he'd do so many times over the years, at the last possible second, in some strange, impossible way.
 

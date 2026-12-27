@@ -4,9 +4,9 @@
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This video is all about the twenty greatest games in the history of the National Football League. Not the Super Bowls. We tell that whole story in another video on this channel, The Entire History of the Super Bowl. If you'd like, you can add it to your playlist now, and it'll be ready to play right after this one, so the stories keep going. These are the other games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
+This is the first of two videos about the twenty greatest games in the history of the National Football League. Tonight, it's the first ten, from the late nineteen-fifties into the early nineteen-eighties. And in Part Two, we'll pick up the story from there, with the other ten. Not the Super Bowls, though. We tell that whole story in another video on this channel, The Entire History of the Super Bowl. If you'd like, you can add it to your playlist now, and it'll be ready to play right after this one, so the stories keep going. These are the other games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
 
-We'll go in order, starting in New York City in nineteen fifty-eight, and finishing in Kansas City, not very long ago. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
+We'll go in order, starting in New York City in nineteen fifty-eight, and finishing in San Francisco, on a gray afternoon in January of nineteen eighty-two. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
 
 And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
 
