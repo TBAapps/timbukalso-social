@@ -4,7 +4,7 @@
 
 We'll begin in New York City, on the twenty-eighth of December, nineteen fifty-eight. It was the Sunday between Christmas and New Year's, and the New York Giants were playing the Baltimore Colts for the championship of the National Football League.
 
-It's hard to picture now, but back then, professional football was not the biggest sport in America. Not even close. Baseball was the national pastime. College football filled the giant stadiums on Saturday afternoons. The pros played on Sundays, in old baseball parks, in front of crowds that were sometimes big and sometimes small, and the newspapers often put their games on the inside pages. A lot of people had never watched a pro football game all the way through.
+It's hard to picture now, but back then, professional football was not the biggest sport in America. Not even close. Baseball was the national pastime. College football filled the giant stadiums on Saturday afternoons. The pros played on Sundays, in old baseball parks, in front of crowds that were sometimes big and sometimes small, and the newspapers often put their games on the inside pages, instead of featured on the front pages. A lot of people had never watched a pro football game all the way through.
 
 That was about to change. And the place it changed was Yankee Stadium, in the Bronx.
 
@@ -28,7 +28,7 @@ Unitas had a story of his own. He'd grown up in Pittsburgh, and played college f
 
 So Johnny Unitas went home, and took a job on a construction crew, and played quarterback on the weekends for a semi-pro team in Pittsburgh, on rough, rocky fields, for about six dollars a game. The story goes that the Colts found out about him from a letter, and then signed him after a phone call that cost them about eighty-five cents. Three years later, he was the best quarterback in the world.
 
-His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. He'd stay after practice and catch passes until it got dark, every kind of pass, high and low and behind him. He'd study film at home, long into the night. Berry and Unitas would stay out on the practice field long after everyone else had gone in, running the same patterns, over and over, until they each knew exactly where the other one would be.
+His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. At night, he studied film at home. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be.
 
 That practice was about to pay off.
 

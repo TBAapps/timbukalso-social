@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 20 Greatest NFL Games Ever
 
-Draft 1 for Nick's review. About 26,338 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
+Draft 1 for Nick's review. About 26,379 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
 Twenty games in order, from the 1958 Colts-Giants overtime game to the 2022 Bills-Chiefs "13 seconds" game. No Super Bowls (the first video tells those). Each game runs as long as its story needs.
 Same fireplace intro and "Back by the fire" ending as 004. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Every play drawing is written from behind the play, looking down the field toward the far end zone. Names are spelled normally here; respellings for the voice are in pronounce.json.
@@ -11,7 +11,7 @@ Lines in [brackets] are art and sound notes, not spoken. Every play drawing is w
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This video is all about the twenty greatest games in the history of the National Football League. Not the Super Bowls. We've told those stories on another night. These are the other ones. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
+This video is all about the twenty greatest games in the history of the National Football League. Not the Super Bowls. We tell that whole story in another video on this channel, The Entire History of the Super Bowl. If you'd like, you can add it to your playlist now, and it'll be ready to play right after this one, so the stories keep going. These are the other games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
 
 We'll go in order, starting in New York City in nineteen fifty-eight, and finishing in Kansas City, not very long ago. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
 
@@ -27,7 +27,7 @@ So get comfortable, and let's settle in.
 
 We'll begin in New York City, on the twenty-eighth of December, nineteen fifty-eight. It was the Sunday between Christmas and New Year's, and the New York Giants were playing the Baltimore Colts for the championship of the National Football League.
 
-It's hard to picture now, but back then, professional football was not the biggest sport in America. Not even close. Baseball was the national pastime. College football filled the giant stadiums on Saturday afternoons. The pros played on Sundays, in old baseball parks, in front of crowds that were sometimes big and sometimes small, and the newspapers often put their games on the inside pages. A lot of people had never watched a pro football game all the way through.
+It's hard to picture now, but back then, professional football was not the biggest sport in America. Not even close. Baseball was the national pastime. College football filled the giant stadiums on Saturday afternoons. The pros played on Sundays, in old baseball parks, in front of crowds that were sometimes big and sometimes small, and the newspapers often put their games on the inside pages, instead of featured on the front pages. A lot of people had never watched a pro football game all the way through.
 
 That was about to change. And the place it changed was Yankee Stadium, in the Bronx.
 
@@ -51,7 +51,7 @@ Unitas had a story of his own. He'd grown up in Pittsburgh, and played college f
 
 So Johnny Unitas went home, and took a job on a construction crew, and played quarterback on the weekends for a semi-pro team in Pittsburgh, on rough, rocky fields, for about six dollars a game. The story goes that the Colts found out about him from a letter, and then signed him after a phone call that cost them about eighty-five cents. Three years later, he was the best quarterback in the world.
 
-His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. He'd stay after practice and catch passes until it got dark, every kind of pass, high and low and behind him. He'd study film at home, long into the night. Berry and Unitas would stay out on the practice field long after everyone else had gone in, running the same patterns, over and over, until they each knew exactly where the other one would be.
+His favorite receiver was a quiet, skinny man named Raymond Berry. Berry wasn't fast, and he wasn't big, and he wore contact lenses. But he practiced harder than anybody. After practice, when everybody else went in, Berry stayed out on the field and caught passes until it got dark. Every kind of pass, high and low and behind him. At night, he studied film at home. And Unitas stayed out there with him, throwing the same patterns, over and over, until they each knew exactly where the other one would be.
 
 That practice was about to pay off.
 
