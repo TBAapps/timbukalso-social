@@ -1,51 +1,101 @@
 ## The Freezer Bowl
 
-[art t09a: a round concrete stadium beside a wide, gray river in Cincinnati on a bitterly cold January morning in 1982, steam rising off the water, snow piled along the riverbank and the empty streets, the city's tall buildings behind it under a pale, icy sky]
+[art t: a round concrete stadium beside a wide, gray river in Cincinnati on a bitterly cold January morning in 1982, steam rising off the water, snow piled along the riverbank and the empty streets, the city's tall buildings behind it under a pale, icy sky]
 
-Eight days after that hot, humid night in Miami, the San Diego Chargers stepped off their bus in Cincinnati, Ohio.
+Eight days after that hot, humid night in Miami, the San Diego Chargers stepped off their plane in Cincinnati, Ohio. And the cold hit them like a wall.
 
-The game was at Riverfront Stadium, a big round concrete stadium right on the bank of the Ohio River. And that morning, the tenth of January, nineteen eighty-two, was one of the coldest days anybody in Cincinnati could remember.
+The game was at Riverfront Stadium, a big, round, concrete stadium sitting right on the bank of the Ohio River. Across the water was Kentucky. And that day, the tenth of January, nineteen eighty-two, was one of the coldest days anybody in Cincinnati could remember.
 
-The temperature was nine degrees below zero. And the wind was blowing hard off the river, about twenty-seven miles an hour. They figured the wind chill, the way they measured it in those days, at fifty-nine degrees below zero. It's still the coldest wind chill for any game in NFL history.
+The temperature was nine degrees below zero. And the wind was blowing hard, straight down the river valley, at about twenty-seven miles an hour. In those days, they measured the wind chill a little differently than they do now. And the way they measured it then, it felt like fifty-nine degrees below zero.
 
-The Cincinnati Bengals were a young team. They'd only been around since nineteen sixty-eight. And they'd been started by one of the most important men in football history, Paul Brown.
+It's still the coldest wind chill of any game in the history of the NFL. Even colder than the Ice Bowl.
 
-Paul Brown was the man the Cleveland Browns were named after. He'd built them, and coached them, and won championship after championship with them. Then, in nineteen sixty-three, the team's new owner fired him. Paul Brown was hurt, and he didn't go away quietly. A few years later, he started a brand new team, a few hours down the road, in Cincinnati. And he named it the Bengals.
+[art t: the frozen field of a round concrete stadium in bitter cold, seen from high in the stands, snow piled along the sidelines, players in white and players in orange and black stretching on the hard field, clouds of breath hanging in the air, fans bundled in heavy coats and blankets and ski masks]
 
-[art t09b: a stately older man in a hat and a long dark overcoat standing quietly in an empty football stadium beside a river on a cold winter day, seen from behind, looking out at the snowy field, the round concrete stands rising all around him]
+Think about what had just happened to the Chargers. Eight days before, they'd played one of the longest, hottest games ever, in Miami's dripping humidity, until Kellen Winslow had to be helped off the field. Now they were in a place where the wind would freeze the skin on your face in a few minutes. Somebody worked it out later. Counting the heat and humidity in Miami, and the wind in Cincinnati, there was a difference of about a hundred and forty-seven degrees in how it felt on the field. No team had ever gone through anything like it in back-to-back weeks.
 
-By nineteen eighty-one, Paul Brown was in his seventies, and he wasn't coaching anymore. But he still ran the team. And that year, the Bengals had new helmets, orange with black tiger stripes, and a whole new feeling. The year before, they'd won only six games. This year, they won twelve. And now, for the first time ever, they were playing for the championship of the AFC, at home, by the river.
+Most of the Chargers came from California, and Texas, and the South. Some of them had hardly ever seen snow. They didn't own the right kind of clothes. They went out to warm up before the game, and came back in early, because they couldn't stand it.
 
-Their quarterback, Ken Anderson, had come from a tiny college in Illinois called Augustana. Hardly anybody had heard of him when the Bengals drafted him. But in his first years with the team, he'd had a quarterbacks coach who taught him how to throw short, quick, precise passes, perfectly timed. That coach's name was Bill Walsh. Remember that name. We'll hear it again in a few minutes.
+The story goes that the Chargers' owner even asked whether the game might be put off a day, until it warmed up. And the man running the Bengals told him no.
 
-[art t09c: the frozen field of a round concrete stadium in bitter cold, seen from high in the stands, snow piled along the sidelines, players in white and players in orange and black stretching on the hard field, clouds of breath hanging in the air, fans bundled in heavy coats and blankets and ski masks]
+[art t: a stately older man with white hair, in a hat and a long dark overcoat, standing quietly in an empty football stadium beside a river on a cold winter day, seen from behind, looking out at the snowy field, the round concrete stands rising all around him]
 
-The Chargers had just played in the heat. And now they'd come to the cold. Somebody worked it out later. Between the two games, there was a difference of more than a hundred and forty degrees in how cold it felt. No team had ever gone through anything like it.
+The man running the Bengals was Paul Brown. And Paul Brown was one of the most important men in the history of football.
 
-Most of the Chargers had never played in weather like this. A lot of them were from California and Texas and the South. They stood on their sideline with their hands buried in their jackets, and their faces wrapped up, stamping their feet.
+He was the man the Cleveland Browns were named after. Back in the nineteen-forties, he'd built that team from nothing, and coached it, and won championship after championship. He invented a lot of things we take for granted in football now. He was one of the first coaches to hire a full-time staff of assistants, all year round. He was one of the first to study game film carefully, and to give his players written tests on the playbook. He even helped invent the face mask on the football helmet.
 
-The Cincinnati Bengals had a different idea. Their coach was a man named Forrest Gregg. And Forrest Gregg had been a lineman for Vince Lombardi's Green Bay Packers. He'd played in the Ice Bowl. He knew about the cold. And to show the Chargers that it didn't bother them, a lot of the Bengals' linemen went out on the field with bare arms. No sleeves at all. In fifty-nine below.
+Then, in nineteen sixty-three, the Browns' new owner fired him. Paul Brown was hurt, and angry, and he didn't go away quietly. A few years later, he started a brand new team, a few hours down the road from Cleveland, in Cincinnati. And he named it the Bengals.
 
-[art t09d: a line of big offensive linemen in orange and black jerseys with bare arms crouched at the line of scrimmage in a bitterly cold stadium, breath steaming from their face masks, seen from behind the offense looking down the frozen field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white bundled up across from them]
+By nineteen eighty-one, Paul Brown was in his seventies. He wasn't coaching anymore, but he still ran the team. And that year, the Bengals had a whole new feeling. They had new helmets, orange with black tiger stripes painted on them. The year before, they'd won only six games. This year, they won twelve, and won their division. A week before this game, they'd won the first playoff game in the history of the team.
 
-It was hard to play football in that kind of cold. The ball felt like a rock. It was hard to throw, hard to catch, hard to kick. Your fingers went numb, and then you couldn't feel them at all.
+And now they were playing for the championship of the AFC. One step from the Super Bowl. At home, by the river.
 
-The Chargers' high-flying offense, the one that had scored forty-one points in Miami, never got going. Their quarterback, Dan Fouts, played the whole game with his beard full of ice. They fumbled the ball away twice. Fouts threw two interceptions. Rolf Benirschke, the hero in Miami, missed two field goals in the wind. The Chargers' only touchdown was a pass from Fouts to Kellen Winslow.
+[art t: a tough, square-jawed football coach in a heavy coat and gloves standing on a frozen sideline, seen from behind and to the side, his breath steaming, players in orange and black jerseys along the bench, the snowy field and the round stadium beyond]
 
-[art t09e: a quarterback in a white jersey with light blue and gold trim walking slowly back to the sideline on a frozen field, seen from behind, his shoulders hunched against the wind, snow blowing low across the hard ground, the round stadium full of bundled fans in orange beyond]
+The Bengals' coach was Forrest Gregg. And Forrest Gregg knew a thing or two about the cold.
 
-The Bengals, meanwhile, played a calm, steady, careful game. Their quarterback, Ken Anderson, was a smart, quiet man who'd been in the league a long time. That year he'd been named the league's Most Valuable Player. He didn't try anything fancy. He handed the ball to his big fullback, Pete Johnson. He threw short, accurate passes. And the Bengals took the lead early and kept it.
+He'd been an offensive tackle for Vince Lombardi's Green Bay Packers, for years and years. Lombardi once called him the finest player he ever coached. And on that frozen afternoon in Green Bay, fourteen years earlier, Forrest Gregg had been on the field. He'd played in the Ice Bowl.
+
+[art t: a line of big offensive linemen in orange and black jerseys with bare arms crouched at the line of scrimmage in a bitterly cold stadium, breath steaming from their face masks, seen from behind the offense looking down the frozen field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white bundled up across from them]
+
+And then the Bengals' offensive linemen came up with an idea.
+
+One of them, a guard named Dave Lapham, convinced the others that they should go out onto the field with no sleeves. Bare arms. In fifty-nine below. Partly it was practical. Without sleeves, there was nothing for the defensive players to grab onto. But mostly, it was to send a message. They wanted the Chargers to look across the line of scrimmage and see the Bengals standing there with their arms bare in the wind, like it was nothing at all.
+
+One of those linemen was a young, huge, gentle tackle named Anthony Muñoz, who would go on to be called one of the greatest offensive linemen who ever lived. Years later, one of them laughed and said that they were offensive linemen. They weren't that smart. They knew it was crazy to play in that weather at all, so why not be a little crazier?
+
+Underneath their uniforms, though, a lot of the players on both teams had done everything they could to stay warm. Some of them wore women's pantyhose under their pants. Some of them wrapped plastic wrap around their feet, between two pairs of socks.
+
+[art t: a big old car covered in frost sitting in a snowy driveway on a frigid winter morning in Cincinnati, a man in a heavy coat standing beside it with the hood up, his breath steaming, a small brick house behind him with icicles hanging from the gutters]
+
+Even getting to the stadium was hard. Cars wouldn't start all over Cincinnati. The Bengals' kicker, Jim Breech, went out to his car that morning, and it wouldn't turn over. He ended up getting a ride to the game from a waitress.
+
+Up in the stands, more than forty-six thousand people came out to watch. That was a lot of people for a day like that. They wore snowmobile suits, and ski masks, and layers and layers of coats. They wrapped up in blankets and stamped their feet, and their breath rose up over the round stadium in a cloud. For Cincinnati, a city that had watched a lot of losing football over the years, this was the biggest game in the team's history. Nobody was going to miss it.
+
+[art t: a quiet, smart veteran quarterback in an orange jersey with black tiger-striped helmet dropping back to pass in the bitter cold, seen from behind him looking down the frozen field toward the far end zone and its goal posts, the white yard lines running across the picture, his bare-armed linemen blocking defenders in white]
+
+The Bengals' quarterback was Ken Anderson. He was quiet and smart and steady, and he'd been with the Bengals for a long time. He'd come from a tiny college in Illinois called Augustana, a place hardly anybody had ever heard of. When the Bengals drafted him, people wondered why.
+
+But in his first years in Cincinnati, Anderson had a quarterbacks coach who taught him how to throw short, quick, precise passes, perfectly timed, to receivers running across the middle of the field. It was a whole new way of playing offense. And Ken Anderson became one of the most accurate passers in football. That season, at the age of thirty-two, he'd been named the league's Most Valuable Player.
+
+That quarterbacks coach's name was Bill Walsh. Remember that name. We'll hear it again in just a few minutes.
+
+[art t: a quarterback in a white jersey with light blue and gold trim walking slowly back to the sideline on a frozen field, seen from behind, his shoulders hunched against the wind, snow blowing low across the hard ground, the round stadium full of bundled fans in orange beyond]
+
+The Bengals won the coin toss. And instead of taking the ball, they chose to kick off, with the wind at their backs. In weather like that, the wind mattered more than anything.
+
+And right from the beginning, the Chargers could hardly function.
+
+It was hard to play football in that cold. The ball felt like a rock. It was hard to throw, hard to catch, hard to kick, hard to hold on to. Your fingers went numb, and then you couldn't feel them at all. The Chargers' high-flying offense, the one that had scored forty-one points eight days earlier, could barely get going. Dan Fouts said afterward that the cold made it nearly impossible to throw the ball the way he wanted to. By the end of the game, there was ice frozen in his beard.
+
+The Chargers fumbled the ball away, again and again, and Fouts threw two interceptions, one of them in the end zone. Rolf Benirschke, the hero of Miami, missed two field goals in the wind.
+
+[art t: a big, bare-armed fullback in an orange jersey running hard with the ball through the snow on a frozen field, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white sliding off him]
+
+The Bengals, meanwhile, played a calm, steady, careful game. They didn't try anything fancy. Ken Anderson threw short passes, and ran the ball himself when no one was open. Their huge fullback, Pete Johnson, who weighed about two hundred and fifty pounds and played with bare arms too, ran straight ahead into the teeth of the wind, over and over.
+
+The Bengals kicked a field goal. Then Anderson threw a short touchdown pass. Ten to nothing.
+
+The Chargers did manage one big play. Dan Fouts threw a long pass to Kellen Winslow, thirty-three yards, for a touchdown. Ten to seven. For a moment, it looked like it might be a game.
+
+But it wasn't. Pete Johnson ran in from a yard out. The Bengals kicked another field goal. And late in the game, Anderson threw another short touchdown pass. The Chargers kept fumbling the ball away.
 
 The final score was Cincinnati twenty-seven, San Diego seven.
 
-[art t09f: players in orange and black jerseys celebrating on a frozen field at the end of a game, seen from a distance, some of them raising their bare arms in the cold air, fans in heavy coats pouring down toward the front rows, the gray Ohio River and a steel bridge beyond the rim of the stadium]
+[art t: players in orange and black jerseys celebrating on a frozen field at the end of a game, seen from a distance, some of them raising their bare arms in the cold air, fans in heavy coats pouring down toward the front rows, the gray Ohio River and a steel bridge beyond the rim of the stadium]
 
-The Bengals were going to the Super Bowl for the first time in the team's history.
+The Cincinnati Bengals were going to the Super Bowl, for the first time in the history of the team.
 
-People in Cincinnati called it the Freezer Bowl. And if you ask anyone who was there that day, they'll tell you the same thing. Yes, it was a happy day. But mostly, it was cold.
+After the game, old Paul Brown made his way through the bitter cold, down to the locker room, to congratulate his players. The man the Cleveland Browns had fired had built a team in Cincinnati that was going to the Super Bowl.
 
-More than forty-six thousand people came out to watch, wrapped up in every coat and blanket and ski mask they owned. And a lot of people in Cincinnati watched it on television instead, at home, where it was warm.
+And Forrest Gregg, who'd stood on the frozen field in the Ice Bowl, said afterward that he didn't think he'd ever been that cold in his whole life.
 
-[art t09g: a cozy living room in Cincinnati in 1982 on a winter afternoon, a big wooden television set showing a snowy football game, a family bundled in blankets on a plaid couch, a mug of hot cocoa on the coffee table, frost on the window and snow falling outside]
+[art t: a cozy living room in Cincinnati in 1982 on a winter afternoon, a big wooden television set showing a snowy football game, a family bundled in blankets on a plaid couch, a mug of hot cocoa on the coffee table, frost on the window and snow falling outside]
 
-And that very same afternoon, about two thousand miles to the west, in San Francisco, another playoff game was being played. That one was going to decide who the Bengals would play in the Super Bowl. And while people in Cincinnati were thawing out by their fires, it was turning into one of the most famous games of all.
+People in Cincinnati called it the Freezer Bowl. And if you ask anybody who was there that day, they'll tell you the same thing. Yes, it was a wonderful day. But mostly, it was cold.
+
+Kellen Winslow said, many years later, that one of his toes still bothered him from the frostbite he got that afternoon. Ken Anderson said his hands got cold and numb much faster, for the rest of his life.
+
+But the Bengals were going to the Super Bowl. And that very same afternoon, about two thousand miles to the west, in San Francisco, another playoff game was being played. That game was going to decide who the Bengals would play in the Super Bowl. And while the people of Cincinnati were thawing out by their fires, that game in San Francisco was turning into one of the most famous of all.
+
+The coach of the San Francisco Forty-Niners was Bill Walsh.
