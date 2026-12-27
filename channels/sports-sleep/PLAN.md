@@ -56,3 +56,9 @@ Results after launch: Super Bowl video 93 views (26 the night before), every-tea
 - (Dec 26) And a quieter second ask in the "Back by the fire" close, just before "Thank you for sitting by the fire": "And if
   you're still awake, and you enjoyed tonight's stories, please like and subscribe, so there'll be more of them waiting by
   the fire next time." Nick already has the YouTube subscribe watermark on.
+
+## Change (Nick, Dec 27 2026)
+
+- Nick on draft 1: too summary-like; wants A+++ storytelling, informative and interesting, length no object. Full rewrite
+  under way, game by game, with fresh research for each.
+- 005 splits into two videos: Part 1 = games 1-10 (1958-1982), Part 2 = games 11-20 (1987-2022).
