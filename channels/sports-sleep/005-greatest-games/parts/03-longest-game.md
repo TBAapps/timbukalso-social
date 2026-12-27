@@ -18,7 +18,7 @@ The game was played in an old ballpark called Municipal Stadium. It had been bui
 
 This was going to be their last season in it. A brand new stadium was being finished out at the edge of town, a big, beautiful bowl built just for football, called Arrowhead. Next season, the Chiefs would move in. So whatever happened, this would be the very last game the Chiefs ever played in the old ballpark. And it was the only playoff game they ever played there.
 
-It was a mild day for Christmas in Kansas City. Forty-seven degrees, and gray. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church.
+It was a mild day for Christmas in Kansas City. Forty-seven degrees, and gray. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church. The field itself wasn't in very good shape. After a long season of baseball and football, it was mostly hard dirt and sand, and the grounds crew had painted it green so it would look nice on television.
 
 [art t: a short, cheerful football coach in a sharp blazer and slacks standing on a sideline with a rolled-up program in his hand, seen from behind and to the side, players in red jerseys and red helmets along the bench, the crowded old ballpark grandstand beyond]
 
@@ -58,6 +58,8 @@ But the Dolphins didn't panic. That was something Shula had taught them. In the 
 
 At halftime, it was ten to ten.
 
+Bob Griese was playing with a sore left shoulder that day, from an injury earlier in the season. But in the second half, he got sharper and sharper. And he kept throwing to Paul Warfield, gliding down the field. Before the day was over, Warfield would catch seven passes, for a hundred and forty yards.
+
 [art t: the old ballpark in Kansas City at halftime on a gray Christmas afternoon, seen from high in the stands, a marching band in red and gold uniforms forming lines on the field, the crowd in jackets standing and stretching, the gray winter sky above the light towers]
 
 In living rooms all over America, people checked their watches. The game was half over. Plenty of time before dinner.
@@ -82,7 +84,9 @@ And then Ed Podolak did it again.
 
 [art t: a kickoff returner in a red jersey and red helmet racing up the field with the ball after catching a kickoff, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in aqua diving at him and missing, the crowded old ballpark on its feet]
 
-He caught the kickoff deep in his own territory. And he ran. Straight up the middle, then cutting to the sideline, past one tackler after another. Seventy-eight yards, all the way down to the Miami twenty-two-yard line, before one of the Dolphins finally caught him and pushed him out of bounds.
+He caught the kickoff deep in his own territory. And he ran. Straight up the middle, then cutting to the sideline, past one tackler after another. He was going to score. And then, of all people, the Dolphins' little kicker, Garo Yepremian, the last man back, reached out and swiped at him as he went by. Yepremian couldn't tackle him. But he slowed him down, just a step. And that one step was enough for a Miami defensive back named Curtis Johnson to catch up from behind and push Podolak out of bounds, at the Miami twenty-two-yard line.
+
+Seventy-eight yards. But not a touchdown. Remember that little kicker's swipe. It's going to matter.
 
 The Chiefs ran a few plays, to set the ball up nicely in the middle of the field. And with thirty-five seconds left, they sent out their kicker to win the game.
 
@@ -92,7 +96,7 @@ His name was Jan Stenerud. And he had one of the most unusual stories in footbal
 
 He'd grown up in Norway, and he'd come to America on a scholarship to Montana State University, to be a ski jumper. A ski jumper. One day, a coach there saw him kicking a football around with some friends, just for fun, and saw how far it went. Before long, Stenerud was kicking for the football team. And before long after that, he was one of the best kickers in the world. He kicked the ball soccer-style, swinging his leg around from the side, which was still fairly new in those days. He could kick it a mile.
 
-This was a short kick. Thirty-one yards. The kind he'd made hundreds of times. Even most of the Dolphins' fans watching figured the game was over.
+This was a short kick. Thirty-one yards. The kind he'd made hundreds of times. Even most of the Dolphins' fans watching figured the game was over. And Stenerud had already missed one short field goal that day, back in the second quarter, from twenty-nine yards. Surely he wouldn't miss two.
 
 The snap came back. The holder put the ball down. Stenerud swung his leg.
 
@@ -100,7 +104,7 @@ And the kick sailed wide, to the right.
 
 [art t: a field goal sailing just wide of the right goal post in an old ballpark on a gray afternoon, seen from behind the kicker, players in red jerseys standing frozen with their hands on their helmets, players in aqua leaping in celebration, the crowd stunned]
 
-The crowd groaned, one enormous groan. Stenerud stood there for a moment, looking at the goal posts.
+The crowd groaned, one enormous groan. Stenerud stood there for a moment, looking at the goal posts. He said afterward that it was the worst thing that had ever happened to him.
 
 The Dolphins got the ball back, and the clock ran down. On the very last play, Hank Stram thought about trying an enormously long kick to win it. He decided against it. And the fourth quarter ended. Tied, twenty-four to twenty-four.
 
@@ -122,6 +126,8 @@ His fifty-two-yarder fell short.
 
 The first overtime ended. Fifteen more minutes, and nobody had scored. The Dolphins intercepted a pass as time ran out. And so they kept going, into a sixth quarter. A second overtime. No game in the history of the National Football League had ever gone this long.
 
+At one point, deep in the overtime, Ed Podolak found himself at the bottom of a pile of players, face to face with Miami's middle linebacker, Nick Buoniconti. They'd been running into each other all day long. And Podolak, worn out, asked him, does this thing ever end? Buoniconti just grunted.
+
 [art t: an exhausted football player in an aqua jersey sitting alone on the end of a wooden bench in the late afternoon, seen from behind, his helmet beside him, a towel over his head, steam rising faintly from his shoulders, the field and the crowd blurred beyond]
 
 The players were exhausted. They'd been running and hitting each other for more than five quarters now. Their legs were cramping. Some of them could hardly stand up between plays. Larry Csonka said afterward that he lost eighteen pounds that afternoon. His pants were falling down.
@@ -130,23 +136,31 @@ Outside, it was getting dark. In the old ballpark, the lights came on.
 
 Early in the second overtime, the Dolphins had the ball near their own forty. Jim Kiick had just run for five yards. And in the huddle, Bob Griese called a play that the Dolphins hadn't used all day. Not once, in more than five quarters. It was called Roll Right, Trap Left.
 
-Csonka liked that play. He'd been waiting for it.
+Csonka liked that play. He called it his special. He'd been waiting for it all day.
 
 [art t: a big fullback in an aqua jersey running hard through a gap in the line under the lights of an old ballpark at dusk, seen from behind the play looking down the field toward the far end zone and goal posts, the white yard lines running across the picture, defenders in red flowing the wrong way to the right, the crowd on its feet]
 
 Here's how it worked. When the ball was snapped, the whole Miami line, and Griese, and Kiick, all started moving to the right, like the play was going that way. The Chiefs' defense saw it and started moving to the right too, to chase it. But Csonka went left. Griese slipped him the ball, and he cut back against the flow, and one of the Dolphins' linemen came across and trapped the Chiefs' defensive tackle, knocking him out of the way.
 
-And Larry Csonka was through the line, running into open field. Twenty-nine yards, all the way down to the Chiefs' thirty-six, before they finally dragged him down.
+And Larry Csonka was through the line, following his big guard, Larry Little, through the hole. Csonka said afterward that he grabbed hold of Little's pants, so he wouldn't lose him. And then he was running into open field. Twenty-nine yards, all the way down to the Chiefs' thirty-six, before they finally dragged him down.
 
 Now the Dolphins were close. A few more plays, and the ball was set up in the middle of the field. And Don Shula sent out Garo Yepremian, one more time.
 
 [art t: a field goal in the second overtime under the lights of an old ballpark at dusk, seen from behind the kicker looking toward the goal posts, the white yard lines running across the picture, the ball rising end over end toward the uprights, players in aqua beginning to raise their arms, players in red turning to watch]
 
-Thirty-seven yards. The little kicker from Cyprus swung his leg around, the soccer way.
+Garo Yepremian wasn't nervous. He said later that the only thing he was worried about was that painted dirt, and whether he'd get good footing. He'd even joked, the night before, that he'd been playing cards, and the cards had told him the Dolphins would win.
+
+The little kicker had been through a lot to get here. A couple of years earlier, the Detroit Lions had cut him. For a while, he'd been home in his basement, painting neckties to sell, wondering if he'd ever kick again. Then the Dolphins gave him a chance.
+
+Thirty-seven yards. The holder knelt and put the ball down. And the little kicker from Cyprus swung his leg around, the soccer way.
 
 And it was good.
 
 Miami twenty-seven, Kansas City twenty-four. Seven minutes and forty seconds into the second overtime.
+
+The holder jumped up with his arms in the air. On the sideline, Bob Griese laughed out loud.
+
+Yepremian said afterward that what he remembered most was how quiet it suddenly was in the stadium. Fifty thousand people, and not a sound. And then he looked up and saw Don Shula running toward him, with the biggest smile Yepremian had ever seen on that square-jawed face.
 
 The Dolphins came pouring off their sideline and mobbed Yepremian. Don Shula, the man who'd lost the big game in Baltimore, had just won his first playoff game in Miami.
 
@@ -158,9 +172,11 @@ In the Chiefs' locker room, it was very quiet.
 
 Ed Podolak had played the game of his life. He'd caught eight passes, for a hundred and ten yards. He'd run for eighty-five more. And he'd returned kicks for a hundred and fifty-five yards. Three hundred and fifty yards in all. It was the most any player had ever gained in a playoff game, and nobody has gained more since. And it hadn't been enough.
 
-Jan Stenerud took it hard. He'd missed the kick that would have won it. He'd had another one blocked. He said for years afterward that he still thought about it. He'd go on to have a long and wonderful career, and he'd become the first pure kicker ever voted into the Pro Football Hall of Fame. But that Christmas Day was the hardest day of his football life.
+Jan Stenerud took it hard. He'd missed the kick that would have won it, and another one earlier, and he'd had a third one blocked. Reporters found him afterward sitting alone in front of his locker. He said it was unbearable. His teammates said they didn't blame him. But he said for years afterward that he still thought about it. He'd go on to have a long and wonderful career, and he'd become the first pure kicker ever voted into the Pro Football Hall of Fame. But that Christmas Day was the hardest day of his football life.
 
-And the Chiefs, it turned out, wouldn't play another playoff game for fifteen years.
+And the Chiefs, it turned out, wouldn't play another playoff game for fifteen years. One of their linemen said later that the Chiefs were never quite the same after that day.
+
+But not everyone on the Chiefs remembered it with sadness. Their great linebacker, Willie Lanier, said it was a game he'd put in a time capsule. A few months later, Lanier was invited to a dinner at the White House. And the President of the United States came over and asked him whether he'd gotten tired, playing all that time in that double-overtime game. Lanier smiled and said, Mr. President, you could never get tired playing in a game like that.
 
 [art t: a huge, happy crowd of people in summer clothes waving signs and aqua and orange banners at a Miami airport at night, a jet airplane parked under the lights, football players in jackets coming down the stairs, seen from a distance behind the crowd]
 
