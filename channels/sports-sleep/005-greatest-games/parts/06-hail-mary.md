@@ -1,85 +1,173 @@
 ## The Hail Mary
 
-[art t06a: an old open-air football stadium in the flat farmland suburbs outside Minneapolis on a cold, gray December afternoon in 1975, plain steel and concrete grandstands, patches of old snow along the edges of the parking lot, fans in purple stocking caps and heavy coats walking toward the gates, a water tower in the distance]
+[art t: an old open-air stadium in the flat farmland suburbs outside Minneapolis on a cold, gray December afternoon in 1975, plain steel and concrete grandstands, patches of old snow along the edges of the parking lot, fans in purple stocking caps and heavy coats walking toward the gates, a water tower in the distance]
 
-Three days after Christmas in nineteen seventy-five, the Dallas Cowboys went north to Minnesota for a playoff game, and they weren't supposed to win.
+Three days after Christmas, in nineteen seventy-five, the Dallas Cowboys flew north to Minnesota for a playoff game. And almost nobody thought they would win.
 
-The Minnesota Vikings were the best team in their conference. They'd been to the Super Bowl two years in a row. Their quarterback was a clever little scrambler named Fran Tarkenton, who could run around in circles in his own backfield until he found somebody open, and who had just been named the best player in the league. And their defense was famous. Their four big defensive linemen were called the Purple People Eaters.
+The game was played at Metropolitan Stadium, out in Bloomington, a flat, quiet suburb south of Minneapolis, surrounded by farm fields and frozen ponds and new houses going up. The Met, everybody called it. It was an old-fashioned outdoor stadium, built for baseball, with plain steel grandstands and a scoreboard out past the outfield. And in December, it was cold. Not Ice Bowl cold, usually, but cold enough. The wind came across the flat land with nothing to stop it.
 
-The Vikings played outdoors, at an old stadium in the suburbs called Metropolitan Stadium, where the cold and the wind were part of the home field advantage. Teams from warmer places hated going there in December.
+That cold was part of the Vikings' plan.
 
-Their coach, Bud Grant, made sure of that. Grant was a quiet, stern, outdoorsy man who loved to hunt and fish, and he believed that football was meant to be played outside, in the weather. He didn't allow heaters on his team's sideline. Not even in December. His players stood out there in the cold, with their breath steaming, while the visiting team huddled around their heaters across the field. Grant wanted the other team to see that the cold didn't bother the Vikings.
+[art t: a line of football players in purple jerseys with white trim standing on a frozen sideline on a cold, gray winter afternoon, seen from behind, their breath steaming, no heaters anywhere, a quiet, stern coach in a dark jacket standing with his arms folded, the stands across the field full of bundled fans]
 
-[art t06b: a line of football players in purple jerseys with white trim standing on a frozen sideline in a cold, gray winter afternoon, seen from behind, their breath steaming, no heaters anywhere, a quiet, stern coach in a dark jacket standing with his arms folded, the stands across the field full of bundled fans]
+The Vikings' coach was Bud Grant. Grant was a quiet, stern, outdoorsy man, who'd grown up in northern Wisconsin and loved to hunt and fish. He'd been a great athlete himself, a pro basketball player and a pro football player, before he became a coach. He hardly ever smiled on the sideline. He hardly ever raised his voice. He just stood there, with his arms folded, watching.
 
-Fran Tarkenton was the son of a preacher, from Athens, Georgia. He was small for a quarterback, and he wasn't especially strong. But he was smart, and he was quick, and when the play broke down, he'd just take off running, back and forth, side to side, until somebody got open. People called him Scramblin' Fran. Defensive linemen hated chasing him. By the time he retired, he'd thrown for more yards and more touchdowns than any quarterback in history.
+And Bud Grant believed that football was meant to be played outdoors, in the weather. So he didn't allow heaters on his team's sideline. Not even in December. His players stood out there in the cold, their breath steaming, while the visiting team, across the field, huddled around their heaters and looked over at the Vikings standing there like it was a spring afternoon. Grant wanted the other teams to see that. He wanted them to believe the cold didn't bother the Vikings at all.
 
-And the Purple People Eaters were Carl Eller, Jim Marshall, Alan Page, and Doug Sutherland. Alan Page had been the first defensive player ever named the league's Most Valuable Player. Years later, after football, he went to law school, and became a justice on the Minnesota Supreme Court.
+[art t: a small, quick quarterback in a purple jersey with white trim scrambling back and forth behind the line of scrimmage, dodging big defenders reaching for him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, receivers in purple running far downfield]
 
-But the Vikings had one sore spot. They'd been to the Super Bowl three times now. And they'd lost all three. Everybody in Minnesota felt that this year, at last, might be the year.
+The Vikings were the best team in their conference. They'd won twelve games that season and lost only two. They'd been to the Super Bowl two years in a row.
 
-[art t06c: a young 1970s football team in a dusty Texas training camp in summer heat, dozens of young players in white practice jerseys running drills in neat rows, a coach in a short-sleeved shirt and a hat with a short brim watching from the side, seen from behind, flat brown land stretching away under a huge sky]
+Their quarterback was Fran Tarkenton. Tarkenton was the son of a preacher, from Athens, Georgia. He was small for a quarterback, and he didn't have an especially strong arm. But he was smart, and he was quick, and when a play broke down, he'd just take off running. Back and forth, side to side, sometimes all the way back twenty or thirty yards behind the line, with big defensive linemen chasing him in circles, until finally somebody got open. People called him Scramblin' Fran. Defensive linemen hated him. They'd chase him around and around and end up gasping for air.
 
-The Cowboys, that year, were a surprise. A lot of their famous older players had retired. And their coach, Tom Landry, the same Tom Landry who'd coached the defense for the Giants back in nineteen fifty-eight, and who'd lost in the Ice Bowl, had filled the team with rookies. Twelve rookies made the team that year. People called them the Dirty Dozen.
+That year, he'd been named the best player in the league. By the time he retired, he'd thrown for more yards and more touchdowns than any quarterback who'd ever played.
 
-Nobody expected much from them. They'd snuck into the playoffs as a wild card. That was a new idea in those days, letting in a team that hadn't won its division.
+[art t: four huge defensive linemen in purple jerseys crouched together at the line of scrimmage on a cold gray day, seen from behind the offense looking across the line at them and down the field toward the far goal posts, the white yard lines running across the picture, their breath steaming in the cold air]
+
+And the Vikings' defense was famous all across the country. Their four big defensive linemen, Carl Eller, Jim Marshall, Alan Page, and Doug Sutherland, were called the Purple People Eaters. Alan Page had been the first defensive player ever named the league's Most Valuable Player. Years later, after football, he went to law school, and became a justice on the Minnesota Supreme Court.
+
+Behind them was a safety named Paul Krause, who had a knack for being in the right place when the ball came down, and who would end up with more interceptions than any player who ever lived.
+
+But the Vikings had one sore spot. They'd been to the Super Bowl three times. And they'd lost all three. Everybody in Minnesota felt that this year, at last, with this team, might be the year.
+
+[art t: a young football team in a dusty Texas training camp in summer heat, dozens of young players in white practice jerseys running drills in neat rows, a coach in a short-sleeved shirt and a hat with a short brim watching from the side, seen from behind, flat brown land stretching away under a huge sky]
+
+The Cowboys, that year, were a surprise to everybody, maybe even to themselves.
+
+You remember the Cowboys from the Ice Bowl, and their coach, Tom Landry, with his hat. Since then, they'd finally won a Super Bowl, back in January of nineteen seventy-two. But by nineteen seventy-five, a lot of their famous older players had retired or moved on. People expected the Cowboys to have a down year.
+
+Instead, Landry filled the team with rookies. That summer, twelve rookies made the team. People called them the Dirty Dozen. One of them was a huge, fierce young defensive lineman named Randy White, who'd go on to the Hall of Fame. Another was a fast, flashy, talkative linebacker named Thomas Henderson, who liked to call himself Hollywood.
+
+And Landry tried something else that year. He brought back an old formation that almost every other team had given up on years before. The shotgun. Instead of standing right behind the center, the quarterback would stand five or six yards back, so he could see the whole field before the rush got to him. Plenty of coaches thought it was a gimmick. Landry thought it was smart.
+
+The Cowboys won ten games, and lost four. They didn't win their division. But that year, the NFL let in one extra team from each conference, the best team that hadn't won its division. A wild card. The Cowboys snuck in as the wild card.
+
+And their reward was a trip to Minnesota, in December, to play the best team in their conference, at the Met.
+
+[art t: a quarterback in a white jersey with blue trim and a plain silver helmet standing calmly in the shotgun formation several yards behind his center on a cold, gray field, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen crouched in front of him]
 
 But they had a quarterback named Roger Staubach.
 
-[art t06d: a quarterback in a white jersey with blue trim and a plain silver helmet standing calmly in the shotgun formation several yards behind his center on a cold, gray field, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen crouched in front of him]
+Staubach had played his college football at the United States Naval Academy, in Annapolis, Maryland. In his junior year there, he won the Heisman Trophy, as the best college player in the country. But when you go to the Naval Academy, you owe the Navy some years of service when you graduate. So Roger Staubach didn't go straight to the pros. He served four years in the Navy first, including a year in Vietnam, as a supply officer.
 
-Staubach had played in college at the Naval Academy, and he'd won the Heisman Trophy there. Then, before he ever played a down of pro football, he'd served four years in the Navy, including a year in Vietnam. By the time he finally came to the Cowboys, he was twenty-seven years old, an awfully old rookie. Everybody called him Roger the Dodger, because he could scramble and run when he needed to. And he had a habit of winning games in the last few minutes. They called him Captain Comeback.
+The Cowboys had drafted him anyway, and waited for him. When he finally showed up, he was twenty-seven years old. An awfully old rookie. He had to sit on the bench for a couple of years and wait his turn.
 
-It was a cold, gray day in Minnesota. And it was a hard, close, grinding game. At halftime, it was seven to nothing, Vikings. The Cowboys tied it in the third quarter, and then kicked a field goal early in the fourth to go ahead. And then, with a little more than five minutes left, the Vikings drove down the field and scored a touchdown. Minnesota fourteen, Dallas ten.
+But once he got his chance, Roger Staubach became one of the great quarterbacks in football. He was a devout Catholic, a family man, square-jawed and polite, and as competitive as anybody who ever lived. He could scramble and run when he needed to, so people called him Roger the Dodger. And he had a habit of winning games in the last few minutes, after everybody else had given up. People called him Captain Comeback.
 
-[art t06e: the flat suburban stadium outside Minneapolis late in a gray December afternoon, the stands full of fans in purple coats and stocking caps waving their arms, a team in purple jerseys celebrating near the end zone, a cold gray sky over the low grandstand roof]
+His favorite receiver was Drew Pearson. Pearson had grown up in New Jersey, and he'd been a quarterback in high school. In college, at the University of Tulsa, he played receiver. And when the draft came, nobody picked him. Not one team, in seventeen rounds. The Cowboys signed him anyway, as a free agent, and he made the team as a long shot. Now he and Staubach had a special understanding. When the game was on the line, Staubach looked for Drew Pearson.
 
-The Cowboys got the ball back with less than two minutes to go, deep in their own territory.
+[art t: a cold, gray winter afternoon at an old suburban stadium outside Minneapolis, seen from high in the stands, a football game underway on the brown, worn field far below, players in white with blue trim and players in purple, fans in purple stocking caps in the stands, the flat frozen land beyond]
 
-The drive almost ended right away. The Cowboys got stuck. They faced fourth down, with more than fifteen yards to go, back on their own twenty-five. One more incompletion and the game was over.
+On the twenty-eighth of December, more than forty-six thousand people came out to the Met. They wore purple and gold stocking caps, and heavy coats, and wrapped themselves in blankets. It was a cold, gloomy, gray day, and the stadium lights glowed weakly against the sky. The field was soft, and worn, and torn up.
 
-Staubach dropped back and threw toward the right sideline, to his receiver, Drew Pearson. Pearson caught it, near midfield, right at the edge of the field, and got knocked out of bounds as he came down. Did he land in bounds? The officials said he'd been pushed out, so the catch counted. First down. The Vikings couldn't believe it.
+And it was a hard, close, grinding game.
 
-[art t06f: a receiver in a white jersey with blue trim catching a pass right at the sideline as a defender in purple pushes him, seen from behind the play looking down the field toward the far end zone, the white yard lines running across the picture, an official in stripes running toward them, the Vikings' sideline in purple just beyond]
+The Vikings scored first. In the second quarter, the Vikings punted, and the bouncing ball hit one of the Cowboys, and the Vikings fell on it, right down at the Dallas four-yard line. A couple of plays later, their running back, Chuck Foreman, went in from a yard out.
 
-There were thirty-seven seconds left, and the ball was at midfield. Staubach threw one pass over the middle, and it fell incomplete. Thirty-two seconds left. Still fifty yards away.
+At halftime, it was seven to nothing, Vikings.
 
-And then the Cowboys lined up for one more play.
+In the third quarter, the Cowboys tied it, when their running back, Doug Dennison, ran in from four yards out. And early in the fourth quarter, the Cowboys' kicker, Toni Fritsch, made a short field goal. Dallas ten, Minnesota seven.
 
-Staubach stood back in the shotgun, five yards behind his center. Landry had brought back that formation that year, an old idea that most teams had given up on. Out to the right, Drew Pearson got ready to run. Pearson had come to the Cowboys a few years earlier as a free agent that nobody had drafted. He'd made the team as a long shot. And now he was Staubach's favorite receiver.
+[art t: a running back in a purple jersey with white trim running hard into the end zone on a worn field, seen from behind the play looking toward the goal posts, defenders in white diving at his legs, the purple-clad crowd in the stands behind the end zone on its feet]
 
-[art t06g: a quarterback in a white jersey with blue trim throwing a long, high pass from the shotgun formation, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the cold gray picture, his linemen blocking defenders in purple, a receiver in white far down the right side of the field racing alongside a defender in purple]
+Then the Vikings drove down the field, the whole length of it. Chuck Foreman and another running back, Brent McClanahan, ran the ball again and again, a few yards at a time, eating up the clock. And with a little more than five minutes left, McClanahan ran it in. Minnesota fourteen, Dallas ten.
 
-The ball was snapped. Staubach looked to his left first, to pull the Vikings' safety over that way. Then he turned back to the right, and threw the ball as far as he could, high into the cold gray sky, toward Drew Pearson.
+The Met shook. Fans in purple stocking caps jumped up and down and hugged each other in the cold.
 
-He threw it a little short. Pearson had to slow down and come back for it. And as he did, he and the Vikings' cornerback, Nate Wright, came together. Their arms tangled. And Nate Wright fell down.
+The Cowboys couldn't do anything with their next try. They punted. The Vikings got the ball back, and ran the ball, and ran time off the clock. But they couldn't run all of it off. They had to punt it back.
 
-Pearson caught the ball against his hip, at about the five-yard line, and backed into the end zone.
+The Cowboys got the ball one more time, deep in their own territory, with less than two minutes to go. Down by four. They'd need a touchdown.
 
-Touchdown. Dallas seventeen, Minnesota fourteen. Twenty-four seconds left.
+[art t: a quarterback in a white jersey with blue trim in the shotgun formation looking down the field on a cold, gray afternoon, seen from behind him, the long field stretching ahead toward the far goal posts, the white yard lines running across the picture, defenders in purple waiting, the crowd on its feet]
 
-[art t06h: a receiver in a white jersey with blue trim standing in the end zone holding a football as a defender in purple sits on the frozen grass behind him, seen from behind the play, the goal posts just beyond, an official in stripes running toward them, the purple-clad crowd in the stands silent]
+The drive almost ended right away. The Vikings' pass rush was in Staubach's face on every play. After three downs, it was fourth down, and the Cowboys needed sixteen yards, back on their own twenty-five. Forty-four seconds left.
 
-For a moment, the stadium was completely silent. Then it got angry.
+One more incompletion, and the game was over. The Vikings would be going on.
 
-The Vikings were sure that Pearson had pushed Nate Wright down. They said it should have been offensive pass interference. Pearson always said he'd just put his hand up to catch the ball. More than fifty years later, people in Minnesota are still arguing about it. Some of them still call him Push Pearson.
+In the huddle, Staubach called a pattern for Drew Pearson, down the right side, breaking toward the sideline. And he threw it there, to the edge of the field.
 
-Something came flying down out of the stands, and fluttered onto the field, and for a second people thought it was a penalty flag. Pearson, in his excitement, threw the ball high up into the stands. And someone in the crowd threw a bottle down onto the field, and it hit one of the officials on the head.
+Pearson caught it, right along the sideline, near midfield. And as he came down, the Vikings' cornerback, Nate Wright, hit him and knocked him out of bounds.
 
-[art t06i: the frozen sideline of an old open-air stadium in the dusk, players in white with blue trim jumping and hugging, players in purple walking slowly with their heads down, officials in stripes standing together near the sideline, the gray sky darkening above the stands]
+Had Pearson come down in bounds? The rules said that if a defender pushed a receiver out of bounds while he was still in the air, the official could decide that he would have landed in bounds. And that's what the official decided. He said Pearson had been pushed out. The catch counted. Twenty-five yards. First down.
 
-After the game, in the locker room, the reporters crowded around Roger Staubach and asked him what he'd been thinking when he threw that pass. And Staubach, who was a devout Catholic, smiled and said that he'd closed his eyes and said a Hail Mary.
+The Vikings couldn't believe it. They argued, and waved their arms. But the call stood. Bud Grant said later that the official had given Pearson the benefit of the doubt.
 
-And that's how the long, desperate, end-of-the-game pass got its name. Before that day, nobody called it a Hail Mary. Ever since, everybody has. In football, and in basketball, and in life. Any last-second, all-or-nothing try, with not much chance of working, is a Hail Mary. It all goes back to that cold afternoon in Minnesota.
+[art t: a receiver in a white jersey with blue trim catching a pass right at the sideline as a defender in purple pushes him, seen from behind the play looking down the field toward the far end zone, the white yard lines running across the picture, an official in stripes running toward them, the Vikings' sideline in purple just beyond]
 
-[art t06j: a quiet locker room after a game in 1975, a quarterback in a white undershirt sitting on a wooden bench, seen from behind and to the side, surrounded by a small crowd of reporters in winter coats holding notepads and microphones, steam from the showers drifting through the room]
+Now the Cowboys were at midfield. Staubach threw one more pass, short, and it fell incomplete.
 
-There was a sad part to that day, too. Fran Tarkenton's father, a minister in Georgia, had been watching the game on television at home. During the game, he had a heart attack, and he passed away. His son didn't find out until after it was over.
+Half a minute left. Fifty yards from the end zone. There was only time for one more real chance. One long throw.
 
-The Cowboys, the team of rookies that nobody believed in, kept on winning, all the way to the Super Bowl. And Drew Pearson, the receiver nobody had drafted, ended up in the Hall of Fame. So did Roger Staubach.
+And Drew Pearson was tired. He'd been running all day, and he'd just run the length of the field on the last play. He came back to the huddle, breathing hard, and he told Staubach that he could beat Nate Wright deep, down the field. But he asked for a few seconds first, to catch his breath.
 
-[art t06k: an old open-air stadium in the flat suburbs outside Minneapolis on a winter night, the field covered in a thin layer of fresh snow, the grandstands dark and empty, a few lights still burning along the concourse, the frozen parking lot empty, stars over the low roofline]
+Staubach told everybody in the huddle what they were going to do. And then he looked at Pearson. Streak route, he said. Run straight down the field, as fast as you can.
 
-The old Metropolitan Stadium is gone now. Where it stood, there's a giant shopping mall, one of the biggest in the world. And somewhere inside it, there's a little plaque in the floor, marking the spot where home plate used to be, back when the Twins played baseball there. People walk over it every day, with their shopping bags, and never notice.
+[art t: a quarterback in a white jersey with blue trim throwing a long, high pass from the shotgun formation, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the cold gray picture, his linemen blocking defenders in purple, a receiver in white far down the right side of the field racing alongside a defender in purple]
 
-But a lot of the people of Minnesota still remember exactly where they were on that cold December afternoon, when Roger Staubach closed his eyes, and said his prayer, and threw the ball.
+The Cowboys lined up, with Staubach back in the shotgun. Pearson split out wide to the right.
+
+The ball was snapped.
+
+Staubach knew that the Vikings' safety, Paul Krause, the man with a knack for interceptions, would be watching his eyes, ready to go wherever he looked. So Staubach looked to his left first, and pumped his arm, as if he were going to throw that way. And Krause leaned that way. And then Staubach turned back to the right, and threw the ball as far as he could, high up into the cold gray sky, toward Drew Pearson.
+
+[art t: a receiver in a white jersey with blue trim slowing down and turning to catch an underthrown pass near the goal line, a defender in purple falling to the worn grass beside him, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, a second defender in purple racing in from the middle of the field]
+
+He threw it a little short. The ball hung up there, in the wind. And Pearson, running full speed down the sideline, step for step with Nate Wright, had to slow down and come back for it.
+
+As he did, he and Nate Wright came together. Their arms tangled. And Nate Wright fell down, onto the worn, muddy grass.
+
+The ball came down. It bounced against Pearson's hands, and then, he said later, he trapped it, between his elbow and his hip. He pinned it there, at about the five-yard line. And then he stumbled backward, into the end zone.
+
+Touchdown. Dallas seventeen, Minnesota fourteen. Less than thirty seconds left.
+
+[art t: a receiver in a white jersey with blue trim standing in the end zone holding a football as a defender in purple sits on the muddy grass behind him, seen from behind the play, the goal posts just beyond, an official in stripes running toward them, the purple-clad crowd in the stands silent]
+
+For a moment, the stadium was completely silent. Forty-six thousand people, and you could hear the wind.
+
+Then the Vikings exploded. They were sure that Pearson had pushed Nate Wright down. Wright, and Paul Krause, and a linebacker named Matt Blair surrounded the officials, shouting. That was offensive pass interference, they said. The touchdown shouldn't count. Pearson always said he never pushed him, that he was just going for the ball. Nobody threw a flag.
+
+And then something came fluttering down out of the stands, something bright orange, and landed on the field. For a second, the players thought it was a penalty flag. Pearson looked again, and it was an orange. A real one. A fan had thrown an orange out of the stands.
+
+Then more things came flying. Oranges, and cups, and even a golf ball. Pearson, in all the excitement, threw the football high up into the crowd. And somebody in the stands threw a whiskey bottle down onto the field. It hit one of the officials, a field judge named Armen Terzian, right on the forehead, and knocked him to the ground. He had to be helped off the field, with a cut on his head. Thankfully, he turned out to be all right.
+
+[art t: the frozen sideline of an old open-air stadium in the dusk, players in white with blue trim jumping and hugging, players in purple walking slowly with their heads down, officials in stripes standing together near the sideline, the gray sky darkening above the stands]
+
+The Vikings got the ball back, but there were only seconds left, and nothing they could do. The game was over.
+
+Bud Grant was asked about it afterward, and he said something surprisingly honest. He said that Pearson had done the right thing, pushing off. He had nothing to lose. But Grant thought the official should have called it.
+
+Tom Landry admitted that, at the end, the only chance his team had was to throw it long, and hope for a miracle.
+
+[art t: a quiet locker room after a game in 1975, a quarterback in a white undershirt sitting on a wooden bench, seen from behind and to the side, surrounded by a small crowd of reporters in winter coats holding notepads and microphones, steam from the showers drifting through the room]
+
+And then, in the Cowboys' locker room, the reporters crowded around Roger Staubach, and asked him what he'd been thinking when he threw that last pass.
+
+Staubach smiled. And he said that he'd closed his eyes, and said a Hail Mary.
+
+The Hail Mary is a Catholic prayer, one that Staubach had said since he was a boy. And with that one little remark in the locker room, he gave that kind of pass a name, forever. Before that day, people called the long, desperate, end-of-the-game throw a bomb, or an alley-oop, or a desperation pass. Ever since that afternoon, everybody calls it a Hail Mary.
+
+And not just in football. In basketball, a last-second shot from half court is a Hail Mary. In business, and politics, and everyday life, any all-or-nothing try, with not much chance of working, is a Hail Mary. It all goes back to that cold, gray afternoon in Minnesota.
+
+[art t: a quiet, modest living room in Georgia on a winter afternoon in 1975, an empty armchair facing a wooden television set showing a football game, a Bible and reading glasses on the side table, pale light through lace curtains]
+
+There was a sad part to that day, too.
+
+Fran Tarkenton's father, the Reverend Dallas Tarkenton, was watching the game on television at home in Georgia. During the game, he had a heart attack, and he passed away. His son didn't find out until after the game was over, in the locker room.
+
+Fran Tarkenton played a few more seasons. He went back to the Super Bowl one more time, the very next year. But he never did win one.
+
+[art t: a football team in white jerseys with blue trim celebrating on a sunny field in a big stadium in Los Angeles, seen from high in the stands, palm trees beyond the rim]
+
+The Cowboys, the team of rookies that nobody believed in, kept on winning. The next week, out in Los Angeles, they beat the Rams by a lot, and went all the way to the Super Bowl. They lost that one, a close one, to the Pittsburgh Steelers. But they'd gone a lot farther than anybody ever expected.
+
+Drew Pearson, the receiver nobody drafted, went on to a long, wonderful career. Many years later, he was voted into the Pro Football Hall of Fame. Roger Staubach, Captain Comeback, was too. And so was Randy White, one of the rookies from the Dirty Dozen.
+
+[art t: an old open-air stadium in the flat suburbs outside Minneapolis on a winter night, the field covered in a thin layer of fresh snow, the grandstands dark and empty, a few lights still burning along the concourse, the frozen parking lot empty, stars over the low roofline]
+
+In Minnesota, people never forgot. Fifty years later, some of the old Vikings still say that it makes their blood boil. A lot of people there still call him Push Pearson.
+
+The old Metropolitan Stadium is gone now. A few years after that game, the Vikings moved indoors, into a domed stadium downtown, and the Met was torn down. And on the spot where it stood, out in Bloomington, they built a giant shopping mall, one of the biggest in the world, the Mall of America.
+
+Somewhere inside that mall, there's a little plaque set into the floor, marking the spot where home plate used to be, back when the Minnesota Twins played baseball at the Met. Thousands of people walk over it every day, with their shopping bags, and most of them never notice.
+
+But a lot of people in Minnesota still remember exactly where they were on that cold December afternoon, when Roger Staubach looked left, and turned right, and closed his eyes, and threw the ball as far as he could.
