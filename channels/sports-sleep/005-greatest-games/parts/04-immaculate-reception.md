@@ -116,6 +116,10 @@ Now it was fourth down, and ten yards to go, from the Steelers' own forty-yard l
 
 One more play. That was all they had.
 
+On the other side of the ball, in the Raiders' huddle, the defensive backs reminded each other what they had to do. It's fourth down, they said. Even if somebody catches the ball, all we have to do is tackle him before he gets ten yards, and the game is over.
+
+Down on the Steelers' sideline, working as a part-time equipment man while he was still in college, was Art Rooney's young grandson. He was standing just a few feet away, watching his grandfather's team line up for what looked like the last play of the season.
+
 In the huddle, Bradshaw called a play named Sixty-six Circle Option. It was supposed to go to a rookie receiver named Barry Pearson, running a pattern across the middle of the field. Franco Harris's job on the play was to stay back near Bradshaw and block, in case anyone got through.
 
 [art t: a big quarterback in a black jersey with gold trim scrambling to his right, ducking away from two big defenders in white jerseys reaching for him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, receivers in black running far downfield]
@@ -146,7 +150,7 @@ But Franco Harris hadn't stopped running.
 
 And now, there was the ball, falling out of the sky, right in front of him.
 
-Franco reached down, just before it touched the ground, and caught it at his shoe tops, at about the Raiders' forty-four. And without breaking stride, he kept right on going.
+Franco reached down, just before it touched the ground, and caught it at his shoe tops, around the Raiders' forty-yard line. And without breaking stride, he kept right on going.
 
 Most of the Raiders had stopped. They thought the play was over. Franco ran past them, down the left sideline. One Raider, a defensive back named Jimmy Warren, came racing over and caught up with him near the goal line. And Franco put out his big arm and shoved him away. And then he ran into the end zone.
 
@@ -172,7 +176,9 @@ They huddled together on the field, talking it over, while the crowd waited and 
 
 Then the referee, a man named Fred Swearingen, walked over to the Steelers' dugout, along the sideline, where there was a telephone. And he called up to the press box, high above the field, where the NFL's supervisor of officials, Art McNally, was sitting.
 
-Nobody knows exactly what they said to each other. There was no instant replay in those days, not officially. Years later, McNally said that Swearingen told him two of his officials had seen a Raider touch the ball.
+Up in the press box, the Steelers' publicity man, Joe Gordon, picked up the phone, and handed it to McNally, who was standing right next to him. Gordon could hear McNally's half of the conversation. It only lasted fifteen or twenty seconds. McNally asked the referee, what do you see? And then he said, well, call it.
+
+There was no instant replay in those days, not officially. Years later, McNally said that Swearingen told him two of his officials had seen a Raider touch the ball.
 
 Swearingen hung up the phone. He walked back out onto the field. And he raised both his arms in the air.
 
@@ -194,13 +200,21 @@ The story goes that when the elevator doors opened at the bottom, deep under the
 
 The most famous play in the history of his team, the play he'd waited forty years for, and he'd been riding down in the elevator.
 
+Franco Harris liked to tell that story for the rest of his life. The Chief, he'd say, got on the elevator thinking we'd lost. And when he got off, we'd found a way to win. For forty years, the Steelers had always found a way to lose. That one day, they finally found a way to win.
+
+It was the first playoff touchdown in the history of the Pittsburgh Steelers.
+
 [art t: a crowded locker room after a game in 1972, players in black and gold jerseys laughing and shouting and hugging, a big quiet running back sitting in the middle of it all on a stool, smiling, reporters with notepads crowding around him]
 
 That night, all over Pittsburgh, people celebrated. In the taverns, and the living rooms, and the church halls, and out in the streets.
 
 In one of those taverns, a young man named Michael Ord was out with his friends, and his girlfriend, Sharon Levosky. And they were trying to think of a name for what they'd seen. It was two days before Christmas. And Michael Ord came up with a name. He called it the Immaculate Reception.
 
-It was a little joke, a play on words, a reference to the Immaculate Conception, from the church. And Sharon Levosky called up the Steelers' radio announcer, a little man with a funny, crackly voice named Myron Cope, and told him the name. Cope loved it. He said it on the air, on the evening news. And the name stuck. It's been called the Immaculate Reception ever since.
+It was a little joke, a play on words, a reference to the Immaculate Conception, from the church. And Sharon Levosky called up the Steelers' radio announcer, a little man with a funny, crackly voice named Myron Cope, and told him the name. Cope wrote later that he wasn't sure at first. He thought it was fantastic. But he wondered for a moment whether it might be a little bit tasteless, borrowing a name from the church. Cope wasn't Catholic. He was Jewish. Years later, he wrote a newspaper column asking whether the Immaculate Reception was kosher. After studying the film, he decided that it was.
+
+He decided to use it. He said it on the air, on the eleven o'clock news. And the name stuck. It's been called the Immaculate Reception ever since.
+
+Sharon Levosky was shy. She met Myron Cope a number of times over the years after that. And she never once told him that she was the one who'd called him that night.
 
 [art t: a small, cluttered radio studio in Pittsburgh in 1972, a little man with glasses and a big smile sitting at a microphone in shirtsleeves, gesturing with his hands as he talks, a reel-to-reel tape machine behind him, a window looking out on the city lights]
 
