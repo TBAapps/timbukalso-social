@@ -76,15 +76,17 @@ The Met shook. Fans in purple stocking caps jumped up and down and hugged each o
 
 The Cowboys couldn't do anything with their next try. They punted. The Vikings got the ball back, and ran the ball, and ran time off the clock. But they couldn't run all of it off. They had to punt it back.
 
-The Cowboys got the ball one more time, deep in their own territory, with less than two minutes to go. Down by four. They'd need a touchdown.
+The Cowboys got the ball one more time, deep in their own territory, with a minute and fifty-one seconds to go. Down by four. About seventy-five yards from the end zone. They'd need a touchdown.
+
+And on the Dallas sideline, Drew Pearson was frustrated. Tom Landry liked to win with defense and the running game, and Pearson felt like he'd hardly been thrown the ball all day. He'd been pacing along the sideline, telling anyone who'd listen that he could get open. Now, finally, the Cowboys had to throw.
 
 [art t: a quarterback in a white jersey with blue trim in the shotgun formation looking down the field on a cold, gray afternoon, seen from behind him, the long field stretching ahead toward the far goal posts, the white yard lines running across the picture, defenders in purple waiting, the crowd on its feet]
 
-The drive almost ended right away. The Vikings' pass rush was in Staubach's face on every play. After three downs, it was fourth down, and the Cowboys needed sixteen yards, back on their own twenty-five. Forty-four seconds left.
+The drive almost ended right away. There was a bad snap. Then two passes fell incomplete. The Vikings' pass rush was in Staubach's face on every play. Now it was fourth down, and the Cowboys needed more than fifteen yards, back on their own twenty-five. Forty-four seconds left.
 
 One more incompletion, and the game was over. The Vikings would be going on.
 
-In the huddle, Staubach called a pattern for Drew Pearson, down the right side, breaking toward the sideline. And he threw it there, to the edge of the field.
+In the huddle, Staubach turned to his receiver and asked him, Drew, what have you got? And Pearson told him. A deep pattern, straight down the field and then sharply out toward the sideline. Staubach threw it there, a hard, straight line of a pass, right to the edge of the field.
 
 Pearson caught it, right along the sideline, near midfield. And as he came down, the Vikings' cornerback, Nate Wright, hit him and knocked him out of bounds.
 
@@ -92,15 +94,17 @@ Had Pearson come down in bounds? The rules said that if a defender pushed a rece
 
 The Vikings couldn't believe it. They argued, and waved their arms. But the call stood. Bud Grant said later that the official had given Pearson the benefit of the doubt.
 
+And then something happened that you'd hardly believe. In the scramble along the sideline, as the players and officials and photographers all came together, a stadium usher, a man named Dick Jonckowski, who didn't like Drew Pearson one bit, reached out and kicked him in the leg. The Vikings didn't let him work on the field again for two seasons. Fifty years later, he admitted that today he'd probably go to jail for that. And the story has a sweet ending. Many years later, Drew Pearson went to visit him at his house, and the two old rivals sat down and talked it over.
+
 [art t: a receiver in a white jersey with blue trim catching a pass right at the sideline as a defender in purple pushes him, seen from behind the play looking down the field toward the far end zone, the white yard lines running across the picture, an official in stripes running toward them, the Vikings' sideline in purple just beyond]
 
-Now the Cowboys were at midfield. Staubach threw one more pass, short, and it fell incomplete.
+Now the Cowboys were at midfield. On the next play, Staubach threw a short pass to his running back, Preston Pearson, no relation to Drew, and it fell incomplete.
 
 Half a minute left. Fifty yards from the end zone. There was only time for one more real chance. One long throw.
 
 And Drew Pearson was tired. He'd been running all day, and he'd just run the length of the field on the last play. He came back to the huddle, breathing hard, and he told Staubach that he could beat Nate Wright deep, down the field. But he asked for a few seconds first, to catch his breath.
 
-Staubach told everybody in the huddle what they were going to do. And then he looked at Pearson. Streak route, he said. Run straight down the field, as fast as you can.
+Staubach told everybody in the huddle what they were going to do. It was the kind of play you'd draw up in the backyard. In fact, they'd tried something like it once before, on a Thanksgiving Day, against Washington. And then he looked at Pearson. Streak route, he said. Run deep.
 
 [art t: a quarterback in a white jersey with blue trim throwing a long, high pass from the shotgun formation, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the cold gray picture, his linemen blocking defenders in purple, a receiver in white far down the right side of the field racing alongside a defender in purple]
 
@@ -108,27 +112,33 @@ The Cowboys lined up, with Staubach back in the shotgun. Pearson split out wide 
 
 The ball was snapped.
 
-Staubach knew that the Vikings' safety, Paul Krause, the man with a knack for interceptions, would be watching his eyes, ready to go wherever he looked. So Staubach looked to his left first, and pumped his arm, as if he were going to throw that way. And Krause leaned that way. And then Staubach turned back to the right, and threw the ball as far as he could, high up into the cold gray sky, toward Drew Pearson.
+Staubach knew that the Vikings' safety, Paul Krause, the man with a knack for interceptions, would be watching his eyes, ready to go wherever he looked. So Staubach looked to his left first, toward his other receiver, Golden Richards, and pumped his arm, as if he were going to throw that way. And Krause leaned that way. And then Staubach turned back to the right, and threw the ball as far as he could, high up into the cold gray sky, toward Drew Pearson.
+
+But the pump fake had loosened his grip on the ball a little. And the Vikings' pass rush was on him, and he couldn't follow all the way through. As soon as it left his hand, Staubach was knocked to the ground. He never saw what happened next.
 
 [art t: a receiver in a white jersey with blue trim slowing down and turning to catch an underthrown pass near the goal line, a defender in purple falling to the worn grass beside him, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, a second defender in purple racing in from the middle of the field]
 
-He threw it a little short. The ball hung up there, in the wind. And Pearson, running full speed down the sideline, step for step with Nate Wright, had to slow down and come back for it.
+The ball came out a little short. It hung up there, in the wind. Pearson had started his route with a little fake to the inside, and Nate Wright had bitten on it, just for a moment, and then Pearson had broken deep. Now he was running full speed down the sideline, step for step with Wright. And he had to slow down and come back for the ball.
 
 As he did, he and Nate Wright came together. Their arms tangled. And Nate Wright fell down, onto the worn, muddy grass.
 
-The ball came down. It bounced against Pearson's hands, and then, he said later, he trapped it, between his elbow and his hip. He pinned it there, at about the five-yard line. And then he stumbled backward, into the end zone.
+The ball came down. It went right through Pearson's hands. And then, somehow, it stuck, trapped between his right elbow and his hip. He pinned it there, at about the five-yard line. And then he stumbled backward, into the end zone.
 
 Touchdown. Dallas seventeen, Minnesota fourteen. Less than thirty seconds left.
+
+Back up the field, Roger Staubach was still lying on the ground. He couldn't see a thing. He heard the stadium go silent. And lying there, he thought to himself, maybe Drew caught it.
 
 [art t: a receiver in a white jersey with blue trim standing in the end zone holding a football as a defender in purple sits on the muddy grass behind him, seen from behind the play, the goal posts just beyond, an official in stripes running toward them, the purple-clad crowd in the stands silent]
 
 For a moment, the stadium was completely silent. Forty-six thousand people, and you could hear the wind.
 
-Then the Vikings exploded. They were sure that Pearson had pushed Nate Wright down. Wright, and Paul Krause, and a linebacker named Matt Blair surrounded the officials, shouting. That was offensive pass interference, they said. The touchdown shouldn't count. Pearson always said he never pushed him, that he was just going for the ball. Nobody threw a flag.
+Then the Vikings exploded. They were sure that Pearson had pushed Nate Wright down. Wright, and Paul Krause, and a linebacker named Matt Blair surrounded the officials, shouting. That was offensive pass interference, they said. The touchdown shouldn't count. Nobody threw a flag.
+
+Pearson has always said there was contact, that when he brought his arm around to get position, he bumped Wright. But he says it was never a deliberate push. This wasn't golf or tennis, he said. It was football. Nate Wright remembers it differently. He says he was pushed in the back, just as he was about to jump for the ball, and he went down. To this day, he says, it's all anybody remembers him for. A rules expert looked at the film many years later and said he didn't see a foul. Wright just lost his balance as Pearson turned for the ball. But in Minnesota, nobody's ever been convinced.
 
 And then something came fluttering down out of the stands, something bright orange, and landed on the field. For a second, the players thought it was a penalty flag. Pearson looked again, and it was an orange. A real one. A fan had thrown an orange out of the stands.
 
-Then more things came flying. Oranges, and cups, and even a golf ball. Pearson, in all the excitement, threw the football high up into the crowd. And somebody in the stands threw a whiskey bottle down onto the field. It hit one of the officials, a field judge named Armen Terzian, right on the forehead, and knocked him to the ground. He had to be helped off the field, with a cut on his head. Thankfully, he turned out to be all right.
+Then more things came flying. Oranges, and cups, and even a golf ball. Pearson, in all the excitement, threw the football as hard as he could, so high and so far that it went over the scoreboard and out into the parking lot. And somebody in the stands threw a whiskey bottle down onto the field. It hit one of the officials, a field judge named Armen Terzian, right on the forehead, and knocked him to the ground. He had to be helped off the field, with a cut on his head. Thankfully, he turned out to be all right. In all the shouting, the Vikings' great defensive tackle, Alan Page, was so angry that he was called for a penalty too.
 
 [art t: the frozen sideline of an old open-air stadium in the dusk, players in white with blue trim jumping and hugging, players in purple walking slowly with their heads down, officials in stripes standing together near the sideline, the gray sky darkening above the stands]
 
@@ -142,11 +152,15 @@ Tom Landry admitted that, at the end, the only chance his team had was to throw 
 
 And then, in the Cowboys' locker room, the reporters crowded around Roger Staubach, and asked him what he'd been thinking when he threw that last pass.
 
-Staubach smiled. And he said that he'd closed his eyes, and said a Hail Mary.
+Staubach smiled. He told them he'd been knocked down as he threw, and that he'd closed his eyes, and said a Hail Mary.
+
+He said later that he'd mostly been kidding. He hadn't really been praying out there. He'd just underthrown the ball. But he had grown up Catholic, in Cincinnati, at a parish school, where the nuns had taught him his prayers. And after the game, a couple of those nuns from his old grade school wrote to tell him how proud they were.
 
 The Hail Mary is a Catholic prayer, one that Staubach had said since he was a boy. And with that one little remark in the locker room, he gave that kind of pass a name, forever. Before that day, people called the long, desperate, end-of-the-game throw a bomb, or an alley-oop, or a desperation pass. Ever since that afternoon, everybody calls it a Hail Mary.
 
 And not just in football. In basketball, a last-second shot from half court is a Hail Mary. In business, and politics, and everyday life, any all-or-nothing try, with not much chance of working, is a Hail Mary. It all goes back to that cold, gray afternoon in Minnesota.
+
+And here's a funny little twist. Drew Pearson, the man who caught the Hail Mary, wasn't Catholic. He was a skinny-legged Baptist kid from South River, New Jersey, as he likes to put it. Years later, he got the rights to put the words Hail Mary on shirts and caps. The factory that made them happened to be in Minnesota. And he joked that they never did sell very many of those caps in Minnesota.
 
 [art t: a quiet, modest living room in Georgia on a winter afternoon in 1975, an empty armchair facing a wooden television set showing a football game, a Bible and reading glasses on the side table, pale light through lace curtains]
 
