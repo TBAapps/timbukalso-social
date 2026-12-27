@@ -210,9 +210,9 @@ That night, all over Pittsburgh, people celebrated. In the taverns, and the livi
 
 In one of those taverns, a young man named Michael Ord was out with his friends, and his girlfriend, Sharon Levosky. And they were trying to think of a name for what they'd seen. It was two days before Christmas. And Michael Ord came up with a name. He called it the Immaculate Reception.
 
-It was a little joke, a play on words, a reference to the Immaculate Conception, from the church. And Sharon Levosky called up the Steelers' radio announcer, a little man with a funny, crackly voice named Myron Cope, and told him the name. Cope wrote later that he wasn't sure at first. He thought it was fantastic. But he wondered for a moment whether it might be a little bit tasteless, borrowing a name from the church. Cope wasn't Catholic. He was Jewish. Years later, he wrote a newspaper column asking whether the Immaculate Reception was kosher. After studying the film, he decided that it was.
+It was a little joke, a play on words, a reference to the Immaculate Conception, from the church. And Sharon Levosky called up the Steelers' radio announcer, a little man with a funny, crackly voice named Myron Cope, and told him the name. Cope told her it was fantastic. But he wrote later that, for a moment, he wondered whether it might be a little bit tasteless, borrowing a name from the church. He thought it over. And then he decided to use it. He said it on the air, on the eleven o'clock news. And the name stuck. It's been called the Immaculate Reception ever since.
 
-He decided to use it. He said it on the air, on the eleven o'clock news. And the name stuck. It's been called the Immaculate Reception ever since.
+Myron Cope wasn't Catholic, as it happened. He was Jewish. And years later, he wrote a newspaper column asking, with a twinkle in his eye, whether the Immaculate Reception was kosher. After studying the film, he decided that it was.
 
 Sharon Levosky was shy. She met Myron Cope a number of times over the years after that. And she never once told him that she was the one who'd called him that night.
 
