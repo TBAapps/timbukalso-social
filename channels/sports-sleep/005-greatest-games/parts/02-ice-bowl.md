@@ -8,6 +8,8 @@ Vince Lombardi was coaching the Green Bay Packers. Tom Landry was coaching the D
 
 Green Bay is a small city on the shore of a bay off Lake Michigan, a place of paper mills and cheese plants and long, hard winters. It was the smallest city in the league then, and it still is. Every other team in the NFL played in a big city. And the Packers were different in another way too. They weren't owned by a rich man. They were owned by the people of the town. Back in the old days, when the team had nearly gone broke more than once, the people of Green Bay had bought shares of stock in it, a few dollars at a time, just to keep it alive. And they still owned it.
 
+The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, a few years later it was named after him. Lambeau Field.
+
 [art t: a tired old football team in dark green and gold practicing on a muddy field in the late 1950s, a few dozen players running drills under a gray sky, seen from a distance, empty wooden bleachers along one side, bare trees and small houses beyond]
 
 When Vince Lombardi arrived in Green Bay, in nineteen fifty-nine, the Packers were the worst team in football. The year before he came, they'd won one game. One. They'd lost ten. The players were used to losing, and the town was used to it too.
@@ -36,9 +38,13 @@ The day before the game, the weather in Green Bay was cold, but nothing unusual 
 
 But that night, while everybody slept, a great mass of Arctic air came sweeping down out of Canada.
 
-The Cowboys were staying in a hotel in Appleton, a town about half an hour away. Early on Sunday morning, the hotel operator called each of their rooms to wake them up. And in a cheerful voice, she told them good morning, and the time, and then the temperature. Thirteen degrees below zero. Some of the players thought she was kidding. One of the Cowboys called his teammate's room and told him to look out the window. His teammate asked what it was. And the answer came back, Siberia.
+The Cowboys were staying in a hotel in Appleton, a town about half an hour away. Early on Sunday morning, the hotel operator called each of their rooms to wake them up. And in a cheerful voice, she told them good morning, and the time, and then the temperature. Some of the players thought she was kidding. Then they opened their curtains and saw the ice caked on the windows. One of the Cowboys called his teammate's room and told him to look outside. His teammate asked what it was. And the answer came back, Siberia.
 
-Over in Green Bay, the Packers' new fullback, Chuck Mercein, woke up to his clock radio, in his apartment near the stadium. The disc jockey said it was thirteen below. Mercein didn't believe it. So he picked up the phone and called the radio station, to make sure he hadn't heard wrong. He hadn't.
+The Cowboys' defensive end, George Andrie, had already been out, to early Mass. When he came back to his room, he wanted to show his roommate, the big tackle Bob Lilly, just how cold it was. So he took a glass of water and threw it against the window. Lilly said later that the water froze before it could even run down to the windowsill.
+
+Up and down the hallways of the hotel, players were standing at their windows, staring out at the white, frozen world, wondering what it was going to feel like out there.
+
+Over in Green Bay, the Packers' new fullback, Chuck Mercein, woke up to his clock radio, in his apartment near the stadium. The disc jockey said it was fifteen or sixteen below at the airport. Mercein didn't believe it. The day before had been mild. So he picked up the phone and called the radio station, to make sure he hadn't heard wrong. He hadn't. He went to Mass, and when he came out, it was even colder.
 
 All over Green Bay, people walked to their kitchen windows, and looked at the thermometers nailed outside, and couldn't believe it. Cars wouldn't start. Some of the Packers' own players had trouble getting to the game. The Packers' safety, Willie Wood, had to call a service station to come and get his car going. He told the man it was too cold to play, and that they'd surely call the game off.
 
@@ -70,9 +76,11 @@ The cold got into everything.
 
 The referee, a man named Norm Schachter, blew his metal whistle to start the game, and it froze to his lips. When he pulled it away, it tore off some of the skin. For the rest of the afternoon, none of the officials used their whistles. They just shouted, and waved their arms, and the players had to listen for them.
 
+On the sidelines, the coaches tried their best. Vince Lombardi had told his players, more than once, that real men didn't need extra layers of underwear to play football in Green Bay. But that day, Bart Starr said later, Lombardi himself was wearing long underwear, under his long overcoat and his fur hat. Across the field, Tom Landry stood in a heavy parka, with the hood pulled up over a fur-lined hunting cap. One of his linebackers said later that early in the game, Landry had little icicles hanging from his nose.
+
 A college marching band from La Crosse had come to play at halftime. Their instruments froze. The brass mouthpieces stuck to the players' lips. The clarinets and flutes wouldn't make a sound at all. Several of the band members had to be taken to the hospital to warm up. The halftime show was canceled.
 
-Up in the broadcast booth, the man doing the commentary for CBS television was Frank Gifford, the old Giants running back from that game in Yankee Stadium. He'd set a mug of hot coffee down in front of him. A few minutes later, it was ice cold. And Gifford said, on the air, I'm going to take a bite of my coffee.
+Up in the broadcast booth, which was open to the air, the man doing the commentary for CBS television was Frank Gifford, the old Giants running back from that game in Yankee Stadium. He'd set a cup of hot coffee down in front of him, with a little something extra in it to help keep him warm. A few minutes later, it had frozen solid. And Gifford said, on the air, that he was going to take a bite of his coffee.
 
 [art t: football players warming up on a frozen field before a game in 1967, players in dark green jerseys wearing gloves and players in white jerseys with blue trim with bare hands, steam rising from their breath, seen from a distance across the field, the packed bundled crowd behind them]
 
@@ -106,9 +114,9 @@ On the sidelines, the players huddled around little heaters and stamped their fe
 
 [art t: football players on a frozen sideline in 1967 seen from behind, huddled together in long heavy hooded capes, some crouched around a small glowing sideline heater, clouds of breath rising, the frozen white field beyond them and the packed stands on the far side]
 
-Then, on the very first play of the fourth quarter, Tom Landry pulled a surprise.
+Then, on the very first play of the fourth quarter, the Cowboys pulled a surprise. Their halfback, Dan Reeves, had come to the huddle with an idea, and their quarterback, Don Meredith, liked it.
 
-The Cowboys' halfback, Dan Reeves, took a pitch and started running to his left, like it was an ordinary sweep around the end. The Packers' defensive backs came running up to stop him. And then Reeves stopped, and threw the ball, long, down the field, to his receiver Lance Rentzel, who was running all alone behind them. Rentzel caught it and ran into the end zone. A fifty-yard touchdown.
+Reeves took a pitch and started running to his left, like it was an ordinary sweep around the end. The Packers' defensive backs came running up to stop him. And then Reeves stopped, and threw the ball, long, down the field, to his receiver Lance Rentzel, who was running all alone behind them. Rentzel caught it and ran into the end zone. A fifty-yard touchdown. Reeves went jumping and dancing back toward his sideline.
 
 Dallas seventeen, Green Bay fourteen.
 
@@ -130,13 +138,17 @@ Starr didn't try anything fancy. His running back, Donny Anderson, had noticed s
 
 First down. Starr flipped the ball to Donny Anderson. Six yards.
 
-Then Chuck Mercein ran around the right end, for seven more, and stepped out of bounds to stop the clock.
+Then Chuck Mercein ran around the right end, for seven more, and stepped out of bounds to stop the clock. On the sideline, Lombardi shouted, that a boy, Chuck. Way to go. Mercein said later that it lifted him right up.
 
-Now, Chuck Mercein wasn't supposed to be there at all. He'd grown up in Milwaukee, right there in Wisconsin, and gone to college at Yale. He'd played for the New York Giants for a couple of seasons. And in October, just a couple of months earlier, the Giants had cut him. He'd been playing for a minor league team in New York, wondering if his career was over. Then Vince Lombardi called. The Packers' running backs had gotten hurt, and Lombardi needed a fullback. Mercein had only been a Packer for about seven weeks. And now he was in the middle of the most important drive of the season.
+Now, Chuck Mercein wasn't supposed to be there at all. He'd grown up in Milwaukee, right there in Wisconsin, and gone to college at Yale. He'd played for the New York Giants for a couple of seasons. And in October, just a couple of months earlier, the Giants had cut him. He played a few weeks for a minor league team in New York, just to stay in shape. He was about to sign with the Washington Redskins. His car was packed.
+
+And then the phone rang. It was Wellington Mara, the owner of the Giants, the same family that had owned the Giants back in nineteen fifty-eight. Mara said there was somebody who wanted to talk to him. And he put Vince Lombardi on the line. Lombardi, who'd once coached for the Mara family, told Mercein that the Packers' running backs had gotten hurt, and that Green Bay needed him. Mercein hung up the phone and told his wife to unpack the car.
+
+He'd only been a Packer for about seven weeks. And now he was in the middle of the most important drive of the season.
 
 Starr threw to Boyd Dowler, for thirteen yards. Dowler was hit hard, and his head was driven down into the frozen ground, and he had to come out of the game. An old veteran named Max McGee came in to take his place.
 
-Then a mistake. The Packers tried a trick play of their own, with Anderson running and then throwing. And a Dallas lineman, Willie Townes, came crashing through and tackled Anderson for a loss of nine yards.
+Then a mistake. The Packers tried a trick play of their own, with Anderson running and then throwing. Mercein was supposed to block a Dallas lineman named Willie Townes, and he only grazed him. Mercein always blamed himself for that one. Townes came crashing through and tackled Anderson for a loss of nine yards.
 
 Now they needed nineteen yards for a first down.
 
@@ -144,7 +156,7 @@ Now they needed nineteen yards for a first down.
 
 Starr went right back to Anderson. A short pass, twelve yards. Then another one, nine yards. A first down, at the Dallas thirty.
 
-Then Starr threw a little pass to Chuck Mercein, out to the left. Mercein caught it and ran, nineteen yards, all the way down to the Dallas eleven, and stepped out of bounds.
+Then Mercein noticed something. The Dallas linebackers were dropping straight back, every time. So he told Starr that he'd be open out in the left flat. Starr threw him a little pass out there, and Mercein caught it and ran, nineteen yards, all the way down to the Dallas eleven, and stepped out of bounds.
 
 A minute and eleven seconds left.
 
@@ -154,7 +166,7 @@ The Cowboys' best defensive lineman was Bob Lilly, a huge, strong, quick tackle,
 
 Which left a hole, right where Bob Lilly had been.
 
-Chuck Mercein took the handoff, and ran straight up the middle, through the empty space, all the way down to the three-yard line.
+Chuck Mercein took the handoff, and ran straight up the middle, through the empty space, all the way down to the three-yard line. Mercein said afterward that, if the ground hadn't been ice, he might have scored. Years later, Bart Starr called that play, the sucker play to Mercein, the best play he ever called.
 
 [art t: a fullback in a dark green jersey and gold helmet running through a gap in the middle of the line on a frozen field, seen from behind the play looking toward the far end zone and its goal posts, the yard lines running across the icy picture, a huge defender in white drawn away to the side following a pulling lineman, the dark crowd in the stands rising]
 
@@ -190,9 +202,11 @@ The Packers lined up. Over the ball was their center, Ken Bowman. Next to him, o
 
 The ball was snapped. Jerry Kramer and Ken Bowman drove into Jethro Pugh together, low and hard, and lifted him, and pushed him back, just a little. Just enough. And Bart Starr tucked the ball against his chest and dove forward, right in behind them, over the goal line.
 
-Behind him, Chuck Mercein had come charging forward, expecting to get the ball, and he suddenly realized that Starr had kept it. Mercein was going to run right into Starr's back. In those days, it was against the rules to push your own ball carrier forward into the end zone. So, as he fell, Mercein threw both his arms straight up in the air, to show the officials that he wasn't pushing. In the pictures, it looks like he's signaling touchdown.
+Behind him, Chuck Mercein had come charging forward, expecting to get the ball, and he suddenly realized that Starr had kept it. Mercein was going to run right into Starr's back. On the ice, he couldn't stop. In those days, it was against the rules to push your own ball carrier forward into the end zone. So, as he fell, Mercein threw both his arms straight up in the air, to show the officials that he wasn't pushing. In the pictures, it looks like he's signaling touchdown.
 
 And it was a touchdown. Green Bay twenty, Dallas seventeen. Thirteen seconds left. The Packers kicked the extra point. Twenty-one to seventeen.
+
+Years later, Starr tried to describe what that last play felt like, down in the middle of that pile of big men, in the bitter cold. He said all he could hear was breathing. And all he could see was steam.
 
 [art t: a frozen football stadium erupting at dusk in 1967, thousands of fans in parkas and hunting caps on their feet with their arms raised, scarves and blankets flying, clouds of breath and steam rising up over the crowd into the golden winter light]
 
@@ -212,7 +226,9 @@ Jerry Kramer had been keeping a diary all season long, for a book. He'd been wri
 
 In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on.
 
-Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day.
+Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he'd expected Starr to roll out, and either run or throw, depending on what he saw. He called the sneak a dumb call. And then he added, with a little smile, that now it was a great play.
+
+On the plane, somebody tried to lighten the mood. George Andrie joked that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
 
 But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. Remember that. We'll come back to it later tonight.
 
