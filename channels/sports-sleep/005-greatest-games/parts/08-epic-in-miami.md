@@ -78,9 +78,9 @@ The Orange Bowl went crazy. People were jumping up and down in the aisles. One o
 
 Over on the San Diego sideline, Dan Fouts was so angry he threw his helmet, and it nearly hit his own receiver.
 
-At halftime, in the Dolphins' locker room, Don Shula did something his players had never seen him do. For a while, he didn't say anything at all. Then he just told them to go get the ball, and score. 
+At halftime, the score was twenty-four to seventeen. A blowout had turned into a game.
 
-The score was twenty-four to seventeen. A blowout had turned into a game.
+In the Dolphins' locker room, Don Shula did something his players had never seen him do. For a while, he didn't say anything at all. Then he just told them to go get the ball, and score.
 
 And what a game it was going to be.
 
