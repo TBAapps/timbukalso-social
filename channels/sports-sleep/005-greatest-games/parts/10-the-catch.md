@@ -42,7 +42,7 @@ Montana was quiet and calm, almost sleepy-looking off the field. But when a game
 
 And then there was Dwight Clark. Clark's story was even more unlikely.
 
-When Bill Walsh first became the Forty-Niners' coach, he flew down to Clemson University, in South Carolina, to watch a quarterback there that he was thinking of drafting. And the quarterback needed somebody to throw to, so he brought along a tall, lanky receiver from his team, who hadn't caught very many passes in college. That was Dwight Clark.
+When Bill Walsh first became the Forty-Niners' coach, he went to Clemson University, in South Carolina, to look at a quarterback there named Steve Fuller, who he was thinking of drafting. And Fuller needed somebody to throw to. So Walsh called the dorm room of Fuller's roommate, a tall, lanky receiver who hadn't caught very many passes in college. The roommate was just heading out the door to play golf. That was Dwight Clark. He put the golf clubs down, and went and ran pass patterns for an afternoon, and afterward Walsh sat with him and watched film, and asked him questions.
 
 Walsh ended up liking the receiver more than the quarterback. The Forty-Niners drafted Dwight Clark in the tenth round. Hardly anybody drafted that late ever makes a team. Clark did. He was six foot four, with long arms and good hands, and he worked hard. And he and Joe Montana, who came to the team in the same draft, became the best of friends.
 
@@ -94,27 +94,35 @@ The Cowboys jumped offside, and that gave the Forty-Niners a first down. Montana
 
 Then, just after the two-minute warning, Walsh called a reverse. Montana handed the ball to a running back going one way, who handed it to Freddie Solomon running the other way. And Solomon ran around the end for fourteen yards, down to the Dallas thirty-five.
 
-Then quick little passes. One to Dwight Clark. One to Solomon. Step by step, the Forty-Niners worked their way down the field, and the clock kept running. They called a timeout at the Dallas twelve-yard line.
+Then quick little passes. One to Dwight Clark, a hard throw right into double coverage. One to Solomon. Step by step, the Forty-Niners worked their way down the field, and the clock kept running. They called a timeout at the Dallas twelve-yard line.
 
-Montana threw into the end zone, for Solomon. Incomplete. Then Elliott ran again, six yards, down to the six.
+Somewhere in there, Dwight Clark ran out of gas. He'd had the flu all that week, and he was worn out. He went down on one knee, and they sent in another receiver for a couple of plays, so Clark could go to the sideline and catch his breath.
+
+Montana threw into the end zone, for Solomon, who was wide open. And Montana missed him, by a few feet, over his head. Then Elliott ran again, six yards, down to the six.
 
 Third down. Three yards to go for a first down, six to the end zone. And now there were only fifty-eight seconds left. The Forty-Niners called their second timeout.
 
 [art t: a silver-haired coach in a sweater and headset kneeling on a sideline with his quarterback in a red jersey during a timeout, both seen from behind, the coach pointing at a play sheet, the gray bay and the crowd on its feet beyond]
 
-Montana jogged over to the sideline to talk to Bill Walsh.
+Montana jogged over to the sideline to talk to Bill Walsh. And standing there on the sideline, still catching his breath, Dwight Clark could hear Walsh talking over the headset to his assistant up in the press box, about what play to call.
 
-Walsh called the play. In their playbook, it had a long name. Change Left Slot, Sprint Right Option. They'd practiced it many, many times.
+One of the assistant coaches suggested a running play, a sweep. Walsh shook his head. We'll pass, he said.
+
+Walsh called the play. In their playbook, it had a long name. Change Left Slot, Sprint Right Option. Walsh said later that it was a very old play, one he'd first learned from Paul Brown, back in the nineteen-fifties. And they'd already run it once that day. Freddie Solomon had scored their very first touchdown on it, back in the first quarter.
+
+Clark heard the call and went back in.
 
 Here's how it was supposed to go. Montana would take the snap and roll out to his right, running toward the sideline. His first choice was Freddie Solomon, who'd run a short pattern toward the right corner of the end zone. If Solomon wasn't open, Dwight Clark would be running across the back of the end zone, behind him, from left to right. Clark was the second choice. And if neither of them was open, Montana could throw the ball high, out of the back of the end zone, where nobody could catch it, and they'd try again on fourth down.
 
-Montana went back out to the huddle and called it.
+Here's the funny thing. They'd practiced that part, the throw to Clark, back in training camp, over and over. And Montana and Clark had both thought Walsh was a little crazy for it, because the quarterback never actually threw to Clark on that play. Clark's job was really to get in the way of the man covering Solomon, like a pick in basketball. Every time they practiced the high throw to Clark, Montana threw it way over his head, or too low. Clark had never caught one. Not once. Walsh had sat them down after practice and told them, if you go to Clark, throw it high. Never low. Never where somebody else can catch it.
+
+In the huddle, Montana told everybody they were running Sprint Option, and that he was looking for Solomon. And as the huddle broke up, he turned to Clark, and told him to be ready, just in case.
 
 [art t: a quarterback in a red jersey running to his right near the sideline with the ball held up, seen from behind the play looking toward the end zone and its goal posts, three big defenders in white jerseys with blue trim chasing him with their arms raised, a receiver in red running across the back of the end zone]
 
 The ball was snapped. Montana rolled to his right.
 
-But Freddie Solomon slipped, as he made his cut, and the timing was off, and the Cowboys had him covered.
+But Freddie Solomon slipped in the mud, as he made his cut, and the timing was off, and the Cowboys had him covered.
 
 And three big Cowboys came charging after Montana. Too Tall Jones, six foot nine. Another defensive end, Larry Bethea. And a linebacker, D. D. Lewis. Montana kept running to his right, toward the sideline, looking, looking. He was running out of field. He was running out of time.
 
@@ -124,9 +132,9 @@ And then, off his back foot, falling backward, with Too Tall Jones right on top 
 
 [art t: a tall receiver in a red jersey and gold helmet leaping high in the back of the end zone with both arms stretched straight up, the football at his fingertips, seen from behind the play out on the field, a defender in a white jersey with blue trim reaching up beside him, the goal posts just above, fans in the stands behind them rising to their feet]
 
-Some of the Cowboys thought he was throwing it away. It looked too high for anybody to catch. Even Bill Walsh, on the sideline, thought for a moment that Montana had thrown it away, and he started thinking about the play he'd call on fourth down.
+Some of the Cowboys thought he was throwing it away. It looked too high for anybody to catch. Montana had aimed it about an arm's length above Clark's head, he said later, so that if Clark couldn't get it, nobody could. Too Tall Jones said many years later that he'd always believe Joe was throwing the ball away. Even Bill Walsh, on the sideline, thought for a moment that Montana had thrown it away, and he started thinking about the play he'd call on fourth down.
 
-But Dwight Clark had seen Montana in trouble, and he'd turned, and come back along the back line of the end zone. And now he jumped, as high as he had ever jumped in his life. He reached up, with both hands, way up over Everson Walls. And the ball came down into the very tips of his fingers.
+But Dwight Clark had seen Montana in trouble, and he'd turned, and come back along the back line of the end zone. And now he jumped, as high as he had ever jumped in his life. He reached up, with both hands, way up over Everson Walls, who was right beside him, and who also thought the ball was sailing out of bounds. Clark thought, that's high. And the ball came down into the very tips of his fingers. He bobbled it, just for an instant, and then caught it again, a double catch that he didn't even realize he'd made until a photographer showed him the pictures.
 
 He held on. And he came down with it, his feet just inside the back of the end zone.
 
@@ -134,7 +142,7 @@ Touchdown.
 
 [art t: the stands of an old stadium beside the bay erupting with joy on a gray afternoon, fans in red and gold jackets jumping and hugging and waving their arms, seen from the field, a big crowd of players in red jerseys celebrating in the end zone in front of them]
 
-Montana had been knocked down as he threw. He said afterward that, from the ground, he saw Dwight's feet touch down. And then he heard the crowd scream.
+Montana had been knocked flat as he threw. From the ground, he caught a glimpse of Dwight's feet coming down. He didn't really see the catch itself until later, on film. What he knew was the sound. The whole stadium screaming.
 
 Candlestick Park shook. The whole stadium was screaming. On television, the announcer, Vin Scully, called it simply. Clark caught it.
 
@@ -173,6 +181,8 @@ The Cowboys, meanwhile, had been the team of the seventies. They kept being good
 [art t: a bronze statue outside a modern football stadium of a quarterback throwing and a tall receiver leaping high above him with his arms stretched up to catch the ball, on a sunny day, palm trees nearby, people walking past and looking up at it]
 
 Dwight Clark played several more years for the Forty-Niners, and later worked in their front office. Many years later, he became sick, with a disease called ALS, that slowly takes away a person's strength. He faced it with a lot of courage. He passed away in twenty eighteen, at the age of sixty-one. He and Joe Montana stayed best friends to the very end.
+
+Clark always kept a framed drawing above his desk, a gift from Bill Walsh, with the whole play diagrammed on it, every route and every man. When Walsh was very sick, near the end of his own life, Clark went to visit him in the hospital. And after Walsh died, Clark said he never could bring himself to erase Bill's name and number from his phone.
 
 That fall, outside the Forty-Niners' new stadium, they unveiled a statue. It's a bronze figure of Joe Montana, throwing. And a bronze figure of Dwight Clark, stretching high above him, reaching up with both hands, his fingertips just touching the ball.
 

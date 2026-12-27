@@ -16,7 +16,7 @@ The Chargers had just come from the other end of the weather. Eight days before,
 
 Most of the Chargers came from California, and Texas, and the South. Some of them had hardly ever seen snow. They didn't own the right kind of clothes. They went out to warm up before the game, and came back in early, because they couldn't stand it. Rolf Benirschke, their kicker, hardly got to practice at all. His holder took one practice snap, and then looked up at him and said, do you want me now, or during the game?
 
-That morning, the Chargers' owner, Gene Klein, went to the Bengals' front office. He wanted them to join him in calling the commissioner, Pete Rozelle, to ask that the game be put off until it warmed up. The man he talked to was Mike Brown, the son of the Bengals' founder. And Mike Brown told him no. The Bengals had been practicing in the bitter cold all week. They were ready.
+That morning, the Chargers' owner, Gene Klein, sat down with the Bengals. He wanted them to join him in calling the commissioner, Pete Rozelle, to ask that the game be put off until it warmed up. The man he talked to was Mike Brown, the son of the Bengals' founder. And Mike Brown told him no. The Bengals had been practicing in the bitter cold all week. They were ready.
 
 [art t: a stately older man with white hair, in a hat and a long dark overcoat, standing quietly in an empty football stadium beside a river on a cold winter day, seen from behind, looking out at the snowy field, the round concrete stands rising all around him]
 
