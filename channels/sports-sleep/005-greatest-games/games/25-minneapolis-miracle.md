@@ -1,12 +1,12 @@
 ## The Minneapolis Miracle
 
-[art t09a: a huge, angular modern stadium of dark glass and metal in downtown Minneapolis on a frozen January afternoon in 2018, its sharp roof sloping like the prow of a ship, snow piled along the sidewalks, fans in purple coats and fur-trimmed hats crowding toward the giant glass doors]
+[art t25a: a huge, angular modern stadium of dark glass and metal in downtown Minneapolis on a frozen January afternoon in 2018, its sharp roof sloping like the prow of a ship, snow piled along the sidewalks, fans in purple coats and fur-trimmed hats crowding toward the giant glass doors]
 
 Our next game brings two old friends back together. The Minnesota Vikings, from the Hail Mary game and that night in New Orleans. And the New Orleans Saints, and their quarterback, Drew Brees.
 
 It was the fourteenth of January, two thousand and eighteen, in Minneapolis. The Vikings had a brand new stadium by then. A huge, sharp-angled building of dark glass and steel, with a roof that slanted up like the front of a Viking ship. Inside, it was warm, and pale winter light came pouring in through one enormous glass wall. Outside, it was January in Minnesota.
 
-[art t09b: a quiet Minnesota living room on a winter evening, an older man in a purple sweater sitting in an armchair with his head in his hands in front of a glowing television, a dog curled at his feet, snow falling outside the window]
+[art t25b: a quiet Minnesota living room on a winter evening, an older man in a purple sweater sitting in an armchair with his head in his hands in front of a glowing television, a dog curled at his feet, snow falling outside the window]
 
 Vikings fans had been through a lot over the years. Four trips to the Super Bowl, and four losses. The Hail Mary. That night in New Orleans, eight years before, when Brett Favre threw the interception, and the Vikings never touched the ball in overtime.
 
@@ -14,7 +14,7 @@ And there was one more that still hurt. In nineteen ninety-eight, the Vikings wo
 
 So Vikings fans had learned to expect the worst. They'd joke that if something could go wrong at the end of a big game, it would.
 
-[art t09c: a quarterback in a purple jersey with gold trim and a purple helmet dropping back to pass inside a huge indoor stadium with a wall of glass letting in pale winter light, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with gold trim rushing in]
+[art t25c: a quarterback in a purple jersey with gold trim and a purple helmet dropping back to pass inside a huge indoor stadium with a wall of glass letting in pale winter light, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with gold trim rushing in]
 
 The Vikings' quarterback that season was Case Keenum. And he was never supposed to be the starter.
 
@@ -24,13 +24,13 @@ That spring, the Vikings signed him to be their backup. Their young starter had 
 
 So Case Keenum went in. And he played wonderfully. The Vikings won thirteen games that year, and their division.
 
-[art t09d: a huge indoor stadium in Minneapolis seen from high in the stands, packed with fans in purple, many with their arms raised over their heads in the middle of a big rhythmic clap, the green field far below, pale winter light pouring in through the great glass wall at one end]
+[art t25d: a huge indoor stadium in Minneapolis seen from high in the stands, packed with fans in purple, many with their arms raised over their heads in the middle of a big rhythmic clap, the green field far below, pale winter light pouring in through the great glass wall at one end]
 
 And there was something extra special about that season. That year, the Super Bowl was going to be played in Minneapolis, in that very stadium. No team had ever played in a Super Bowl in its own home stadium. The Vikings were two wins away from being the first.
 
 The Vikings' fans had a cheer. A big, slow, thunderous clap, with everybody raising their arms high over their heads together, and then, on each clap, shouting one word. Skol. It's an old Scandinavian word, the kind of thing you'd say when you raise a glass. Boom. Skol. Boom. Skol. Sixty-six thousand people, all together.
 
-[art t09e: a quarterback in a purple jersey with gold trim handing off to a running back inside a huge indoor stadium, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in purple pushing defenders in white backward, the crowd on its feet]
+[art t25e: a quarterback in a purple jersey with gold trim handing off to a running back inside a huge indoor stadium, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in purple pushing defenders in white backward, the crowd on its feet]
 
 In the first half, the Vikings were wonderful. Their defense swarmed all over Drew Brees. Their offense moved the ball. They scored on a run, and kicked a field goal, and scored on another run. At halftime, it was Minnesota seventeen, New Orleans nothing. The Saints hadn't been shut out in a first half in more than three years.
 
@@ -38,7 +38,7 @@ But Drew Brees had come back from a lot of things in his life.
 
 In the third quarter, he threw a touchdown pass to his big receiver, Michael Thomas. Then Case Keenum threw an interception, and Brees threw another touchdown to Thomas. Seventeen to fourteen. The Vikings kicked a field goal. Twenty to fourteen.
 
-[art t09f: a quarterback in a white jersey with gold trim and a gold helmet throwing a pass inside a huge indoor stadium, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white breaking open against defenders in purple]
+[art t25f: a quarterback in a white jersey with gold trim and a gold helmet throwing a pass inside a huge indoor stadium, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white breaking open against defenders in purple]
 
 Then the Saints blocked a Vikings punt. And with three minutes left, Brees threw a short pass to his young running back, Alvin Kamara, and Kamara spun and twisted his way into the end zone. Now the Saints were ahead, twenty-one to twenty.
 
@@ -48,7 +48,7 @@ But Drew Brees came back again. In about a minute, he moved the Saints down the 
 
 Twenty-five seconds left.
 
-[art t09g: a huge indoor stadium in Minneapolis, the stands full of fans in purple standing silently with their hands on their heads, seen from the field, a small group in white and gold celebrating in one corner, pale winter light through the glass wall above them]
+[art t25g: a huge indoor stadium in Minneapolis, the stands full of fans in purple standing silently with their hands on their heads, seen from the field, a small group in white and gold celebrating in one corner, pale winter light through the glass wall above them]
 
 The stadium went quiet. You could hear the small group of Saints fans cheering in one corner.
 
@@ -58,7 +58,7 @@ Ten seconds left. Third down. The Vikings were on their own thirty-nine-yard lin
 
 One of the computer models that the networks use said the Vikings had about a four percent chance to win.
 
-[art t09h: a huddle of players in purple jerseys with gold trim inside a huge indoor stadium, seen from behind the quarterback in the middle of the huddle, the long field stretching ahead toward the far end zone, the packed stands rising on all sides, pale winter light from the glass wall]
+[art t25h: a huddle of players in purple jerseys with gold trim inside a huge indoor stadium, seen from behind the quarterback in the middle of the huddle, the long field stretching ahead toward the far end zone, the packed stands rising on all sides, pale winter light from the glass wall]
 
 The play they called was named Seven Heaven. The seven route is a pass pattern toward the corner of the field. If the quarterback hits it, the coaches liked to say, something heavenly happens.
 
@@ -66,7 +66,7 @@ Stefon Diggs would be running that route, on the right side. Diggs had grown up 
 
 He wasn't the main target on the play. But as the huddle broke, Case Keenum said to everybody, I'm going to give somebody a chance. And Diggs said later that Keenum looked right at him.
 
-[art t09i: a receiver in a purple jersey with gold trim leaping to catch a high pass near the right sideline inside a huge indoor stadium, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in white diving at him from the side]
+[art t25i: a receiver in a purple jersey with gold trim leaping to catch a high pass near the right sideline inside a huge indoor stadium, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in white diving at him from the side]
 
 Keenum took the snap in the shotgun. He stepped up. He couldn't even really see Diggs, he said later. He just threw the ball high, toward the right sideline, where Diggs should be.
 
@@ -78,7 +78,7 @@ Diggs landed on his feet. He wobbled. He reached down and put a hand on the turf
 
 And there was nobody in front of him. Nobody at all. Just green grass, all the way to the end zone.
 
-[art t09j: a receiver in a purple jersey with gold trim sprinting alone down the sideline toward the end zone inside a huge indoor stadium, seen from behind him looking toward the goal posts, the white yard lines running across the picture, two defenders in white tangled on the ground far behind him, the stands rising to their feet]
+[art t25j: a receiver in a purple jersey with gold trim sprinting alone down the sideline toward the end zone inside a huge indoor stadium, seen from behind him looking toward the goal posts, the white yard lines running across the picture, two defenders in white tangled on the ground far behind him, the stands rising to their feet]
 
 So he ran. Down the sideline, as fast as he could go. The clock ran down to zero while he was running. He crossed the goal line, and he pulled off his helmet, and threw it, and ran around the end zone with his arms spread wide, like he was flying.
 
@@ -86,7 +86,7 @@ Touchdown. Vikings twenty-nine, Saints twenty-four.
 
 It was the first time in the history of the NFL playoffs that a game had been won on a touchdown on the very last play of the fourth quarter.
 
-[art t09k: a huge indoor stadium in Minneapolis erupting in joy, fans in purple jumping and hugging and screaming, purple and gold confetti filling the air, seen from the field, players in purple piling on top of a teammate in the end zone below]
+[art t25k: a huge indoor stadium in Minneapolis erupting in joy, fans in purple jumping and hugging and screaming, purple and gold confetti filling the air, seen from the field, players in purple piling on top of a teammate in the end zone below]
 
 His teammates piled on top of him, one after another. Diggs said later that he almost passed out under there. There were some heavy guys on top of him, he said, and he didn't weigh that much.
 
@@ -94,7 +94,7 @@ On the Vikings' radio broadcast, their announcer was Paul Allen. The same Paul A
 
 One of the Vikings' offensive linemen, a big, quiet veteran, said that he didn't usually show a lot of emotion, but this one had him crying a little.
 
-[art t09l: a nearly empty end of a football field inside a huge indoor stadium, a small handful of players in white jerseys with gold trim lined up for an extra point that doesn't matter, facing players in purple, the stands still roaring with fans in purple, confetti drifting down]
+[art t25l: a nearly empty end of a football field inside a huge indoor stadium, a small handful of players in white jerseys with gold trim lined up for an extra point that doesn't matter, facing players in purple, the stands still roaring with fans in purple, confetti drifting down]
 
 There was one strange, sweet little moment at the very end. Back then, the rules said that after a touchdown, the team has to try the extra point, even if the game is already over. But most of the Saints were so stunned that they'd already walked off the field, to the locker room.
 
@@ -102,13 +102,13 @@ So the officials made them come back. And only a handful of Saints came out, eig
 
 Vikings fans were so touched by the Saints' punter coming back out like that, that they sent donations to his charity. More than two hundred thousand dollars.
 
-[art t09m: a quiet, snowy street in downtown Minneapolis on a winter evening after a game, people in purple coats and hats walking happily through the falling snow, some hugging, some high-fiving, the glowing glass stadium behind them and the lights of the city all around]
+[art t25m: a quiet, snowy street in downtown Minneapolis on a winter evening after a game, people in purple coats and hats walking happily through the falling snow, some hugging, some high-fiving, the glowing glass stadium behind them and the lights of the city all around]
 
 Case Keenum tried to explain it to the reporters afterward. He said, I just threw it, man. And he just caught it. And he ran to the end zone. And Stefon Diggs said he stayed up until four or five in the morning that night, watching the play over and over, and talking to his family, and his little brothers.
 
 After that game, the league changed the rule, so that if a game ends on a touchdown and the extra point can't change anything, nobody has to come back out and try it.
 
-[art t09n: a huge, angular glass stadium in Minneapolis at night in winter, lit from within so it glows purple against the dark sky, snow falling softly over the plaza out front, a few people walking away into the city]
+[art t25n: a huge, angular glass stadium in Minneapolis at night in winter, lit from within so it glows purple against the dark sky, snow falling softly over the plaza out front, a few people walking away into the city]
 
 The Vikings didn't get to play that Super Bowl in their own stadium after all. The next week, they played the Philadelphia Eagles for the NFC Championship, and they lost, badly. And then the Eagles went on to win the Super Bowl, right there in the Vikings' building.
 

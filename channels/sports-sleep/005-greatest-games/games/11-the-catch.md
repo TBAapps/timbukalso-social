@@ -1,12 +1,12 @@
 ## The Catch
 
-[art t10a: an old concrete stadium on a windy point of land beside San Francisco Bay on a gray January afternoon in 1982, the bay water choppy and gray, low hills behind it, the parking lot packed with cars, fans in red and gold walking toward the gates in jackets]
+[art t11a: an old concrete stadium on a windy point of land beside San Francisco Bay on a gray January afternoon in 1982, the bay water choppy and gray, low hills behind it, the parking lot packed with cars, fans in red and gold walking toward the gates in jackets]
 
 That same Sunday afternoon, the tenth of January, nineteen eighty-two, about two thousand miles west of the frozen river in Cincinnati, the San Francisco Forty-Niners were playing the Dallas Cowboys. The winner would go to the Super Bowl, to face the Bengals.
 
 They played at Candlestick Park, an old concrete stadium out on a windy point of land, at the southern edge of San Francisco, right beside the bay. Candlestick was famous for its wind. It came swirling in off the water, cold and damp, and blew paper cups and hot dog wrappers around the stands and played tricks with the ball. Baseball players hated it. But it was home.
 
-[art t10b: a thoughtful, silver-haired coach in a sweater and a headset standing on a sideline with a play sheet in his hand, seen from behind and to the side, players in red jerseys and gold helmets along the sideline, the gray bay and the low stands of Candlestick Park beyond]
+[art t11b: a thoughtful, silver-haired coach in a sweater and a headset standing on a sideline with a play sheet in his hand, seen from behind and to the side, players in red jerseys and gold helmets along the sideline, the gray bay and the low stands of Candlestick Park beyond]
 
 For a long time, the Forty-Niners had been one of the losing teams in football. Back in the early seventies, they'd been good, for a few years. But twice, they'd gone to the championship of their conference, and twice they'd lost, both times to the Dallas Cowboys. And then they'd fallen apart. By nineteen seventy-eight, they were one of the worst teams in football. They won two games that year. Two.
 
@@ -20,13 +20,13 @@ Paul Brown chose someone else.
 
 Walsh was crushed. He left Cincinnati. He coached in San Diego for a while, and then at Stanford University, near San Francisco. And then the Forty-Niners called.
 
-[art t10c: a silver-haired coach in a sweater standing at a chalkboard covered with diagrams of football plays in a plain meeting room in 1981, seen from behind, a group of young players in red jerseys sitting in folding chairs watching him, afternoon light through the windows]
+[art t11c: a silver-haired coach in a sweater standing at a chalkboard covered with diagrams of football plays in a plain meeting room in 1981, seen from behind, a group of young players in red jerseys sitting in folding chairs watching him, afternoon light through the windows]
 
 Bill Walsh was tall and silver-haired, thoughtful and soft-spoken, and he looked more like a college professor than a football coach. People started calling him the Genius. He didn't believe in just running the ball up the middle and throwing it deep once in a while. He believed in short, quick, precise passes, thrown to exact spots at exact moments, almost like running plays. He scripted the first fifteen or twenty plays of every game ahead of time, written down on a card, so he could test the other team's defense and see how it reacted. Later on, people would call his style the West Coast offense, and teams all over football would copy it.
 
 In his first season, the Forty-Niners won two games. In his second, they won six. They were getting better. But nobody expected what came next.
 
-[art t10d: a slim young quarterback in a red jersey and a gold helmet dropping back to pass on a gray afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in red blocking defenders in white jerseys with blue trim]
+[art t11d: a slim young quarterback in a red jersey and a gold helmet dropping back to pass on a gray afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in red blocking defenders in white jerseys with blue trim]
 
 Walsh had found himself a quarterback.
 
@@ -38,7 +38,7 @@ But when the NFL draft came, a lot of teams passed on Montana. They thought he w
 
 Montana was quiet and calm, almost sleepy-looking off the field. But when a game got close at the end, something came over him. People said he got cooler and cooler, the more pressure there was. They started calling him Joe Cool.
 
-[art t10e: a tall, lanky young receiver in a plain practice jersey catching a pass on a sunny college practice field in South Carolina, seen from a distance, a man in a windbreaker and a quarterback watching from the side, pine trees around the field]
+[art t11e: a tall, lanky young receiver in a plain practice jersey catching a pass on a sunny college practice field in South Carolina, seen from a distance, a man in a windbreaker and a quarterback watching from the side, pine trees around the field]
 
 And then there was Dwight Clark. Clark's story was even more unlikely.
 
@@ -46,7 +46,7 @@ When Bill Walsh first became the Forty-Niners' coach, he went to Clemson Univers
 
 Walsh ended up liking the receiver more than the quarterback. The Forty-Niners drafted Dwight Clark in the tenth round. Hardly anybody drafted that late ever makes a team. Clark did. He was six foot four, with long arms and good hands, and he worked hard. And he and Joe Montana, who came to the team in the same draft, became the best of friends.
 
-[art t10f: a football stadium in New Orleans late in 1980, seen from high in the stands, a quarterback in a red jersey throwing a pass on a bright field, the scoreboard area dark and blank, the crowd beginning to stand]
+[art t11f: a football stadium in New Orleans late in 1980, seen from high in the stands, a quarterback in a red jersey throwing a pass on a bright field, the scoreboard area dark and blank, the crowd beginning to stand]
 
 In Montana's second season, something happened that showed everybody what he could do. The Forty-Niners were losing to the New Orleans Saints, thirty-five to seven, at halftime. And Joe Montana brought them all the way back, in the second half, and they won in overtime. At the time, it was the biggest comeback in the history of the regular season.
 
@@ -54,7 +54,7 @@ And then came nineteen eighty-one. The Forty-Niners won thirteen games and lost 
 
 But the Cowboys didn't think much of that. They thought it was a fluke. And now the two teams were meeting again, for the championship of the conference, at Candlestick.
 
-[art t10g: a big, very tall defensive end in a white jersey with blue trim standing on a sideline with his helmet off, seen from behind and to the side, towering over the players around him, the gray afternoon sky and the stands of Candlestick Park beyond]
+[art t11g: a big, very tall defensive end in a white jersey with blue trim standing on a sideline with his helmet off, seen from behind and to the side, towering over the players around him, the gray afternoon sky and the stands of Candlestick Park beyond]
 
 The Dallas Cowboys were still the Cowboys. Through the nineteen-seventies, they'd been to five Super Bowls, and won two. They were still coached by Tom Landry, in his hat, the man from the Giants' sideline in nineteen fifty-eight, from the Ice Bowl, from the Hail Mary. Roger Staubach had retired a couple of years before, and now their quarterback was Danny White. They had a great running back named Tony Dorsett. And people had started calling them America's Team.
 
@@ -64,7 +64,7 @@ And they had a rookie cornerback named Everson Walls. Walls had played at a smal
 
 Some of the Forty-Niners thought the Cowboys were a little too confident. They thought the Cowboys didn't respect them. They were going to make them.
 
-[art t10h: a football game at Candlestick Park on a gray afternoon in January 1982, seen from high in the stands, players in red jerseys and players in white with blue trim lined up across from each other, the wind blowing paper across the stands, the gray bay beyond]
+[art t11h: a football game at Candlestick Park on a gray afternoon in January 1982, seen from high in the stands, players in red jerseys and players in white with blue trim lined up across from each other, the wind blowing paper across the stands, the gray bay beyond]
 
 It was a hard, close, back-and-forth game. Neither team could pull away.
 
@@ -76,7 +76,7 @@ But they kept hanging on. In the third quarter, they went ahead, twenty-one to s
 
 Cowboys twenty-seven, Forty-Niners twenty-one.
 
-[art t10i: the stands of an old concrete stadium beside the bay on a gray winter afternoon, seen from the field, fans in red and gold jackets standing and leaning forward nervously, some with their hands over their mouths, the wind blowing paper and flags, the late light fading over the water]
+[art t11i: the stands of an old concrete stadium beside the bay on a gray winter afternoon, seen from the field, fans in red and gold jackets standing and leaning forward nervously, some with their hands over their mouths, the wind blowing paper and flags, the late light fading over the water]
 
 With less than five minutes left in the game, the Forty-Niners got the ball back, on their own eleven-yard line.
 
@@ -86,7 +86,7 @@ Here's what Bill Walsh did. Everybody expected the Forty-Niners to throw the bal
 
 So Walsh ran the ball.
 
-[art t10j: a running back in a red jersey and gold helmet running wide around the end on a gray afternoon, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in red sealing off defenders in white jerseys with blue trim]
+[art t11j: a running back in a red jersey and gold helmet running wide around the end on a gray afternoon, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in red sealing off defenders in white jerseys with blue trim]
 
 His running back was a veteran named Lenvil Elliott, who'd hardly played at all that season. He was the old man of the backfield. And Walsh kept giving him the ball. Elliott ran around the end for six yards, on third down, for a first down. Montana threw a short pass to Freddie Solomon. Then Elliott ran for eleven yards. Then seven more. The Cowboys, with all their extra defensive backs on the field, weren't set up to stop the run.
 
@@ -102,7 +102,7 @@ Montana threw into the end zone, for Solomon, who was wide open. And Montana mis
 
 Third down. Three yards to go for a first down, six to the end zone. And now there were only fifty-eight seconds left. The Forty-Niners called their second timeout.
 
-[art t10k: a silver-haired coach in a sweater and headset kneeling on a sideline with his quarterback in a red jersey during a timeout, both seen from behind, the coach pointing at a play sheet, the gray bay and the crowd on its feet beyond]
+[art t11k: a silver-haired coach in a sweater and headset kneeling on a sideline with his quarterback in a red jersey during a timeout, both seen from behind, the coach pointing at a play sheet, the gray bay and the crowd on its feet beyond]
 
 Montana jogged over to the sideline to talk to Bill Walsh. And standing there on the sideline, still catching his breath, Dwight Clark could hear Walsh talking over the headset to his assistant up in the press box, about what play to call.
 
@@ -118,7 +118,7 @@ Here's the funny thing. They'd practiced that part, the throw to Clark, back in 
 
 In the huddle, Montana told everybody they were running Sprint Option, and that he was looking for Solomon. And as the huddle broke up, he turned to Clark, and told him to be ready, just in case.
 
-[art t10l: a quarterback in a red jersey running to his right near the sideline with the ball held up, seen from behind the play looking toward the end zone and its goal posts, three big defenders in white jerseys with blue trim chasing him with their arms raised, a receiver in red running across the back of the end zone]
+[art t11l: a quarterback in a red jersey running to his right near the sideline with the ball held up, seen from behind the play looking toward the end zone and its goal posts, three big defenders in white jerseys with blue trim chasing him with their arms raised, a receiver in red running across the back of the end zone]
 
 The ball was snapped. Montana rolled to his right.
 
@@ -130,7 +130,7 @@ He pump-faked once, and the big men jumped up with their arms raised. And Too Ta
 
 And then, off his back foot, falling backward, with Too Tall Jones right on top of him, Montana threw the ball. High. Very high, up toward the back of the end zone.
 
-[art t10m: a tall receiver in a red jersey and gold helmet leaping high in the back of the end zone with both arms stretched straight up, the football at his fingertips, seen from behind the play out on the field, a defender in a white jersey with blue trim reaching up beside him, the goal posts just above, fans in the stands behind them rising to their feet]
+[art t11m: a tall receiver in a red jersey and gold helmet leaping high in the back of the end zone with both arms stretched straight up, the football at his fingertips, seen from behind the play out on the field, a defender in a white jersey with blue trim reaching up beside him, the goal posts just above, fans in the stands behind them rising to their feet]
 
 Some of the Cowboys thought he was throwing it away. It looked too high for anybody to catch. Montana had aimed it about an arm's length above Clark's head, he said later, so that if Clark couldn't get it, nobody could. Too Tall Jones said many years later that he'd always believe Joe was throwing the ball away. Even Bill Walsh, on the sideline, thought for a moment that Montana had thrown it away, and he started thinking about the play he'd call on fourth down.
 
@@ -140,7 +140,7 @@ He held on. And he came down with it, his feet just inside the back of the end z
 
 Touchdown.
 
-[art t10n: the stands of an old stadium beside the bay erupting with joy on a gray afternoon, fans in red and gold jackets jumping and hugging and waving their arms, seen from the field, a big crowd of players in red jerseys celebrating in the end zone in front of them]
+[art t11n: the stands of an old stadium beside the bay erupting with joy on a gray afternoon, fans in red and gold jackets jumping and hugging and waving their arms, seen from the field, a big crowd of players in red jerseys celebrating in the end zone in front of them]
 
 Montana had been knocked flat as he threw. From the ground, he caught a glimpse of Dwight's feet coming down. He didn't really see the catch itself until later, on film. What he knew was the sound. The whole stadium screaming.
 
@@ -150,7 +150,7 @@ Twenty-seven to twenty-seven. And the Forty-Niners' kicker, Ray Wersching, kicke
 
 San Francisco twenty-eight, Dallas twenty-seven. Fifty-one seconds left.
 
-[art t10o: a defensive back in a red jersey reaching out with one hand and grabbing a receiver in a white jersey by the back of his collar as he runs down the middle of the field, seen from behind the play looking toward the far end zone, the white yard lines running across the picture, the crowd on its feet]
+[art t11o: a defensive back in a red jersey reaching out with one hand and grabbing a receiver in a white jersey by the back of his collar as he runs down the middle of the field, seen from behind the play looking toward the far end zone, the white yard lines running across the picture, the crowd on its feet]
 
 And even then, it wasn't over.
 
@@ -162,7 +162,7 @@ On the next play, a Forty-Niners lineman named Lawrence Pillers came crashing in
 
 Montana knelt down twice. And it was over.
 
-[art t10p: a group of players in red jerseys and gold helmets kneeling and hugging on the grass near midfield at the end of a game in the fading gray light, seen from a distance, fans rushing down to the front rows, the gray bay and the low hills beyond]
+[art t11p: a group of players in red jerseys and gold helmets kneeling and hugging on the grass near midfield at the end of a game in the fading gray light, seen from a distance, fans rushing down to the front rows, the gray bay and the low hills beyond]
 
 Somewhere in the middle of all of that, after the catch, Too Tall Jones walked past Joe Montana and said something to him. He said, you just beat America's Team.
 
@@ -170,7 +170,7 @@ And Joe Montana, Joe Cool, said back to him, well, then you can sit at home with
 
 Dwight Clark caught eight passes that day, for a hundred and twenty yards and two touchdowns. People started calling it, simply, the Catch. And everybody knows which one you mean.
 
-[art t10q: a big domed stadium in Michigan on a snowy January evening in 1982, its fabric roof glowing white, cars and buses in the snowy parking lot, fans in red jackets and in orange and black jackets walking toward the entrances]
+[art t11q: a big domed stadium in Michigan on a snowy January evening in 1982, its fabric roof glowing white, cars and buses in the snowy parking lot, fans in red jackets and in orange and black jackets walking toward the entrances]
 
 Two weeks later, in a domed stadium outside Detroit, in the middle of another snowy winter, the Forty-Niners played the Cincinnati Bengals in the Super Bowl. Bill Walsh, against Paul Brown's team, the team that hadn't chosen him. And Walsh's Forty-Niners won.
 
@@ -178,7 +178,7 @@ It was the first of five Super Bowls the Forty-Niners would win over the next fo
 
 The Cowboys, meanwhile, had been the team of the seventies. They kept being good for a few more years. But they didn't get back to the Super Bowl again for a long, long time. And on that afternoon, a lot of people felt like something had changed hands. The Forty-Niners would be the team of the eighties.
 
-[art t10r: a bronze statue outside a modern football stadium of a quarterback throwing and a tall receiver leaping high above him with his arms stretched up to catch the ball, on a sunny day, palm trees nearby, people walking past and looking up at it]
+[art t11r: a bronze statue outside a modern football stadium of a quarterback throwing and a tall receiver leaping high above him with his arms stretched up to catch the ball, on a sunny day, palm trees nearby, people walking past and looking up at it]
 
 Dwight Clark played several more years for the Forty-Niners, and later worked in their front office. Many years later, he became sick, with a disease called ALS, that slowly takes away a person's strength. He faced it with a lot of courage. He passed away in twenty eighteen, at the age of sixty-one. He and Joe Montana stayed best friends to the very end.
 
@@ -186,7 +186,7 @@ Clark always kept a framed drawing above his desk, a gift from Bill Walsh, with 
 
 That fall, outside the Forty-Niners' new stadium, they unveiled a statue. It's a bronze figure of Joe Montana, throwing. And a bronze figure of Dwight Clark, stretching high above him, reaching up with both hands, his fingertips just touching the ball.
 
-[art t10s: an old concrete stadium on a point beside San Francisco Bay at dusk on a winter evening, the stadium lights glowing over the empty field, gulls circling in the wind, the bay calm and silver, the lights of the city coming on across the water]
+[art t11s: an old concrete stadium on a point beside San Francisco Bay at dusk on a winter evening, the stadium lights glowing over the empty field, gulls circling in the wind, the bay calm and silver, the lights of the city coming on across the water]
 
 Old Candlestick Park is gone now. It was torn down a few years ago. But on that windy point beside the bay, people still remember that gray January afternoon, when the young quarterback from the little steel town rolled to his right, with three big men chasing him, and threw the ball higher than anyone thought anyone could catch it.
 
