@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 20 Greatest NFL Games Ever
 
-Draft 1 for Nick's review. About 26,312 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
+Draft 1 for Nick's review. About 26,338 spoken words, which is roughly 3 hours 15 minutes at the voice pace of video 004. 214 drawings, no real photos.
 Twenty games in order, from the 1958 Colts-Giants overtime game to the 2022 Bills-Chiefs "13 seconds" game. No Super Bowls (the first video tells those). Each game runs as long as its story needs.
 Same fireplace intro and "Back by the fire" ending as 004. Fire under the whole video, embers at the end.
 Lines in [brackets] are art and sound notes, not spoken. Every play drawing is written from behind the play, looking down the field toward the far end zone. Names are spelled normally here; respellings for the voice are in pronounce.json.
@@ -1788,5 +1788,7 @@ All across the country, the stadiums are quiet tonight. Lambeau Field is dark, u
 Next fall, they'll play again. And somewhere, on some cold afternoon or late at night, somebody will do something on a football field that nobody's ever seen before. And people will stay up to watch it, and tell each other about it in the morning, and remember it for the rest of their lives.
 
 But that's for another day.
+
+And if you're still awake, and you enjoyed tonight's stories, please like and subscribe, so there'll be more of them waiting by the fire next time.
 
 Thank you for sitting by the fire with me tonight. Sleep well.

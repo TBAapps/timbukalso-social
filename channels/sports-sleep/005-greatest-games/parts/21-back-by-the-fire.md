@@ -22,4 +22,6 @@ Next fall, they'll play again. And somewhere, on some cold afternoon or late at 
 
 But that's for another day.
 
+And if you're still awake, and you enjoyed tonight's stories, please like and subscribe, so there'll be more of them waiting by the fire next time.
+
 Thank you for sitting by the fire with me tonight. Sleep well.

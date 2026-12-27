@@ -53,3 +53,6 @@ Results after launch: Super Bowl video 93 views (26 the night before), every-tea
 - Every video from 005 on has a like-and-subscribe line in the fireplace intro, after the "what this video is about" part and
   just before "So get comfortable": "And if you like to fall asleep to these videos, or you just enjoy listening to them,
   please like and subscribe, so I can keep researching and bringing you more relaxing sports stories."
+- (Dec 26) And a quieter second ask in the "Back by the fire" close, just before "Thank you for sitting by the fire": "And if
+  you're still awake, and you enjoyed tonight's stories, please like and subscribe, so there'll be more of them waiting by
+  the fire next time." Nick already has the YouTube subscribe watermark on.
