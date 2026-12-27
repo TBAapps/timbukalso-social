@@ -120,7 +120,7 @@ Then the Dolphins got close enough for a long one. Their kicker, Garo Yepremian,
 
 [art t: a small, bald kicker in an aqua jersey kicking a long field goal on a gray afternoon, seen from behind him looking toward the far goal posts, the ball rising but clearly falling short, the white yard lines running across the picture, linemen in red and aqua tangled at the line of scrimmage]
 
-Garo Yepremian may have had the most unusual story of anybody on the field. He'd been born on the island of Cyprus, in the Mediterranean Sea, to an Armenian family. He'd grown up playing soccer. He'd come to America as a young man, and his brother had the idea that Garo, with his strong leg, could kick footballs for money. The story goes that, when he first tried out for a pro team, he'd hardly ever seen an American football game, and he didn't even know how the scoring worked. He was five foot seven, and balding, and he didn't look like a football player at all. In the off-season, he designed and made neckties.
+Garo Yepremian may have had the most unusual story of anybody on the field. He'd been born on the island of Cyprus, in the Mediterranean Sea, to an Armenian family. He'd grown up playing soccer. He'd come to America as a young man, and his brother had the idea that Garo, with his strong leg, could kick footballs for money. The story goes that, when he first tried out for a pro team, he'd hardly ever seen an American football game, and he didn't even know how the scoring worked. He was five foot seven, and balding, and he didn't look like a football player at all. A couple of years earlier, the Detroit Lions had cut him. For a while, he'd been home in his basement, painting neckties to sell, wondering if he'd ever kick again. Then the Dolphins gave him a chance.
 
 His fifty-two-yarder fell short.
 
@@ -150,8 +150,6 @@ Now the Dolphins were close. A few more plays, and the ball was set up in the mi
 
 Garo Yepremian wasn't nervous. He said later that the only thing he was worried about was that painted dirt, and whether he'd get good footing. He'd even joked, the night before, that he'd been playing cards, and the cards had told him the Dolphins would win.
 
-The little kicker had been through a lot to get here. A couple of years earlier, the Detroit Lions had cut him. For a while, he'd been home in his basement, painting neckties to sell, wondering if he'd ever kick again. Then the Dolphins gave him a chance.
-
 Thirty-seven yards. The holder knelt and put the ball down. And the little kicker from Cyprus swung his leg around, the soccer way.
 
 And it was good.
@@ -162,7 +160,7 @@ The holder jumped up with his arms in the air. On the sideline, Bob Griese laugh
 
 Yepremian said afterward that what he remembered most was how quiet it suddenly was in the stadium. Fifty thousand people, and not a sound. And then he looked up and saw Don Shula running toward him, with the biggest smile Yepremian had ever seen on that square-jawed face.
 
-The Dolphins came pouring off their sideline and mobbed Yepremian. Don Shula, the man who'd lost the big game in Baltimore, had just won his first playoff game in Miami.
+The Dolphins came pouring off their sideline and mobbed Yepremian. The little kicker who'd reached out and slowed down Ed Podolak at the end of regulation, and saved the game, had now won it. Don Shula, the man who'd lost the big game in Baltimore, had just won his first playoff game in Miami.
 
 The game had lasted eighty-two minutes and forty seconds of playing time. Nearly an hour and a half of football. It was by far the longest game the NFL had ever played. It's still the longest, more than fifty years later.
 

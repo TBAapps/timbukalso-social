@@ -14,7 +14,7 @@ The team had started back in nineteen nineteen, before there even was an NFL. A 
 
 When Vince Lombardi arrived in Green Bay, in nineteen fifty-nine, the Packers were the worst team in football. The year before he came, they'd won one game. One. They'd lost ten. The players were used to losing, and the town was used to it too.
 
-Lombardi had been waiting his whole life for a chance like this. He was forty-five years old, and nobody had ever let him be a head coach before. He walked into his first team meeting and told the players that he had never been part of a losing team, and he wasn't going to start now. Then he worked them harder than they'd ever been worked. He ran them up and down hills in the summer heat until they were sick. He yelled. He was loud, and demanding, and sometimes he was unfair. But he also told them, again and again, that they could be great. And they started to believe him.
+Lombardi had been waiting his whole life for a chance like this. He was in his mid-forties, and nobody had ever let him be a head coach before. He walked into his first team meeting and told the players that he had never been part of a losing team, and he wasn't going to start now. Then he worked them harder than they'd ever been worked. He ran them up and down hills in the summer heat until they were sick. He yelled. He was loud, and demanding, and sometimes he was unfair. But he also told them, again and again, that they could be great. And they started to believe him.
 
 He took a backup quarterback named Bart Starr, who'd been picked in the seventeenth round of the draft, and made him a champion. He took a group of players nobody else thought much of and turned them into one of the greatest teams in the history of football.
 
@@ -224,11 +224,9 @@ Jerry Kramer had been keeping a diary all season long, for a book. He'd been wri
 
 [art t: a team plane on a frozen airport runway at dusk, its windows lit, football players in long overcoats with their collars turned up walking slowly toward it across the icy tarmac, their breath steaming, the sky deep blue and orange]
 
-In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on.
+In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on. About the only joke anybody made came from George Andrie, who said that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
 
 Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he'd expected Starr to roll out, and either run or throw, depending on what he saw. He called the sneak a dumb call. And then he added, with a little smile, that now it was a great play.
-
-On the plane, somebody tried to lighten the mood. George Andrie joked that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
 
 But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. Remember that. We'll come back to it later tonight.
 
