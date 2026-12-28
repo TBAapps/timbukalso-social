@@ -1,0 +1,230 @@
+{
+ "names": [
+  [
+   "Mahomes",
+   "muh-HOMZ",
+   "Patrick {N} took the snap, and {N} rolled out to his right.",
+   "Mahomes",
+   null
+  ],
+  [
+   "Staubach",
+   "STAW-bahk",
+   "Roger {N} took the snap, and {N} rolled out to his right.",
+   "Staubach",
+   "Stawback"
+  ],
+  [
+   "Mercein",
+   "mer-SEEN",
+   "Chuck {N} caught the pass, and {N} ran out of bounds.",
+   "Mercein",
+   "Merseen"
+  ],
+  [
+   "Kosar",
+   "KOH-sar",
+   "Bernie {N} took the snap, and {N} rolled out to his right.",
+   "Kosar",
+   "Kohsar"
+  ],
+  [
+   "Griese",
+   "GREE-see",
+   "Bob {N} took the snap, and {N} rolled out to his right.",
+   "Griese",
+   "Greesee"
+  ],
+  [
+   "Coryell",
+   "KOR-ee-el",
+   "Don {N} loved to throw, and {N} never stopped.",
+   "Coryell",
+   "Coreyell"
+  ],
+  [
+   "Yepremian",
+   "yeh-PREE-mee-un",
+   "Garo {N} lined up the kick, and {N} jumped for joy.",
+   "Yepremian",
+   "Yepreemian"
+  ],
+  [
+   "Podolak",
+   "POH-duh-lak",
+   "Ed {N} caught the pass, and {N} ran out of bounds.",
+   "Podolak",
+   "Poedolack"
+  ],
+  [
+   "Ewbank",
+   "YOO-bank",
+   "Weeb {N} was the coach, and {N} stood on the sideline.",
+   "Ewbank",
+   "Youbank"
+  ],
+  [
+   "Stenerud",
+   "STEN-er-rood",
+   "Jan {N} lined up the kick, and {N} jumped for joy.",
+   "Stenerud",
+   "Stenerood"
+  ],
+  [
+   "Lambeau",
+   "LAM-boh",
+   "They played at {N} Field, and {N} was frozen solid.",
+   "Lambeau",
+   "Lambo"
+  ],
+  [
+   "Namath",
+   "NAY-muth",
+   "Joe {N} took the snap, and {N} rolled out to his right.",
+   "Namath",
+   null
+  ],
+  [
+   "Benirschke",
+   "buh-NURSH-kee",
+   "Rolf {N} lined up the kick, and {N} jumped for joy.",
+   "Benirschke",
+   "Benurshkee"
+  ],
+  [
+   "Levy",
+   "LEE-vee",
+   "Marv {N} was the coach, and {N} stood on the sideline.",
+   "Levy",
+   "Leevee"
+  ],
+  [
+   "Butker",
+   "BUT-ker",
+   "Harrison {N} lined up the kick, and {N} jumped for joy.",
+   "Butker",
+   null
+  ],
+  [
+   "Buoniconti",
+   "BWAH-nee-KON-tee",
+   "Nick {N} made the tackle, and {N} got right back up.",
+   "Buoniconti",
+   "Bwahneeconty"
+  ],
+  [
+   "Kelce",
+   "KEL-see",
+   "Travis {N} caught the pass, and {N} ran out of bounds.",
+   "Kelce",
+   "Kelsee"
+  ],
+  [
+   "Beebe",
+   "BEE-bee",
+   "Don {N} caught the pass, and {N} ran out of bounds.",
+   "Beebe",
+   null
+  ],
+  [
+   "Lanier",
+   "luh-NEER",
+   "Willie {N} made the tackle, and {N} got right back up.",
+   "Lanier",
+   "Laneer"
+  ],
+  [
+   "Myhra",
+   "MY-ruh",
+   "Steve {N} lined up the kick, and {N} jumped for joy.",
+   "Myhra",
+   "Myra"
+  ],
+  [
+   "von Schamann",
+   "OO-vuh von SHAH-mun",
+   "{U} {N} lined up the kick, and {N} jumped for joy.",
+   "von Schamann",
+   "von Shahman"
+  ],
+  [
+   "Macek",
+   "MAY-sek",
+   "Don {N} snapped the ball, and {N} walked off the field.",
+   "Macek",
+   "Maysek"
+  ],
+  [
+   "Modzelewski",
+   "mod-zuh-LEF-skee",
+   "Dick {N} made the tackle, and {N} got right back up.",
+   "Modzelewski",
+   "Modzaleffski"
+  ],
+  [
+   "Robustelli",
+   "roh-buh-STEL-ee",
+   "Andy {N} made the tackle, and {N} got right back up.",
+   "Robustelli",
+   "Robustelly"
+  ],
+  [
+   "Andrie",
+   "AN-dree",
+   "George {N} made the tackle, and {N} got right back up.",
+   "Andrie",
+   "Andree"
+  ],
+  [
+   "Rentzel",
+   "RENT-zul",
+   "Lance {N} caught the pass, and {N} ran out of bounds.",
+   "Rentzel",
+   null
+  ],
+  [
+   "Odomes",
+   "OH-dohmz",
+   "Nate {N} made the tackle, and {N} got right back up.",
+   "Odomes",
+   "Ohdomes"
+  ],
+  [
+   "Wersching",
+   "WUR-shing",
+   "Ray {N} lined up the kick, and {N} jumped for joy.",
+   "Wersching",
+   "Wershing"
+  ],
+  [
+   "Kelcher",
+   "KEL-cher",
+   "Louie {N} made the tackle, and {N} got right back up.",
+   "Kelcher",
+   null
+  ],
+  [
+   "Karilivacz",
+   "kuh-RIL-uh-vatch",
+   "Carl {N} made the tackle, and {N} got right back up.",
+   "Karilivacz",
+   "Karillavatch"
+  ],
+  [
+   "Schachter",
+   "SHOCK-ter",
+   "Norm {N} was the referee, and {N} blew the whistle.",
+   "Schachter",
+   "Shockter"
+  ],
+  [
+   "Firebaugh",
+   "FIRE-baw",
+   "He grew up in {N}, California, and {N} was a little farm town.",
+   "Firebaugh",
+   null
+  ]
+ ],
+ "A": "Patrick Mahomes took the snap, and Mahomes rolled out to his right. <#0.8#> Roger Staubach took the snap, and Staubach rolled out to his right. <#0.8#> Chuck Mercein caught the pass, and Mercein ran out of bounds. <#0.8#> Bernie Kosar took the snap, and Kosar rolled out to his right. <#0.8#> Bob Griese took the snap, and Griese rolled out to his right. <#0.8#> Don Coryell loved to throw, and Coryell never stopped. <#0.8#> Garo Yepremian lined up the kick, and Yepremian jumped for joy. <#0.8#> Ed Podolak caught the pass, and Podolak ran out of bounds. <#0.8#> Weeb Ewbank was the coach, and Ewbank stood on the sideline. <#0.8#> Jan Stenerud lined up the kick, and Stenerud jumped for joy. <#0.8#> They played at Lambeau Field, and Lambeau was frozen solid. <#0.8#> Joe Namath took the snap, and Namath rolled out to his right. <#0.8#> Rolf Benirschke lined up the kick, and Benirschke jumped for joy. <#0.8#> Marv Levy was the coach, and Levy stood on the sideline. <#0.8#> Harrison Butker lined up the kick, and Butker jumped for joy. <#0.8#> Nick Buoniconti made the tackle, and Buoniconti got right back up. <#0.8#> Travis Kelce caught the pass, and Kelce ran out of bounds. <#0.8#> Don Beebe caught the pass, and Beebe ran out of bounds. <#0.8#> Willie Lanier made the tackle, and Lanier got right back up. <#0.8#> Steve Myhra lined up the kick, and Myhra jumped for joy. <#0.8#> Uwe von Schamann lined up the kick, and von Schamann jumped for joy. <#0.8#> Don Macek snapped the ball, and Macek walked off the field. <#0.8#> Dick Modzelewski made the tackle, and Modzelewski got right back up. <#0.8#> Andy Robustelli made the tackle, and Robustelli got right back up. <#0.8#> George Andrie made the tackle, and Andrie got right back up. <#0.8#> Lance Rentzel caught the pass, and Rentzel ran out of bounds. <#0.8#> Nate Odomes made the tackle, and Odomes got right back up. <#0.8#> Ray Wersching lined up the kick, and Wersching jumped for joy. <#0.8#> Louie Kelcher made the tackle, and Kelcher got right back up. <#0.8#> Carl Karilivacz made the tackle, and Karilivacz got right back up. <#0.8#> Norm Schachter was the referee, and Schachter blew the whistle. <#0.8#> He grew up in Firebaugh, California, and Firebaugh was a little farm town.",
+ "B": "Roger Stawback took the snap, and Stawback rolled out to his right. <#0.8#> Chuck Merseen caught the pass, and Merseen ran out of bounds. <#0.8#> Bernie Kohsar took the snap, and Kohsar rolled out to his right. <#0.8#> Bob Greesee took the snap, and Greesee rolled out to his right. <#0.8#> Don Coreyell loved to throw, and Coreyell never stopped. <#0.8#> Garo Yepreemian lined up the kick, and Yepreemian jumped for joy. <#0.8#> Ed Poedolack caught the pass, and Poedolack ran out of bounds. <#0.8#> Weeb Youbank was the coach, and Youbank stood on the sideline. <#0.8#> Jan Stenerood lined up the kick, and Stenerood jumped for joy. <#0.8#> They played at Lambo Field, and Lambo was frozen solid. <#0.8#> Rolf Benurshkee lined up the kick, and Benurshkee jumped for joy. <#0.8#> Marv Leevee was the coach, and Leevee stood on the sideline. <#0.8#> Nick Bwahneeconty made the tackle, and Bwahneeconty got right back up. <#0.8#> Travis Kelsee caught the pass, and Kelsee ran out of bounds. <#0.8#> Willie Laneer made the tackle, and Laneer got right back up. <#0.8#> Steve Myra lined up the kick, and Myra jumped for joy. <#0.8#> Oova von Shahman lined up the kick, and von Shahman jumped for joy. <#0.8#> Don Maysek snapped the ball, and Maysek walked off the field. <#0.8#> Dick Modzaleffski made the tackle, and Modzaleffski got right back up. <#0.8#> Andy Robustelly made the tackle, and Robustelly got right back up. <#0.8#> George Andree made the tackle, and Andree got right back up. <#0.8#> Nate Ohdomes made the tackle, and Ohdomes got right back up. <#0.8#> Ray Wershing lined up the kick, and Wershing jumped for joy. <#0.8#> Carl Karillavatch made the tackle, and Karillavatch got right back up. <#0.8#> Norm Shockter was the referee, and Shockter blew the whistle."
+}

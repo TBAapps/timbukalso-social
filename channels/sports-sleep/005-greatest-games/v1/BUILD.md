@@ -47,3 +47,8 @@
 - Checked by transcript: all 10 "awfence" sentences read as "offense" in place (pieces 1, 3, 9 x2, 12, 19, 22, 23, 26, 27) and every checked piece matches the script (0.967-0.997). Four extra lines the checker printed (p19 x2, p23, p27) sit in pauses, 0.1-1 s long, and neither of two earlier transcripts of the same audio has them: checker noise, not the voice.
 - Spent on take 2 in all: about $5 (9 remade pieces, the close, 10 sentences, tests) plus transcripts.
 - Next: art for video 1 for Nick's review.
+
+## Names test (Dec 28, later)
+- Nick: games 1-2 good, but many names later sound slow and sounded out. Cause: pronounce.json still fed 33 video-1 names as hyphenated respellings (Mer-seen, Muh-homes, Gree-see, Poe-doe-lack...). The Dec 27 fix only changed Unitas, Ameche, Mutscheller.
+- Test (names_test_dec28.json, $0.40): each name in a short sentence, 1 = real spelling, 2 = one-word respelling with no hyphen. Measured by transcript: both versions say every name at normal speed (0.3-0.8 s), so dropping the hyphens fixes the slowness. By ear still to pick: the transcript heard the real spelling of Griese as "Grease" and Macek as "Matchick" (respellings better there), and Andrie's respelling as "Andre" (real spelling better there).
+- Video 1 has 142 sentences with a hyphenated name (pieces 2-35). Plan: remake those sentences alone with a read-in, swap them in like the offense lines; about $3.
