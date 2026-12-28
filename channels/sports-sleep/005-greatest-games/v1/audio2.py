@@ -25,6 +25,32 @@ def trim(a):
     if s and s[-1][1] >= len(a) / SR - 0.02: en = int(min(len(a) / SR, s[-1][0] + 0.08) * SR)
     return a[st:en]
 
+# sentences remade on their own and swapped in (offense said "awfence", Nick Dec 27): offense_fix.json
+FIX = [f for f in json.load(open('offense_fix.json')) if 'file' in f]
+def rms(x):
+    fr = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((fr ** 2).mean(1)); r = r[r > 0.01]
+    return np.sqrt((r ** 2).mean()) if len(r) else 0.05
+def splice(n, a):
+    T = shape.tokens; M = shape.bmap
+    todo = []
+    for f in [f for f in FIX if f['piece'] == n]:
+        words = f['old'].split(); hit = [i for i in range(len(T) - len(words) + 1) if [t[0] for t in T[i:i + len(words)]] == words]
+        if not hit: print('  SPLICE: sentence not found', f['old'][:50]); continue
+        todo.append((hit[0], hit[0] + len(words) - 1, f))
+    for i0, i1, f in sorted(todo, key=lambda x: -x[0]):  # last first, so earlier positions stay right
+        if i0 - 1 not in M or i1 not in M: print('  SPLICE: no pause found around', f['old'][:50]); continue
+        r0, r1 = int(M[i0 - 1][1] * SR), int(M[i1][0] * SR)
+        c = load(f['file']); d = len(c) / SR
+        cut = max([x for x in silences(c, mind=0.6) if x[0] < d * 0.7], key=lambda x: x[1] - x[0])
+        c = trim(c[int(cut[1] * SR):]); parts_, pos = [], 0
+        for s0, e0 in silences(c, mind=0.3):  # pauses inside the new sentence: commas at most 0.3 s
+            if s0 < 0.02 or e0 > len(c) / SR - 0.02: continue
+            si, ei = int(s0 * SR), int(e0 * SR); h = int(0.15 * SR); parts_.append(c[pos:si + h]); pos = ei - h
+        parts_.append(c[pos:]); c = np.concatenate(parts_)
+        c = c * (rms(np.concatenate([a[max(0, r0 - 6 * SR):r0], a[r1:r1 + 6 * SR]])) / rms(c))
+        a = np.concatenate([a[:r0], c, a[r1:]]); print(f'  swapped in: {f["new"][:60]}')
+    return a
+
 pieces = []
 for n in range(A, B + 1):
     k = PICK.get(str(n), 'old')
@@ -33,6 +59,7 @@ for n in range(A, B + 1):
     else:
         a = load(f'{V2}/p{k}.mp3'); text = S[str(n)]['text']; w = f'{WD}/w{k}.json'
     a, rep = shape(a, text, json.load(open(w))['chunks'])
+    a = splice(n, a)
     if k != 'old' and S[str(n)]['warm']:
         cut = [e for s, e in silences(a, mind=1.3) if s < 30][0]; a = a[int(cut * SR):]
     a = trim(a); pieces.append(a)
@@ -54,6 +81,12 @@ for i, a in enumerate(pieces):
     starts.append(sum(len(x) for x in parts) / SR); parts.append(a)
     if i < len(gaps): parts.append(np.zeros(int(gaps[i] * SR), np.float32))
 voice = np.concatenate(parts)
+# Nick, Dec 27: a little slower overall (about 2 words a minute), the whole voice evenly, not by adding pauses
+TEMPO = 0.986
+voice = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
+                       '-af', f'rubberband=tempo={TEMPO}:pitchq=quality', '-f', 'f32le', '-'], input=voice.tobytes(),
+                       capture_output=True).stdout, np.float32).copy()
+starts = [x / TEMPO for x in starts]
 # slow leveling of the voice alone (fire is added after)
 voice = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
                        '-af', 'dynaudnorm=f=1000:g=15:p=0.9:m=3:s=0', '-f', 'f32le', '-'], input=voice.tobytes(),
@@ -75,7 +108,7 @@ T = '/home/claude/sports-sleep/tests/'
 fire = chain([load_clip(T + f) for f in ['Fire sound 2.mp3', 'fire_extra_20.mp3', 'Fire sound 1.mp3', 'fire_extra_22.mp3', 'fire_extra_21.mp3', 'fire_extra_23.mp3']], N)
 t = np.arange(N, dtype=np.float64) / SR
 story = starts[1] - 1.0 if A == 0 and len(starts) > 1 else 0.0
-talk_end = starts[-1] + len(pieces[-1]) / SR
+talk_end = starts[-1] + len(pieces[-1]) / SR / TEMPO
 lvl = np.interp(t, [0, 1.0, story, story + 4, talk_end, talk_end + 4, N / SR - 1, N / SR], [0, 1, 1, 0.8, 0.8, 1, 1, 0]).astype(np.float32)
 if A == 0: lvl[:int(story * SR)] = np.interp(t[:int(story * SR)], [0, 1.0], [0, 1]).astype(np.float32)
 f = fire

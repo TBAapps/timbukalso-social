@@ -36,3 +36,6 @@
 - audio2.py builds any range of pieces: python3 audio2.py OUT.m4a first last [voice.f32]. take2_pick.json says which take each piece uses.
 - Sent: "005 Video 1 take 2 - minutes 0 to 23" and "minutes 23 to 49" (pieces 0-9).
 - Left: remake piece 35 (the close has Unitas and Ameche, about $0.25), word timings for kept pieces 10-34 (pennies), then build the whole video. Wait for Nick's OK on these 49 minutes first.
+- Dec 27, later: Nick: "offense" came out "aw... fence" (hyphen respelling). Test of 3 spellings, he picked "awfence" (no hyphen); pronounce.json now offense -> awfence, offensive -> awfensive. The 10 sentences in video 1 that had it were remade alone (each with the sentence before it read first, then cut) and swapped in by audio2.py from offense_fix.json; shape_pauses.py now reports where each sentence's pauses land so the swap cuts at the right place. Checked by transcript: pieces 1, 3 and 9 read complete with the new sentences.
+- Nick: slow it down about 2 words a minute overall, not by adding pauses: audio2.py stretches the whole voice by rubberband tempo 0.986 (pitch kept). 147 -> about 145 words a minute.
+- Note: whisper with chunk_level "none" drops lines on 5-minute files; use "segment" for checks.

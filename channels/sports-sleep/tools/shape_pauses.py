@@ -87,15 +87,23 @@ def shape(a, tts, words):
         elif kind == "comma" and L > CAP_COMMA: want[n] = CAP_COMMA; rep["comma"] += 1
         elif kind == "sent" and L < 0.75: want[n] = L + EXTRA_SENT; rep["sent"] += 1
     shape.last = [(s, e, assign.get(n)) for n, (s, e) in enumerate(sil)]
-    out, pos = [], 0
+    bidx = {}; i, k = nS, nB
+    while i > 0 or k > 0:
+        h = bp[i, k]
+        if h == 1: k -= 1
+        elif h == 2: i -= 1
+        else: bidx[i - 1] = k - 1; i -= 1; k -= 1
+    out, pos, olen = [], 0, 0
+    bmap = {}  # script boundary index -> (start, end) of its pause in the shaped audio, seconds
     for n, (s, e) in enumerate(sil):
-        if n not in want: continue
-        si, ei = int(s * SR), int(e * SR); L = ei - si; T = int(want[n] * SR)
-        out.append(a[pos:si])
-        if T <= L:  # keep the edges of the silence, drop the middle
-            h = T // 2; out += [a[si:si + h], a[ei - (T - h):ei]]
-        else:
-            m = si + L // 2; out += [a[si:m], np.zeros(T - L, np.float32), a[m:ei]]
-        pos = ei
+        si, ei = int(s * SR), int(e * SR); L = ei - si
+        T = int(want[n] * SR) if n in want else L
+        seg = a[pos:si]; out.append(seg); olen += len(seg); st = olen
+        if n not in want: piece = a[si:ei]
+        elif T <= L: h = T // 2; piece = np.concatenate([a[si:si + h], a[ei - (T - h):ei]])
+        else: m = si + L // 2; piece = np.concatenate([a[si:m], np.zeros(T - L, np.float32), a[m:ei]])
+        out.append(piece); olen += len(piece); pos = ei
+        if n in bidx: bmap[bidx[n]] = (st / SR, olen / SR)
     out.append(a[pos:])
+    shape.bmap = bmap; shape.tokens = S
     return np.concatenate(out), rep
