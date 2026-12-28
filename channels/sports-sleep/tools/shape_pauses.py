@@ -94,6 +94,7 @@ def shape(a, tts, words):
         elif h == 2: i -= 1
         else: bidx[i - 1] = k - 1; i -= 1; k -= 1
     out, pos, olen = [], 0, 0
+    tmap = [(0.0, 0.0)]  # original time -> shaped time, at each pause end
     bmap = {}  # script boundary index -> (start, end) of its pause in the shaped audio, seconds
     for n, (s, e) in enumerate(sil):
         si, ei = int(s * SR), int(e * SR); L = ei - si
@@ -104,6 +105,11 @@ def shape(a, tts, words):
         else: m = si + L // 2; piece = np.concatenate([a[si:m], np.zeros(T - L, np.float32), a[m:ei]])
         out.append(piece); olen += len(piece); pos = ei
         if n in bidx: bmap[bidx[n]] = (st / SR, olen / SR)
+        tmap.append((e, olen / SR))
     out.append(a[pos:])
     shape.bmap = bmap; shape.tokens = S
+    # estimated shaped time of every script boundary (for boundaries the pause matching left out)
+    def to_shaped(t):
+        e0, o0 = max((x for x in tmap if x[0] <= t), key=lambda x: x[0]); return o0 + (t - e0)
+    shape.tshaped = [to_shaped(t) for t in tb]
     return np.concatenate(out), rep

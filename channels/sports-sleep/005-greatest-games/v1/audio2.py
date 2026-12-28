@@ -27,6 +27,9 @@ def trim(a):
 
 # sentences remade on their own and swapped in (offense said "awfence", Nick Dec 27): offense_fix.json
 FIX = [f for f in json.load(open('offense_fix.json')) if 'file' in f]
+# names said naturally, no hyphens (Nick Dec 28): name_fix.json; where a sentence is in both, the name version wins
+NAMES = [f for f in json.load(open('name_fix.json')) if 'file' in f]
+FIX = [f for f in FIX if (f['piece'], f['old']) not in {(g['piece'], g['old']) for g in NAMES}] + NAMES
 def rms(x):
     fr = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((fr ** 2).mean(1)); r = r[r > 0.01]
     return np.sqrt((r ** 2).mean()) if len(r) else 0.05
@@ -38,10 +41,17 @@ def splice(n, a):
         if not hit: print('  SPLICE: sentence not found', f['old'][:50]); continue
         todo.append((hit[0], hit[0] + len(words) - 1, f))
     for i0, i1, f in sorted(todo, key=lambda x: -x[0]):  # last first, so earlier positions stay right
-        if i0 - 1 not in M or i1 not in M: print('  SPLICE: no pause found around', f['old'][:50]); continue
-        r0, r1 = int(M[i0 - 1][1] * SR), int(M[i1][0] * SR)
+        def near(k):  # a boundary the pause matching missed: the pause nearest its estimated time
+            if k < 0: return (0.0, 0.0)  # the sentence starts the piece
+            if k in M: return M[k]
+            t = shape.tshaped[k]; c = [x for x in silences(a, mind=0.15) if abs((x[0] + x[1]) / 2 - t) < 1.0]
+            if not c: return None
+            x = min(c, key=lambda x: abs((x[0] + x[1]) / 2 - t)); print(f'  SPLICE: pause found by time for boundary {k} ({x[1]-x[0]:.2f} s, {abs((x[0]+x[1])/2-t):.2f} s off)'); return x
+        b0, b1 = near(i0 - 1), ((len(a) / SR, len(a) / SR) if i1 == len(T) - 1 else near(i1))  # a sentence that ends the piece runs to the end
+        if b0 is None or b1 is None: print('  SPLICE: no pause found around', f['old'][:50]); continue
+        r0, r1 = int(b0[1] * SR), int(b1[0] * SR)
         c = load(f['file']); d = len(c) / SR
-        cut = max([x for x in silences(c, mind=0.6) if x[0] < d * 0.7], key=lambda x: x[1] - x[0])
+        cut = max([x for x in silences(c, mind=0.6) if x[1] < d - 0.3], key=lambda x: x[1] - x[0])  # the read-in pause
         c = trim(c[int(cut[1] * SR):]); parts_, pos = [], 0
         for s0, e0 in silences(c, mind=0.3):  # pauses inside the new sentence: commas at most 0.3 s
             if s0 < 0.02 or e0 > len(c) / SR - 0.02: continue
