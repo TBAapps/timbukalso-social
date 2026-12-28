@@ -30,15 +30,44 @@
   "url": "https://v3b.fal.media/files/b/0ab84a2a/vEF5CLQv715dkMG4Wv-QD_5f8d6c299eef425eacc1e85bb1a5fd0e.png"
  },
  "t01r": {
-  "request_id": "01a2becf-09fc-71e1-ad66-e947ec7d98ed",
+  "request_id": "01a2bedc-476c-7a33-b4ce-826f8a364fa4",
   "endpoint_id": "google/nano-banana-2.1/edit",
-  "ref": "t01b",
-  "url": "https://v3b.fal.media/files/b/0ab84a21/c9QeZ3g_GPehrYhVmAfcf_73fb19b181244a858ab9470e35bbf22b.png"
+  "ref": "yank_master/yank_zoom",
+  "url": "https://v3b.fal.media/files/b/0ab84a76/mTI35JRDzJ7Et4so9YG-R_59dd9e37610a4a30bdd96011a1675841.png"
  },
  "t01d": {
   "request_id": "01a2bed0-737c-7a61-a531-7087953d6c28",
   "endpoint_id": "google/nano-banana-2.1/edit",
   "ref": "t01b",
   "url": "https://v3b.fal.media/files/b/0ab84a28/oBFebesAzQXCCa1q9qU-s_b1d0865e4b114970bd5507ad753f286b.png"
+ },
+ "yank_master": {
+  "request_id": "01a2bed8-b430-7b40-a4f6-71f1be9b27a1",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "t01j",
+  "url": "https://v3b.fal.media/files/b/0ab84a5f/L9EUUtxItJwesQUYZjIbe_f264bc7327884428bce20b219ebf0b78.png"
+ },
+ "t01k": {
+  "request_id": "01a2bed9-a923-7bf3-9ff1-7533c1142d92",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "yank_master",
+  "url": "https://v3b.fal.media/files/b/0ab84a65/oZ9Ccgtw3HIYWP85LyZpN_dd08afbff34f4009a3a4f7564a64133c.png"
+ },
+ "t01z": {
+  "request_id": "01a2bedc-476c-7f91-920b-8c022f1b40cb",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "yank_master/yank_zoom",
+  "url": "https://v3b.fal.media/files/b/0ab84a76/8aVyg3o_ZmKG_C6QONtAT_d1f12bc8934b4efa95bbea321222b8ce.png"
+ },
+ "yank_zoom_crop": {
+  "url": "https://v3b.fal.media/files/b/0ab84a6c/3Z8h9VfQk1PaWEVBl-bNV_yank_zoom_crop.jpg",
+  "request_id": "upload",
+  "endpoint_id": "upload"
+ },
+ "yank_zoom": {
+  "request_id": "01a2bedb-65a1-76e1-b382-c39403694845",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "yank_zoom_crop",
+  "url": "https://v3b.fal.media/files/b/0ab84a70/2oOUwRKmnCO16Mh-P0A2i_7f1ad3cbc94441a9b336a9090eed7a43.png"
  }
 }

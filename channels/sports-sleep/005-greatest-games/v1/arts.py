@@ -9,6 +9,9 @@ WRAP = ('Warm soft coloured-pencil drawing on cream paper, rich warm muted vinta
 REFW = ('Use this picture only as the reference for what this stadium looks like (its stands, roof, walls and surroundings) and for the '
         'coloured-pencil style. Draw a completely new picture from a new viewpoint, exactly as the scene below describes; do not copy '
         'this picture\'s framing. No numbers painted on the field. ')
+KEEP = ('Keep exactly the same camera position, framing, stadium, stands, roof, buildings, field, white yard lines and goal posts as '
+        'this picture, and the same coloured-pencil style, so it is clearly the same view of the same stadium. Change only the players, '
+        'the light and the sky to show the scene below. No numbers painted on the field, plain jerseys and helmets, no close-up faces. Scene: ')
 S = open('../script-video-1.md').read()
 CUES = {k: ' '.join(d.split()) for k, d in re.findall(r'\[art (\w+): (.*?)\]', S, re.S)}
 db = json.load(open(DB)) if os.path.exists(DB) else {}
@@ -16,14 +19,21 @@ def load(f):
     t = open(f).read(); return json.loads(t[t.find('{'):t.rfind('}') + 1])
 a = sys.argv[1:]
 if a[0] == 'req':
-    ref = a[a.index('--ref') + 1] if '--ref' in a else None; keys = [k for k in a[1:] if k != '--ref' and k != ref]
+    ref = a[a.index('--ref') + 1] if '--ref' in a else None; keep = a[a.index('--keep') + 1] if '--keep' in a else None
+    note = a[a.index('--note') + 1] + ' ' if '--note' in a else ''
+    keys = [k for k in a[1:] if k not in ('--ref', '--keep', '--note', ref, keep) and not k.startswith(note.strip() or '\0')]
     out = []
     for i, k in enumerate(keys):
-        if ref:
+        if keep:
+            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': KEEP + note + CUES[k], 'image_urls': [db[keep]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
+        elif ref:
             out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': REFW + WRAP + CUES[k], 'image_urls': [db[ref]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
         else:
             out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': WRAP + CUES[k], 'aspect_ratio': '16:9', 'resolution': '2K'}})
-    json.dump({'keys': keys, 'ref': ref}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
+    json.dump({'keys': keys, 'ref': ref or keep}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
+elif a[0] == 'fix':  # arts.py fix NEWKEY SRCKEY "instruction": same picture, one change
+    out = [{'index': 0, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': 'Keep this drawing exactly the same in every way (camera, stadium, crowd, field, players, colours, style). Change only this: ' + a[3], 'image_urls': [db[a[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}}]
+    json.dump({'keys': [a[1]], 'ref': a[2]}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
 elif a[0] == 'save':
     L = json.load(open('/tmp/arts_last.json'))
     for j in load(a[1])['jobs']:

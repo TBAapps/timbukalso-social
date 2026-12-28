@@ -57,3 +57,11 @@
 - Name fix (name_fix.json, nfjobs.py): 142 sentences remade alone with the sentence before read first, $2.38; each new sentence checked by transcript (all whole, nothing left over from the read-in). Two of them also carried "awfence" and replace those offense entries.
 - audio2.py swap fixes: read-in cut at the longest pause that isn't at the very end (a short sentence after a long read-in put the pause past 70%); a sentence that opens a piece starts at 0; a sentence that closes a piece runs to its end (first build left "tried a fifty-two-yarder" doubled at the end of piece 32, caught by transcript and fixed); shape_pauses.py keeps an estimated time for every boundary as a fallback.
 - Rebuilt: 192.0 min at 142 wpm, 150 sentences swapped. Whole build transcribed in 6 chunks against the script; the only differences at swaps were names, numbers and whisper slips (rechecked on short clips). Game files re-cut 1 s before each "Number N" (parts_cuts.json).
+
+## Drawings (Dec 28)
+- arts.py: same coloured-pencil wrap as 004 (google/nano-banana-2.1, 2K, 16:9), no yard numbers. a00/e01 reused from 004.
+- Nick: t01j and t01r changed the field position and stadium layout. A stadium only stays the same when the camera does, so each
+  stadium gets one master view (high behind one end zone) and a closer master cropped from it (far half, redrawn sharp). Every
+  play is an edit of a master that keeps the camera and stadium and changes only players, light and sky (--keep). Field-level
+  shots (sideline, bench) use the master as a look reference (--ref). Yankee Stadium: yank_master, yank_zoom.
+- Test spend about $1.30 (14 images incl. redos).
