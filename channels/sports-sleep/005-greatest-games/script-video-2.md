@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Two, numbers 8 to 19
 
-About 24,704 spoken words, roughly 3 hours 3 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 24,609 spoken words, roughly 3 hours 2 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -8,11 +8,9 @@ About 24,704 spoken words, roughly 3 hours 3 minutes at the voice pace of video 
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This is Part Two of our countdown of the thirty-three greatest games in the history of the National Football League. In Part One, we told the top seven, starting with the greatest game ever played, in New York, in nineteen fifty-eight. If you haven't heard that one yet, it's on this channel, and you can add it to your playlist now. The same goes for Part Three, if you'd like the stories to keep going after this one. And the Super Bowls have a video all their own, The Entire History of the Super Bowl. These are the other games.
+This is the second of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. Not any Super Bowls. You can listen to those in the Super Bowl video already on the channel. The top seven are in the first video of the series. This video will take you through numbers eight to nineteen. A drive in Cleveland ninety-eight yards long, a ball that bounced off two men in the air in Pittsburgh, a playoff game in a blizzard, and a long pass and a prayer in Minnesota.
 
-Tonight, we pick up the list at number eight, and go down through number nineteen. There's a drive in Cleveland, ninety-eight yards long, and a ball that bounced off two men in the air in Pittsburgh. There's a playoff game in a blizzard, and a sea of hands in Oakland, and a miracle in Minnesota. There's a lateral in Nashville, a double overtime in Baltimore on Christmas Eve, and the only loss of the year for one of the greatest teams ever. And we'll finish on a cold afternoon in Minnesota, with a long pass and a prayer.
-
-Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
+This order is my own, but if there's one you think should be higher, let me know in the comments, and it might be in the last video.
 
 And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
 
@@ -453,9 +451,7 @@ Number ten.
 <#2.0#>
 [art t10a: a plain old concrete football stadium in a small New England town on a snowy January night in 2002, heavy snowflakes falling through the glow of the stadium lights, snow piled on the bleachers and the parking lot, fans in red, white and blue coats and stocking caps trudging toward the gates, bare winter trees around it]
 
-We've been to the cold. Now here's a game in the snow.
-
-On the nineteenth of January, two thousand and two, the New England Patriots played the Oakland Raiders in a playoff game, on a Saturday night, in Foxborough, Massachusetts, a small town about halfway between Boston and Providence.
+Now here's a game in the snow. On the nineteenth of January, two thousand and two, the New England Patriots played the Oakland Raiders in a playoff game, on a Saturday night, in Foxborough, Massachusetts, a small town about halfway between Boston and Providence.
 
 The Patriots played in a plain, old, worn-out stadium in those days. It had long aluminum benches instead of seats, and it had been built cheaply, back in nineteen seventy-one, and it looked it. A new stadium was going up right next door. And everybody knew that this would be the very last game ever played in the old one, win or lose.
 
@@ -822,7 +818,7 @@ Number thirteen.
 <#2.0#>
 [art t13a: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild, overcast December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
 
-Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home, in Oakland, California, on the twenty-first of December, nineteen seventy-four.
+Now we go to Oakland, California, on the twenty-first of December, nineteen seventy-four. Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home.
 
 Oakland sits across the bay from San Francisco. In those days, people from San Francisco tended to look down on it a little. Oakland was a working city, of shipyards and docks and warehouses and railroad yards, and the Raiders were its team. They played in a big, plain, concrete stadium called the Oakland Coliseum, built down below the level of the freeway, so that from the parking lot you looked down into it, like a bowl dug into the ground.
 
@@ -1013,9 +1009,9 @@ Number fourteen.
 <#2.0#>
 [art t14a: a huge, angular modern stadium of dark glass and metal in downtown Minneapolis on a frozen January afternoon in 2018, its sharp roof sloping like the prow of a ship, snow piled along the sidewalks, fans in purple coats and fur-trimmed hats crowding toward the giant glass doors]
 
-This one is about two teams with some history between them. The Minnesota Vikings. And the New Orleans Saints, with their quarterback, Drew Brees.
+Now we go to Minneapolis, on the fourteenth of January, two thousand and eighteen. This one is about two teams with some history between them. The Minnesota Vikings. And the New Orleans Saints, with their quarterback, Drew Brees.
 
-It was the fourteenth of January, two thousand and eighteen, in Minneapolis. The Vikings had a brand new stadium by then. A huge, sharp-angled building of dark glass and steel, with a roof that slanted up like the front of a Viking ship. Inside, it was warm, and pale winter light came pouring in through one enormous glass wall. Outside, it was January in Minnesota.
+The Vikings had a brand new stadium by then. A huge, sharp-angled building of dark glass and steel, with a roof that slanted up like the front of a Viking ship. Inside, it was warm, and pale winter light came pouring in through one enormous glass wall. Outside, it was January in Minnesota.
 
 [art t14b: a quiet Minnesota living room on a winter evening, an older man in a purple sweater sitting in an armchair with his head in his hands in front of a glowing television, a dog curled at his feet, snow falling outside the window]
 
@@ -1132,7 +1128,7 @@ Number fifteen.
 <#2.0#>
 [art t15a: an old concrete stadium on a windy point beside San Francisco Bay on a mild, partly cloudy January afternoon in 1991, the bay blue and choppy beyond it, gulls in the air, fans in red and gold jackets and a few in blue streaming toward the gates]
 
-Now we go to Candlestick Park, in San Francisco, nine years after The Catch. The twentieth of January, nineteen ninety-one.
+Now we go to Candlestick Park, in San Francisco, on the twentieth of January, nineteen ninety-one.
 
 By then, the San Francisco Forty-Niners were the team of the decade. They'd won the Super Bowl four times in the nineteen-eighties. They'd won the last two in a row. And now they were one win away from going back to try for a third straight. No team had ever won three Super Bowls in a row. People had a word for it. A three-peat. And everybody expected the Forty-Niners to get it.
 

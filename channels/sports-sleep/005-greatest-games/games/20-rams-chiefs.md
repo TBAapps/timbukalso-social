@@ -2,9 +2,9 @@
 
 [art t20a: a huge old stadium in Los Angeles with a tall arched gateway and an Olympic torch on top, glowing warm against a smoky orange November sunset in 2018, palm trees along the streets, fans in blue and gold and in red streaming toward the gates]
 
-Our next game wasn't a playoff game at all. It was a regular-season game in November. But people who saw it still talk about it like it was something they'll never see again.
+Now we go to Los Angeles, on Monday night, the nineteenth of November, two thousand and eighteen. This one wasn't a playoff game at all. It was a regular-season game. But people who saw it still talk about it like it was something they'll never see again.
 
-It was the nineteenth of November, two thousand and eighteen, a Monday night. The Kansas City Chiefs were playing the Los Angeles Rams. And it was supposed to be played in Mexico City.
+The Kansas City Chiefs were playing the Los Angeles Rams. And it was supposed to be played in Mexico City.
 
 The NFL had been playing a game in Mexico every year, at a famous old stadium there. But that fall, the field there had been torn up and beaten down. There'd been soccer games, and a lot of rain, and a big pop concert, by the singer Shakira, just a few weeks before, and the grass never recovered. In some places, it was bare dirt, with new pieces of sod laid down on top. Pictures of it went around online, and players on both teams looked at them and said, no way. Some of them were talking about refusing to play on it.
 

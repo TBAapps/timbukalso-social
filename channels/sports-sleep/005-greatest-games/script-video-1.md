@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part One, numbers 1 to 7
 
-About 25,891 spoken words, roughly 3 hours 12 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 25,784 spoken words, roughly 3 hours 11 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -8,15 +8,9 @@ About 25,891 spoken words, roughly 3 hours 12 minutes at the voice pace of video
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This is the first of three videos about the thirty-three greatest games in the history of the National Football League. We're going to count them from the top. Number one first, and then on down the list. And tonight, it's the top seven.
+This is the first of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. Not any Super Bowls. You can listen to those in the Super Bowl video already on the channel. This video will take you through the top seven playoff games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
 
-Not the Super Bowls, though. We tell that whole story in another video on this channel, The Entire History of the Super Bowl. These are the other games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
-
-The order is our own. But it leans on the list the NFL put together for its hundredth season, back in twenty nineteen, when it ranked the greatest games ever played. And of course, people will always argue about a list like this. That's half the fun of it.
-
-Tonight, we'll start in New York City, in nineteen fifty-eight, on a cold December afternoon, with the game that people still call the greatest ever played. We'll go to a windy point beside the bay in San Francisco, and to a frozen field in Green Bay, on the coldest day anybody there could remember. We'll go to a hot, sticky night in Miami, and to a comeback in Buffalo that nobody watching could quite believe. And we'll finish in Kansas City, on Christmas Day, with the longest game ever played.
-
-If you'd like the stories to keep going after this one, you can add Part Two to your playlist now, and it'll be ready to play right after. Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
+This order is my own, but if there's one you think should be higher, let me know in the comments, and it's very likely in one of the later videos.
 
 And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
 
@@ -43,7 +37,7 @@ By the end of this one afternoon, that would begin to change.
 
 [art t01b: the Yankee Stadium football field seen from high in the upper deck on a clear winter afternoon in 1958, the huge triple-decked grandstand packed with fans in dark overcoats and hats, a football field laid out across the baseball outfield, players in dark blue and in white lined up far below, the apartment buildings of the Bronx beyond the outfield]
 
-More than sixty-four thousand people filled the old ballpark that day. It was a clear, cool afternoon when the game began, not bitter, but with the chill of winter coming on as the sun dropped behind the upper deck. The football field had been laid out across the baseball diamond, the way it was every fall, running from home plate out toward the outfield, so that if you looked closely you could still see the faint outline of the infield dirt under the grass.
+More than sixty-four thousand people filled the old ballpark that day. It was a clear, cool afternoon when the game began, not bitter, but with the chill of winter coming on as the sun dropped behind the upper deck. The football field had been laid out across the baseball diamond, the way it was every fall, running from home plate out toward the outfield, so one end of the football field ran right across the bare dirt of the baseball infield.
 
 The Giants had only been playing in Yankee Stadium for a few years. Before that, they'd played across the river, at the Polo Grounds. But now they were the tenants of the most famous ballpark in the world, the house that Babe Ruth built, and they filled it.
 
@@ -57,7 +51,7 @@ Their head coach was a tall, quiet, steady man named Jim Lee Howell. But Howell 
 
 The Giants' offense was run by a former schoolteacher from Brooklyn named Vince Lombardi. He was forty-five years old. He was loud, and intense, and demanding, with a gap-toothed grin and a laugh you could hear across a field. He'd been one of the famous Seven Blocks of Granite, a line of tough linemen at Fordham University, back in the nineteen-thirties. And he'd spent years coaching high school football and teaching chemistry and physics in New Jersey, waiting for someone to give him a head coaching job. Nobody had yet.
 
-The Giants' defense was run by a calm, serious Texan named Tom Landry. He was only thirty-four. He'd flown bombers over Europe in the Second World War, and then he'd played defensive back for the Giants. He almost never raised his voice, and he almost never smiled on the sidelines. He thought about football like an engineer. He was one of the first coaches to really study the other team's habits on film, and to build a defense to take away exactly what they liked to do.
+The Giants' defense was run by a calm, serious Texan named Tom Landry. He was only thirty-four. He'd flown bombers over Europe in the Second World War, and then he played defensive back for the Giants. Landry almost never raised his voice, and he almost never smiled on the sidelines. He thought about football like an engineer. He was one of the first coaches to really study the other team's habits on film, and to build a defense to take away exactly what they liked to do.
 
 Within two years, both of them would be gone. Lombardi would leave to become the head coach in a little town in Wisconsin called Green Bay. Landry would go to a brand new team in Dallas. But on that December afternoon, they were working side by side, for the New York Giants.
 
@@ -67,7 +61,7 @@ The Giants had stars. Their quarterback, Charlie Conerly, was thirty-seven years
 
 But what New York really loved was the Giants' defense. Landry's defense. Fans at Yankee Stadium would stand up and chant for them. Defense. Defense. It might have been the first time fans in any stadium had chanted for the defense.
 
-The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a coal mining camp in West Virginia, in a little house without much of anything, and he'd come out of there tough and hungry. He was only twenty-four, and already he was famous. A couple of years later, CBS would wire him with a microphone during a game and make a whole television special about him, called The Violent World of Sam Huff. Around him were Andy Robustelli, and Rosey Grier, and Dick Modzelewski, and in the backfield, a defensive back named Emlen Tunnell, who would later become the first Black player ever elected to the Pro Football Hall of Fame.
+The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a coal mining camp in West Virginia, in a little house without much of anything, and he'd come out of there tough and hungry. He was only twenty-four, and already he was famous. A couple of years later, CBS would wire him with a microphone during a game and make a whole television special about him, called The Violent World of Sam Huff. Around him were Andy Robustelli, and Rosey Grier, and Dick Modzelewski, and in the defensive backfield, a defensive back named Emlen Tunnell, who would later become the first Black player ever elected to the Pro Football Hall of Fame.
 
 [art t01e: a snowy football field late on a winter afternoon in the 1950s, seen from behind a kicker looking down the field toward the far goal posts, snow falling and covering the yard lines, a kicker in a dark blue jersey with his foot just striking the ball, the ball rising into the gray sky, the stands full of fans in heavy coats]
 
@@ -135,7 +129,7 @@ The Colts were favored, by three and a half points. But nobody on either side th
 
 At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are.
 
-On the Colts' very first drive, Sam Huff came crashing through the line and knocked the ball loose from Johnny Unitas, and the Giants recovered. On the Giants' very next play, Gino Marchetti did the same thing to the Giants' quarterback. Then Unitas threw an interception. Then he threw a beautiful long pass to Lenny Moore, sixty yards down the right sideline, and the Colts lined up for a field goal, and Sam Huff blocked it.
+It was a rough, sloppy start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
 
 The Giants' kicker, Pat Summerall, was the first to score. A thirty-six-yard field goal. Summerall would later become one of the most famous voices in the history of football television, the man who called the Super Bowl again and again. But that afternoon, he was just a kicker. Three to nothing, Giants.
 
@@ -145,9 +139,9 @@ The Colts had a defensive back named Milt Davis, who was playing that day on a f
 
 [art t01k: a fumble in a 1950s football game seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a running back in a dark blue jersey losing the ball as a defender in white hits him, the ball bouncing loose on the grass, players from both sides turning toward it]
 
-Then the Giants got a break of their own. The Colts fumbled a punt, and the Giants recovered it, right down near the Colts' goal line. A gift. But on the very next drive, Gifford was hit by Milt Davis again, and he fumbled again, and the Colts recovered again.
+Then the Giants got a break of their own. The Colts fumbled a punt, and the Giants recovered it, right down at the Colts' ten-yard line. The Colts had given them a gift. But a few plays later, before the Giants could score, Gifford fumbled again, and the Colts recovered again, back at their own fourteen-yard line.
 
-This time, Unitas took his time. He took the Colts the whole length of the field, eighty-six yards, in fifteen plays. On one third down, when nobody was open, he tucked the ball under his arm and ran for it himself. And at the end of the drive, he threw a fifteen-yard touchdown pass to Raymond Berry.
+This time, Unitas took his time. He took the Colts from there, the whole length of the field, eighty-six yards, in fifteen plays. On one third down, when nobody was open, he tucked the ball under his arm and ran for it himself. And at the end of the drive, he threw a fifteen-yard touchdown pass to Raymond Berry.
 
 At halftime, it was Baltimore fourteen, New York three. The Colts had been the better team, and everybody in the stadium knew it.
 
@@ -157,7 +151,7 @@ In the third quarter, the Colts came right back down the field again. All the wa
 
 And this is where the Giants' defense became the Giants' defense.
 
-On third down, Ameche ran into the middle of the line, and the Giants stopped him cold. No gain. On fourth down, from the one-yard line, the Colts tried a trick. Unitas called an option play, where Ameche would run toward the corner, and then, if he could, stop and throw the ball to his tight end, Jim Mutscheller, who was sneaking out into the end zone. And Mutscheller got open. He was standing there in the end zone, all alone.
+On third down, Ameche ran into the middle of the line, and the Giants stopped him cold. No gain. Then, on fourth down from the one-yard line, instead of kicking a field goal, the Colts tried a trick play. Unitas called an option play, where Ameche would run toward the corner, and then, if he could, stop and throw the ball to his tight end, Jim Mutscheller, who was sneaking out into the end zone. And Mutscheller got open. He was standing there in the end zone, all alone.
 
 But somewhere along the way, there'd been a mix-up. Ameche didn't throw. He kept running. And the Giants' linebacker, Cliff Livingston, came flying in and knocked him all the way back to the five-yard line.
 
@@ -167,11 +161,11 @@ The Giants took over the ball. And sixty-four thousand people stood up and roare
 
 That goal-line stand woke the Giants up. On their very next drive, Charlie Conerly dropped back and threw a long pass over the middle to Kyle Rote. Rote caught it and ran, and ran, across midfield and deep into Colts territory. And then, from behind, a Colts defender caught him and dragged him down, and the ball came loose.
 
-But it bounced right into the hands of the Giants' fullback, Alex Webster, who'd been running down the field behind the play. Webster picked it up and kept right on going, all the way down to the Colts' one-yard line, before they pushed him out of bounds. One of the strangest plays anybody could remember. Eighty-six yards in all.
+It bounced right into the hands of the Giants' fullback, Alex Webster, who'd been running down the field behind the play. Webster picked it up and kept right on going, all the way down to the Colts' one-yard line, before they pushed him out of bounds. One of the strangest plays anybody could remember. Eighty-six yards in all.
 
 On the next play, Mel Triplett plunged in for the touchdown. Fourteen to ten.
 
-And early in the fourth quarter, Conerly threw a long pass to Bob Schnelker, forty-six yards. And then a short touchdown pass to Frank Gifford, the man who'd fumbled twice. And Yankee Stadium shook.
+And early in the fourth quarter, Conerly threw a long pass to Bob Schnelker, forty-six yards. And then a short touchdown pass to Frank Gifford, making up for his two fumbles earlier in the day. And Yankee Stadium shook.
 
 Giants seventeen, Colts fourteen.
 
@@ -191,19 +185,19 @@ It was third down, with four yards to go, at the Giants' own forty-yard line.
 
 Conerly handed the ball to Frank Gifford, who ran wide to the right. Gino Marchetti came charging in from the side and grabbed him around the legs and twisted him down. And as they fell, Big Daddy Lipscomb, all three hundred pounds of him, came crashing in and landed right on top of them both.
 
-And when the pile of players climbed off, Gino Marchetti was lying on the grass, holding his leg, and he couldn't get up. His ankle was broken.
+When the pile of players climbed off, Gino Marchetti was lying on the grass, holding his leg, and he couldn't get up. His ankle was broken.
 
 [art t01p: the sideline of an old ballpark football field in 1958, a big injured player lying on a canvas stretcher on the edge of the grass, wrapped in a blanket, propped up on one elbow to watch the field, seen from behind and to the side, teammates in white jerseys standing in a row beside him, the packed stands beyond]
 
 The trainers came running out. And in all the confusion, with players crowding around and people kneeling over Marchetti, the officials picked up the ball and spotted it.
 
-Short. Not by much. Maybe a foot. Maybe less.
+Short of the first down. Not by much. Maybe a foot. Maybe less.
 
 Frank Gifford was sure he'd made it. For the rest of his life, he believed that the referee, distracted by Marchetti's injury, had put the ball down in the wrong place. Many years later, a team of experts studied the old film, frame by frame, and decided that the officials had probably gotten it right. But that didn't help Frank Gifford. He never stopped believing it.
 
-It was fourth down. The Giants decided to punt, and trust their defense, the best defense in football. Don Chandler kicked it high and deep, and the ball rolled dead at the Colts' fourteen-yard line.
-
 They carried Gino Marchetti off the field on a stretcher. But he wouldn't let them take him into the locker room. He wanted to see how it ended. So they set the stretcher down right there at the edge of the field, and he lay there, wrapped in a blanket, propped up on his elbow, and he watched.
+
+It was fourth down. The Giants decided to punt, and trust their defense, the best defense in football. Don Chandler kicked it high and deep, and the ball rolled dead at the Colts' fourteen-yard line.
 
 [art t01q: a huddle of players in white jerseys and plain helmets on a football field in the fading winter light of 1958, seen from behind the huddle, a quarterback with a crew cut and high-top shoes kneeling in the middle of it talking, the long field stretching away beyond them toward the far goal posts, the crowd standing in the stands]
 
@@ -251,7 +245,7 @@ And then, for a minute or two, something strange happened. Nobody on the field w
 
 [art t01u: players in white jerseys and players in dark blue jerseys standing around on a football field at dusk in 1958, some with their helmets off, looking at each other and toward the sidelines, uncertain, seen from a distance, the stadium lights just beginning to glow, the crowd in the stands standing and waiting]
 
-No NFL championship game had ever ended in a tie before. The league did have a plan for it. Earlier that year, the commissioner, Bert Bell, had decided that if a championship game was tied at the end, the teams would keep on playing, in what he called sudden death. The first team to score, any kind of score, would win. It had never actually been used in a real game.
+No NFL championship game had ever ended in a tie before, but the league did have a plan for it. In the regular season, back then, if the score was tied when the clock ran out, the game simply ended in a tie, and that was that. But years earlier, the league had decided that if a championship game was ever tied at the end, the teams would keep on playing, in what was called sudden death. The first team to score, any kind of score, would win. It had never actually been used in a real game.
 
 Some of the players had never even heard of it. Johnny Unitas said later that none of them knew a thing about overtime until somebody came over and told them to send a captain out to the middle of the field for a coin toss. A few of the Giants thought the game was simply over, and that maybe the two teams would share the championship. They were standing around, waiting to be told what to do.
 
@@ -426,7 +420,7 @@ They had a defensive end named Ed Jones, who was six foot nine. Everybody called
 
 And they had a rookie cornerback named Everson Walls. Walls had played at a small college in Louisiana called Grambling, and nobody had drafted him either. But that season, as a rookie, he'd led the whole league in interceptions. Eleven of them.
 
-Some of the Forty-Niners thought the Cowboys were a little too confident. They thought the Cowboys didn't respect them. They were going to make them.
+Some of the Forty-Niners thought the Cowboys were a little too confident. They thought the Cowboys didn't respect them, so they wanted to go out there and make sure that, by the end of the game, the Cowboys respected them.
 
 [art t02h: a football game at Candlestick Park on a gray afternoon in January 1982, seen from high in the stands, players in red jerseys and players in white with blue trim lined up across from each other, the wind blowing paper across the stands, the gray bay beyond]
 
@@ -434,7 +428,7 @@ It was a hard, close, back-and-forth game. Neither team could pull away.
 
 Montana threw a touchdown pass to his receiver Freddie Solomon in the first quarter. The Cowboys answered with a field goal, and then a touchdown pass. Montana threw a touchdown pass to Dwight Clark. The Cowboys answered with a touchdown run by Tony Dorsett. At halftime, the Cowboys led, seventeen to fourteen.
 
-And all day long, the Forty-Niners kept giving the ball away. They fumbled. Montana was sacked and fumbled. Everson Walls, the rookie, intercepted Montana once in the end zone, and then again, later, and he recovered a fumble too. By the end of the day, the Forty-Niners had turned the ball over six times. In a championship game, that's usually a disaster.
+And all day long, the Forty-Niners kept giving the ball away. Two different running backs fumbled. Montana was sacked and fumbled too. Everson Walls, the rookie, intercepted Montana once in the end zone, and then again, later, and he recovered a fumble too. By the end of the day, the Forty-Niners had turned the ball over six times. In a championship game, that's usually a disaster.
 
 But they kept hanging on. In the third quarter, they went ahead, twenty-one to seventeen. The Cowboys kicked a field goal. Twenty-one to twenty. And then, early in the fourth quarter, Danny White threw a touchdown pass to his tight end, Doug Cosbie.
 
@@ -563,9 +557,9 @@ Number three.
 <#2.0#>
 [art t03a: a small Wisconsin town at dawn on a bitterly cold New Year's Eve morning in 1967, modest wooden houses with smoke rising straight up from their chimneys, snowbanks along the streets, frost on every window, an old football stadium sitting low and quiet at the edge of town, a pale pink sky]
 
-Nine years after that afternoon in Yankee Stadium, the two young assistant coaches from the Giants' sideline that day, Vince Lombardi and Tom Landry, were the two most famous coaches in football. And on the last day of nineteen sixty-seven, they met again, for the championship of the National Football League.
+On the last day of nineteen sixty-seven, the thirty-first of December, New Year's Eve, the Green Bay Packers played the Dallas Cowboys in Green Bay, Wisconsin, for the championship of the National Football League.
 
-Vince Lombardi was coaching the Green Bay Packers. Tom Landry was coaching the Dallas Cowboys. And the game was in Green Bay, Wisconsin, on the thirty-first of December, New Year's Eve.
+The two coaches knew each other well. Nine years before, Vince Lombardi and Tom Landry had been young assistant coaches together on the New York Giants' sideline, in the nineteen fifty-eight championship game at Yankee Stadium, the game people call the greatest ever played. Now Lombardi was coaching the Packers, and Landry was coaching the Cowboys, and they were the two most famous coaches in football.
 
 Green Bay is a small city on the shore of a bay off Lake Michigan, a place of paper mills and cheese plants and long, hard winters. It was the smallest city in the league then, and it still is. Every other team in the NFL played in a big city. And the Packers were different in another way too. They weren't owned by a rich man. They were owned by the people of the town. Back in the old days, when the team had nearly gone broke more than once, the people of Green Bay had bought shares of stock in it, a few dollars at a time, just to keep it alive. And they still owned it.
 
@@ -816,7 +810,7 @@ Number four.
 <#2.0#>
 [art t04a: the old Orange Bowl stadium in Miami on a warm, humid January evening in 1982, the low concrete bowl glowing under its lights, tall palm trees swaying outside, the neighborhood of small pastel houses around it, a soft pink sky fading to night]
 
-Now we go to Miami, and to the San Diego Chargers. In the fall of nineteen seventy-eight, the Chargers hired a new coach named Don Coryell. And over the next few seasons, they turned into the most exciting team in football. And their story, in the first weeks of nineteen eighty-two, would take them from one end of the weather to the other.
+Now we go to Miami, on the second of January, nineteen eighty-two, and to the San Diego Chargers. Back in the fall of nineteen seventy-eight, the Chargers had hired a new coach named Don Coryell. And over the next few seasons, they turned into the most exciting team in football. And their story, in the first weeks of nineteen eighty-two, would take them from one end of the weather to the other.
 
 Don Coryell was an intense, fast-talking man, with a mind that never stopped working. He'd coached at San Diego State University for years, and he'd become famous there for one thing. He loved to throw the football. Long passes, short passes, passes to everyone. Most coaches in those days thought the way to win was to run the ball and play great defense. Coryell thought the way to win was to throw it, and throw it, and throw it some more, and score so many points that the other team could never keep up.
 
@@ -1168,9 +1162,7 @@ Number six.
 <#2.0#>
 [art t06a: a big open-air stadium in the rolling plains outside Kansas City on a cold January night in 2022, the stadium lights glowing red over huge parking lots full of tailgaters, smoke from barbecue grills drifting through the cold air, fans in red coats and hats walking toward the gates]
 
-Now we go to Kansas City. The Chiefs were playing at Arrowhead Stadium, a huge, open bowl out by the highway, where the fans dress in red, and the smoke from the barbecue grills in the parking lot drifts in over the stands.
-
-It was the twenty-third of January, two thousand and twenty-two. A cold, clear Sunday night. The Kansas City Chiefs were playing the Buffalo Bills, in the second round of the playoffs.
+Now we go to Kansas City, on the twenty-third of January, two thousand and twenty-two. A cold, clear Sunday night. The Kansas City Chiefs were playing the Buffalo Bills, in the second round of the playoffs, at Arrowhead Stadium, a huge, open bowl out by the highway, where the fans dress in red, and the smoke from the barbecue grills in the parking lot drifts in over the stands.
 
 And the two teams had two of the most exciting young quarterbacks anybody had ever seen.
 
@@ -1307,7 +1299,7 @@ Number seven.
 <#2.0#>
 [art t07a: a Kansas City neighborhood on a mild gray Christmas afternoon in 1971, brick houses with wreaths on the doors and strings of colored lights along the porches, a few cars parked along the curb, an old ballpark's light towers rising over the rooftops a few blocks away, no snow on the ground]
 
-Four years after the Ice Bowl, on Christmas Day, nineteen seventy-one, the NFL tried something it had never done before. It played football on Christmas.
+On Christmas Day, nineteen seventy-one, the NFL tried something it had never done before. It played football on Christmas.
 
 The league had grown. The old NFL and Lamar Hunt's American Football League had joined together into one big league, with twenty-six teams, and the playoffs were bigger than they'd ever been. That year, the calendar worked out so that the first round of the playoffs fell on Christmas weekend. And the league decided to go ahead and play two of the games on Christmas Day itself.
 

@@ -2,7 +2,7 @@
 
 [art t13a: a big, plain concrete football stadium sunk into the ground in Oakland, California, on a mild, overcast December afternoon in 1974, the parking lot full of cars and fans in silver and black jackets, the hills of the East Bay rising green beyond it, a freeway curving past]
 
-Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home, in Oakland, California, on the twenty-first of December, nineteen seventy-four.
+Now we go to Oakland, California, on the twenty-first of December, nineteen seventy-four. Two years after the Immaculate Reception, the Oakland Raiders were back in the playoffs. And this time, they were at home.
 
 Oakland sits across the bay from San Francisco. In those days, people from San Francisco tended to look down on it a little. Oakland was a working city, of shipyards and docks and warehouses and railroad yards, and the Raiders were its team. They played in a big, plain, concrete stadium called the Oakland Coliseum, built down below the level of the freeway, so that from the parking lot you looked down into it, like a bowl dug into the ground.
 

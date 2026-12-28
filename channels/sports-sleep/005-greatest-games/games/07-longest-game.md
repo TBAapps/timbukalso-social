@@ -2,7 +2,7 @@
 
 [art t07a: a Kansas City neighborhood on a mild gray Christmas afternoon in 1971, brick houses with wreaths on the doors and strings of colored lights along the porches, a few cars parked along the curb, an old ballpark's light towers rising over the rooftops a few blocks away, no snow on the ground]
 
-Four years after the Ice Bowl, on Christmas Day, nineteen seventy-one, the NFL tried something it had never done before. It played football on Christmas.
+On Christmas Day, nineteen seventy-one, the NFL tried something it had never done before. It played football on Christmas.
 
 The league had grown. The old NFL and Lamar Hunt's American Football League had joined together into one big league, with twenty-six teams, and the playoffs were bigger than they'd ever been. That year, the calendar worked out so that the first round of the playoffs fell on Christmas weekend. And the league decided to go ahead and play two of the games on Christmas Day itself.
 

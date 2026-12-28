@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Three, numbers 20 to 33
 
-About 24,539 spoken words, roughly 3 hours 2 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 24,442 spoken words, roughly 3 hours 1 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -8,11 +8,9 @@ About 24,539 spoken words, roughly 3 hours 2 minutes at the voice pace of video 
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This is Part Three, the last part of our countdown of the thirty-three greatest games in the history of the National Football League. In Part One, we told the top seven, and in Part Two, numbers eight through nineteen. If you haven't heard those yet, they're on this channel, and you can add them to your playlist now, so they're ready to play after this one. And the Super Bowls have a video all their own, The Entire History of the Super Bowl. These are the other games.
+This is the last of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. Not any Super Bowls. You can listen to those in the Super Bowl video already on the channel. The first two videos have numbers one to nineteen. This video will take you through numbers twenty to thirty-three. A Monday night where both teams scored more than fifty points, a game most of the country never saw the end of, a fog so thick nobody in the stands could see the field, and the coldest wind chill in the history of the NFL.
 
-Tonight, we finish the list, with numbers twenty through thirty-three. There's a Monday night in Los Angeles where both teams scored more than fifty points, and a long pass in Denver that fell out of the dark sky with thirty-one seconds left. There's a game that most of the country never saw the end of, because the television network switched over to a children's movie. There's a comeback from thirty to seven on a Monday night, a fumble in the Meadowlands, and a fog so thick in Chicago that nobody in the stands could see the field. There's a ball that rolled, and rolled, into the end zone in San Diego, and the coldest wind chill in the history of the NFL. And we'll finish in Green Bay, in nineteen sixty-five, with a kick so close that the league went out and changed the goal posts.
-
-Some of these stories are short. Some of them take a while to tell. That's all right. There's no hurry tonight.
+This order is my own, so if there's one you think should have been higher, or a great game I left out, let me know in the comments.
 
 And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
 
@@ -27,9 +25,9 @@ Number twenty.
 <#2.0#>
 [art t20a: a huge old stadium in Los Angeles with a tall arched gateway and an Olympic torch on top, glowing warm against a smoky orange November sunset in 2018, palm trees along the streets, fans in blue and gold and in red streaming toward the gates]
 
-Our next game wasn't a playoff game at all. It was a regular-season game in November. But people who saw it still talk about it like it was something they'll never see again.
+Now we go to Los Angeles, on Monday night, the nineteenth of November, two thousand and eighteen. This one wasn't a playoff game at all. It was a regular-season game. But people who saw it still talk about it like it was something they'll never see again.
 
-It was the nineteenth of November, two thousand and eighteen, a Monday night. The Kansas City Chiefs were playing the Los Angeles Rams. And it was supposed to be played in Mexico City.
+The Kansas City Chiefs were playing the Los Angeles Rams. And it was supposed to be played in Mexico City.
 
 The NFL had been playing a game in Mexico every year, at a famous old stadium there. But that fall, the field there had been torn up and beaten down. There'd been soccer games, and a lot of rain, and a big pop concert, by the singer Shakira, just a few weeks before, and the grass never recovered. In some places, it was bare dirt, with new pieces of sod laid down on top. Pictures of it went around online, and players on both teams looked at them and said, no way. Some of them were talking about refusing to play on it.
 
@@ -225,13 +223,13 @@ Number twenty-two.
 <#2.0#>
 [art t22a: a 1968 family living room on a Sunday evening in November, a big wooden console television glowing in the corner, a father in a cardigan leaning forward in his armchair, two children on the rug, a mother in the doorway with a dish towel, the curtains drawn against the dark outside]
 
-This next game is a little different. It's one of the most famous football games ever played. And most of the people who were watching it on television never saw the end.
+Now we go to Oakland, California, on Sunday, the seventeenth of November, nineteen sixty-eight. This game is a little different. It's one of the most famous football games ever played. And most of the people who were watching it on television never saw the end.
 
-It was Sunday, the seventeenth of November, nineteen sixty-eight. The New York Jets were playing the Oakland Raiders, out in Oakland, California. Back then, they were both in the other league, the American Football League, the young league that had started up a few years after that great game in nineteen fifty-eight.
+The New York Jets were playing the Oakland Raiders. Back then, they were both in the other league, the American Football League, the young league that had started up a few years after the great nineteen fifty-eight championship game in Yankee Stadium.
 
 [art t22b: a big concrete bowl stadium in Oakland on a sunny, mild November afternoon in 1968, the brown hills of the East Bay beyond, fans in silver and black and a few in green filling the stands, the field bright green below]
 
-These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that very first great game in Yankee Stadium.
+These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that nineteen fifty-eight championship game in Yankee Stadium.
 
 The Raiders had a big, strong-armed quarterback named Daryle Lamonica, who loved to throw the ball deep, so much that people called him the Mad Bomber. And they had the old kicker, George Blanda, already in his forties, the same George Blanda who'd later kick in the Sea of Hands.
 
@@ -314,7 +312,7 @@ Number twenty-three.
 <#2.0#>
 [art t23a: a giant white domed stadium in downtown New Orleans on a mild January evening in 2010, the dome glowing against a purple dusk sky, palm trees and old buildings along the streets nearby, huge crowds of fans in black and gold walking toward it, a brass band playing on a street corner]
 
-Now we go south, to New Orleans, and into a dome, where there's no snow, and no fog, and no wind at all.
+Now we go south, to New Orleans, in January of two thousand and ten, and into a dome, where there's no snow, and no fog, and no wind at all.
 
 To understand this game, you have to go back a few years first.
 
@@ -459,7 +457,7 @@ Number twenty-four.
 <#2.0#>
 [art t24a: a big modern concrete stadium in the flat marshlands of New Jersey on a cool October night in 2000, the stadium lights glowing over the parking lots full of cars, the Manhattan skyline twinkling far off across the marsh, fans in green and white jackets walking toward the gates]
 
-For a long time, Monday nights in America meant football. Starting back in nineteen seventy, there was one big game every Monday night, on national television, and people all over the country stayed up late to watch it.
+Now we go to New Jersey, on a Monday night in October of the year two thousand. For a long time, Monday nights in America meant football. Starting back in nineteen seventy, there was one big game every Monday night, on national television, and people all over the country stayed up late to watch it.
 
 [art t24b: a cozy 1970s living room at night, a big wooden console television glowing with a night football game, a man asleep in a recliner with a blanket over him, a bowl of popcorn on the side table, the rest of the house dark]
 
@@ -832,9 +830,9 @@ Number twenty-seven.
 <#2.0#>
 [art t27a: an old stadium with tall stone columns along its rim beside Lake Michigan in Chicago on a cold, sunny winter day in 1988, the lake bright blue beyond it, the city's tall buildings along the shore, fans in navy blue and orange coats walking toward the gates]
 
-Some of the games on our list are famous because of what people saw. This next one is famous because of what nobody could see.
+Now we go to Chicago, on the last day of the year, December thirty-first, nineteen eighty-eight. New Year's Eve. Some of the games on our list are famous because of what people saw. This one is famous because of what nobody could see.
 
-It was the last day of the year, December thirty-first, nineteen eighty-eight. New Year's Eve. The Chicago Bears were playing the Philadelphia Eagles in a playoff game, at Soldier Field, the old stadium on the shore of Lake Michigan, with its rows of tall stone columns along the top, like something out of ancient Greece.
+The Chicago Bears were playing the Philadelphia Eagles in a playoff game, at Soldier Field, the old stadium on the shore of Lake Michigan, with its rows of tall stone columns along the top, like something out of ancient Greece.
 
 And this game had a story behind it, long before anybody kicked off. It was really a story about two men.
 
@@ -1320,9 +1318,9 @@ Number thirty-one.
 <#2.0#>
 [art t31a: a big modern concrete stadium in the New Jersey marshlands on a cool, clear December night in 2007, the stadium lights blazing, fans in blue and red jackets and in navy and silver crowding through the gates, the New York skyline glowing far off across the dark marsh]
 
-Not every great game is a playoff game. Our next one was the very last game of a regular season, the kind of game that, most years, nobody remembers. But that night, it seemed like the whole country stayed home to watch.
+Now we go to Giants Stadium, in New Jersey, on Saturday night, the twenty-ninth of December, two thousand and seven. Not every great game is a playoff game. This one was the very last game of a regular season, the kind of game that, most years, nobody remembers. But that night, it seemed like the whole country stayed home to watch.
 
-It was the twenty-ninth of December, two thousand and seven, a Saturday night, back at Giants Stadium in New Jersey, where the Jets had made their Monday Night Miracle. The New England Patriots were playing the New York Giants.
+The New England Patriots were playing the New York Giants.
 
 And the Patriots were trying to do something no team had ever done.
 

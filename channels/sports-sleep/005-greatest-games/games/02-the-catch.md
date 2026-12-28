@@ -62,7 +62,7 @@ They had a defensive end named Ed Jones, who was six foot nine. Everybody called
 
 And they had a rookie cornerback named Everson Walls. Walls had played at a small college in Louisiana called Grambling, and nobody had drafted him either. But that season, as a rookie, he'd led the whole league in interceptions. Eleven of them.
 
-Some of the Forty-Niners thought the Cowboys were a little too confident. They thought the Cowboys didn't respect them. They were going to make them.
+Some of the Forty-Niners thought the Cowboys were a little too confident. They thought the Cowboys didn't respect them, so they wanted to go out there and make sure that, by the end of the game, the Cowboys respected them.
 
 [art t02h: a football game at Candlestick Park on a gray afternoon in January 1982, seen from high in the stands, players in red jerseys and players in white with blue trim lined up across from each other, the wind blowing paper across the stands, the gray bay beyond]
 
@@ -70,7 +70,7 @@ It was a hard, close, back-and-forth game. Neither team could pull away.
 
 Montana threw a touchdown pass to his receiver Freddie Solomon in the first quarter. The Cowboys answered with a field goal, and then a touchdown pass. Montana threw a touchdown pass to Dwight Clark. The Cowboys answered with a touchdown run by Tony Dorsett. At halftime, the Cowboys led, seventeen to fourteen.
 
-And all day long, the Forty-Niners kept giving the ball away. They fumbled. Montana was sacked and fumbled. Everson Walls, the rookie, intercepted Montana once in the end zone, and then again, later, and he recovered a fumble too. By the end of the day, the Forty-Niners had turned the ball over six times. In a championship game, that's usually a disaster.
+And all day long, the Forty-Niners kept giving the ball away. Two different running backs fumbled. Montana was sacked and fumbled too. Everson Walls, the rookie, intercepted Montana once in the end zone, and then again, later, and he recovered a fumble too. By the end of the day, the Forty-Niners had turned the ball over six times. In a championship game, that's usually a disaster.
 
 But they kept hanging on. In the third quarter, they went ahead, twenty-one to seventeen. The Cowboys kicked a field goal. Twenty-one to twenty. And then, early in the fourth quarter, Danny White threw a touchdown pass to his tight end, Doug Cosbie.
 

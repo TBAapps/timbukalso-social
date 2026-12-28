@@ -2,9 +2,7 @@
 
 [art t06a: a big open-air stadium in the rolling plains outside Kansas City on a cold January night in 2022, the stadium lights glowing red over huge parking lots full of tailgaters, smoke from barbecue grills drifting through the cold air, fans in red coats and hats walking toward the gates]
 
-Now we go to Kansas City. The Chiefs were playing at Arrowhead Stadium, a huge, open bowl out by the highway, where the fans dress in red, and the smoke from the barbecue grills in the parking lot drifts in over the stands.
-
-It was the twenty-third of January, two thousand and twenty-two. A cold, clear Sunday night. The Kansas City Chiefs were playing the Buffalo Bills, in the second round of the playoffs.
+Now we go to Kansas City, on the twenty-third of January, two thousand and twenty-two. A cold, clear Sunday night. The Kansas City Chiefs were playing the Buffalo Bills, in the second round of the playoffs, at Arrowhead Stadium, a huge, open bowl out by the highway, where the fans dress in red, and the smoke from the barbecue grills in the parking lot drifts in over the stands.
 
 And the two teams had two of the most exciting young quarterbacks anybody had ever seen.
 

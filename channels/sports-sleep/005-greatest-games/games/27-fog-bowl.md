@@ -2,9 +2,9 @@
 
 [art t27a: an old stadium with tall stone columns along its rim beside Lake Michigan in Chicago on a cold, sunny winter day in 1988, the lake bright blue beyond it, the city's tall buildings along the shore, fans in navy blue and orange coats walking toward the gates]
 
-Some of the games on our list are famous because of what people saw. This next one is famous because of what nobody could see.
+Now we go to Chicago, on the last day of the year, December thirty-first, nineteen eighty-eight. New Year's Eve. Some of the games on our list are famous because of what people saw. This one is famous because of what nobody could see.
 
-It was the last day of the year, December thirty-first, nineteen eighty-eight. New Year's Eve. The Chicago Bears were playing the Philadelphia Eagles in a playoff game, at Soldier Field, the old stadium on the shore of Lake Michigan, with its rows of tall stone columns along the top, like something out of ancient Greece.
+The Chicago Bears were playing the Philadelphia Eagles in a playoff game, at Soldier Field, the old stadium on the shore of Lake Michigan, with its rows of tall stone columns along the top, like something out of ancient Greece.
 
 And this game had a story behind it, long before anybody kicked off. It was really a story about two men.
 

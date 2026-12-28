@@ -2,7 +2,7 @@
 
 [art t24a: a big modern concrete stadium in the flat marshlands of New Jersey on a cool October night in 2000, the stadium lights glowing over the parking lots full of cars, the Manhattan skyline twinkling far off across the marsh, fans in green and white jackets walking toward the gates]
 
-For a long time, Monday nights in America meant football. Starting back in nineteen seventy, there was one big game every Monday night, on national television, and people all over the country stayed up late to watch it.
+Now we go to New Jersey, on a Monday night in October of the year two thousand. For a long time, Monday nights in America meant football. Starting back in nineteen seventy, there was one big game every Monday night, on national television, and people all over the country stayed up late to watch it.
 
 [art t24b: a cozy 1970s living room at night, a big wooden console television glowing with a night football game, a man asleep in a recliner with a blanket over him, a bowl of popcorn on the side table, the rest of the house dark]
 

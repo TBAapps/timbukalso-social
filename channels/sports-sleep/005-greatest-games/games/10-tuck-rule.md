@@ -2,9 +2,7 @@
 
 [art t10a: a plain old concrete football stadium in a small New England town on a snowy January night in 2002, heavy snowflakes falling through the glow of the stadium lights, snow piled on the bleachers and the parking lot, fans in red, white and blue coats and stocking caps trudging toward the gates, bare winter trees around it]
 
-We've been to the cold. Now here's a game in the snow.
-
-On the nineteenth of January, two thousand and two, the New England Patriots played the Oakland Raiders in a playoff game, on a Saturday night, in Foxborough, Massachusetts, a small town about halfway between Boston and Providence.
+Now here's a game in the snow. On the nineteenth of January, two thousand and two, the New England Patriots played the Oakland Raiders in a playoff game, on a Saturday night, in Foxborough, Massachusetts, a small town about halfway between Boston and Providence.
 
 The Patriots played in a plain, old, worn-out stadium in those days. It had long aluminum benches instead of seats, and it had been built cheaply, back in nineteen seventy-one, and it looked it. A new stadium was going up right next door. And everybody knew that this would be the very last game ever played in the old one, win or lose.
 

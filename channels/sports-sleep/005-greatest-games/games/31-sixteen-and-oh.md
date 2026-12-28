@@ -2,9 +2,9 @@
 
 [art t31a: a big modern concrete stadium in the New Jersey marshlands on a cool, clear December night in 2007, the stadium lights blazing, fans in blue and red jackets and in navy and silver crowding through the gates, the New York skyline glowing far off across the dark marsh]
 
-Not every great game is a playoff game. Our next one was the very last game of a regular season, the kind of game that, most years, nobody remembers. But that night, it seemed like the whole country stayed home to watch.
+Now we go to Giants Stadium, in New Jersey, on Saturday night, the twenty-ninth of December, two thousand and seven. Not every great game is a playoff game. This one was the very last game of a regular season, the kind of game that, most years, nobody remembers. But that night, it seemed like the whole country stayed home to watch.
 
-It was the twenty-ninth of December, two thousand and seven, a Saturday night, back at Giants Stadium in New Jersey, where the Jets had made their Monday Night Miracle. The New England Patriots were playing the New York Giants.
+The New England Patriots were playing the New York Giants.
 
 And the Patriots were trying to do something no team had ever done.
 

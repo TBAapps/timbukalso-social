@@ -14,7 +14,7 @@ By the end of this one afternoon, that would begin to change.
 
 [art t01b: the Yankee Stadium football field seen from high in the upper deck on a clear winter afternoon in 1958, the huge triple-decked grandstand packed with fans in dark overcoats and hats, a football field laid out across the baseball outfield, players in dark blue and in white lined up far below, the apartment buildings of the Bronx beyond the outfield]
 
-More than sixty-four thousand people filled the old ballpark that day. It was a clear, cool afternoon when the game began, not bitter, but with the chill of winter coming on as the sun dropped behind the upper deck. The football field had been laid out across the baseball diamond, the way it was every fall, running from home plate out toward the outfield, so that if you looked closely you could still see the faint outline of the infield dirt under the grass.
+More than sixty-four thousand people filled the old ballpark that day. It was a clear, cool afternoon when the game began, not bitter, but with the chill of winter coming on as the sun dropped behind the upper deck. The football field had been laid out across the baseball diamond, the way it was every fall, running from home plate out toward the outfield, so one end of the football field ran right across the bare dirt of the baseball infield.
 
 The Giants had only been playing in Yankee Stadium for a few years. Before that, they'd played across the river, at the Polo Grounds. But now they were the tenants of the most famous ballpark in the world, the house that Babe Ruth built, and they filled it.
 
@@ -28,7 +28,7 @@ Their head coach was a tall, quiet, steady man named Jim Lee Howell. But Howell 
 
 The Giants' offense was run by a former schoolteacher from Brooklyn named Vince Lombardi. He was forty-five years old. He was loud, and intense, and demanding, with a gap-toothed grin and a laugh you could hear across a field. He'd been one of the famous Seven Blocks of Granite, a line of tough linemen at Fordham University, back in the nineteen-thirties. And he'd spent years coaching high school football and teaching chemistry and physics in New Jersey, waiting for someone to give him a head coaching job. Nobody had yet.
 
-The Giants' defense was run by a calm, serious Texan named Tom Landry. He was only thirty-four. He'd flown bombers over Europe in the Second World War, and then he'd played defensive back for the Giants. He almost never raised his voice, and he almost never smiled on the sidelines. He thought about football like an engineer. He was one of the first coaches to really study the other team's habits on film, and to build a defense to take away exactly what they liked to do.
+The Giants' defense was run by a calm, serious Texan named Tom Landry. He was only thirty-four. He'd flown bombers over Europe in the Second World War, and then he played defensive back for the Giants. Landry almost never raised his voice, and he almost never smiled on the sidelines. He thought about football like an engineer. He was one of the first coaches to really study the other team's habits on film, and to build a defense to take away exactly what they liked to do.
 
 Within two years, both of them would be gone. Lombardi would leave to become the head coach in a little town in Wisconsin called Green Bay. Landry would go to a brand new team in Dallas. But on that December afternoon, they were working side by side, for the New York Giants.
 
@@ -38,7 +38,7 @@ The Giants had stars. Their quarterback, Charlie Conerly, was thirty-seven years
 
 But what New York really loved was the Giants' defense. Landry's defense. Fans at Yankee Stadium would stand up and chant for them. Defense. Defense. It might have been the first time fans in any stadium had chanted for the defense.
 
-The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a coal mining camp in West Virginia, in a little house without much of anything, and he'd come out of there tough and hungry. He was only twenty-four, and already he was famous. A couple of years later, CBS would wire him with a microphone during a game and make a whole television special about him, called The Violent World of Sam Huff. Around him were Andy Robustelli, and Rosey Grier, and Dick Modzelewski, and in the backfield, a defensive back named Emlen Tunnell, who would later become the first Black player ever elected to the Pro Football Hall of Fame.
+The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a coal mining camp in West Virginia, in a little house without much of anything, and he'd come out of there tough and hungry. He was only twenty-four, and already he was famous. A couple of years later, CBS would wire him with a microphone during a game and make a whole television special about him, called The Violent World of Sam Huff. Around him were Andy Robustelli, and Rosey Grier, and Dick Modzelewski, and in the defensive backfield, a defensive back named Emlen Tunnell, who would later become the first Black player ever elected to the Pro Football Hall of Fame.
 
 [art t01e: a snowy football field late on a winter afternoon in the 1950s, seen from behind a kicker looking down the field toward the far goal posts, snow falling and covering the yard lines, a kicker in a dark blue jersey with his foot just striking the ball, the ball rising into the gray sky, the stands full of fans in heavy coats]
 
@@ -106,7 +106,7 @@ The Colts were favored, by three and a half points. But nobody on either side th
 
 At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are.
 
-On the Colts' very first drive, Sam Huff came crashing through the line and knocked the ball loose from Johnny Unitas, and the Giants recovered. On the Giants' very next play, Gino Marchetti did the same thing to the Giants' quarterback. Then Unitas threw an interception. Then he threw a beautiful long pass to Lenny Moore, sixty yards down the right sideline, and the Colts lined up for a field goal, and Sam Huff blocked it.
+It was a rough, sloppy start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
 
 The Giants' kicker, Pat Summerall, was the first to score. A thirty-six-yard field goal. Summerall would later become one of the most famous voices in the history of football television, the man who called the Super Bowl again and again. But that afternoon, he was just a kicker. Three to nothing, Giants.
 
@@ -116,9 +116,9 @@ The Colts had a defensive back named Milt Davis, who was playing that day on a f
 
 [art t01k: a fumble in a 1950s football game seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a running back in a dark blue jersey losing the ball as a defender in white hits him, the ball bouncing loose on the grass, players from both sides turning toward it]
 
-Then the Giants got a break of their own. The Colts fumbled a punt, and the Giants recovered it, right down near the Colts' goal line. A gift. But on the very next drive, Gifford was hit by Milt Davis again, and he fumbled again, and the Colts recovered again.
+Then the Giants got a break of their own. The Colts fumbled a punt, and the Giants recovered it, right down at the Colts' ten-yard line. The Colts had given them a gift. But a few plays later, before the Giants could score, Gifford fumbled again, and the Colts recovered again, back at their own fourteen-yard line.
 
-This time, Unitas took his time. He took the Colts the whole length of the field, eighty-six yards, in fifteen plays. On one third down, when nobody was open, he tucked the ball under his arm and ran for it himself. And at the end of the drive, he threw a fifteen-yard touchdown pass to Raymond Berry.
+This time, Unitas took his time. He took the Colts from there, the whole length of the field, eighty-six yards, in fifteen plays. On one third down, when nobody was open, he tucked the ball under his arm and ran for it himself. And at the end of the drive, he threw a fifteen-yard touchdown pass to Raymond Berry.
 
 At halftime, it was Baltimore fourteen, New York three. The Colts had been the better team, and everybody in the stadium knew it.
 
@@ -128,7 +128,7 @@ In the third quarter, the Colts came right back down the field again. All the wa
 
 And this is where the Giants' defense became the Giants' defense.
 
-On third down, Ameche ran into the middle of the line, and the Giants stopped him cold. No gain. On fourth down, from the one-yard line, the Colts tried a trick. Unitas called an option play, where Ameche would run toward the corner, and then, if he could, stop and throw the ball to his tight end, Jim Mutscheller, who was sneaking out into the end zone. And Mutscheller got open. He was standing there in the end zone, all alone.
+On third down, Ameche ran into the middle of the line, and the Giants stopped him cold. No gain. Then, on fourth down from the one-yard line, instead of kicking a field goal, the Colts tried a trick play. Unitas called an option play, where Ameche would run toward the corner, and then, if he could, stop and throw the ball to his tight end, Jim Mutscheller, who was sneaking out into the end zone. And Mutscheller got open. He was standing there in the end zone, all alone.
 
 But somewhere along the way, there'd been a mix-up. Ameche didn't throw. He kept running. And the Giants' linebacker, Cliff Livingston, came flying in and knocked him all the way back to the five-yard line.
 
@@ -138,11 +138,11 @@ The Giants took over the ball. And sixty-four thousand people stood up and roare
 
 That goal-line stand woke the Giants up. On their very next drive, Charlie Conerly dropped back and threw a long pass over the middle to Kyle Rote. Rote caught it and ran, and ran, across midfield and deep into Colts territory. And then, from behind, a Colts defender caught him and dragged him down, and the ball came loose.
 
-But it bounced right into the hands of the Giants' fullback, Alex Webster, who'd been running down the field behind the play. Webster picked it up and kept right on going, all the way down to the Colts' one-yard line, before they pushed him out of bounds. One of the strangest plays anybody could remember. Eighty-six yards in all.
+It bounced right into the hands of the Giants' fullback, Alex Webster, who'd been running down the field behind the play. Webster picked it up and kept right on going, all the way down to the Colts' one-yard line, before they pushed him out of bounds. One of the strangest plays anybody could remember. Eighty-six yards in all.
 
 On the next play, Mel Triplett plunged in for the touchdown. Fourteen to ten.
 
-And early in the fourth quarter, Conerly threw a long pass to Bob Schnelker, forty-six yards. And then a short touchdown pass to Frank Gifford, the man who'd fumbled twice. And Yankee Stadium shook.
+And early in the fourth quarter, Conerly threw a long pass to Bob Schnelker, forty-six yards. And then a short touchdown pass to Frank Gifford, making up for his two fumbles earlier in the day. And Yankee Stadium shook.
 
 Giants seventeen, Colts fourteen.
 
@@ -162,19 +162,19 @@ It was third down, with four yards to go, at the Giants' own forty-yard line.
 
 Conerly handed the ball to Frank Gifford, who ran wide to the right. Gino Marchetti came charging in from the side and grabbed him around the legs and twisted him down. And as they fell, Big Daddy Lipscomb, all three hundred pounds of him, came crashing in and landed right on top of them both.
 
-And when the pile of players climbed off, Gino Marchetti was lying on the grass, holding his leg, and he couldn't get up. His ankle was broken.
+When the pile of players climbed off, Gino Marchetti was lying on the grass, holding his leg, and he couldn't get up. His ankle was broken.
 
 [art t01p: the sideline of an old ballpark football field in 1958, a big injured player lying on a canvas stretcher on the edge of the grass, wrapped in a blanket, propped up on one elbow to watch the field, seen from behind and to the side, teammates in white jerseys standing in a row beside him, the packed stands beyond]
 
 The trainers came running out. And in all the confusion, with players crowding around and people kneeling over Marchetti, the officials picked up the ball and spotted it.
 
-Short. Not by much. Maybe a foot. Maybe less.
+Short of the first down. Not by much. Maybe a foot. Maybe less.
 
 Frank Gifford was sure he'd made it. For the rest of his life, he believed that the referee, distracted by Marchetti's injury, had put the ball down in the wrong place. Many years later, a team of experts studied the old film, frame by frame, and decided that the officials had probably gotten it right. But that didn't help Frank Gifford. He never stopped believing it.
 
-It was fourth down. The Giants decided to punt, and trust their defense, the best defense in football. Don Chandler kicked it high and deep, and the ball rolled dead at the Colts' fourteen-yard line.
-
 They carried Gino Marchetti off the field on a stretcher. But he wouldn't let them take him into the locker room. He wanted to see how it ended. So they set the stretcher down right there at the edge of the field, and he lay there, wrapped in a blanket, propped up on his elbow, and he watched.
+
+It was fourth down. The Giants decided to punt, and trust their defense, the best defense in football. Don Chandler kicked it high and deep, and the ball rolled dead at the Colts' fourteen-yard line.
 
 [art t01q: a huddle of players in white jerseys and plain helmets on a football field in the fading winter light of 1958, seen from behind the huddle, a quarterback with a crew cut and high-top shoes kneeling in the middle of it talking, the long field stretching away beyond them toward the far goal posts, the crowd standing in the stands]
 
@@ -222,7 +222,7 @@ And then, for a minute or two, something strange happened. Nobody on the field w
 
 [art t01u: players in white jerseys and players in dark blue jerseys standing around on a football field at dusk in 1958, some with their helmets off, looking at each other and toward the sidelines, uncertain, seen from a distance, the stadium lights just beginning to glow, the crowd in the stands standing and waiting]
 
-No NFL championship game had ever ended in a tie before. The league did have a plan for it. Earlier that year, the commissioner, Bert Bell, had decided that if a championship game was tied at the end, the teams would keep on playing, in what he called sudden death. The first team to score, any kind of score, would win. It had never actually been used in a real game.
+No NFL championship game had ever ended in a tie before, but the league did have a plan for it. In the regular season, back then, if the score was tied when the clock ran out, the game simply ended in a tie, and that was that. But years earlier, the league had decided that if a championship game was ever tied at the end, the teams would keep on playing, in what was called sudden death. The first team to score, any kind of score, would win. It had never actually been used in a real game.
 
 Some of the players had never even heard of it. Johnny Unitas said later that none of them knew a thing about overtime until somebody came over and told them to send a captain out to the middle of the field for a coin toss. A few of the Giants thought the game was simply over, and that maybe the two teams would share the championship. They were standing around, waiting to be told what to do.
 

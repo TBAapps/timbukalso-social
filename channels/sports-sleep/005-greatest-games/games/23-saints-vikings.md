@@ -2,7 +2,7 @@
 
 [art t23a: a giant white domed stadium in downtown New Orleans on a mild January evening in 2010, the dome glowing against a purple dusk sky, palm trees and old buildings along the streets nearby, huge crowds of fans in black and gold walking toward it, a brass band playing on a street corner]
 
-Now we go south, to New Orleans, and into a dome, where there's no snow, and no fog, and no wind at all.
+Now we go south, to New Orleans, in January of two thousand and ten, and into a dome, where there's no snow, and no fog, and no wind at all.
 
 To understand this game, you have to go back a few years first.
 

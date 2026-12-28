@@ -2,7 +2,7 @@
 
 [art t04a: the old Orange Bowl stadium in Miami on a warm, humid January evening in 1982, the low concrete bowl glowing under its lights, tall palm trees swaying outside, the neighborhood of small pastel houses around it, a soft pink sky fading to night]
 
-Now we go to Miami, and to the San Diego Chargers. In the fall of nineteen seventy-eight, the Chargers hired a new coach named Don Coryell. And over the next few seasons, they turned into the most exciting team in football. And their story, in the first weeks of nineteen eighty-two, would take them from one end of the weather to the other.
+Now we go to Miami, on the second of January, nineteen eighty-two, and to the San Diego Chargers. Back in the fall of nineteen seventy-eight, the Chargers had hired a new coach named Don Coryell. And over the next few seasons, they turned into the most exciting team in football. And their story, in the first weeks of nineteen eighty-two, would take them from one end of the weather to the other.
 
 Don Coryell was an intense, fast-talking man, with a mind that never stopped working. He'd coached at San Diego State University for years, and he'd become famous there for one thing. He loved to throw the football. Long passes, short passes, passes to everyone. Most coaches in those days thought the way to win was to run the ball and play great defense. Coryell thought the way to win was to throw it, and throw it, and throw it some more, and score so many points that the other team could never keep up.
 

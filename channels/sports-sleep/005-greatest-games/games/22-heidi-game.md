@@ -2,13 +2,13 @@
 
 [art t22a: a 1968 family living room on a Sunday evening in November, a big wooden console television glowing in the corner, a father in a cardigan leaning forward in his armchair, two children on the rug, a mother in the doorway with a dish towel, the curtains drawn against the dark outside]
 
-This next game is a little different. It's one of the most famous football games ever played. And most of the people who were watching it on television never saw the end.
+Now we go to Oakland, California, on Sunday, the seventeenth of November, nineteen sixty-eight. This game is a little different. It's one of the most famous football games ever played. And most of the people who were watching it on television never saw the end.
 
-It was Sunday, the seventeenth of November, nineteen sixty-eight. The New York Jets were playing the Oakland Raiders, out in Oakland, California. Back then, they were both in the other league, the American Football League, the young league that had started up a few years after that great game in nineteen fifty-eight.
+The New York Jets were playing the Oakland Raiders. Back then, they were both in the other league, the American Football League, the young league that had started up a few years after the great nineteen fifty-eight championship game in Yankee Stadium.
 
 [art t22b: a big concrete bowl stadium in Oakland on a sunny, mild November afternoon in 1968, the brown hills of the East Bay beyond, fans in silver and black and a few in green filling the stands, the field bright green below]
 
-These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that very first great game in Yankee Stadium.
+These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that nineteen fifty-eight championship game in Yankee Stadium.
 
 The Raiders had a big, strong-armed quarterback named Daryle Lamonica, who loved to throw the ball deep, so much that people called him the Mad Bomber. And they had the old kicker, George Blanda, already in his forties, the same George Blanda who'd later kick in the Sea of Hands.
 

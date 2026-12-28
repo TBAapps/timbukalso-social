@@ -2,7 +2,7 @@
 
 [art t15a: an old concrete stadium on a windy point beside San Francisco Bay on a mild, partly cloudy January afternoon in 1991, the bay blue and choppy beyond it, gulls in the air, fans in red and gold jackets and a few in blue streaming toward the gates]
 
-Now we go to Candlestick Park, in San Francisco, nine years after The Catch. The twentieth of January, nineteen ninety-one.
+Now we go to Candlestick Park, in San Francisco, on the twentieth of January, nineteen ninety-one.
 
 By then, the San Francisco Forty-Niners were the team of the decade. They'd won the Super Bowl four times in the nineteen-eighties. They'd won the last two in a row. And now they were one win away from going back to try for a third straight. No team had ever won three Super Bowls in a row. People had a word for it. A three-peat. And everybody expected the Forty-Niners to get it.
 

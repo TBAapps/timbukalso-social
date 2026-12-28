@@ -2,9 +2,9 @@
 
 [art t14a: a huge, angular modern stadium of dark glass and metal in downtown Minneapolis on a frozen January afternoon in 2018, its sharp roof sloping like the prow of a ship, snow piled along the sidewalks, fans in purple coats and fur-trimmed hats crowding toward the giant glass doors]
 
-This one is about two teams with some history between them. The Minnesota Vikings. And the New Orleans Saints, with their quarterback, Drew Brees.
+Now we go to Minneapolis, on the fourteenth of January, two thousand and eighteen. This one is about two teams with some history between them. The Minnesota Vikings. And the New Orleans Saints, with their quarterback, Drew Brees.
 
-It was the fourteenth of January, two thousand and eighteen, in Minneapolis. The Vikings had a brand new stadium by then. A huge, sharp-angled building of dark glass and steel, with a roof that slanted up like the front of a Viking ship. Inside, it was warm, and pale winter light came pouring in through one enormous glass wall. Outside, it was January in Minnesota.
+The Vikings had a brand new stadium by then. A huge, sharp-angled building of dark glass and steel, with a roof that slanted up like the front of a Viking ship. Inside, it was warm, and pale winter light came pouring in through one enormous glass wall. Outside, it was January in Minnesota.
 
 [art t14b: a quiet Minnesota living room on a winter evening, an older man in a purple sweater sitting in an armchair with his head in his hands in front of a glowing television, a dog curled at his feet, snow falling outside the window]
 

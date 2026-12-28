@@ -2,9 +2,9 @@
 
 [art t03a: a small Wisconsin town at dawn on a bitterly cold New Year's Eve morning in 1967, modest wooden houses with smoke rising straight up from their chimneys, snowbanks along the streets, frost on every window, an old football stadium sitting low and quiet at the edge of town, a pale pink sky]
 
-Nine years after that afternoon in Yankee Stadium, the two young assistant coaches from the Giants' sideline that day, Vince Lombardi and Tom Landry, were the two most famous coaches in football. And on the last day of nineteen sixty-seven, they met again, for the championship of the National Football League.
+On the last day of nineteen sixty-seven, the thirty-first of December, New Year's Eve, the Green Bay Packers played the Dallas Cowboys in Green Bay, Wisconsin, for the championship of the National Football League.
 
-Vince Lombardi was coaching the Green Bay Packers. Tom Landry was coaching the Dallas Cowboys. And the game was in Green Bay, Wisconsin, on the thirty-first of December, New Year's Eve.
+The two coaches knew each other well. Nine years before, Vince Lombardi and Tom Landry had been young assistant coaches together on the New York Giants' sideline, in the nineteen fifty-eight championship game at Yankee Stadium, the game people call the greatest ever played. Now Lombardi was coaching the Packers, and Landry was coaching the Cowboys, and they were the two most famous coaches in football.
 
 Green Bay is a small city on the shore of a bay off Lake Michigan, a place of paper mills and cheese plants and long, hard winters. It was the smallest city in the league then, and it still is. Every other team in the NFL played in a big city. And the Packers were different in another way too. They weren't owned by a rich man. They were owned by the people of the town. Back in the old days, when the team had nearly gone broke more than once, the people of Green Bay had bought shares of stock in it, a few dollars at a time, just to keep it alive. And they still owned it.
 
