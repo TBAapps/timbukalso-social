@@ -1,21 +1,21 @@
 {
  "cuts": [
   0,
-  2706.548,
-  4125.46045,
-  6087.674,
-  7358.132,
-  8381.472,
-  9823.54725,
-  11489.975999999999
+  2691.5585310151764,
+  4118.72354090823,
+  6094.235868687874,
+  7371.415007800143,
+  8399.759926784262,
+  9848.071656638402,
+  11520.0
  ],
- "files": [
-  "/mnt/user-data/outputs/005 Video 1 audio - 1 The Greatest Game Ever Played.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 2 The Catch.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 3 The Ice Bowl.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 4 The Epic in Miami.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 5 The Comeback.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 6 Thirteen Seconds.m4a",
-  "/mnt/user-data/outputs/005 Video 1 audio - 7 The Longest Game and close.m4a"
+ "names": [
+  "1 The Greatest Game Ever Played",
+  "2 The Catch",
+  "3 The Ice Bowl",
+  "4 The Epic in Miami",
+  "5 The Comeback",
+  "6 Thirteen Seconds",
+  "7 The Longest Game and close"
  ]
 }

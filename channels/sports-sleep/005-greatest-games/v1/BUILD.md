@@ -39,3 +39,11 @@
 - Dec 27, later: Nick: "offense" came out "aw... fence" (hyphen respelling). Test of 3 spellings, he picked "awfence" (no hyphen); pronounce.json now offense -> awfence, offensive -> awfensive. The 10 sentences in video 1 that had it were remade alone (each with the sentence before it read first, then cut) and swapped in by audio2.py from offense_fix.json; shape_pauses.py now reports where each sentence's pauses land so the swap cuts at the right place. Checked by transcript: pieces 1, 3 and 9 read complete with the new sentences.
 - Nick: slow it down about 2 words a minute overall, not by adding pauses: audio2.py stretches the whole voice by rubberband tempo 0.986 (pitch kept). 147 -> about 145 words a minute.
 - Note: whisper with chunk_level "none" drops lines on 5-minute files; use "segment" for checks.
+
+## Final audio (Dec 28)
+- Nick approved take 2's first 50 minutes and asked for the whole video at 142 words a minute.
+- Remade the close (p435: Unitas, Ameche; read-in "Thirteen seconds."). Word timings made for every kept piece (w410-w434). audio2.py now streams each piece to disk (the in-memory build of 3 hours was killed for memory) and works out the slow-down itself: 144.5 wpm before -> rubberband tempo 0.9827 -> 142 wpm.
+- final_audio.m4a: 192.0 minutes (not committed). Game files cut at the game starts (parts_cuts.json; mid-piece games 3, 4, 7 cut in the middle of the 2 s pause, checked: each file opens with "Number three/four/seven").
+- Checked by transcript: all 10 "awfence" sentences read as "offense" in place (pieces 1, 3, 9 x2, 12, 19, 22, 23, 26, 27) and every checked piece matches the script (0.967-0.997). Four extra lines the checker printed (p19 x2, p23, p27) sit in pauses, 0.1-1 s long, and neither of two earlier transcripts of the same audio has them: checker noise, not the voice.
+- Spent on take 2 in all: about $5 (9 remade pieces, the close, 10 sentences, tests) plus transcripts.
+- Next: art for video 1 for Nick's review.

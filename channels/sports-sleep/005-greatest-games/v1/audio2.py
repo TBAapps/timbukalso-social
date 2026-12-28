@@ -51,7 +51,13 @@ def splice(n, a):
         a = np.concatenate([a[:r0], c, a[r1:]]); print(f'  swapped in: {f["new"][:60]}')
     return a
 
-pieces = []
+# Pieces go straight to disk one at a time (a whole video in memory is several GB and got killed).
+TMP = OUT + '.work'; import os; os.makedirs(TMP, exist_ok=True)
+def db(x):
+    fr = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((fr ** 2).mean(1) + 1e-12); r = r[r > 10 ** (-40 / 20)]
+    return 20 * np.log10(np.sqrt((r ** 2).mean())) if len(r) else -60
+vraw = open(f'{TMP}/voice.f32', 'wb'); vraw.write(np.zeros(int(LEAD * SR), np.float32).tobytes())
+pos = int(LEAD * SR); starts = []; prev_tail = None; last_len = 0
 for n in range(A, B + 1):
     k = PICK.get(str(n), 'old')
     if k == 'old':
@@ -62,61 +68,61 @@ for n in range(A, B + 1):
     a = splice(n, a)
     if k != 'old' and S[str(n)]['warm']:
         cut = [e for s, e in silences(a, mind=1.3) if s < 30][0]; a = a[int(cut * SR):]
-    a = trim(a); pieces.append(a)
-    print(f'p{n:02d} take {k}: {len(a) / SR / 60:.2f} min, pauses fixed {rep}', flush=True)
-
-# loudness match at each join: the first seconds of a piece are brought to the level the last piece ended on,
-# easing back to the piece's own level over 20 s (a remade or kept piece can start a few dB louder or quieter).
-def db(x):
-    fr = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((fr ** 2).mean(1) + 1e-12); r = r[r > 10 ** (-40 / 20)]
-    return 20 * np.log10(np.sqrt((r ** 2).mean())) if len(r) else -60
-for i in range(1, len(pieces)):
-    g = float(np.clip(db(pieces[i - 1][-8 * SR:]) - db(pieces[i][:8 * SR]), -5, 5))
-    r = np.ones(len(pieces[i]), np.float32); L = min(len(r), 20 * SR)
-    r[:L] = 10 ** (np.linspace(g, 0, L) / 20); pieces[i] = pieces[i] * r
-    print(f'join into p{A + i:02d}: start moved {g:+.1f} dB')
-gaps = [GAME_GAP if P[n + 1]['team_start'] else GAP for n in range(A, B)]
-parts = [np.zeros(int(LEAD * SR), np.float32)]; starts = []
-for i, a in enumerate(pieces):
-    starts.append(sum(len(x) for x in parts) / SR); parts.append(a)
-    if i < len(gaps): parts.append(np.zeros(int(gaps[i] * SR), np.float32))
-voice = np.concatenate(parts)
-# Nick, Dec 27: a little slower overall (about 2 words a minute), the whole voice evenly, not by adding pauses
-TEMPO = 0.986
-voice = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                       '-af', f'rubberband=tempo={TEMPO}:pitchq=quality', '-f', 'f32le', '-'], input=voice.tobytes(),
-                       capture_output=True).stdout, np.float32).copy()
-starts = [x / TEMPO for x in starts]
-# slow leveling of the voice alone (fire is added after)
-voice = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
-                       '-af', 'dynaudnorm=f=1000:g=15:p=0.9:m=3:s=0', '-f', 'f32le', '-'], input=voice.tobytes(),
-                       capture_output=True).stdout, np.float32).copy()
-if len(sys.argv) > 4: voice.tofile(sys.argv[4])
-voice = np.concatenate([voice, np.zeros(int((HOLD if B == len(P) - 1 else 3) * SR), np.float32)])
-N = len(voice)
+    a = trim(a)
+    # loudness match at the join: the start is brought to the level the last piece ended on, easing back over 20 s
+    g = 0.0
+    if prev_tail is not None:
+        g = float(np.clip(db(prev_tail) - db(a[:8 * SR]), -5, 5))
+        L = min(len(a), 20 * SR); a[:L] *= (10 ** (np.linspace(g, 0, L) / 20)).astype(np.float32)
+        gap = GAME_GAP if P[n]['team_start'] else GAP
+        vraw.write(np.zeros(int(gap * SR), np.float32).tobytes()); pos += int(gap * SR)
+    starts.append(pos / SR); vraw.write(a.astype(np.float32).tobytes()); pos += len(a)
+    prev_tail = a[-8 * SR:].copy(); last_len = len(a)
+    print(f'p{n:02d} take {k}: {len(a) / SR / 60:.2f} min, join {g:+.1f} dB, pauses fixed {rep}', flush=True)
+    del a
+vraw.close()
+# Nick, Dec 28: whole video at 142 words a minute overall, slowed evenly (never by adding pauses)
+TARGET_WPM = 142
+words = sum(len(P[n]['text'].split()) for n in range(A, B + 1))
+talk = starts[-1] + last_len / SR - starts[0]
+wpm1 = words / (talk / 60); TEMPO = TARGET_WPM / wpm1   # below 1 = slower
+print(f'pace before slowing: {wpm1:.1f} wpm -> tempo {TEMPO:.4f} -> {TARGET_WPM} wpm')
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', f'{TMP}/voice.f32',
+                '-af', f'rubberband=tempo={TEMPO}:pitchq=quality,dynaudnorm=f=1000:g=15:p=0.9:m=3:s=0',
+                '-f', 'f32le', f'{TMP}/voice2.f32'], check=True)
+starts = [x / TEMPO for x in starts]; talk_end = starts[-1] + last_len / SR / TEMPO
+voice = np.memmap(f'{TMP}/voice2.f32', np.float32, 'r')
+if len(sys.argv) > 4: subprocess.run(['cp', f'{TMP}/voice2.f32', sys.argv[4]])
+N = len(voice) + int((HOLD if B == len(P) - 1 else 3) * SR)
 
 def load_clip(fn, lufs=-33.0):
     return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', fn, '-af', f'loudnorm=I={lufs}:TP=-6:LRA=11', '-ac', '1',
                                          '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).copy()
-def chain(clips, n, xf=2.0):
-    X = int(xf * SR); out = np.zeros(n + len(clips[0]), np.float32); pos = 0; k = 0; r = np.linspace(0, 1, X, dtype=np.float32)
-    while pos < n:
+def chain(clips, n, path, xf=2.0):
+    X = int(xf * SR); out = np.memmap(path, np.float32, 'w+', shape=(n + max(len(c) for c in clips),)); p = 0; k = 0
+    r = np.linspace(0, 1, X, dtype=np.float32)
+    while p < n:
         c = clips[k % len(clips)].copy(); c[:X] *= r; c[-X:] *= r[::-1]
-        e = min(len(out), pos + len(c)); out[pos:e] += c[:e - pos]; pos += len(c) - X; k += 1
-    return out[:n]
+        e = min(len(out), p + len(c)); out[p:e] += c[:e - p]; p += len(c) - X; k += 1
+    out.flush(); return out
 T = '/home/claude/sports-sleep/tests/'
-fire = chain([load_clip(T + f) for f in ['Fire sound 2.mp3', 'fire_extra_20.mp3', 'Fire sound 1.mp3', 'fire_extra_22.mp3', 'fire_extra_21.mp3', 'fire_extra_23.mp3']], N)
-t = np.arange(N, dtype=np.float64) / SR
+fire = chain([load_clip(T + f) for f in ['Fire sound 2.mp3', 'fire_extra_20.mp3', 'Fire sound 1.mp3', 'fire_extra_22.mp3', 'fire_extra_21.mp3', 'fire_extra_23.mp3']], N, f'{TMP}/fire.f32')
+close = B == len(P) - 1
+if close: emb = chain([load_clip(T + 'Fire sound 3.mp3')], N, f'{TMP}/embers.f32'); e0 = starts[-1] - 0.5
 story = starts[1] - 1.0 if A == 0 and len(starts) > 1 else 0.0
-talk_end = starts[-1] + len(pieces[-1]) / SR / TEMPO
-lvl = np.interp(t, [0, 1.0, story, story + 4, talk_end, talk_end + 4, N / SR - 1, N / SR], [0, 1, 1, 0.8, 0.8, 1, 1, 0]).astype(np.float32)
-if A == 0: lvl[:int(story * SR)] = np.interp(t[:int(story * SR)], [0, 1.0], [0, 1]).astype(np.float32)
-f = fire
-if B == len(P) - 1:  # embers from the start of the close
-    e0 = starts[-1] - 0.5; emb = chain([load_clip(T + 'Fire sound 3.mp3')], N); w = np.clip((t - e0) / 6.0, 0, 1).astype(np.float32)
-    f = fire * (1 - w) + emb * w
-mix = voice + f * lvl
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'aac', '-b:a', '96k', OUT],
-               input=mix.tobytes(), check=True)
-json.dump({'pieces': list(range(A, B + 1)), 'starts': starts, 'lead': LEAD}, open(OUT + '.starts.json', 'w'))
+enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'aac', '-b:a', '96k', OUT],
+                       stdin=subprocess.PIPE)
+CH = 60 * SR
+for c0 in range(0, N, CH):
+    c1 = min(N, c0 + CH); t = np.arange(c0, c1, dtype=np.float64) / SR
+    lvl = np.interp(t, [0, 1.0, max(story, 1.0), max(story, 1.0) + 4, talk_end, talk_end + 4, N / SR - 1, N / SR],
+                    [0, 1, 1, 0.8, 0.8, 1, 1, 0]).astype(np.float32)
+    f = np.asarray(fire[c0:c1])
+    if close:
+        wv = np.clip((t - e0) / 6.0, 0, 1).astype(np.float32); f = f * (1 - wv) + np.asarray(emb[c0:c1]) * wv
+    v = np.zeros(c1 - c0, np.float32); vv = np.asarray(voice[c0:min(c1, len(voice))]); v[:len(vv)] = vv
+    enc.stdin.write((v + f * lvl).astype(np.float32).tobytes())
+enc.stdin.close(); enc.wait()
+json.dump({'pieces': list(range(A, B + 1)), 'starts': starts, 'lead': LEAD, 'tempo': TEMPO}, open(OUT + '.starts.json', 'w'))
+subprocess.run(['rm', '-rf', TMP])
 print('length %.1f min; piece starts (min):' % (N / SR / 60), ' '.join('%d:%02d' % (s // 60, s % 60) for s in starts))
