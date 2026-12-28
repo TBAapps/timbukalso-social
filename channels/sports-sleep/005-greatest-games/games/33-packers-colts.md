@@ -8,7 +8,11 @@ The Green Bay Packers and the Baltimore Colts had finished the season tied for f
 
 [art t33b: a team of football players in green jerseys with gold trim and gold helmets practicing on a snowy field in Green Bay in December 1965, seen from behind a line of players, a stocky coach in a long overcoat and a hat watching with his arms crossed, bare trees and small houses beyond the field]
 
-The Packers' coach was Vince Lombardi. You might remember him from that first great game, in nineteen fifty-eight, when he was an assistant coach for the New York Giants. Now he'd been in Green Bay for seven years, and he'd already won two championships there. He was strict, and loud, and demanding, and his players would have run through a wall for him.
+The Packers' coach was Vince Lombardi. Seven years before this game, Lombardi had been an assistant coach for the New York Giants, in the nineteen fifty-eight championship game at Yankee Stadium, waiting for somebody to give him a head coaching job. Green Bay finally did. The Packers had won one game the year before he got there. One. At his very first meeting with his new players, he told them that he had never been part of a losing team, and he didn't intend to start now.
+
+He was strict, and loud, and demanding. He made his players run until they were sick. He set the team's clocks fifteen minutes fast, and if you weren't early, you were late. People in Green Bay called it Lombardi Time. And his players would have run through a wall for him. In his first season, the Packers had a winning record. In his second, they made it to the championship game. And in his third and fourth seasons, they won it, both times.
+
+But the two years before this one, the Packers hadn't won it all. And Lombardi hated that more than anything.
 
 And the Colts had Johnny Unitas. The same Johnny Unitas who'd thrown to Raymond Berry in the dusk at Yankee Stadium. And their coach was a young man named Don Shula, only thirty-five years old. The same Don Shula who'd later coach the Miami Dolphins, and stand on the sideline for the longest game ever played, and for the Epic in Miami.
 
@@ -34,7 +38,9 @@ And on the very first play, something happened that nobody expected.
 
 [art t33e: a quarterback in a green jersey with gold trim dropping back to pass on a frozen field on a gray winter afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue trim rushing in, the old bleachers full of bundled fans]
 
-The Packers' quarterback, Bart Starr, threw a short pass to his tight end, Bill Anderson, along the sideline. Anderson caught it. And a Colts defender hit him, and the ball popped loose. A Colts linebacker, Don Shinnick, scooped it up, and ran with it, twenty-five yards, down the sideline, toward the end zone.
+The Packers' quarterback was Bart Starr, a quiet, polite young man from Alabama, who'd been picked in the seventeenth round of the draft, so late that hardly anybody expected him to make the team. For his first few years, he mostly sat. But Lombardi saw something in him, a steadiness, a mind that never panicked, and made him the starter. Starr never forgot it.
+
+On that first play, Bart Starr threw a short pass to his tight end, Bill Anderson, along the sideline. Anderson caught it. And a Colts defender hit him, and the ball popped loose. A Colts linebacker, Don Shinnick, scooped it up, and ran with it, twenty-five yards, down the sideline, toward the end zone.
 
 And Bart Starr, the quarterback, ran over to try to stop him. And as he did, one of the Colts blocked him, hard.
 
@@ -52,7 +58,7 @@ The Colts kicked a short field goal of their own. At halftime, it was Baltimore 
 
 [art t33g: a running back in a green jersey with gold trim diving over a pile of players at the goal line on a frozen gray afternoon, seen from behind the play looking toward the goal posts, the goal posts standing right on the goal line, short uprights above the crossbar, defenders in white with blue trim reaching up, the old bleachers packed behind the end zone]
 
-In the third quarter, Bratkowski threw a long pass to his receiver, Carroll Dale, and got the Packers down to the one-yard line again. And this time, the Golden Boy, Paul Hornung, went over the top for a touchdown, behind a block from Jerry Kramer. Ten to seven.
+In the third quarter, Bratkowski threw a long pass to his receiver, Carroll Dale, and got the Packers down to the one-yard line again. And this time, Paul Hornung, the handsome blond halfback from Notre Dame they called the Golden Boy, who'd won the Heisman Trophy there and was nearing the end of his career, went over the top for a touchdown, behind a block from Jerry Kramer. Ten to seven.
 
 And then the Packers spent the whole fourth quarter trying to tie it. They threw an interception. They got the ball back. And with less than two minutes left, they were close enough for a field goal.
 

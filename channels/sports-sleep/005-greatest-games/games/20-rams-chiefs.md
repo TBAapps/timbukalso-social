@@ -10,6 +10,8 @@ The NFL had been playing a game in Mexico every year, at a famous old stadium th
 
 So, six days before the game, the league moved the whole thing to Los Angeles, to the old Coliseum, where the Rams were playing while their big new stadium was being built.
 
+The Rams had a long, wandering history. They'd started out in Cleveland, back in the nineteen-thirties, and moved to Los Angeles in nineteen forty-six, and played in that same Coliseum for more than thirty years. Then they moved down the freeway to Anaheim, and then, in the nineteen-nineties, all the way to Saint Louis, where they won a Super Bowl. And then, after more than twenty years away, they came home to Los Angeles, and moved right back into the old Coliseum, while their owner built them a huge new stadium a few miles away.
+
 [art t20b: a huge old open-air stadium in Los Angeles seen from high in the stands at night, the bright green field far below, the tall arched peristyle and torch at one end glowing, the city lights spreading out to the dark hills beyond]
 
 The Coliseum is a giant, ancient-looking bowl, with a tall stone archway at one end and an Olympic torch on top. It had hosted two Olympic Games. And this was the first Monday Night Football game there in more than thirty years.
@@ -20,9 +22,9 @@ It had been a hard few weeks in Southern California. Huge wildfires had been bur
 
 Both teams were among the best in football. The Rams had won nine of their ten games. The Chiefs had won nine of ten too.
 
-The Chiefs had a young quarterback in his very first full season as a starter. Patrick Mahomes. A few years later, he'd be the quarterback in Thirteen Seconds. That fall, he was throwing touchdown passes like nobody had seen in years, sidearm, on the run, without looking. They had a tiny, lightning-fast receiver named Tyreek Hill. And a big, joyful tight end named Travis Kelce. And their coach was Andy Reid, who'd coached the Philadelphia Eagles for fourteen years before he came to Kansas City.
+The Chiefs had a young quarterback in his very first full season as a starter. Patrick Mahomes. The year before, the Chiefs had traded away their steady veteran quarterback, Alex Smith, to make room for him. A few years later, he'd be the quarterback in Thirteen Seconds. That fall, he was throwing touchdown passes like nobody had seen in years, sidearm, on the run, without looking. They had a tiny, lightning-fast receiver named Tyreek Hill. And a big, joyful tight end named Travis Kelce. And their coach was Andy Reid, who'd coached the Philadelphia Eagles for fourteen years before he came to Kansas City.
 
-And the Rams had the youngest head coach in the league, Sean McVay, only thirty-two years old, a man with a photographic memory for plays, who looked young enough to be one of his own players. Their quarterback was Jared Goff, a calm young Californian. And they had the most frightening defensive player in football, a man named Aaron Donald. He wasn't very big for a defensive lineman. But he was so strong, and so quick, that he could get through almost any block.
+And the Rams had the youngest head coach in the league, Sean McVay, only thirty-two years old, a man with a photographic memory for plays, who looked young enough to be one of his own players. Football ran in his family. His grandfather, John McVay, had been the man in the front office in San Francisco who helped Bill Walsh build the great Forty-Niners teams of the nineteen-eighties. When the Rams hired Sean, he was barely thirty, the youngest head coach in the modern history of the NFL. Their quarterback was Jared Goff, a calm young Californian, who'd grown up in the Bay Area, just north of San Francisco. The Rams had made him the very first pick in the draft. And his rookie year had been miserable. He started seven games, and lost all seven, and the coach was fired. When Sean McVay arrived, the first thing he did was build the whole offense around making Jared Goff comfortable. Two years later, Goff was one of the best quarterbacks in football. And they had the most frightening defensive player in football, a man named Aaron Donald. He wasn't very big for a defensive lineman. When he came out of college, at the University of Pittsburgh, a lot of teams thought he was too short, and too light, to play inside against the giant linemen of the NFL. But he was so strong, and so quick, that he could get through almost any block. The year before this game, he'd been named the best defensive player in the whole league. And he was about to win it again.
 
 [art t20d: a powerful defensive lineman in a blue jersey with gold trim bursting through the offensive line and reaching for the ball in a quarterback's hand under bright night lights, seen from behind the defense, the quarterback in red twisting away, the ball just coming loose]
 
@@ -76,7 +78,9 @@ Aaron Donald had knocked the ball out of his hands twice. And Samson Ebukam, a y
 
 [art t20j: a huge old stadium in Los Angeles late at night after a game, the lights still on over the empty field, the torch on top of the arched gateway glowing, palm trees silhouetted against the city lights, a few fans walking out into the warm night]
 
-The Rams went all the way to the Super Bowl that year. And the Chiefs went to the AFC Championship Game, and lost in overtime.
+The Rams went all the way to the Super Bowl that year, and lost it to the New England Patriots, in one of the lowest-scoring Super Bowls ever played. Thirteen to three. The team that had scored fifty-four points on a Monday night in November scored just three.
+
+And the Chiefs went to the AFC Championship Game, against those same Patriots, and lost in overtime. The Patriots won the coin toss, and scored a touchdown, and Patrick Mahomes never got to touch the ball. The Chiefs asked the league to change the overtime rules after that, so it wouldn't happen to anybody else. The league said no. A few years later, it would happen again, to somebody else, and then the league would finally listen.
 
 But for both of those young teams, that November night was just the start. Over the next few years, Patrick Mahomes and the Chiefs would go to the Super Bowl again and again. And the Rams would win one of their own, at home in Los Angeles, in their beautiful new stadium.
 

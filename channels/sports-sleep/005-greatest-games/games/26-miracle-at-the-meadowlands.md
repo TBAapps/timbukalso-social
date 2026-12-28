@@ -8,11 +8,15 @@ And this game isn't famous for a great catch, or a long run, or a comeback. It's
 
 [art t26b: a quarterback in a blue jersey with white and red trim and a white helmet handing the ball off on a cool, clear afternoon, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in green and white crouched and waiting]
 
-The New York Giants were not very good back then. They hadn't been to the playoffs in fifteen years. Their fans were frustrated and tired of losing. And that afternoon, they were playing the Philadelphia Eagles, their big rivals from just down the turnpike.
+The New York Giants were one of the oldest and proudest teams in football. A man named Tim Mara had bought the team back in nineteen twenty-five, for five hundred dollars, and his family still owned it. In the nineteen-fifties and early sixties, the Giants had been one of the great teams, playing in Yankee Stadium, going to championship game after championship game.
 
-The Giants' quarterback was a young man named Joe Pisarcik, who'd played in Canada before coming to New York. And in their backfield, they had an old, familiar face. Larry Csonka, the big, tough fullback from the Miami Dolphins, the same Larry Csonka from the longest game ever played, on Christmas Day, in Kansas City. He was near the end of his career now, and he'd come to New York to finish it.
+But by nineteen seventy-eight, all of that seemed a long way off. The Giants hadn't been to the playoffs in fifteen years. For a while in the seventies, they hadn't even had a real home. They'd left Yankee Stadium while it was being rebuilt, and played a couple of seasons at the Yale Bowl, up in Connecticut, and one more at Shea Stadium, the Mets' ballpark, before they finally moved across the river into their own new stadium in New Jersey. Their fans were frustrated and tired of losing. And that afternoon, they were playing the Philadelphia Eagles, their big rivals from just down the turnpike.
 
-The Eagles were coached by Dick Vermeil, a small, emotional, hard-working man who sometimes cried in front of reporters, and slept on a cot in his office.
+The Giants' quarterback was a young man named Joe Pisarcik, who'd played in Canada before coming to New York. And in their backfield, they had an old, familiar face. Larry Csonka, the big, tough fullback from the Miami Dolphins, the same Larry Csonka from the longest game ever played, on Christmas Day, in Kansas City. He was near the end of his career now. A few years before, he and two of his Dolphins teammates had left Miami to play in a brand new league, the World Football League, for a lot of money. That league fell apart after a year and a half. And Csonka had come back to the NFL, to New York, to finish his career.
+
+The Eagles were coached by Dick Vermeil, a small, emotional, hard-working man who sometimes cried in front of reporters, and slept on a cot in his office. He'd come to Philadelphia from UCLA, where he'd just won the Rose Bowl, and he'd found a team with almost nothing. They'd traded away most of their draft picks. So Vermeil held open tryouts, for anybody who wanted to come, just to find players. One of the men who made the team that way was a bartender and substitute teacher from South Philadelphia named Vince Papale, who'd never even played football in college. Somebody later made a movie about him.
+
+And the Eagles, that year, were finally getting good. Their quarterback was Ron Jaworski, a strong-armed, cheerful young man people called the Polish Rifle. They hadn't been to the playoffs since nineteen sixty. And this game against the Giants was one they needed.
 
 [art t26c: a quarterback in a blue jersey with white and red trim throwing a pass on a cool afternoon, seen from behind him looking down the field toward the far end zone, a receiver in blue catching it in the end zone, defenders in green trailing behind, the stands cheering]
 
@@ -44,7 +48,7 @@ So they hurried to the line, and the center snapped it, before Pisarcik was real
 
 Pisarcik dove for it. He missed.
 
-And an Eagles cornerback named Herman Edwards, who'd been lined up close to the line of scrimmage, because the Eagles were sending everybody, came racing in. And he scooped up the ball on its very first bounce, in full stride. And he ran.
+And an Eagles cornerback named Herman Edwards came racing in. Edwards had never been drafted. Nobody had picked him at all. He'd come out of San Diego State and made the Eagles' team anyway, because he was smart, and tough, and he never stopped working. On that play, he'd been lined up close to the line of scrimmage, because the Eagles were sending everybody. And he scooped up the ball on its very first bounce, in full stride. And he ran.
 
 Twenty-six yards. Nobody even touched him. Into the end zone.
 
@@ -76,7 +80,9 @@ And John McVay had a grandson. His name was Sean McVay. Years later, Sean McVay 
 
 The Giants' owners decided they had to change everything. They asked the commissioner of the league for advice, and he suggested a man named George Young, to run the whole team. And George Young went out and drafted a quarterback named Phil Simms, and a linebacker named Lawrence Taylor. And within a few years, the Giants were winning Super Bowls.
 
-Herman Edwards played several more years, and then became a coach himself, and later a head coach in the NFL, and a television analyst.
+The Eagles, thanks to that win, made the playoffs that year, for the first time in eighteen years. Two years later, Dick Vermeil took them to the Super Bowl.
+
+Herman Edwards played several more years, and then became a coach himself, and later a head coach in the NFL, for the Jets and the Chiefs, and a television analyst. He became famous, as a coach, for a line he shouted at reporters once. You play to win the game.
 
 [art t26k: a quarterback in a modern uniform kneeling on one knee holding the football at the end of a game under bright stadium lights, seen from behind, teammates in a protective formation around him, the opposing players standing still, the clock running down]
 

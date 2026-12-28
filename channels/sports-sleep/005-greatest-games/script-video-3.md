@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Three, numbers 20 to 33
 
-About 24,442 spoken words, roughly 3 hours 1 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 26,788 spoken words, roughly 3 hours 18 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -33,6 +33,8 @@ The NFL had been playing a game in Mexico every year, at a famous old stadium th
 
 So, six days before the game, the league moved the whole thing to Los Angeles, to the old Coliseum, where the Rams were playing while their big new stadium was being built.
 
+The Rams had a long, wandering history. They'd started out in Cleveland, back in the nineteen-thirties, and moved to Los Angeles in nineteen forty-six, and played in that same Coliseum for more than thirty years. Then they moved down the freeway to Anaheim, and then, in the nineteen-nineties, all the way to Saint Louis, where they won a Super Bowl. And then, after more than twenty years away, they came home to Los Angeles, and moved right back into the old Coliseum, while their owner built them a huge new stadium a few miles away.
+
 [art t20b: a huge old open-air stadium in Los Angeles seen from high in the stands at night, the bright green field far below, the tall arched peristyle and torch at one end glowing, the city lights spreading out to the dark hills beyond]
 
 The Coliseum is a giant, ancient-looking bowl, with a tall stone archway at one end and an Olympic torch on top. It had hosted two Olympic Games. And this was the first Monday Night Football game there in more than thirty years.
@@ -43,9 +45,9 @@ It had been a hard few weeks in Southern California. Huge wildfires had been bur
 
 Both teams were among the best in football. The Rams had won nine of their ten games. The Chiefs had won nine of ten too.
 
-The Chiefs had a young quarterback in his very first full season as a starter. Patrick Mahomes. A few years later, he'd be the quarterback in Thirteen Seconds. That fall, he was throwing touchdown passes like nobody had seen in years, sidearm, on the run, without looking. They had a tiny, lightning-fast receiver named Tyreek Hill. And a big, joyful tight end named Travis Kelce. And their coach was Andy Reid, who'd coached the Philadelphia Eagles for fourteen years before he came to Kansas City.
+The Chiefs had a young quarterback in his very first full season as a starter. Patrick Mahomes. The year before, the Chiefs had traded away their steady veteran quarterback, Alex Smith, to make room for him. A few years later, he'd be the quarterback in Thirteen Seconds. That fall, he was throwing touchdown passes like nobody had seen in years, sidearm, on the run, without looking. They had a tiny, lightning-fast receiver named Tyreek Hill. And a big, joyful tight end named Travis Kelce. And their coach was Andy Reid, who'd coached the Philadelphia Eagles for fourteen years before he came to Kansas City.
 
-And the Rams had the youngest head coach in the league, Sean McVay, only thirty-two years old, a man with a photographic memory for plays, who looked young enough to be one of his own players. Their quarterback was Jared Goff, a calm young Californian. And they had the most frightening defensive player in football, a man named Aaron Donald. He wasn't very big for a defensive lineman. But he was so strong, and so quick, that he could get through almost any block.
+And the Rams had the youngest head coach in the league, Sean McVay, only thirty-two years old, a man with a photographic memory for plays, who looked young enough to be one of his own players. Football ran in his family. His grandfather, John McVay, had been the man in the front office in San Francisco who helped Bill Walsh build the great Forty-Niners teams of the nineteen-eighties. When the Rams hired Sean, he was barely thirty, the youngest head coach in the modern history of the NFL. Their quarterback was Jared Goff, a calm young Californian, who'd grown up in the Bay Area, just north of San Francisco. The Rams had made him the very first pick in the draft. And his rookie year had been miserable. He started seven games, and lost all seven, and the coach was fired. When Sean McVay arrived, the first thing he did was build the whole offense around making Jared Goff comfortable. Two years later, Goff was one of the best quarterbacks in football. And they had the most frightening defensive player in football, a man named Aaron Donald. He wasn't very big for a defensive lineman. When he came out of college, at the University of Pittsburgh, a lot of teams thought he was too short, and too light, to play inside against the giant linemen of the NFL. But he was so strong, and so quick, that he could get through almost any block. The year before this game, he'd been named the best defensive player in the whole league. And he was about to win it again.
 
 [art t20d: a powerful defensive lineman in a blue jersey with gold trim bursting through the offensive line and reaching for the ball in a quarterback's hand under bright night lights, seen from behind the defense, the quarterback in red twisting away, the ball just coming loose]
 
@@ -99,7 +101,9 @@ Aaron Donald had knocked the ball out of his hands twice. And Samson Ebukam, a y
 
 [art t20j: a huge old stadium in Los Angeles late at night after a game, the lights still on over the empty field, the torch on top of the arched gateway glowing, palm trees silhouetted against the city lights, a few fans walking out into the warm night]
 
-The Rams went all the way to the Super Bowl that year. And the Chiefs went to the AFC Championship Game, and lost in overtime.
+The Rams went all the way to the Super Bowl that year, and lost it to the New England Patriots, in one of the lowest-scoring Super Bowls ever played. Thirteen to three. The team that had scored fifty-four points on a Monday night in November scored just three.
+
+And the Chiefs went to the AFC Championship Game, against those same Patriots, and lost in overtime. The Patriots won the coin toss, and scored a touchdown, and Patrick Mahomes never got to touch the ball. The Chiefs asked the league to change the overtime rules after that, so it wouldn't happen to anybody else. The league said no. A few years later, it would happen again, to somebody else, and then the league would finally listen.
 
 But for both of those young teams, that November night was just the start. Over the next few years, Patrick Mahomes and the Chiefs would go to the Super Bowl again and again. And the Rams would win one of their own, at home in Los Angeles, in their beautiful new stadium.
 
@@ -130,7 +134,13 @@ Then the Denver Broncos signed him. And John Elway, the same John Elway from the
 
 The other team was the Baltimore Ravens. And the Ravens had a great old linebacker named Ray Lewis. Lewis had played in Baltimore for seventeen years, from the very first season the Ravens ever had. He was loud, and fiery, and he played with so much emotion that his teammates followed him anywhere. He'd torn a muscle in his arm that fall and missed most of the season, and he'd come back just in time for the playoffs. And a few days before the playoffs began, he'd announced that this season would be his last. His last ride, he called it. Every game the Ravens played that winter, people knew, could be the last game of Ray Lewis's career.
 
-Before the game, Lewis told his young quarterback, Joe Flacco, You're the general now. Lead us to victory.
+Lewis had been with the Ravens from the very beginning. The team had been born in nineteen ninety-six, when the Cleveland Browns' owner moved his team to Baltimore, and gave it a new name. In their very first draft, the Ravens picked two players in the first round. A giant offensive tackle named Jonathan Ogden, and a fast, undersized linebacker from the University of Miami named Ray Lewis. Five years later, Lewis was the Most Valuable Player of the Super Bowl, the year the Ravens won it all, with one of the greatest defenses ever.
+
+But that had been twelve years before. This Ravens team wasn't supposed to go far. They'd lost four of their last five games of the regular season, and in the middle of it, they'd fired their offensive coordinator. Their quarterback was Joe Flacco, a tall, quiet young man from New Jersey, so calm all the time that people called him Joe Cool. He'd started college at the University of Pittsburgh, sat on the bench, and transferred to the University of Delaware, a small school, where he became a star. In five seasons, he'd taken the Ravens to the playoffs every single year. But a lot of people still weren't sure he was good enough to win a championship.
+
+Their coach was John Harbaugh. Harbaugh's younger brother, Jim, was a head coach too, of the San Francisco Forty-Niners. And that winter, both brothers were still alive in the playoffs.
+
+Before the game, Lewis told Joe Flacco, You're the general now. Lead us to victory.
 
 [art t21d: a small, quick kick returner in an orange jersey with blue trim racing down the sideline with a punt on a frozen afternoon, seen from behind him looking toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in purple diving and missing behind him]
 
@@ -157,6 +167,8 @@ Flacco threw an incomplete pass. Then he scrambled for seven yards. Third down. 
 [art t21g: a quarterback in a purple jersey with black and gold trim stepping up in the pocket and throwing a long, high pass on a frozen night, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in purple far down the sideline with two defenders in orange near him]
 
 The Ravens hurried to the line. And as they set up, Flacco yelled to his receiver, Jacoby Jones, out on the outside. Run.
+
+Jacoby Jones had grown up in New Orleans, and gone to a tiny college in Tennessee called Lane College, where hardly anybody ever made it to the NFL. He'd played for the Houston Texans for a few years, and they'd let him go. The Ravens had signed him that spring, mostly to return kicks. He was tall, and fast, and he loved to dance.
 
 Jones ran. And Denver was playing it safe. They only rushed three players, and dropped everybody else back, deep, to make sure nobody got behind them.
 
@@ -227,11 +239,17 @@ Now we go to Oakland, California, on Sunday, the seventeenth of November, ninete
 
 The New York Jets were playing the Oakland Raiders. Back then, they were both in the other league, the American Football League, the young league that had started up a few years after the great nineteen fifty-eight championship game in Yankee Stadium.
 
+The AFL had been started by a young oilman from Texas named Lamar Hunt, who'd tried to buy an NFL team and been turned away. So he started a whole new league instead, with a handful of other rich men who wanted teams of their own. People called them the Foolish Club, because everybody expected them to lose their money and give up. They didn't. They fought the NFL for players, and for fans, and for television money, for years, until finally the two leagues agreed to join together. By nineteen sixty-eight, that deal had been made, and the champions of the two leagues played each other at the end of each season, in a new game called the Super Bowl. But the NFL had won the first two Super Bowls easily, and a lot of people still thought the AFL was a second-rate league.
+
 [art t22b: a big concrete bowl stadium in Oakland on a sunny, mild November afternoon in 1968, the brown hills of the East Bay beyond, fans in silver and black and a few in green filling the stands, the field bright green below]
 
-These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that nineteen fifty-eight championship game in Yankee Stadium.
+These were two of the best teams in that league, and they did not like each other. The Jets had Joe Namath, the cocky, handsome young quarterback from Pennsylvania, with the long hair and the white shoes, who was already the most famous football player in New York. Namath had grown up in Beaver Falls, a steel town outside Pittsburgh, and played for the legendary coach Bear Bryant at the University of Alabama. When he finished college, the Jets paid him more money than any football player had ever been paid, and it made headlines all over the country. He had bad knees, from college injuries, and he could hardly run. But he had the quickest release anybody had ever seen. And off the field, with his fur coats and his nightclubs, people called him Broadway Joe. And their coach was a short, round, gentle man named Weeb Ewbank. Ten years before, he'd been the coach of the Baltimore Colts, in that nineteen fifty-eight championship game in Yankee Stadium.
 
-The Raiders had a big, strong-armed quarterback named Daryle Lamonica, who loved to throw the ball deep, so much that people called him the Mad Bomber. And they had the old kicker, George Blanda, already in his forties, the same George Blanda who'd later kick in the Sea of Hands.
+The Raiders belonged, more than anybody, to a man named Al Davis. Davis was a tough, slick, fast-talking man from Brooklyn, who'd come to Oakland as a young coach, when the Raiders were one of the worst teams in football, and turned them around. He dressed his team in silver and black, and he wanted them to be feared. He'd even been the commissioner of the whole AFL for a little while, fighting the NFL. His team's motto was simple. Just win, baby. The year before, the Raiders had made it to the Super Bowl, and lost to Vince Lombardi's Green Bay Packers.
+
+And the Jets and the Raiders had a history. The year before, in Oakland, a big Raiders defensive end with a handlebar mustache, named Ben Davidson, had hit Joe Namath so hard that people in New York were still angry about it.
+
+The Raiders had a big, strong-armed quarterback named Daryle Lamonica, who loved to throw the ball deep, so much that people called him the Mad Bomber. And they had the old kicker, George Blanda, already in his forties. Blanda had started his career back in nineteen forty-nine, with George Halas and the Chicago Bears, and he'd been a quarterback for years, in Houston, and won AFL championships there. Now he was the Raiders' kicker and backup quarterback, and he'd keep on playing, somehow, until he was forty-eight years old.
 
 The game started at one o'clock in the afternoon, Oakland time. That was four o'clock in the afternoon in New York. And NBC was showing it all across the country.
 
@@ -745,11 +763,15 @@ And this game isn't famous for a great catch, or a long run, or a comeback. It's
 
 [art t26b: a quarterback in a blue jersey with white and red trim and a white helmet handing the ball off on a cool, clear afternoon, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in green and white crouched and waiting]
 
-The New York Giants were not very good back then. They hadn't been to the playoffs in fifteen years. Their fans were frustrated and tired of losing. And that afternoon, they were playing the Philadelphia Eagles, their big rivals from just down the turnpike.
+The New York Giants were one of the oldest and proudest teams in football. A man named Tim Mara had bought the team back in nineteen twenty-five, for five hundred dollars, and his family still owned it. In the nineteen-fifties and early sixties, the Giants had been one of the great teams, playing in Yankee Stadium, going to championship game after championship game.
 
-The Giants' quarterback was a young man named Joe Pisarcik, who'd played in Canada before coming to New York. And in their backfield, they had an old, familiar face. Larry Csonka, the big, tough fullback from the Miami Dolphins, the same Larry Csonka from the longest game ever played, on Christmas Day, in Kansas City. He was near the end of his career now, and he'd come to New York to finish it.
+But by nineteen seventy-eight, all of that seemed a long way off. The Giants hadn't been to the playoffs in fifteen years. For a while in the seventies, they hadn't even had a real home. They'd left Yankee Stadium while it was being rebuilt, and played a couple of seasons at the Yale Bowl, up in Connecticut, and one more at Shea Stadium, the Mets' ballpark, before they finally moved across the river into their own new stadium in New Jersey. Their fans were frustrated and tired of losing. And that afternoon, they were playing the Philadelphia Eagles, their big rivals from just down the turnpike.
 
-The Eagles were coached by Dick Vermeil, a small, emotional, hard-working man who sometimes cried in front of reporters, and slept on a cot in his office.
+The Giants' quarterback was a young man named Joe Pisarcik, who'd played in Canada before coming to New York. And in their backfield, they had an old, familiar face. Larry Csonka, the big, tough fullback from the Miami Dolphins, the same Larry Csonka from the longest game ever played, on Christmas Day, in Kansas City. He was near the end of his career now. A few years before, he and two of his Dolphins teammates had left Miami to play in a brand new league, the World Football League, for a lot of money. That league fell apart after a year and a half. And Csonka had come back to the NFL, to New York, to finish his career.
+
+The Eagles were coached by Dick Vermeil, a small, emotional, hard-working man who sometimes cried in front of reporters, and slept on a cot in his office. He'd come to Philadelphia from UCLA, where he'd just won the Rose Bowl, and he'd found a team with almost nothing. They'd traded away most of their draft picks. So Vermeil held open tryouts, for anybody who wanted to come, just to find players. One of the men who made the team that way was a bartender and substitute teacher from South Philadelphia named Vince Papale, who'd never even played football in college. Somebody later made a movie about him.
+
+And the Eagles, that year, were finally getting good. Their quarterback was Ron Jaworski, a strong-armed, cheerful young man people called the Polish Rifle. They hadn't been to the playoffs since nineteen sixty. And this game against the Giants was one they needed.
 
 [art t26c: a quarterback in a blue jersey with white and red trim throwing a pass on a cool afternoon, seen from behind him looking down the field toward the far end zone, a receiver in blue catching it in the end zone, defenders in green trailing behind, the stands cheering]
 
@@ -781,7 +803,7 @@ So they hurried to the line, and the center snapped it, before Pisarcik was real
 
 Pisarcik dove for it. He missed.
 
-And an Eagles cornerback named Herman Edwards, who'd been lined up close to the line of scrimmage, because the Eagles were sending everybody, came racing in. And he scooped up the ball on its very first bounce, in full stride. And he ran.
+And an Eagles cornerback named Herman Edwards came racing in. Edwards had never been drafted. Nobody had picked him at all. He'd come out of San Diego State and made the Eagles' team anyway, because he was smart, and tough, and he never stopped working. On that play, he'd been lined up close to the line of scrimmage, because the Eagles were sending everybody. And he scooped up the ball on its very first bounce, in full stride. And he ran.
 
 Twenty-six yards. Nobody even touched him. Into the end zone.
 
@@ -813,7 +835,9 @@ And John McVay had a grandson. His name was Sean McVay. Years later, Sean McVay 
 
 The Giants' owners decided they had to change everything. They asked the commissioner of the league for advice, and he suggested a man named George Young, to run the whole team. And George Young went out and drafted a quarterback named Phil Simms, and a linebacker named Lawrence Taylor. And within a few years, the Giants were winning Super Bowls.
 
-Herman Edwards played several more years, and then became a coach himself, and later a head coach in the NFL, and a television analyst.
+The Eagles, thanks to that win, made the playoffs that year, for the first time in eighteen years. Two years later, Dick Vermeil took them to the Super Bowl.
+
+Herman Edwards played several more years, and then became a coach himself, and later a head coach in the NFL, for the Jets and the Chiefs, and a television analyst. He became famous, as a coach, for a line he shouted at reporters once. You play to win the game.
 
 [art t26k: a quarterback in a modern uniform kneeling on one knee holding the football at the end of a game under bright stadium lights, seen from behind, teammates in a protective formation around him, the opposing players standing still, the clock running down]
 
@@ -1215,6 +1239,10 @@ Number thirty.
 
 Now we go to Philadelphia, on a cold Sunday afternoon in January of two thousand and four. And to the Green Bay Packers, and their quarterback, Brett Favre.
 
+Brett Favre had grown up in a tiny place called Kiln, Mississippi, out in the piney woods near the Gulf Coast. He played quarterback for his father's high school team, though his father hardly ever let him throw. He went to the University of Southern Mississippi, the only college that offered him a scholarship, and they'd only offered it because they thought he might play defensive back. He ended up as their quarterback. Then, just before his senior year, he was in a terrible car accident, and the doctors had to remove a long piece of his intestines. Six weeks later, he was back on the field, leading his team to an upset win over Alabama.
+
+The Atlanta Falcons drafted him. But the Falcons' coach didn't like him, and didn't trust him, and he hardly played. After one year, the Packers traded a first-round draft pick to get him, and people thought the Packers' general manager, Ron Wolf, had lost his mind. Then, early in his first season in Green Bay, the Packers' starting quarterback got hurt, and Brett Favre went in. And he never came out. By the time of this game, he'd started every single game for the Packers for more than eleven years. He'd won three Most Valuable Player awards in a row. He'd won a Super Bowl. He threw the ball as hard as anybody alive, sometimes so hard it hurt his receivers' hands, and he played the game like a kid in a backyard, laughing and taking chances.
+
 To understand this game, you have to know what had happened to Brett Favre a few weeks earlier.
 
 [art t30b: a quiet country road in south Mississippi at dusk in December, tall pine trees on both sides, a small white church in the distance with its lights on, the sky purple and orange, nobody on the road]
@@ -1229,7 +1257,7 @@ And the next night, with the whole country watching, he played one of the best g
 
 After that, people started saying the Packers were a team of destiny. And it kept looking that way.
 
-On the very last day of the season, the Packers needed the Minnesota Vikings to lose, all the way across the country, in Arizona. And the Vikings were winning, right until the very last play, when the Arizona Cardinals threw a touchdown pass in the corner of the end zone, and won. That put the Packers in the playoffs.
+On the very last day of the season, the Packers needed the Minnesota Vikings to lose, all the way across the country, in Arizona. And the Vikings were winning, right until the very last play, when the Arizona Cardinals, on fourth down, with twenty-five yards to go, threw a touchdown pass in the corner of the end zone, and won. Fourth and twenty-five. Two weeks later, the Packers would be on the other end of a play just like it. That put the Packers in the playoffs.
 
 The next week, in the first round, they beat the Seattle Seahawks in overtime. Seattle won the coin toss, and their quarterback told the referee, right into the microphone, so the whole stadium could hear it, We want the ball, and we're going to score. And a few plays later, the Packers' cornerback, Al Harris, intercepted his pass and ran it back for a touchdown.
 
@@ -1237,9 +1265,9 @@ So by the time the Packers came to Philadelphia, a lot of people believed that s
 
 [art t30d: a quarterback in a dark green jersey with silver and white trim scrambling out of the pocket on a cold winter afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white with green and gold trim chasing him]
 
-The Philadelphia Eagles were good too. They had a quarterback named Donovan McNabb, a big, strong, smiling man from Chicago, who could throw on the run and run over people too. And they had a coach named Andy Reid. Yes, the same Andy Reid who, many years later, would be standing on the Chiefs' sideline for Thirteen Seconds.
+The Philadelphia Eagles were good too. They had a quarterback named Donovan McNabb, a big, strong, smiling man from Chicago, who could throw on the run and run over people too. On the day the Eagles drafted him, out of Syracuse University, a group of Eagles fans who'd traveled to the draft in New York booed him, right there in the hall, because they'd wanted the team to pick a running back instead. McNabb never forgot that. And he'd spent the years since then proving them wrong. And they had a coach named Andy Reid. Yes, the same Andy Reid who, many years later, would be standing on the Chiefs' sideline for Thirteen Seconds.
 
-But the Eagles had a sad history in these games. The two years before, they'd made it to the NFC Championship, and lost both times. Philadelphia fans are tough, and loud, and they wanted a winner very badly.
+But the Eagles had a sad history in these games. The two years before, they'd made it to the NFC Championship, and lost both times. The second loss had been the very last game ever played at their old stadium, Veterans Stadium, a big, hard, concrete bowl with a playing surface so worn that players called it the worst in football. Now they had a beautiful new stadium, Lincoln Financial Field, and this was its first playoff season. Philadelphia fans are tough, and loud, and they wanted a winner very badly.
 
 The game started fast. Brett Favre threw two touchdown passes in the first quarter, both to a receiver named Robert Ferguson. Fourteen to nothing, Packers. McNabb threw one back. Fourteen to seven.
 
@@ -1453,21 +1481,23 @@ Number thirty-two.
 
 Now we go to Jacksonville, Florida, on a cool Saturday night in January of two thousand and twenty-three. The stadium sits right beside the St. Johns River, near downtown, with the big bridges lit up over the water.
 
-The Jacksonville Jaguars had been one of the worst teams in football. The year before, they'd won just three games. It had been a messy, unhappy season, and their coach hadn't even lasted the whole year. But that had brought them one good thing. Because they'd been so bad, they had the very first pick in the draft. And they used it on a young quarterback named Trevor Lawrence.
+The Jaguars were still a fairly young team, as football teams go. They'd started playing in nineteen ninety-five, as a brand new expansion team, and for a few years, they were surprisingly good. Twice in their first five seasons, they made it all the way to the AFC Championship Game. But they never got any further. And in the years after that, they were mostly bad. Sometimes very bad.
+
+By the start of the two thousand twenty-two season, the Jacksonville Jaguars had been one of the worst teams in football for a long time. The year before, they'd won just three games. It had been a messy, unhappy season. They'd hired a famous college coach, Urban Meyer, who'd won national championships at Florida and Ohio State, and it went so badly that he was fired before the season was even over. He lasted only thirteen games, and won just two of them. But that had brought them one good thing. Because they'd been so bad, they had the very first pick in the draft. And they used it on a young quarterback named Trevor Lawrence.
 
 [art t32b: a tall young quarterback in a teal jersey with gold trim and long hair flowing out from under the back of his helmet, dropping back to pass under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white with powder blue and gold trim rushing in]
 
-Lawrence was tall, with long, flowing hair that hung down out of the back of his helmet. In college, at Clemson, he'd won a national championship as a freshman. People had been calling him the next great quarterback since he was in high school.
+Lawrence was tall, with long, flowing hair that hung down out of the back of his helmet. He'd grown up in a small town in north Georgia, Cartersville, and in high school, he hardly ever lost. In college, at Clemson, he'd won a national championship as a freshman, crushing Alabama in the final. In three years at Clemson, his team lost only two games. People had been calling him the next great quarterback since he was in high school. But his rookie year in Jacksonville, in all that mess, had been rough, and some people were starting to wonder.
 
-And in his second season, with a new coach, a calm, friendly man named Doug Pederson, things started to turn around. Pederson had won a Super Bowl himself a few years before, as the coach of the Philadelphia Eagles, the year the Eagles beat the Vikings right after the Minneapolis Miracle. The Jaguars started that season slowly, losing a lot of close games. But then they won, and won, and won again, and they snuck into the playoffs and won their division.
+And in his second season, with a new coach, a calm, friendly man named Doug Pederson, things started to turn around. Pederson had been a backup quarterback himself, for years, in Green Bay, standing on the sideline behind Brett Favre. As a coach, he'd won a Super Bowl a few years before, with the Philadelphia Eagles, the year the Eagles beat the Vikings right after the Minneapolis Miracle. He did it with a backup quarterback, Nick Foles, after his starter got hurt. Then, a few years later, the Eagles let him go. He sat out a whole season before the Jaguars called. The Jaguars started that season slowly, losing a lot of close games. But then they won, and won, and won again, and they snuck into the playoffs and won their division.
 
-This was Trevor Lawrence's very first playoff game. And their opponent was the Los Angeles Chargers, with a big young quarterback named Justin Herbert, and a fierce pass rusher named Joey Bosa.
+This was Trevor Lawrence's very first playoff game. And their opponent was the Los Angeles Chargers, the team that had moved up the coast from San Diego a few years before, with a big young quarterback from Oregon named Justin Herbert, and a fierce pass rusher named Joey Bosa.
 
 [art t32c: a defensive back in a white jersey with powder blue and gold trim leaping to intercept a pass under bright night lights, seen from behind the play looking down the field toward the far end zone, a receiver in teal reaching beside him, the white yard lines running across the picture]
 
 And Trevor Lawrence's first playoff game started about as badly as a game can start.
 
-On one of the first drives, he threw an interception. Then another one. Then another one. Three interceptions in the first quarter alone. Three of them were caught by the same Chargers cornerback, a young man named Asante Samuel Junior. And if that name sounds familiar, it should. His father, Asante Samuel, was the Patriots cornerback who ran that interception back for a touchdown against Peyton Manning, in the game the Colts came back to win.
+On one of the first drives, he threw an interception. Then another one. Then another one. Three of the interceptions were caught by the same Chargers cornerback, a young man named Asante Samuel Junior. His father, Asante Samuel, had been a cornerback too, for the Patriots, and he'd once run an interception back for a touchdown against Peyton Manning, in a famous AFC Championship Game the Colts came back to win.
 
 [art t32d: a kick returner in a teal jersey turning away as a bouncing punt glances off the side of his helmet under bright night lights, seen from behind the return team, players in white with powder blue trim racing toward the loose ball, the stands full and groaning]
 
@@ -1556,7 +1586,11 @@ The Green Bay Packers and the Baltimore Colts had finished the season tied for f
 
 [art t33b: a team of football players in green jerseys with gold trim and gold helmets practicing on a snowy field in Green Bay in December 1965, seen from behind a line of players, a stocky coach in a long overcoat and a hat watching with his arms crossed, bare trees and small houses beyond the field]
 
-The Packers' coach was Vince Lombardi. You might remember him from that first great game, in nineteen fifty-eight, when he was an assistant coach for the New York Giants. Now he'd been in Green Bay for seven years, and he'd already won two championships there. He was strict, and loud, and demanding, and his players would have run through a wall for him.
+The Packers' coach was Vince Lombardi. Seven years before this game, Lombardi had been an assistant coach for the New York Giants, in the nineteen fifty-eight championship game at Yankee Stadium, waiting for somebody to give him a head coaching job. Green Bay finally did. The Packers had won one game the year before he got there. One. At his very first meeting with his new players, he told them that he had never been part of a losing team, and he didn't intend to start now.
+
+He was strict, and loud, and demanding. He made his players run until they were sick. He set the team's clocks fifteen minutes fast, and if you weren't early, you were late. People in Green Bay called it Lombardi Time. And his players would have run through a wall for him. In his first season, the Packers had a winning record. In his second, they made it to the championship game. And in his third and fourth seasons, they won it, both times.
+
+But the two years before this one, the Packers hadn't won it all. And Lombardi hated that more than anything.
 
 And the Colts had Johnny Unitas. The same Johnny Unitas who'd thrown to Raymond Berry in the dusk at Yankee Stadium. And their coach was a young man named Don Shula, only thirty-five years old. The same Don Shula who'd later coach the Miami Dolphins, and stand on the sideline for the longest game ever played, and for the Epic in Miami.
 
@@ -1582,7 +1616,9 @@ And on the very first play, something happened that nobody expected.
 
 [art t33e: a quarterback in a green jersey with gold trim dropping back to pass on a frozen field on a gray winter afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue trim rushing in, the old bleachers full of bundled fans]
 
-The Packers' quarterback, Bart Starr, threw a short pass to his tight end, Bill Anderson, along the sideline. Anderson caught it. And a Colts defender hit him, and the ball popped loose. A Colts linebacker, Don Shinnick, scooped it up, and ran with it, twenty-five yards, down the sideline, toward the end zone.
+The Packers' quarterback was Bart Starr, a quiet, polite young man from Alabama, who'd been picked in the seventeenth round of the draft, so late that hardly anybody expected him to make the team. For his first few years, he mostly sat. But Lombardi saw something in him, a steadiness, a mind that never panicked, and made him the starter. Starr never forgot it.
+
+On that first play, Bart Starr threw a short pass to his tight end, Bill Anderson, along the sideline. Anderson caught it. And a Colts defender hit him, and the ball popped loose. A Colts linebacker, Don Shinnick, scooped it up, and ran with it, twenty-five yards, down the sideline, toward the end zone.
 
 And Bart Starr, the quarterback, ran over to try to stop him. And as he did, one of the Colts blocked him, hard.
 
@@ -1600,7 +1636,7 @@ The Colts kicked a short field goal of their own. At halftime, it was Baltimore 
 
 [art t33g: a running back in a green jersey with gold trim diving over a pile of players at the goal line on a frozen gray afternoon, seen from behind the play looking toward the goal posts, the goal posts standing right on the goal line, short uprights above the crossbar, defenders in white with blue trim reaching up, the old bleachers packed behind the end zone]
 
-In the third quarter, Bratkowski threw a long pass to his receiver, Carroll Dale, and got the Packers down to the one-yard line again. And this time, the Golden Boy, Paul Hornung, went over the top for a touchdown, behind a block from Jerry Kramer. Ten to seven.
+In the third quarter, Bratkowski threw a long pass to his receiver, Carroll Dale, and got the Packers down to the one-yard line again. And this time, Paul Hornung, the handsome blond halfback from Notre Dame they called the Golden Boy, who'd won the Heisman Trophy there and was nearing the end of his career, went over the top for a touchdown, behind a block from Jerry Kramer. Ten to seven.
 
 And then the Packers spent the whole fourth quarter trying to tie it. They threw an interception. They got the ball back. And with less than two minutes left, they were close enough for a field goal.
 

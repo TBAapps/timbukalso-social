@@ -4,6 +4,10 @@
 
 Now we go to Philadelphia, on a cold Sunday afternoon in January of two thousand and four. And to the Green Bay Packers, and their quarterback, Brett Favre.
 
+Brett Favre had grown up in a tiny place called Kiln, Mississippi, out in the piney woods near the Gulf Coast. He played quarterback for his father's high school team, though his father hardly ever let him throw. He went to the University of Southern Mississippi, the only college that offered him a scholarship, and they'd only offered it because they thought he might play defensive back. He ended up as their quarterback. Then, just before his senior year, he was in a terrible car accident, and the doctors had to remove a long piece of his intestines. Six weeks later, he was back on the field, leading his team to an upset win over Alabama.
+
+The Atlanta Falcons drafted him. But the Falcons' coach didn't like him, and didn't trust him, and he hardly played. After one year, the Packers traded a first-round draft pick to get him, and people thought the Packers' general manager, Ron Wolf, had lost his mind. Then, early in his first season in Green Bay, the Packers' starting quarterback got hurt, and Brett Favre went in. And he never came out. By the time of this game, he'd started every single game for the Packers for more than eleven years. He'd won three Most Valuable Player awards in a row. He'd won a Super Bowl. He threw the ball as hard as anybody alive, sometimes so hard it hurt his receivers' hands, and he played the game like a kid in a backyard, laughing and taking chances.
+
 To understand this game, you have to know what had happened to Brett Favre a few weeks earlier.
 
 [art t30b: a quiet country road in south Mississippi at dusk in December, tall pine trees on both sides, a small white church in the distance with its lights on, the sky purple and orange, nobody on the road]
@@ -18,7 +22,7 @@ And the next night, with the whole country watching, he played one of the best g
 
 After that, people started saying the Packers were a team of destiny. And it kept looking that way.
 
-On the very last day of the season, the Packers needed the Minnesota Vikings to lose, all the way across the country, in Arizona. And the Vikings were winning, right until the very last play, when the Arizona Cardinals threw a touchdown pass in the corner of the end zone, and won. That put the Packers in the playoffs.
+On the very last day of the season, the Packers needed the Minnesota Vikings to lose, all the way across the country, in Arizona. And the Vikings were winning, right until the very last play, when the Arizona Cardinals, on fourth down, with twenty-five yards to go, threw a touchdown pass in the corner of the end zone, and won. Fourth and twenty-five. Two weeks later, the Packers would be on the other end of a play just like it. That put the Packers in the playoffs.
 
 The next week, in the first round, they beat the Seattle Seahawks in overtime. Seattle won the coin toss, and their quarterback told the referee, right into the microphone, so the whole stadium could hear it, We want the ball, and we're going to score. And a few plays later, the Packers' cornerback, Al Harris, intercepted his pass and ran it back for a touchdown.
 
@@ -26,9 +30,9 @@ So by the time the Packers came to Philadelphia, a lot of people believed that s
 
 [art t30d: a quarterback in a dark green jersey with silver and white trim scrambling out of the pocket on a cold winter afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white with green and gold trim chasing him]
 
-The Philadelphia Eagles were good too. They had a quarterback named Donovan McNabb, a big, strong, smiling man from Chicago, who could throw on the run and run over people too. And they had a coach named Andy Reid. Yes, the same Andy Reid who, many years later, would be standing on the Chiefs' sideline for Thirteen Seconds.
+The Philadelphia Eagles were good too. They had a quarterback named Donovan McNabb, a big, strong, smiling man from Chicago, who could throw on the run and run over people too. On the day the Eagles drafted him, out of Syracuse University, a group of Eagles fans who'd traveled to the draft in New York booed him, right there in the hall, because they'd wanted the team to pick a running back instead. McNabb never forgot that. And he'd spent the years since then proving them wrong. And they had a coach named Andy Reid. Yes, the same Andy Reid who, many years later, would be standing on the Chiefs' sideline for Thirteen Seconds.
 
-But the Eagles had a sad history in these games. The two years before, they'd made it to the NFC Championship, and lost both times. Philadelphia fans are tough, and loud, and they wanted a winner very badly.
+But the Eagles had a sad history in these games. The two years before, they'd made it to the NFC Championship, and lost both times. The second loss had been the very last game ever played at their old stadium, Veterans Stadium, a big, hard, concrete bowl with a playing surface so worn that players called it the worst in football. Now they had a beautiful new stadium, Lincoln Financial Field, and this was its first playoff season. Philadelphia fans are tough, and loud, and they wanted a winner very badly.
 
 The game started fast. Brett Favre threw two touchdown passes in the first quarter, both to a receiver named Robert Ferguson. Fourteen to nothing, Packers. McNabb threw one back. Fourteen to seven.
 

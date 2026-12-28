@@ -18,7 +18,13 @@ Then the Denver Broncos signed him. And John Elway, the same John Elway from the
 
 The other team was the Baltimore Ravens. And the Ravens had a great old linebacker named Ray Lewis. Lewis had played in Baltimore for seventeen years, from the very first season the Ravens ever had. He was loud, and fiery, and he played with so much emotion that his teammates followed him anywhere. He'd torn a muscle in his arm that fall and missed most of the season, and he'd come back just in time for the playoffs. And a few days before the playoffs began, he'd announced that this season would be his last. His last ride, he called it. Every game the Ravens played that winter, people knew, could be the last game of Ray Lewis's career.
 
-Before the game, Lewis told his young quarterback, Joe Flacco, You're the general now. Lead us to victory.
+Lewis had been with the Ravens from the very beginning. The team had been born in nineteen ninety-six, when the Cleveland Browns' owner moved his team to Baltimore, and gave it a new name. In their very first draft, the Ravens picked two players in the first round. A giant offensive tackle named Jonathan Ogden, and a fast, undersized linebacker from the University of Miami named Ray Lewis. Five years later, Lewis was the Most Valuable Player of the Super Bowl, the year the Ravens won it all, with one of the greatest defenses ever.
+
+But that had been twelve years before. This Ravens team wasn't supposed to go far. They'd lost four of their last five games of the regular season, and in the middle of it, they'd fired their offensive coordinator. Their quarterback was Joe Flacco, a tall, quiet young man from New Jersey, so calm all the time that people called him Joe Cool. He'd started college at the University of Pittsburgh, sat on the bench, and transferred to the University of Delaware, a small school, where he became a star. In five seasons, he'd taken the Ravens to the playoffs every single year. But a lot of people still weren't sure he was good enough to win a championship.
+
+Their coach was John Harbaugh. Harbaugh's younger brother, Jim, was a head coach too, of the San Francisco Forty-Niners. And that winter, both brothers were still alive in the playoffs.
+
+Before the game, Lewis told Joe Flacco, You're the general now. Lead us to victory.
 
 [art t21d: a small, quick kick returner in an orange jersey with blue trim racing down the sideline with a punt on a frozen afternoon, seen from behind him looking toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in purple diving and missing behind him]
 
@@ -45,6 +51,8 @@ Flacco threw an incomplete pass. Then he scrambled for seven yards. Third down. 
 [art t21g: a quarterback in a purple jersey with black and gold trim stepping up in the pocket and throwing a long, high pass on a frozen night, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in purple far down the sideline with two defenders in orange near him]
 
 The Ravens hurried to the line. And as they set up, Flacco yelled to his receiver, Jacoby Jones, out on the outside. Run.
+
+Jacoby Jones had grown up in New Orleans, and gone to a tiny college in Tennessee called Lane College, where hardly anybody ever made it to the NFL. He'd played for the Houston Texans for a few years, and they'd let him go. The Ravens had signed him that spring, mostly to return kicks. He was tall, and fast, and he loved to dance.
 
 Jones ran. And Denver was playing it safe. They only rushed three players, and dropped everybody else back, deep, to make sure nobody got behind them.
 
