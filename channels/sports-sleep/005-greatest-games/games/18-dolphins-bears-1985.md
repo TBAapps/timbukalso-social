@@ -8,7 +8,13 @@ The Chicago Bears had come to town. And the Chicago Bears had not lost a single 
 
 [art t18b: a big, happy football team in navy blue jerseys with orange trim running onto a field under bright night lights, seen from behind them as they come out of a tunnel, a huge round defensive lineman and a running back with a towel at the front, the crowd in aqua and orange on its feet booing and cheering]
 
-That nineteen eighty-five Bears team was something the country had never quite seen. They had Walter Payton, Sweetness, the great running back. They had a wild, sunglasses-wearing quarterback named Jim McMahon. They had a huge, round, cheerful defensive lineman called the Refrigerator, who sometimes played running back near the goal line and scored touchdowns. And they had a defense that frightened everybody. The Forty-Six defense, invented by their defensive coach, Buddy Ryan.
+The Bears were one of the oldest teams in football. A man named George Halas had started them, back in nineteen twenty, and he'd coached them, on and off, for forty years, and owned them until the day he died. People called him Papa Bear. But the Bears hadn't won a championship since nineteen sixty-three.
+
+A few years before this game, when he was eighty-six years old, Halas made one of the last big decisions of his life. He hired a new head coach, a man who'd played tight end for him in the nineteen-sixties. Mike Ditka. Ditka was tough, and loud, and stubborn, and he had a temper. He'd grown up in a steel town in western Pennsylvania, and he coached the way he'd played, like he wanted to knock somebody down.
+
+That nineteen eighty-five Bears team was something the country had never quite seen. They had Walter Payton, Sweetness, the great running back, from a little college in Mississippi, Jackson State, who ran with his knees high and never, ever ran out of bounds if he could help it. He'd been a Bear for eleven years, and he'd never been to a Super Bowl. They had a wild, sunglasses-wearing quarterback named Jim McMahon, who wore headbands with messages written on them, and did pretty much whatever he wanted. They had a huge, round, cheerful rookie defensive lineman named William Perry. People called him the Refrigerator. Ditka sometimes put him in as a fullback near the goal line, and he'd run over people and score touchdowns, and the whole country loved it.
+
+And they had a defense that frightened everybody. The Forty-Six defense, invented by their defensive coach, Buddy Ryan. It was named after the jersey number of one of his old safeties. It crowded everybody up near the line, and blitzed from everywhere, and just overwhelmed the other team. Buddy Ryan's players loved him so much that a few years before, when it looked like he might be let go, they'd written a letter to George Halas, begging him to keep Ryan. Halas did.
 
 They'd won their first twelve games. In their last three games, they'd given up a total of three points.
 
@@ -16,7 +22,7 @@ People were starting to say that this might be the greatest team in football his
 
 [art t18c: a group of older men in casual sport shirts and slacks standing together along a sideline under bright night lights, seen from behind, a few with gray hair and big shoulders, watching the field with their arms crossed, players in aqua and orange in front of them]
 
-And there was one group of men who did not want that to happen. The nineteen seventy-two Miami Dolphins. The only team that had ever gone a whole season without losing, and won the Super Bowl. That record was theirs, and they were proud of it.
+And there was one group of men who did not want that to happen. The nineteen seventy-two Miami Dolphins. The only team that had ever gone a whole season without losing, and won the Super Bowl. Seventeen wins, and no losses. They'd done it thirteen years before, with a defense people called the No-Name Defense, because nobody had heard of any of them, and a running game that just pounded people. That record was theirs, and they were proud of it. Every year, as the last unbeaten team in the league finally lost, some of the old Dolphins were said to celebrate.
 
 So that night, a bunch of them came to the Orange Bowl and stood right on the Dolphins' sideline. The big fullback, Larry Csonka, the same Larry Csonka from the longest game ever played. His old running mate, Jim Kiick. The quarterback, Bob Griese. They stood there, in their sport shirts, with their arms folded, looking at the young Dolphins as if to say, You'd better win this one.
 
@@ -24,7 +30,7 @@ And on the Dolphins' sideline, coaching, was the same man who'd coached that per
 
 [art t18d: a young quarterback in an aqua jersey with orange and white trim and a white helmet throwing a pass with a lightning-quick release under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in aqua breaking open over the middle]
 
-The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, who threw the ball faster than anybody. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
+The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, from Pittsburgh, who threw the ball faster than anybody. Two years before, in the draft, five other quarterbacks had been picked before him, John Elway among them. Marino went twenty-seventh. Teams had worried about rumors about him that turned out to be nothing. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
 
 And Don Shula had a plan. The Bears' famous defense was built to crash in on the quarterback from everywhere. So Shula decided that Marino would get rid of the ball, fast, before they got there. Quick throws. Short drops. And he lined up his little veteran receiver, Nat Moore, in places that forced one of the Bears' linebackers to try to cover him. A linebacker trying to keep up with a receiver.
 

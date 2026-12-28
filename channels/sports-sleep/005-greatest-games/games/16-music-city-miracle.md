@@ -4,15 +4,19 @@
 
 Now we go to Nashville, Tennessee, on a cold, sunny Saturday morning, the eighth of January, in the year two thousand.
 
-The team that played in Nashville was brand new to the city. Just a few years before, they'd been the Houston Oilers. The same Houston Oilers who'd blown that thirty-two-point lead in Buffalo, in the Comeback. They'd packed up and moved to Tennessee. For a couple of seasons, they played in borrowed stadiums, in Memphis, and at a college field in Nashville, in front of crowds that weren't always very big. Then, in nineteen ninety-nine, they got a new name, the Tennessee Titans, and a brand new stadium on the bank of the Cumberland River, right across from downtown.
+The team that played in Nashville was brand new to the city. Just a few years before, they'd been the Houston Oilers. The same Houston Oilers who'd blown that thirty-two-point lead in Buffalo, in the Comeback. Their owner, Bud Adams, had spent years asking the city of Houston to build him a new stadium, to replace the old Astrodome. Houston said no. So Adams packed the team up and moved it to Tennessee. For a couple of seasons, they played in borrowed stadiums, in Memphis, and at a college field in Nashville, in front of crowds that weren't always very big. Then, in nineteen ninety-nine, they got a new name, the Tennessee Titans, and a brand new stadium on the bank of the Cumberland River, right across from downtown.
 
-And in their very first season in that new stadium, the Titans were good. Thirteen wins. Their quarterback was Steve McNair, a big, tough, quiet man from Mississippi who played through injuries that would have kept most people in bed. And they had a ferocious young pass rusher named Jevon Kearse, who was so long and fast that they called him The Freak.
+And in their very first season in that new stadium, the Titans were good. Thirteen wins. Their quarterback was Steve McNair, a big, tough, quiet man from Mississippi who played through injuries that would have kept most people in bed. He'd grown up in a tiny town in Mississippi, and gone to a small, historically Black college there, Alcorn State, where he threw for so many yards that people called him Air McNair. The Oilers had picked him third in the whole draft.
+
+Their coach was Jeff Fisher, a big man with a bushy mustache, who'd played defensive back for the Chicago Bears in the nineteen-eighties, and learned his coaching from Buddy Ryan, the man who'd built that famous Bears defense. And they had a ferocious young pass rusher named Jevon Kearse, who was so long and fast that they called him The Freak.
 
 [art t16b: a quarterback in a navy blue jersey with light blue trim running with the ball on a sunny cold day, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue and red trim chasing]
 
 This was their first playoff game ever in Nashville. And their opponent was the Buffalo Bills. Yes, those Bills again.
 
-The Bills had a quarterback controversy that week. All season long, their starter had been Doug Flutie, a little scrambler, only about five foot ten, who'd won ten games. He was a fan favorite. But for the playoff game, their coach decided to start the other quarterback, Rob Johnson, a big, strong-armed passer. People argued about it all week, and they'd argue about it for years. The Titans' coach, Jeff Fisher, said he was a little surprised.
+The Bills had a quarterback controversy that week. All season long, their starter had been Doug Flutie, a little scrambler, only about five foot ten, who'd won ten games. He was a fan favorite, and he'd had one of the strangest careers in football.
+
+Back in college, at Boston College, Flutie had thrown one of the most famous passes ever, a Hail Mary on the last play to beat Miami, and he'd won the Heisman Trophy. But the NFL thought he was too small. So he went north, to the Canadian Football League, and played there for eight years, and became one of the greatest players that league ever had. And then, when he was in his mid-thirties, the Bills brought him back to the NFL. People in Buffalo loved him so much that somebody made a breakfast cereal with his face on the box, called Flutie Flakes. But for the playoff game, their coach, Wade Phillips, decided to start the other quarterback, Rob Johnson, a big, strong-armed passer the Bills had traded for, and paid a lot of money. People argued about it all week, and they'd argue about it for years. The Titans' coach, Jeff Fisher, said he was a little surprised.
 
 [art t16c: a big outdoor stadium in Nashville on a bright winter morning seen from high in the stands, the field shining green below, players in navy and players in white lined up, the river and the city skyline beyond the open end of the stadium]
 
@@ -50,7 +54,7 @@ The Titans had practiced it once a week, in a slow walk-through, every Saturday,
 
 [art t16g: a young wide receiver in a navy blue jersey with light blue trim standing on a sideline listening closely to a coach who is pointing out at the field, seen from behind and to the side, the stadium full and anxious beyond]
 
-But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play.
+But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
 
 Jeff Fisher went over to him during the television timeout, and asked him if he remembered Home Run Throwback from practice. And Kevin Dyson said, honestly, that he'd never paid attention to it.
 

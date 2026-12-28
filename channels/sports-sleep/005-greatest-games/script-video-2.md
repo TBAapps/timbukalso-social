@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Two, numbers 8 to 19
 
-About 24,609 spoken words, roughly 3 hours 2 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 28,248 spoken words, roughly 3 hours 29 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -455,6 +455,10 @@ Now here's a game in the snow. On the nineteenth of January, two thousand and tw
 
 The Patriots played in a plain, old, worn-out stadium in those days. It had long aluminum benches instead of seats, and it had been built cheaply, back in nineteen seventy-one, and it looked it. A new stadium was going up right next door. And everybody knew that this would be the very last game ever played in the old one, win or lose.
 
+For most of their history, the Patriots hadn't been much of a team. They'd started out back in nineteen sixty, as the Boston Patriots, in the brand new American Football League, and for years they didn't even have a home of their own. They played at Boston University, and at Fenway Park, the baseball stadium, and at Harvard, and at Boston College, wherever they could find a field. Then they moved out to Foxborough, to that cheap little stadium in the woods, and they went right on losing. They went to the Super Bowl twice, and lost both times.
+
+In nineteen ninety-four, a businessman named Robert Kraft bought the team. Kraft had grown up in the Boston area, and he'd been a Patriots fan all his life. He'd had season tickets in Foxborough since the stadium opened, sitting up in the cheap seats with his family. And when the team came up for sale, he bought it, so it wouldn't be moved away. A few years later, he very nearly moved it himself, to Hartford, Connecticut, where they'd promised him a beautiful new stadium. But in the end, he backed out, and decided to build one right there in Foxborough instead. That was the new stadium going up next door.
+
 [art t10b: a plain old concrete stadium on a snowy night seen from a little distance across a parking lot, its lights glowing through the falling snow, and just beyond it the steel skeleton of a much bigger new stadium under construction, with tall cranes standing dark against the sky]
 
 It was cold that night, about twenty-five degrees. And sometime before the game, it started to snow. And it kept on snowing. Big, heavy, wet flakes, swirling around in the lights, the biggest snowflakes the Patriots' kicker said he'd ever seen in his life. As the night went on, it seemed to be snowing sideways. It piled up on the field, and in the stands, and on the players' shoulders, until the whole place looked like the inside of a snow globe.
@@ -465,19 +469,27 @@ The Patriots' quarterback that year was a young man named Tom Brady.
 
 Today, nearly everybody knows that name. But back then, almost nobody did. He'd grown up in California, near San Francisco, and he'd gone to college at the University of Michigan. He was never quite the star there. He spent most of his time fighting just to keep his job. And when the draft came, team after team passed him by. A hundred and ninety-eight players were picked before him. The Patriots finally took him, in the sixth round, with the hundred and ninety-ninth pick.
 
-He was skinny, and slow, and he didn't look much like a football player. But he worked harder than anybody. He stayed late, and studied film, and threw, and threw. He told people that he was going to be the best decision the Patriots ever made.
+When he first got to Michigan, he was so far down the list of quarterbacks, seventh on the depth chart, that he thought about transferring, and going home to California. He went and talked to a counselor at the school, a man named Greg Harden, who told him to stop worrying about the coaches and the other quarterbacks, and to worry only about himself, and what he could control. Brady stayed. By his last two years, he was the starter, though even then, the coaches kept giving playing time to a younger, more famous quarterback named Drew Henson. In his very last college game, the Orange Bowl, against Alabama, Michigan fell behind by fourteen points, twice. And Tom Brady brought them back both times, and won it in overtime.
+
+At the NFL scouting combine, where the teams test all the players, somebody took a picture of Brady with his shirt off, standing there in a pair of shorts. He was pale and thin, with no muscles to speak of. He ran the forty-yard dash in more than five seconds, which is slow for a quarterback, and very slow for a football player. That picture got passed around for years afterward, as a kind of joke. Nobody would ever have guessed.
+
+He was skinny, and slow, and he didn't look much like a football player. But he worked harder than anybody. He stayed late, and studied film, and threw, and threw. One day, early on, when he ran into Robert Kraft, the owner, in the hallway, he introduced himself. And he said, I'm the best decision this organization has ever made.
 
 [art t10d: a skinny young quarterback in a plain gray practice shirt throwing passes alone on a practice field on a gray autumn morning, seen from behind, a mesh bag of footballs at his feet, empty bleachers and bare trees beyond]
 
-That fall, the Patriots' star quarterback was Drew Bledsoe, a big, strong passer who'd just signed one of the richest contracts in football. And in the second game of the season, against the Jets, Bledsoe ran out toward the sideline and got hit, very hard, by a linebacker. He was hurt much worse than anybody realized at first. He was bleeding inside his chest. He'd miss weeks.
+That fall, the Patriots' star quarterback was Drew Bledsoe, a big, strong passer who'd just signed one of the richest contracts in football. It was a strange, sad season, that fall of two thousand and one. The second week of games was called off entirely, after the terrible attacks of September the eleventh, and when football came back, the whole country was still in shock. The Patriots lost their first game. And in their second game, at home against the Jets, Bledsoe scrambled out toward the sideline and got hit, very hard, by the Jets' big linebacker, Mo Lewis. He was hurt much worse than anybody realized at first. He was bleeding inside his chest. He'd miss weeks.
 
 So Tom Brady went in. And to everybody's surprise, the Patriots started winning. And they kept winning. By the end of the year, they'd won eleven games, and their division. This snowy night was Tom Brady's first playoff game.
 
 The Patriots' coach was Bill Belichick. He was a quiet, serious man, who didn't smile much in public, and who studied football the way a scientist studies bugs under a microscope. He was in only his second year in New England. The year before, the Patriots had won just five games.
 
+Belichick had already had one chance to be a head coach, years before, in Cleveland, with the Browns, and it hadn't gone well. They fired him. Then he went to work for the New York Jets, as an assistant. And when the Jets finally offered him the head coaching job, he took it, for about a day. At the press conference where he was supposed to be introduced, he handed over a note, scribbled on a sheet of paper, that said he was resigning as the head coach of the New York Jets. Instead, he wanted to go to New England. The Patriots had to give the Jets their first-round draft pick to get him. A lot of people in New York, and a few in Boston, thought he'd lost his mind.
+
 [art t10e: a quarterback in a white jersey with silver and black trim dropping back to pass in heavy snow at night, seen from behind him looking down the field toward the far end zone and its goal posts, the snowy white field with faint yard lines running across the picture, defenders in navy blue jerseys rushing in through the falling flakes]
 
-The Raiders were tough and experienced, with a lot of veterans who'd been around a long time. Their quarterback, Rich Gannon, was one of the best in the league. Their great old receivers, Tim Brown and Jerry Rice, were near the ends of their careers, and still very good. And their young coach, Jon Gruden, was a fiery, intense man with a squinting scowl, who was famous for getting up around three o'clock every morning to study film.
+The Raiders were tough and experienced, with a lot of veterans who'd been around a long time. Their quarterback, Rich Gannon, was one of the best in the league.
+
+It had taken him a long time to get there. When Gannon came out of college, the first team that drafted him wanted to make him a defensive back, and he refused, so they traded him away. He bounced around the league for years, as a backup, in Minnesota, and Washington, and Kansas City, and at one point he was out of football altogether, with a hurt shoulder. He didn't become a starter in Oakland until he was in his mid-thirties. And there, finally, he became a star. The year before this game, the Raiders had made it all the way to the AFC Championship Game, and lost it. They were sure this was their year. Their great old receivers, Tim Brown and Jerry Rice, were near the ends of their careers, and still very good. And their young coach, Jon Gruden, was a fiery, intense man with a squinting scowl, who was famous for getting up around three o'clock every morning to study film.
 
 And the Raiders had a cornerback named Charles Woodson. Woodson had gone to the University of Michigan, too. He'd won the Heisman Trophy there, as the best player in college football. And on that Michigan team, Tom Brady had been one of his teammates. Now, a few years later, here they were, on opposite sides, in the snow.
 
@@ -594,9 +606,17 @@ Number eleven.
 
 Now we go to Indianapolis, on the twenty-first of January, two thousand and seven. Indoors, under a big white dome that was held up by air pressure, like a giant balloon.
 
+It was called the RCA Dome. The roof was made of fabric, and big fans blew air into the building to keep it puffed up, so whenever you walked out the doors, a rush of wind pushed you out after you. With the roof sealed down tight over the field, the noise had nowhere to go. When the Colts' fans got going, it was one of the loudest places in football. That afternoon, it was packed, and blue, and it was the first time the AFC Championship Game had ever been played there.
+
 This game was about one man, more than anybody. Peyton Manning.
 
 He had a little brother, Eli, who'd someday have a famous night of his own against New England. Peyton was the older one, by five years. Their father, Archie, had been an NFL quarterback for the New Orleans Saints, back in the days when the Saints were losing almost every week. Peyton had grown up around football, in New Orleans, studying it like other kids studied baseball cards.
+
+Archie Manning had been a legend in college, at Ole Miss, a skinny, red-haired quarterback who could run and throw, and in Mississippi, people still talk about him like a folk hero. But in all his years with the Saints, the team never once had a winning season. He spent most of his career running for his life behind a bad offensive line. His boys grew up watching their father get knocked down, and get back up, every Sunday.
+
+Peyton went to college at the University of Tennessee. He could have left early for the NFL, after his junior year, and everybody expected him to. But he stayed for his senior year, because he said he wanted to enjoy being a college student a little longer. That last season, he finished second in the voting for the Heisman Trophy. The man who beat him was a cornerback from Michigan named Charles Woodson.
+
+The Colts picked Peyton Manning first in the draft, in nineteen ninety-eight. His rookie year, they won three games and lost thirteen, and he threw more interceptions than any rookie ever had. But he learned. And by the next year, the Colts were winning.
 
 [art t11b: a tall quarterback in a blue jersey with white trim and a white helmet standing at the line of scrimmage under the bright lights of a dome, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, pointing and calling out signals to his teammates, defenders in navy blue waiting]
 
@@ -604,13 +624,23 @@ He was tall and serious, and a little goofy, and he studied more film than anybo
 
 But there was one thing people always said about Peyton Manning. He couldn't win the big one. Like John Elway, twenty years before. He'd been in the league nine years, and he'd never been to a Super Bowl. And the team that kept stopping him, over and over, was the New England Patriots. Tom Brady's Patriots. They'd knocked the Colts out of the playoffs twice in the last three years. Both times in the cold, in Foxborough.
 
+The first time was the AFC Championship Game, three years before, in the snow and the wind. Manning threw four interceptions that day, three of them to the same Patriots cornerback, Ty Law. The Colts complained afterward that the Patriots' defenders had been grabbing and holding their receivers all day long, and the next season, the league told its officials to start calling that kind of thing more closely. But the Patriots had already won. The next year, it was snowing in Foxborough again, and the Patriots won again, twenty to three. Peyton Manning, the greatest passer in football, hadn't been able to get his team a single touchdown.
+
+And then, the season before this one, the Colts had been nearly unbeatable. They won their first thirteen games in a row. And then they lost their very first playoff game, at home, to the Pittsburgh Steelers, when their kicker missed a long field goal at the end that would have tied it.
+
 So when it turned out that this year's AFC Championship would be Manning against Brady, again, people in Indianapolis were nervous. They'd seen this movie before.
 
 [art t11c: a calm, soft-spoken coach in a blue team jacket and headset standing on a sideline under a dome with his hands folded, seen from behind and to the side, players in blue along the bench, the packed stands in blue and white beyond]
 
 The Colts' coach was Tony Dungy. He was a quiet, kind, deeply religious man, who never swore, and never yelled. He believed you could coach football with patience and respect, and still win. He'd played in the NFL himself, years before, as a defensive back, for the Pittsburgh Steelers.
 
+Before he came to Indianapolis, Dungy had coached the Tampa Bay Buccaneers. For most of their history, the Buccaneers had been one of the worst teams in football. Dungy built them a great defense, and turned them into a winner, and took them to the playoffs again and again. But they could never quite get to the Super Bowl. And after one more playoff loss, Tampa Bay fired him. The very next year, under their new coach, Jon Gruden, the Buccaneers won the Super Bowl, with mostly the same players Tony Dungy had put together.
+
 And the year before, Tony Dungy and his family had lost his teenage son. It had been the hardest time of his life. And he'd come back to coach his team anyway.
+
+This Colts team wasn't supposed to get this far, either. All season, their defense had been terrible at stopping the run. Other teams just ran the ball right at them, over and over. But in the playoffs, something changed. Their best defensive player, a small, ferocious safety named Bob Sanders, came back from an injury, and the whole defense seemed to come back to life with him. They'd beaten Kansas City. And then, in Baltimore, they'd beaten the Ravens without scoring a single touchdown, winning on five field goals.
+
+And the Patriots were the Patriots. They'd won three Super Bowls in the last five years. The week before, out in San Diego, they'd been losing late, and a Patriots receiver had reached in and stripped the ball out of a Chargers defender's hands after an interception, and New England had come back and won again. It seemed like they always found a way.
 
 [art t11d: a quarterback in a navy blue jersey with red and white trim throwing a pass under the bright lights of a dome, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in navy stepping in front of a receiver in blue]
 
@@ -711,7 +741,15 @@ Now we go to Denver, Colorado, on the seventeenth of January, nineteen eighty-ei
 
 The Cleveland Browns had spent the whole year thinking about that afternoon by the lake. Ninety-eight yards. John Elway. The kick that a lot of them still swore was wide. And now here they were again, in the very same game, the AFC Championship, against the very same team, with a trip to the Super Bowl on the line. Only this time, they had to play it in Denver, a mile up in the thin mountain air, in a big old stadium so loud that one writer said the noise threatened to crack the foundation.
 
-The Browns still had Bernie Kosar, the hometown kid with the sidearm throw. And they had a running back named Earnest Byner.
+It was called Mile High Stadium. One whole side of it, the big grandstand along the east side of the field, had been built so that it could slide, on a cushion of water, to change the shape of the field for baseball. And when the Broncos' fans got going, stamping their feet, the whole thing would bounce, and sway, and rumble under them, so you could feel the noise coming up through the concrete.
+
+And the people of Cleveland had been through a lot by then. The Browns had once been one of the great teams in football. Back in the nineteen-fifties and the early sixties, with Paul Brown coaching, and the great running back Jim Brown, they'd won championship after championship. But they hadn't won one since nineteen sixty-four. And the losses since then had a way of hurting.
+
+Seven years before this game, the Browns had a team people called the Kardiac Kids, because they kept winning games in the last minute, and nearly giving everybody heart attacks. In the playoffs, on a frozen afternoon by the lake, they were driving for the winning field goal. And instead of kicking it, they called a pass play, a play called Red Right Eighty-Eight. The pass was intercepted in the end zone. Season over. Then came the Drive. People in Cleveland had started to feel like something was working against them.
+
+But they loved that team. At the open end of the old stadium by the lake, there were wooden bleachers, the cheapest seats in the place. A couple of the Browns' cornerbacks had started barking at each other, like dogs, to fire each other up, and the fans in the bleachers started barking back. Pretty soon, they were wearing dog masks and dog ears, and throwing dog biscuits, and that end of the stadium became known as the Dawg Pound.
+
+The Browns still had Bernie Kosar, the hometown kid with the sidearm throw. Kosar had grown up in Boardman, Ohio, near Youngstown, about an hour from Cleveland, rooting for the Browns. He went to college at the University of Miami, and won a national championship there. And when it was time to go to the NFL, he did something nobody had really done before. He arranged things, finishing college early, so that he could skip the regular draft and go into a special one, where the Browns had worked out a way to pick him. Bernie Kosar didn't just end up in Cleveland. He chose it. And the people there loved him for it. And they had a running back named Earnest Byner.
 
 [art t12b: a running back in a white jersey with orange and brown trim and an orange helmet running hard through a hole in the line on a sunny winter afternoon, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in orange jerseys with blue trim diving at him]
 
@@ -800,6 +838,8 @@ Byner got letters. Some of them were kind. A lot of them weren't. He remembered 
 And in Washington, Earnest Byner became a star. He made the Pro Bowl twice. And a few years later, he played in the Super Bowl, and caught a touchdown pass, and won it. A championship ring.
 
 Then, near the end of his career, he came back to Cleveland. And a lot of Browns fans, who'd been so hard on him, were glad to have him home.
+
+He was there for a sad day too. In nineteen ninety-five, the Browns' owner announced that he was moving the team away, to Baltimore. People in Cleveland were heartbroken, and furious. And at the last home game in the old stadium by the lake, in December, after it was over, Earnest Byner ran all the way around the field, along the front of the stands, slapping hands with the fans, and saying goodbye. The fans in the Dawg Pound, the same fans who'd once written him those angry letters, reached down to him, and cheered him. A few years later, the city got a new Browns team, in a new stadium, in the very same spot.
 
 [art t12l: an older man in a team windbreaker standing on a practice field on a sunny afternoon, seen from behind and to the side, his arm around the shoulders of a younger player in a green practice jersey, both looking down at the grass, other players in the distance]
 
@@ -1025,11 +1065,13 @@ So Vikings fans had learned to expect the worst. They'd joke that if something c
 
 The Vikings' quarterback that season was Case Keenum. And he was never supposed to be the starter.
 
-In college, at the University of Houston, Keenum had thrown for more yards than any college quarterback in history. But when the NFL draft came, nobody picked him. He wasn't very tall, and his arm wasn't especially strong, and the scouts didn't believe in him. So he spent years bouncing from team to team, mostly sitting on the bench, getting cut, signing somewhere else, and waiting.
+Keenum had grown up in west Texas, in Abilene, the son of a football coach. In college, at the University of Houston, he'd thrown for more yards than any college quarterback in history. But when the NFL draft came, nobody picked him. He wasn't very tall, and his arm wasn't especially strong, and the scouts didn't believe in him. So he spent years bouncing from team to team, mostly sitting on the bench, getting cut, signing somewhere else, and waiting.
 
-That spring, the Vikings signed him to be their backup. Their young starter had badly hurt his knee in practice the year before. The man they brought in to replace him played well, in the very first game of the season, which happened to be against the New Orleans Saints. And then his knee started giving him trouble too.
+That spring, the Vikings signed him to be their backup. Their young starter, Teddy Bridgewater, had badly hurt his knee in practice, the summer before, so badly that for a while the doctors worried about whether he'd keep his leg. The man they traded for to replace him, Sam Bradford, played beautifully, in the very first game of this season, which happened to be against the New Orleans Saints. And then Bradford's knee started giving him trouble too.
 
 So Case Keenum went in. And he played wonderfully. The Vikings won thirteen games that year, and their division.
+
+Their coach was Mike Zimmer, a gruff, plain-spoken man, the son of a high school football coach in Illinois. Zimmer had spent most of his life as an assistant, a defensive coordinator, building tough defenses for other men's teams. He didn't get his first chance to be a head coach until he was fifty-seven years old. And the year before this game, he'd gone through a string of operations on his eye, after his retina came loose, and he'd even had to miss a game. But he built the Vikings the best defense in football that season.
 
 [art t14d: a huge indoor stadium in Minneapolis seen from high in the stands, packed with fans in purple, many with their arms raised over their heads in the middle of a big rhythmic clap, the green field far below, pale winter light pouring in through the great glass wall at one end]
 
@@ -1043,11 +1085,17 @@ In the first half, the Vikings were wonderful. Their defense swarmed all over Dr
 
 But Drew Brees had come back from a lot of things in his life.
 
+He'd grown up in Austin, Texas. He wasn't very big for a quarterback, only about six feet tall, and the big colleges in Texas didn't want him. So he went north, to Purdue, in Indiana, and became a star there. In the NFL, he played for the San Diego Chargers. And in the very last game of one season, he dove after a fumble, and a defender landed on him, and his throwing shoulder was torn apart. The Chargers let him go. Only two teams really wanted him after that. One of them, the Miami Dolphins, decided his shoulder was too much of a risk. The other was the New Orleans Saints.
+
+So Drew Brees came to New Orleans, in the spring of two thousand six, just a few months after Hurricane Katrina had flooded the city. Half the town was still in ruins. And he and the Saints helped bring it back. Four years later, he led them to the first Super Bowl championship in the team's history. By the time of this game, he was thirty-eight, one day away from turning thirty-nine, and one of the greatest passers who ever lived.
+
+And the Saints had a good young team around him. A rookie running back named Alvin Kamara, who ran like he was made of rubber. A big, strong receiver named Michael Thomas. And a young defense full of rookies, including a rookie safety named Marcus Williams.
+
 In the third quarter, he threw a touchdown pass to his big receiver, Michael Thomas. Then Case Keenum threw an interception, and Brees threw another touchdown to Thomas. Seventeen to fourteen. The Vikings kicked a field goal. Twenty to fourteen.
 
 [art t14f: a quarterback in a white jersey with gold trim and a gold helmet throwing a pass inside a huge indoor stadium, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white breaking open against defenders in purple]
 
-Then the Saints blocked a Vikings punt. And with three minutes left, Brees threw a short pass to his young running back, Alvin Kamara, and Kamara spun and twisted his way into the end zone. Now the Saints were ahead, twenty-one to twenty.
+Then the Saints blocked a Vikings punt. And with three minutes left, Brees threw a short pass to Alvin Kamara, and Kamara spun and twisted his way into the end zone. Now the Saints were ahead, twenty-one to twenty.
 
 The Vikings came right back. Their kicker, Kai Forbath, kicked a long one, fifty-three yards. Twenty-three to twenty-one, Vikings. A minute and a half left.
 
@@ -1079,7 +1127,7 @@ Keenum took the snap in the shotgun. He stepped up. He couldn't even really see 
 
 Diggs went up and caught it, at the Saints' thirty-four-yard line. The plan was for him to step out of bounds, right away, to stop the clock.
 
-But a young Saints safety named Marcus Williams came diving in to tackle him, low, at his legs. And he missed. He dove right past Diggs, and crashed into his own teammate instead, and knocked him down too.
+But the Saints' rookie safety, Marcus Williams, came diving in to tackle him, low, at his legs. And he missed. He dove right past Diggs, and crashed into his own teammate instead, and knocked him down too.
 
 Diggs landed on his feet. He wobbled. He reached down and put a hand on the turf to catch his balance. And then he looked up.
 
@@ -1132,7 +1180,11 @@ Now we go to Candlestick Park, in San Francisco, on the twentieth of January, ni
 
 By then, the San Francisco Forty-Niners were the team of the decade. They'd won the Super Bowl four times in the nineteen-eighties. They'd won the last two in a row. And now they were one win away from going back to try for a third straight. No team had ever won three Super Bowls in a row. People had a word for it. A three-peat. And everybody expected the Forty-Niners to get it.
 
+Bill Walsh, the coach who'd built them, had retired two years before, right after winning his third Super Bowl. His defensive coordinator, a quiet, careful man named George Seifert, had taken over, and the Forty-Niners just kept on winning. They won the Super Bowl in his very first season, by forty-five points. This year, they'd won fourteen games and lost only two.
+
 They still had Joe Montana, the young quarterback from The Catch, now in his mid-thirties, with four championship rings. He'd been named the Most Valuable Player of the whole league that season. And they had a receiver named Jerry Rice, who was already on his way to becoming the greatest receiver who ever lived.
+
+Rice had grown up in a little town in Mississippi, the son of a bricklayer. In the summers, he worked with his father on construction jobs, and one of his jobs was standing on the scaffolding while his brothers tossed bricks up to him, one after another, and catching every one. He went to a tiny college, Mississippi Valley State, that almost nobody had heard of, and broke every record they had. Bill Walsh saw him on television, in a hotel room, one night, and decided he had to have him.
 
 [art t15b: a quarterback in a red jersey with gold trim and a gold helmet dropping back to pass on a mild afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue and red trim rushing in, the bay beyond the stadium]
 
@@ -1140,7 +1192,11 @@ Standing in their way were the New York Giants.
 
 The Giants were a big, tough, old-fashioned team, built on defense, coached by a big, gruff, funny man from New Jersey named Bill Parcells. His defensive coach was a quiet, serious young man named Bill Belichick, the same Bill Belichick who'd later coach Tom Brady in New England. And their great linebacker was Lawrence Taylor, who'd changed the way the whole sport was played, coming around the corner at quarterbacks so fast that teams had to invent new ways just to block him.
 
-The Giants had a problem, though. Their starting quarterback, Phil Simms, had broken his foot near the end of the season. So the Giants were playing with their backup, a quiet, steady man named Jeff Hostetler, who'd spent most of his career on the bench. Hardly anybody thought a team with a backup quarterback could go into San Francisco and win.
+All season long, it had looked like the Forty-Niners and the Giants were headed for this game. Both teams won their first ten games in a row. Late in the season, they played each other on a Monday night, at Candlestick Park, and it was one of the hardest-hitting games anybody had seen. The Forty-Niners won it, seven to three. That win was why this championship game was being played in San Francisco, and not in New York.
+
+The Giants had a problem, though. Their starting quarterback, Phil Simms, had broken his foot near the end of the season. So the Giants were playing with their backup, a quiet, steady man named Jeff Hostetler, who'd spent most of his career on the bench.
+
+Hostetler had grown up on a farm in western Pennsylvania. He'd started college at Penn State, then transferred to West Virginia, where he married the head coach's daughter. The Giants drafted him, and then for seven years, he mostly stood on the sideline, holding a clipboard, waiting. He played on special teams, just to get on the field. And at home, he and his wife had been through a hard time, with a baby son who was very sick, in and out of the hospital for months. There were times he wondered whether he'd ever get his chance. He was twenty-nine years old. And when Simms went down, he finally got it. The week before this game, in his first playoff start, the Giants had crushed the Chicago Bears, thirty-one to three. Hardly anybody thought a team with a backup quarterback could go into San Francisco and win.
 
 But before the Giants left New York for California, Bill Parcells told them all to pack extra clothes. He said they weren't coming home. They were going straight from San Francisco to the Super Bowl.
 
@@ -1243,15 +1299,19 @@ Number sixteen.
 
 Now we go to Nashville, Tennessee, on a cold, sunny Saturday morning, the eighth of January, in the year two thousand.
 
-The team that played in Nashville was brand new to the city. Just a few years before, they'd been the Houston Oilers. The same Houston Oilers who'd blown that thirty-two-point lead in Buffalo, in the Comeback. They'd packed up and moved to Tennessee. For a couple of seasons, they played in borrowed stadiums, in Memphis, and at a college field in Nashville, in front of crowds that weren't always very big. Then, in nineteen ninety-nine, they got a new name, the Tennessee Titans, and a brand new stadium on the bank of the Cumberland River, right across from downtown.
+The team that played in Nashville was brand new to the city. Just a few years before, they'd been the Houston Oilers. The same Houston Oilers who'd blown that thirty-two-point lead in Buffalo, in the Comeback. Their owner, Bud Adams, had spent years asking the city of Houston to build him a new stadium, to replace the old Astrodome. Houston said no. So Adams packed the team up and moved it to Tennessee. For a couple of seasons, they played in borrowed stadiums, in Memphis, and at a college field in Nashville, in front of crowds that weren't always very big. Then, in nineteen ninety-nine, they got a new name, the Tennessee Titans, and a brand new stadium on the bank of the Cumberland River, right across from downtown.
 
-And in their very first season in that new stadium, the Titans were good. Thirteen wins. Their quarterback was Steve McNair, a big, tough, quiet man from Mississippi who played through injuries that would have kept most people in bed. And they had a ferocious young pass rusher named Jevon Kearse, who was so long and fast that they called him The Freak.
+And in their very first season in that new stadium, the Titans were good. Thirteen wins. Their quarterback was Steve McNair, a big, tough, quiet man from Mississippi who played through injuries that would have kept most people in bed. He'd grown up in a tiny town in Mississippi, and gone to a small, historically Black college there, Alcorn State, where he threw for so many yards that people called him Air McNair. The Oilers had picked him third in the whole draft.
+
+Their coach was Jeff Fisher, a big man with a bushy mustache, who'd played defensive back for the Chicago Bears in the nineteen-eighties, and learned his coaching from Buddy Ryan, the man who'd built that famous Bears defense. And they had a ferocious young pass rusher named Jevon Kearse, who was so long and fast that they called him The Freak.
 
 [art t16b: a quarterback in a navy blue jersey with light blue trim running with the ball on a sunny cold day, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue and red trim chasing]
 
 This was their first playoff game ever in Nashville. And their opponent was the Buffalo Bills. Yes, those Bills again.
 
-The Bills had a quarterback controversy that week. All season long, their starter had been Doug Flutie, a little scrambler, only about five foot ten, who'd won ten games. He was a fan favorite. But for the playoff game, their coach decided to start the other quarterback, Rob Johnson, a big, strong-armed passer. People argued about it all week, and they'd argue about it for years. The Titans' coach, Jeff Fisher, said he was a little surprised.
+The Bills had a quarterback controversy that week. All season long, their starter had been Doug Flutie, a little scrambler, only about five foot ten, who'd won ten games. He was a fan favorite, and he'd had one of the strangest careers in football.
+
+Back in college, at Boston College, Flutie had thrown one of the most famous passes ever, a Hail Mary on the last play to beat Miami, and he'd won the Heisman Trophy. But the NFL thought he was too small. So he went north, to the Canadian Football League, and played there for eight years, and became one of the greatest players that league ever had. And then, when he was in his mid-thirties, the Bills brought him back to the NFL. People in Buffalo loved him so much that somebody made a breakfast cereal with his face on the box, called Flutie Flakes. But for the playoff game, their coach, Wade Phillips, decided to start the other quarterback, Rob Johnson, a big, strong-armed passer the Bills had traded for, and paid a lot of money. People argued about it all week, and they'd argue about it for years. The Titans' coach, Jeff Fisher, said he was a little surprised.
 
 [art t16c: a big outdoor stadium in Nashville on a bright winter morning seen from high in the stands, the field shining green below, players in navy and players in white lined up, the river and the city skyline beyond the open end of the stadium]
 
@@ -1289,7 +1349,7 @@ The Titans had practiced it once a week, in a slow walk-through, every Saturday,
 
 [art t16g: a young wide receiver in a navy blue jersey with light blue trim standing on a sideline listening closely to a coach who is pointing out at the field, seen from behind and to the side, the stadium full and anxious beyond]
 
-But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play.
+But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
 
 Jeff Fisher went over to him during the television timeout, and asked him if he remembered Home Run Throwback from practice. And Kevin Dyson said, honestly, that he'd never paid attention to it.
 
@@ -1366,17 +1426,23 @@ Now we go to Baltimore, Maryland, on Christmas Eve, nineteen seventy-seven.
 
 Memorial Stadium sat in the middle of a neighborhood of old brick rowhouses, with little front steps and tiny yards. That afternoon, there were wreaths on the doors, and Christmas lights in the windows. And the Baltimore Colts were playing a playoff game.
 
-These were the same Colts from that very first great game, in nineteen fifty-eight. Johnny Unitas was gone by now. But the Colts had a new young quarterback, Bert Jones, a big, strong-armed son of a football player from Louisiana. And Baltimore loved its Colts the way some towns love their churches. The fans there were famous for being loud, and loyal, and a little bit wild.
+These were the same Colts who'd won that great championship game in Yankee Stadium, in nineteen fifty-eight. And Baltimore loved its Colts the way some towns love their churches. The fans there were famous for being loud, and loyal, and a little bit wild. There was even a Colts marching band, made up of fans, that played at every home game.
+
+But the early seventies had been hard. A new owner, a businessman from Chicago named Robert Irsay, had bought the team, and one of the first big things that happened under him was that the Colts traded away Johnny Unitas, the greatest player they'd ever had. Unitas finished his career in San Diego, in a different uniform, and people in Baltimore never forgave the owner for it. For a couple of seasons, the Colts were one of the worst teams in football.
+
+Then they got good again, fast. They had a new young quarterback, Bert Jones, from Ruston, Louisiana. His father, Dub Jones, had been a star running back for the Cleveland Browns, who once scored six touchdowns in a single game. Bert was big and strong and could throw the ball a mile, and the year before this game, he'd been named the Most Valuable Player in the league. Under their coach, Ted Marchibroda, the Colts had won their division three years in a row.
+
+But they couldn't win in the playoffs. Twice in a row, the Pittsburgh Steelers had knocked them out. And the second time, the year before, right here in Memorial Stadium, something frightening happened. A little while after the game ended, after most of the crowd had gone home, a small airplane flying low over the stadium crashed right into the upper deck. By some kind of miracle, the pilot survived, and no one in the stands was badly hurt. But it was the kind of thing people in Baltimore never forgot.
 
 [art t17b: a quarterback in a white jersey with blue trim and a blue helmet with a white horseshoe dropping back to pass on a cool gray afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in silver and black rushing in, the old stadium packed beyond]
 
-Their opponent was the Oakland Raiders. The defending champions. They'd won the Super Bowl the winter before. And by now, you know these Raiders. Kenny Stabler, the Snake, the left-handed quarterback with the shaggy hair, from the Sea of Hands. Fred Biletnikoff, with the sticky stuff on his fingers. The big lineman Gene Upshaw. And on the sideline, the big, red-faced, arm-waving coach, John Madden.
+Their opponent was the Oakland Raiders. The defending champions. They'd won the Super Bowl the winter before. The Raiders were the outlaws of the NFL, a team full of rough, colorful characters who liked to stay out late, and play hard, and win. Their quarterback was Kenny Stabler, a left-handed Alabama boy with shaggy hair and a beard, who threw a soft, accurate pass and never seemed to get nervous. His teammates called him the Snake. Their receiver, Fred Biletnikoff, smeared a sticky, gooey substance on his hands and fingers, so the ball would stick to them. Their big left guard, Gene Upshaw, was the leader of the offensive line. And on the sideline was their coach, John Madden, big and red-faced, waving his arms around and shouting at the officials.
 
 And they had a tight end named Dave Casper.
 
 [art t17c: a big tight end in a silver and black jersey catching a pass over the middle on a cool gray afternoon, seen from behind the quarterback looking down the field toward the far end zone, defenders in white with blue trim closing in, the white yard lines running across the picture]
 
-Casper was a big, smart, funny, slightly odd young man from a small town in Wisconsin. He'd gone to Notre Dame, where he'd played on the offensive line, and then at tight end, and he'd been a captain on a national championship team. In his first two seasons with the Raiders, he'd barely caught any passes at all, only nine. But now he'd become one of the best tight ends in football.
+Casper was a big, smart, funny, slightly odd young man from a small town in Wisconsin, called Chilton. He'd gone to Notre Dame, where he'd played on the offensive line, and then at tight end, and he'd been a captain on a national championship team. In his first two seasons with the Raiders, he'd barely caught any passes at all, only nine. But now he'd become one of the best tight ends in football.
 
 His teammates called him the Ghost. His last name was Casper. Like Casper the Friendly Ghost, from the cartoons.
 
@@ -1469,7 +1535,13 @@ The Chicago Bears had come to town. And the Chicago Bears had not lost a single 
 
 [art t18b: a big, happy football team in navy blue jerseys with orange trim running onto a field under bright night lights, seen from behind them as they come out of a tunnel, a huge round defensive lineman and a running back with a towel at the front, the crowd in aqua and orange on its feet booing and cheering]
 
-That nineteen eighty-five Bears team was something the country had never quite seen. They had Walter Payton, Sweetness, the great running back. They had a wild, sunglasses-wearing quarterback named Jim McMahon. They had a huge, round, cheerful defensive lineman called the Refrigerator, who sometimes played running back near the goal line and scored touchdowns. And they had a defense that frightened everybody. The Forty-Six defense, invented by their defensive coach, Buddy Ryan.
+The Bears were one of the oldest teams in football. A man named George Halas had started them, back in nineteen twenty, and he'd coached them, on and off, for forty years, and owned them until the day he died. People called him Papa Bear. But the Bears hadn't won a championship since nineteen sixty-three.
+
+A few years before this game, when he was eighty-six years old, Halas made one of the last big decisions of his life. He hired a new head coach, a man who'd played tight end for him in the nineteen-sixties. Mike Ditka. Ditka was tough, and loud, and stubborn, and he had a temper. He'd grown up in a steel town in western Pennsylvania, and he coached the way he'd played, like he wanted to knock somebody down.
+
+That nineteen eighty-five Bears team was something the country had never quite seen. They had Walter Payton, Sweetness, the great running back, from a little college in Mississippi, Jackson State, who ran with his knees high and never, ever ran out of bounds if he could help it. He'd been a Bear for eleven years, and he'd never been to a Super Bowl. They had a wild, sunglasses-wearing quarterback named Jim McMahon, who wore headbands with messages written on them, and did pretty much whatever he wanted. They had a huge, round, cheerful rookie defensive lineman named William Perry. People called him the Refrigerator. Ditka sometimes put him in as a fullback near the goal line, and he'd run over people and score touchdowns, and the whole country loved it.
+
+And they had a defense that frightened everybody. The Forty-Six defense, invented by their defensive coach, Buddy Ryan. It was named after the jersey number of one of his old safeties. It crowded everybody up near the line, and blitzed from everywhere, and just overwhelmed the other team. Buddy Ryan's players loved him so much that a few years before, when it looked like he might be let go, they'd written a letter to George Halas, begging him to keep Ryan. Halas did.
 
 They'd won their first twelve games. In their last three games, they'd given up a total of three points.
 
@@ -1477,7 +1549,7 @@ People were starting to say that this might be the greatest team in football his
 
 [art t18c: a group of older men in casual sport shirts and slacks standing together along a sideline under bright night lights, seen from behind, a few with gray hair and big shoulders, watching the field with their arms crossed, players in aqua and orange in front of them]
 
-And there was one group of men who did not want that to happen. The nineteen seventy-two Miami Dolphins. The only team that had ever gone a whole season without losing, and won the Super Bowl. That record was theirs, and they were proud of it.
+And there was one group of men who did not want that to happen. The nineteen seventy-two Miami Dolphins. The only team that had ever gone a whole season without losing, and won the Super Bowl. Seventeen wins, and no losses. They'd done it thirteen years before, with a defense people called the No-Name Defense, because nobody had heard of any of them, and a running game that just pounded people. That record was theirs, and they were proud of it. Every year, as the last unbeaten team in the league finally lost, some of the old Dolphins were said to celebrate.
 
 So that night, a bunch of them came to the Orange Bowl and stood right on the Dolphins' sideline. The big fullback, Larry Csonka, the same Larry Csonka from the longest game ever played. His old running mate, Jim Kiick. The quarterback, Bob Griese. They stood there, in their sport shirts, with their arms folded, looking at the young Dolphins as if to say, You'd better win this one.
 
@@ -1485,7 +1557,7 @@ And on the Dolphins' sideline, coaching, was the same man who'd coached that per
 
 [art t18d: a young quarterback in an aqua jersey with orange and white trim and a white helmet throwing a pass with a lightning-quick release under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in aqua breaking open over the middle]
 
-The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, who threw the ball faster than anybody. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
+The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, from Pittsburgh, who threw the ball faster than anybody. Two years before, in the draft, five other quarterbacks had been picked before him, John Elway among them. Marino went twenty-seventh. Teams had worried about rumors about him that turned out to be nothing. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
 
 And Don Shula had a plan. The Bears' famous defense was built to crash in on the quarterback from everywhere. So Shula decided that Marino would get rid of the ball, fast, before they got there. Quick throws. Short drops. And he lined up his little veteran receiver, Nat Moore, in places that forced one of the Bears' linebackers to try to cover him. A linebacker trying to keep up with a receiver.
 

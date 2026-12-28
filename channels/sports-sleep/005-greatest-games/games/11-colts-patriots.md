@@ -4,9 +4,17 @@
 
 Now we go to Indianapolis, on the twenty-first of January, two thousand and seven. Indoors, under a big white dome that was held up by air pressure, like a giant balloon.
 
+It was called the RCA Dome. The roof was made of fabric, and big fans blew air into the building to keep it puffed up, so whenever you walked out the doors, a rush of wind pushed you out after you. With the roof sealed down tight over the field, the noise had nowhere to go. When the Colts' fans got going, it was one of the loudest places in football. That afternoon, it was packed, and blue, and it was the first time the AFC Championship Game had ever been played there.
+
 This game was about one man, more than anybody. Peyton Manning.
 
 He had a little brother, Eli, who'd someday have a famous night of his own against New England. Peyton was the older one, by five years. Their father, Archie, had been an NFL quarterback for the New Orleans Saints, back in the days when the Saints were losing almost every week. Peyton had grown up around football, in New Orleans, studying it like other kids studied baseball cards.
+
+Archie Manning had been a legend in college, at Ole Miss, a skinny, red-haired quarterback who could run and throw, and in Mississippi, people still talk about him like a folk hero. But in all his years with the Saints, the team never once had a winning season. He spent most of his career running for his life behind a bad offensive line. His boys grew up watching their father get knocked down, and get back up, every Sunday.
+
+Peyton went to college at the University of Tennessee. He could have left early for the NFL, after his junior year, and everybody expected him to. But he stayed for his senior year, because he said he wanted to enjoy being a college student a little longer. That last season, he finished second in the voting for the Heisman Trophy. The man who beat him was a cornerback from Michigan named Charles Woodson.
+
+The Colts picked Peyton Manning first in the draft, in nineteen ninety-eight. His rookie year, they won three games and lost thirteen, and he threw more interceptions than any rookie ever had. But he learned. And by the next year, the Colts were winning.
 
 [art t11b: a tall quarterback in a blue jersey with white trim and a white helmet standing at the line of scrimmage under the bright lights of a dome, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, pointing and calling out signals to his teammates, defenders in navy blue waiting]
 
@@ -14,13 +22,23 @@ He was tall and serious, and a little goofy, and he studied more film than anybo
 
 But there was one thing people always said about Peyton Manning. He couldn't win the big one. Like John Elway, twenty years before. He'd been in the league nine years, and he'd never been to a Super Bowl. And the team that kept stopping him, over and over, was the New England Patriots. Tom Brady's Patriots. They'd knocked the Colts out of the playoffs twice in the last three years. Both times in the cold, in Foxborough.
 
+The first time was the AFC Championship Game, three years before, in the snow and the wind. Manning threw four interceptions that day, three of them to the same Patriots cornerback, Ty Law. The Colts complained afterward that the Patriots' defenders had been grabbing and holding their receivers all day long, and the next season, the league told its officials to start calling that kind of thing more closely. But the Patriots had already won. The next year, it was snowing in Foxborough again, and the Patriots won again, twenty to three. Peyton Manning, the greatest passer in football, hadn't been able to get his team a single touchdown.
+
+And then, the season before this one, the Colts had been nearly unbeatable. They won their first thirteen games in a row. And then they lost their very first playoff game, at home, to the Pittsburgh Steelers, when their kicker missed a long field goal at the end that would have tied it.
+
 So when it turned out that this year's AFC Championship would be Manning against Brady, again, people in Indianapolis were nervous. They'd seen this movie before.
 
 [art t11c: a calm, soft-spoken coach in a blue team jacket and headset standing on a sideline under a dome with his hands folded, seen from behind and to the side, players in blue along the bench, the packed stands in blue and white beyond]
 
 The Colts' coach was Tony Dungy. He was a quiet, kind, deeply religious man, who never swore, and never yelled. He believed you could coach football with patience and respect, and still win. He'd played in the NFL himself, years before, as a defensive back, for the Pittsburgh Steelers.
 
+Before he came to Indianapolis, Dungy had coached the Tampa Bay Buccaneers. For most of their history, the Buccaneers had been one of the worst teams in football. Dungy built them a great defense, and turned them into a winner, and took them to the playoffs again and again. But they could never quite get to the Super Bowl. And after one more playoff loss, Tampa Bay fired him. The very next year, under their new coach, Jon Gruden, the Buccaneers won the Super Bowl, with mostly the same players Tony Dungy had put together.
+
 And the year before, Tony Dungy and his family had lost his teenage son. It had been the hardest time of his life. And he'd come back to coach his team anyway.
+
+This Colts team wasn't supposed to get this far, either. All season, their defense had been terrible at stopping the run. Other teams just ran the ball right at them, over and over. But in the playoffs, something changed. Their best defensive player, a small, ferocious safety named Bob Sanders, came back from an injury, and the whole defense seemed to come back to life with him. They'd beaten Kansas City. And then, in Baltimore, they'd beaten the Ravens without scoring a single touchdown, winning on five field goals.
+
+And the Patriots were the Patriots. They'd won three Super Bowls in the last five years. The week before, out in San Diego, they'd been losing late, and a Patriots receiver had reached in and stripped the ball out of a Chargers defender's hands after an interception, and New England had come back and won again. It seemed like they always found a way.
 
 [art t11d: a quarterback in a navy blue jersey with red and white trim throwing a pass under the bright lights of a dome, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in navy stepping in front of a receiver in blue]
 

@@ -6,7 +6,11 @@ Now we go to Candlestick Park, in San Francisco, on the twentieth of January, ni
 
 By then, the San Francisco Forty-Niners were the team of the decade. They'd won the Super Bowl four times in the nineteen-eighties. They'd won the last two in a row. And now they were one win away from going back to try for a third straight. No team had ever won three Super Bowls in a row. People had a word for it. A three-peat. And everybody expected the Forty-Niners to get it.
 
+Bill Walsh, the coach who'd built them, had retired two years before, right after winning his third Super Bowl. His defensive coordinator, a quiet, careful man named George Seifert, had taken over, and the Forty-Niners just kept on winning. They won the Super Bowl in his very first season, by forty-five points. This year, they'd won fourteen games and lost only two.
+
 They still had Joe Montana, the young quarterback from The Catch, now in his mid-thirties, with four championship rings. He'd been named the Most Valuable Player of the whole league that season. And they had a receiver named Jerry Rice, who was already on his way to becoming the greatest receiver who ever lived.
+
+Rice had grown up in a little town in Mississippi, the son of a bricklayer. In the summers, he worked with his father on construction jobs, and one of his jobs was standing on the scaffolding while his brothers tossed bricks up to him, one after another, and catching every one. He went to a tiny college, Mississippi Valley State, that almost nobody had heard of, and broke every record they had. Bill Walsh saw him on television, in a hotel room, one night, and decided he had to have him.
 
 [art t15b: a quarterback in a red jersey with gold trim and a gold helmet dropping back to pass on a mild afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in white jerseys with blue and red trim rushing in, the bay beyond the stadium]
 
@@ -14,7 +18,11 @@ Standing in their way were the New York Giants.
 
 The Giants were a big, tough, old-fashioned team, built on defense, coached by a big, gruff, funny man from New Jersey named Bill Parcells. His defensive coach was a quiet, serious young man named Bill Belichick, the same Bill Belichick who'd later coach Tom Brady in New England. And their great linebacker was Lawrence Taylor, who'd changed the way the whole sport was played, coming around the corner at quarterbacks so fast that teams had to invent new ways just to block him.
 
-The Giants had a problem, though. Their starting quarterback, Phil Simms, had broken his foot near the end of the season. So the Giants were playing with their backup, a quiet, steady man named Jeff Hostetler, who'd spent most of his career on the bench. Hardly anybody thought a team with a backup quarterback could go into San Francisco and win.
+All season long, it had looked like the Forty-Niners and the Giants were headed for this game. Both teams won their first ten games in a row. Late in the season, they played each other on a Monday night, at Candlestick Park, and it was one of the hardest-hitting games anybody had seen. The Forty-Niners won it, seven to three. That win was why this championship game was being played in San Francisco, and not in New York.
+
+The Giants had a problem, though. Their starting quarterback, Phil Simms, had broken his foot near the end of the season. So the Giants were playing with their backup, a quiet, steady man named Jeff Hostetler, who'd spent most of his career on the bench.
+
+Hostetler had grown up on a farm in western Pennsylvania. He'd started college at Penn State, then transferred to West Virginia, where he married the head coach's daughter. The Giants drafted him, and then for seven years, he mostly stood on the sideline, holding a clipboard, waiting. He played on special teams, just to get on the field. And at home, he and his wife had been through a hard time, with a baby son who was very sick, in and out of the hospital for months. There were times he wondered whether he'd ever get his chance. He was twenty-nine years old. And when Simms went down, he finally got it. The week before this game, in his first playoff start, the Giants had crushed the Chicago Bears, thirty-one to three. Hardly anybody thought a team with a backup quarterback could go into San Francisco and win.
 
 But before the Giants left New York for California, Bill Parcells told them all to pack extra clothes. He said they weren't coming home. They were going straight from San Francisco to the Super Bowl.
 

@@ -18,11 +18,13 @@ So Vikings fans had learned to expect the worst. They'd joke that if something c
 
 The Vikings' quarterback that season was Case Keenum. And he was never supposed to be the starter.
 
-In college, at the University of Houston, Keenum had thrown for more yards than any college quarterback in history. But when the NFL draft came, nobody picked him. He wasn't very tall, and his arm wasn't especially strong, and the scouts didn't believe in him. So he spent years bouncing from team to team, mostly sitting on the bench, getting cut, signing somewhere else, and waiting.
+Keenum had grown up in west Texas, in Abilene, the son of a football coach. In college, at the University of Houston, he'd thrown for more yards than any college quarterback in history. But when the NFL draft came, nobody picked him. He wasn't very tall, and his arm wasn't especially strong, and the scouts didn't believe in him. So he spent years bouncing from team to team, mostly sitting on the bench, getting cut, signing somewhere else, and waiting.
 
-That spring, the Vikings signed him to be their backup. Their young starter had badly hurt his knee in practice the year before. The man they brought in to replace him played well, in the very first game of the season, which happened to be against the New Orleans Saints. And then his knee started giving him trouble too.
+That spring, the Vikings signed him to be their backup. Their young starter, Teddy Bridgewater, had badly hurt his knee in practice, the summer before, so badly that for a while the doctors worried about whether he'd keep his leg. The man they traded for to replace him, Sam Bradford, played beautifully, in the very first game of this season, which happened to be against the New Orleans Saints. And then Bradford's knee started giving him trouble too.
 
 So Case Keenum went in. And he played wonderfully. The Vikings won thirteen games that year, and their division.
+
+Their coach was Mike Zimmer, a gruff, plain-spoken man, the son of a high school football coach in Illinois. Zimmer had spent most of his life as an assistant, a defensive coordinator, building tough defenses for other men's teams. He didn't get his first chance to be a head coach until he was fifty-seven years old. And the year before this game, he'd gone through a string of operations on his eye, after his retina came loose, and he'd even had to miss a game. But he built the Vikings the best defense in football that season.
 
 [art t14d: a huge indoor stadium in Minneapolis seen from high in the stands, packed with fans in purple, many with their arms raised over their heads in the middle of a big rhythmic clap, the green field far below, pale winter light pouring in through the great glass wall at one end]
 
@@ -36,11 +38,17 @@ In the first half, the Vikings were wonderful. Their defense swarmed all over Dr
 
 But Drew Brees had come back from a lot of things in his life.
 
+He'd grown up in Austin, Texas. He wasn't very big for a quarterback, only about six feet tall, and the big colleges in Texas didn't want him. So he went north, to Purdue, in Indiana, and became a star there. In the NFL, he played for the San Diego Chargers. And in the very last game of one season, he dove after a fumble, and a defender landed on him, and his throwing shoulder was torn apart. The Chargers let him go. Only two teams really wanted him after that. One of them, the Miami Dolphins, decided his shoulder was too much of a risk. The other was the New Orleans Saints.
+
+So Drew Brees came to New Orleans, in the spring of two thousand six, just a few months after Hurricane Katrina had flooded the city. Half the town was still in ruins. And he and the Saints helped bring it back. Four years later, he led them to the first Super Bowl championship in the team's history. By the time of this game, he was thirty-eight, one day away from turning thirty-nine, and one of the greatest passers who ever lived.
+
+And the Saints had a good young team around him. A rookie running back named Alvin Kamara, who ran like he was made of rubber. A big, strong receiver named Michael Thomas. And a young defense full of rookies, including a rookie safety named Marcus Williams.
+
 In the third quarter, he threw a touchdown pass to his big receiver, Michael Thomas. Then Case Keenum threw an interception, and Brees threw another touchdown to Thomas. Seventeen to fourteen. The Vikings kicked a field goal. Twenty to fourteen.
 
 [art t14f: a quarterback in a white jersey with gold trim and a gold helmet throwing a pass inside a huge indoor stadium, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white breaking open against defenders in purple]
 
-Then the Saints blocked a Vikings punt. And with three minutes left, Brees threw a short pass to his young running back, Alvin Kamara, and Kamara spun and twisted his way into the end zone. Now the Saints were ahead, twenty-one to twenty.
+Then the Saints blocked a Vikings punt. And with three minutes left, Brees threw a short pass to Alvin Kamara, and Kamara spun and twisted his way into the end zone. Now the Saints were ahead, twenty-one to twenty.
 
 The Vikings came right back. Their kicker, Kai Forbath, kicked a long one, fifty-three yards. Twenty-three to twenty-one, Vikings. A minute and a half left.
 
@@ -72,7 +80,7 @@ Keenum took the snap in the shotgun. He stepped up. He couldn't even really see 
 
 Diggs went up and caught it, at the Saints' thirty-four-yard line. The plan was for him to step out of bounds, right away, to stop the clock.
 
-But a young Saints safety named Marcus Williams came diving in to tackle him, low, at his legs. And he missed. He dove right past Diggs, and crashed into his own teammate instead, and knocked him down too.
+But the Saints' rookie safety, Marcus Williams, came diving in to tackle him, low, at his legs. And he missed. He dove right past Diggs, and crashed into his own teammate instead, and knocked him down too.
 
 Diggs landed on his feet. He wobbled. He reached down and put a hand on the turf to catch his balance. And then he looked up.
 

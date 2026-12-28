@@ -6,7 +6,15 @@ Now we go to Denver, Colorado, on the seventeenth of January, nineteen eighty-ei
 
 The Cleveland Browns had spent the whole year thinking about that afternoon by the lake. Ninety-eight yards. John Elway. The kick that a lot of them still swore was wide. And now here they were again, in the very same game, the AFC Championship, against the very same team, with a trip to the Super Bowl on the line. Only this time, they had to play it in Denver, a mile up in the thin mountain air, in a big old stadium so loud that one writer said the noise threatened to crack the foundation.
 
-The Browns still had Bernie Kosar, the hometown kid with the sidearm throw. And they had a running back named Earnest Byner.
+It was called Mile High Stadium. One whole side of it, the big grandstand along the east side of the field, had been built so that it could slide, on a cushion of water, to change the shape of the field for baseball. And when the Broncos' fans got going, stamping their feet, the whole thing would bounce, and sway, and rumble under them, so you could feel the noise coming up through the concrete.
+
+And the people of Cleveland had been through a lot by then. The Browns had once been one of the great teams in football. Back in the nineteen-fifties and the early sixties, with Paul Brown coaching, and the great running back Jim Brown, they'd won championship after championship. But they hadn't won one since nineteen sixty-four. And the losses since then had a way of hurting.
+
+Seven years before this game, the Browns had a team people called the Kardiac Kids, because they kept winning games in the last minute, and nearly giving everybody heart attacks. In the playoffs, on a frozen afternoon by the lake, they were driving for the winning field goal. And instead of kicking it, they called a pass play, a play called Red Right Eighty-Eight. The pass was intercepted in the end zone. Season over. Then came the Drive. People in Cleveland had started to feel like something was working against them.
+
+But they loved that team. At the open end of the old stadium by the lake, there were wooden bleachers, the cheapest seats in the place. A couple of the Browns' cornerbacks had started barking at each other, like dogs, to fire each other up, and the fans in the bleachers started barking back. Pretty soon, they were wearing dog masks and dog ears, and throwing dog biscuits, and that end of the stadium became known as the Dawg Pound.
+
+The Browns still had Bernie Kosar, the hometown kid with the sidearm throw. Kosar had grown up in Boardman, Ohio, near Youngstown, about an hour from Cleveland, rooting for the Browns. He went to college at the University of Miami, and won a national championship there. And when it was time to go to the NFL, he did something nobody had really done before. He arranged things, finishing college early, so that he could skip the regular draft and go into a special one, where the Browns had worked out a way to pick him. Bernie Kosar didn't just end up in Cleveland. He chose it. And the people there loved him for it. And they had a running back named Earnest Byner.
 
 [art t12b: a running back in a white jersey with orange and brown trim and an orange helmet running hard through a hole in the line on a sunny winter afternoon, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in orange jerseys with blue trim diving at him]
 
@@ -95,6 +103,8 @@ Byner got letters. Some of them were kind. A lot of them weren't. He remembered 
 And in Washington, Earnest Byner became a star. He made the Pro Bowl twice. And a few years later, he played in the Super Bowl, and caught a touchdown pass, and won it. A championship ring.
 
 Then, near the end of his career, he came back to Cleveland. And a lot of Browns fans, who'd been so hard on him, were glad to have him home.
+
+He was there for a sad day too. In nineteen ninety-five, the Browns' owner announced that he was moving the team away, to Baltimore. People in Cleveland were heartbroken, and furious. And at the last home game in the old stadium by the lake, in December, after it was over, Earnest Byner ran all the way around the field, along the front of the stands, slapping hands with the fans, and saying goodbye. The fans in the Dawg Pound, the same fans who'd once written him those angry letters, reached down to him, and cheered him. A few years later, the city got a new Browns team, in a new stadium, in the very same spot.
 
 [art t12l: an older man in a team windbreaker standing on a practice field on a sunny afternoon, seen from behind and to the side, his arm around the shoulders of a younger player in a green practice jersey, both looking down at the grass, other players in the distance]
 

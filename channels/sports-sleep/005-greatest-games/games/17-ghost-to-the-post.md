@@ -6,17 +6,23 @@ Now we go to Baltimore, Maryland, on Christmas Eve, nineteen seventy-seven.
 
 Memorial Stadium sat in the middle of a neighborhood of old brick rowhouses, with little front steps and tiny yards. That afternoon, there were wreaths on the doors, and Christmas lights in the windows. And the Baltimore Colts were playing a playoff game.
 
-These were the same Colts from that very first great game, in nineteen fifty-eight. Johnny Unitas was gone by now. But the Colts had a new young quarterback, Bert Jones, a big, strong-armed son of a football player from Louisiana. And Baltimore loved its Colts the way some towns love their churches. The fans there were famous for being loud, and loyal, and a little bit wild.
+These were the same Colts who'd won that great championship game in Yankee Stadium, in nineteen fifty-eight. And Baltimore loved its Colts the way some towns love their churches. The fans there were famous for being loud, and loyal, and a little bit wild. There was even a Colts marching band, made up of fans, that played at every home game.
+
+But the early seventies had been hard. A new owner, a businessman from Chicago named Robert Irsay, had bought the team, and one of the first big things that happened under him was that the Colts traded away Johnny Unitas, the greatest player they'd ever had. Unitas finished his career in San Diego, in a different uniform, and people in Baltimore never forgave the owner for it. For a couple of seasons, the Colts were one of the worst teams in football.
+
+Then they got good again, fast. They had a new young quarterback, Bert Jones, from Ruston, Louisiana. His father, Dub Jones, had been a star running back for the Cleveland Browns, who once scored six touchdowns in a single game. Bert was big and strong and could throw the ball a mile, and the year before this game, he'd been named the Most Valuable Player in the league. Under their coach, Ted Marchibroda, the Colts had won their division three years in a row.
+
+But they couldn't win in the playoffs. Twice in a row, the Pittsburgh Steelers had knocked them out. And the second time, the year before, right here in Memorial Stadium, something frightening happened. A little while after the game ended, after most of the crowd had gone home, a small airplane flying low over the stadium crashed right into the upper deck. By some kind of miracle, the pilot survived, and no one in the stands was badly hurt. But it was the kind of thing people in Baltimore never forgot.
 
 [art t17b: a quarterback in a white jersey with blue trim and a blue helmet with a white horseshoe dropping back to pass on a cool gray afternoon, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in silver and black rushing in, the old stadium packed beyond]
 
-Their opponent was the Oakland Raiders. The defending champions. They'd won the Super Bowl the winter before. And by now, you know these Raiders. Kenny Stabler, the Snake, the left-handed quarterback with the shaggy hair, from the Sea of Hands. Fred Biletnikoff, with the sticky stuff on his fingers. The big lineman Gene Upshaw. And on the sideline, the big, red-faced, arm-waving coach, John Madden.
+Their opponent was the Oakland Raiders. The defending champions. They'd won the Super Bowl the winter before. The Raiders were the outlaws of the NFL, a team full of rough, colorful characters who liked to stay out late, and play hard, and win. Their quarterback was Kenny Stabler, a left-handed Alabama boy with shaggy hair and a beard, who threw a soft, accurate pass and never seemed to get nervous. His teammates called him the Snake. Their receiver, Fred Biletnikoff, smeared a sticky, gooey substance on his hands and fingers, so the ball would stick to them. Their big left guard, Gene Upshaw, was the leader of the offensive line. And on the sideline was their coach, John Madden, big and red-faced, waving his arms around and shouting at the officials.
 
 And they had a tight end named Dave Casper.
 
 [art t17c: a big tight end in a silver and black jersey catching a pass over the middle on a cool gray afternoon, seen from behind the quarterback looking down the field toward the far end zone, defenders in white with blue trim closing in, the white yard lines running across the picture]
 
-Casper was a big, smart, funny, slightly odd young man from a small town in Wisconsin. He'd gone to Notre Dame, where he'd played on the offensive line, and then at tight end, and he'd been a captain on a national championship team. In his first two seasons with the Raiders, he'd barely caught any passes at all, only nine. But now he'd become one of the best tight ends in football.
+Casper was a big, smart, funny, slightly odd young man from a small town in Wisconsin, called Chilton. He'd gone to Notre Dame, where he'd played on the offensive line, and then at tight end, and he'd been a captain on a national championship team. In his first two seasons with the Raiders, he'd barely caught any passes at all, only nine. But now he'd become one of the best tight ends in football.
 
 His teammates called him the Ghost. His last name was Casper. Like Casper the Friendly Ghost, from the cartoons.
 
