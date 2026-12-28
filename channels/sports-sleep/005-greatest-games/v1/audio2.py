@@ -1,0 +1,89 @@
+"""audio2.py -> video 1 narration, take 2 (Nick's Dec 27 notes).
+  python3 audio2.py OUT.m4a [first_piece last_piece]
+Per piece: pick the take (remade in ../005v1-voice2/p4NN.mp3, else the kept ../005v1-voice/pNN.mp3),
+shape its pauses by the script (tools/shape_pauses.py: mid-sentence <=0.12 s, comma <=0.30 s, sentence +0.20 s),
+cut off the read-in line of a remade piece (everything up to the 1.6 s marker pause), trim edge silence.
+Joins: 0.95 s (same as a paragraph pause inside a piece); 2.0 s before a piece that starts a game.
+Voice leveled slowly (dynaudnorm, ~15 s window) so a piece never starts louder or quieter than the last one ended.
+Mix: 1.0 s of fire before the first word (Nick: at most 1 s), fire under everything, 20% lower once the story starts,
+embers from the start of the close."""
+import sys, json, subprocess, numpy as np
+sys.path.insert(0, '/home/claude/timbukalso-social/channels/sports-sleep/tools')
+from shape_pauses import shape, silences, SR
+V1 = '/home/claude/sports-sleep/005v1-voice'; V2 = '/home/claude/sports-sleep/005v1-voice2'; WD = '/home/claude/sports-sleep/005v1-words'
+P = json.load(open('voice_pieces.json')); S = json.load(open('take2_send.json'))
+OUT = sys.argv[1]; A, B = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, len(P) - 1)
+PICK = json.load(open('take2_pick.json'))  # piece -> file index of the chosen take ("400" style) or "old"
+LEAD, GAP, GAME_GAP, HOLD = 1.0, 0.95, 2.0, 20.0
+
+def load(fn):
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', fn, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                                        capture_output=True).stdout, np.float32).copy()
+def trim(a):
+    s = silences(a, db=-45, mind=0.05); st, en = 0, len(a)
+    if s and s[0][0] <= 0.01: st = int(max(0, s[0][1] - 0.03) * SR)
+    if s and s[-1][1] >= len(a) / SR - 0.02: en = int(min(len(a) / SR, s[-1][0] + 0.08) * SR)
+    return a[st:en]
+
+pieces = []
+for n in range(A, B + 1):
+    k = PICK.get(str(n), 'old')
+    if k == 'old':
+        a = load(f'{V1}/p{n:02d}.mp3'); text = json.load(open('voice_pieces_take1.json'))[n]['tts']; w = f'{WD}/w{400 + n}.json'
+    else:
+        a = load(f'{V2}/p{k}.mp3'); text = S[str(n)]['text']; w = f'{WD}/w{k}.json'
+    a, rep = shape(a, text, json.load(open(w))['chunks'])
+    if k != 'old' and S[str(n)]['warm']:
+        cut = [e for s, e in silences(a, mind=1.3) if s < 30][0]; a = a[int(cut * SR):]
+    a = trim(a); pieces.append(a)
+    print(f'p{n:02d} take {k}: {len(a) / SR / 60:.2f} min, pauses fixed {rep}', flush=True)
+
+# loudness match at each join: the first seconds of a piece are brought to the level the last piece ended on,
+# easing back to the piece's own level over 20 s (a remade or kept piece can start a few dB louder or quieter).
+def db(x):
+    fr = x[:len(x) // 2400 * 2400].reshape(-1, 2400); r = np.sqrt((fr ** 2).mean(1) + 1e-12); r = r[r > 10 ** (-40 / 20)]
+    return 20 * np.log10(np.sqrt((r ** 2).mean())) if len(r) else -60
+for i in range(1, len(pieces)):
+    g = float(np.clip(db(pieces[i - 1][-8 * SR:]) - db(pieces[i][:8 * SR]), -5, 5))
+    r = np.ones(len(pieces[i]), np.float32); L = min(len(r), 20 * SR)
+    r[:L] = 10 ** (np.linspace(g, 0, L) / 20); pieces[i] = pieces[i] * r
+    print(f'join into p{A + i:02d}: start moved {g:+.1f} dB')
+gaps = [GAME_GAP if P[n + 1]['team_start'] else GAP for n in range(A, B)]
+parts = [np.zeros(int(LEAD * SR), np.float32)]; starts = []
+for i, a in enumerate(pieces):
+    starts.append(sum(len(x) for x in parts) / SR); parts.append(a)
+    if i < len(gaps): parts.append(np.zeros(int(gaps[i] * SR), np.float32))
+voice = np.concatenate(parts)
+# slow leveling of the voice alone (fire is added after)
+voice = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-',
+                       '-af', 'dynaudnorm=f=1000:g=15:p=0.9:m=3:s=0', '-f', 'f32le', '-'], input=voice.tobytes(),
+                       capture_output=True).stdout, np.float32).copy()
+if len(sys.argv) > 4: voice.tofile(sys.argv[4])
+voice = np.concatenate([voice, np.zeros(int((HOLD if B == len(P) - 1 else 3) * SR), np.float32)])
+N = len(voice)
+
+def load_clip(fn, lufs=-33.0):
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', fn, '-af', f'loudnorm=I={lufs}:TP=-6:LRA=11', '-ac', '1',
+                                         '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).copy()
+def chain(clips, n, xf=2.0):
+    X = int(xf * SR); out = np.zeros(n + len(clips[0]), np.float32); pos = 0; k = 0; r = np.linspace(0, 1, X, dtype=np.float32)
+    while pos < n:
+        c = clips[k % len(clips)].copy(); c[:X] *= r; c[-X:] *= r[::-1]
+        e = min(len(out), pos + len(c)); out[pos:e] += c[:e - pos]; pos += len(c) - X; k += 1
+    return out[:n]
+T = '/home/claude/sports-sleep/tests/'
+fire = chain([load_clip(T + f) for f in ['Fire sound 2.mp3', 'fire_extra_20.mp3', 'Fire sound 1.mp3', 'fire_extra_22.mp3', 'fire_extra_21.mp3', 'fire_extra_23.mp3']], N)
+t = np.arange(N, dtype=np.float64) / SR
+story = starts[1] - 1.0 if A == 0 and len(starts) > 1 else 0.0
+talk_end = starts[-1] + len(pieces[-1]) / SR
+lvl = np.interp(t, [0, 1.0, story, story + 4, talk_end, talk_end + 4, N / SR - 1, N / SR], [0, 1, 1, 0.8, 0.8, 1, 1, 0]).astype(np.float32)
+if A == 0: lvl[:int(story * SR)] = np.interp(t[:int(story * SR)], [0, 1.0], [0, 1]).astype(np.float32)
+f = fire
+if B == len(P) - 1:  # embers from the start of the close
+    e0 = starts[-1] - 0.5; emb = chain([load_clip(T + 'Fire sound 3.mp3')], N); w = np.clip((t - e0) / 6.0, 0, 1).astype(np.float32)
+    f = fire * (1 - w) + emb * w
+mix = voice + f * lvl
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'aac', '-b:a', '96k', OUT],
+               input=mix.tobytes(), check=True)
+json.dump({'pieces': list(range(A, B + 1)), 'starts': starts, 'lead': LEAD}, open(OUT + '.starts.json', 'w'))
+print('length %.1f min; piece starts (min):' % (N / SR / 60), ' '.join('%d:%02d' % (s // 60, s % 60) for s in starts))

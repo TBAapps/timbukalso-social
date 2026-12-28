@@ -4,11 +4,11 @@
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This is the second of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. Not any Super Bowls. You can listen to those in the Super Bowl video already on the channel. The top seven are in the first video of the series. This video will take you through numbers eight to nineteen. A drive in Cleveland ninety-eight yards long, a ball that bounced off two men in the air in Pittsburgh, a playoff game in a blizzard, and a long pass and a prayer in Minnesota.
+This is the second of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. We won't be going through any Super Bowls. You can listen to those in the Super Bowl video already on the channel. The top seven are in the first video of the series. This video will take you through numbers eight to nineteen. A drive in Cleveland ninety-eight yards long, a ball that bounced off two men in the air in Pittsburgh, a playoff game in a blizzard, and a long pass and a prayer in Minnesota.
 
 This order is my own, but if there's one you think should be higher, let me know in the comments, and it might be in the last video.
 
-And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
+And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe so I can keep researching and bringing you more relaxing sports stories.
 
 So get comfortable, and let's settle in.
 

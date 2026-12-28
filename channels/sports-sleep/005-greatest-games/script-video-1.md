@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part One, numbers 1 to 7
 
-About 27,213 spoken words, roughly 3 hours 21 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 27,223 spoken words, roughly 3 hours 21 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -8,11 +8,11 @@ About 27,213 spoken words, roughly 3 hours 21 minutes at the voice pace of video
 
 Welcome to Sports Stories for Sleep. This is the right place to be for anyone trying to take a nap, anyone trying to get to sleep for the night, or anyone who just needs a calm story about their favorite sports.
 
-This is the first of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. Not any Super Bowls. You can listen to those in the Super Bowl video already on the channel. This video will take you through the top seven playoff games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
+This is the first of three videos in a three-part sleep series that will take you on a drowsy journey through the greatest games in NFL history. We won't be going through any Super Bowls. You can listen to those in the Super Bowl video already on the channel. This video will take you through the top seven playoff games. The championship games in the snow and the cold. The playoff games that ended on one wild, impossible play. The comebacks that nobody believed in until they happened, and the long nights that went into overtime, and then into a second overtime.
 
-This order is my own, but if there's one you think should be higher, let me know in the comments, and it's very likely in one of the later videos.
+This order is my own, but if there's one you think should be higher, let me know in the comments, and that game is likely coming up in one of the next videos in this series.
 
-And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe, so I can keep researching and bringing you more relaxing sports stories.
+And if you like to fall asleep to these videos, or you just enjoy listening to them, please like and subscribe so I can keep researching and bringing you more relaxing sports stories.
 
 So get comfortable, and let's settle in.
 
