@@ -13,3 +13,12 @@
 
 ## Next
 - Nick reviews the audio. Then art for video 1 for review.
+
+## Nick's notes on the first cut (Dec 27, 34 min in): rejected
+- Intro: odd pause in "Sports Stories ... for Sleep"; "Not any Super Bowls" had an odd lift -> now "We won't be going through any Super Bowls."
+- Wants about 0.2 s more breath at every period -> tools/breath.py breathe() adds 0.2 s to pauses of 0.45-0.72 s (done after the voice, every piece the same).
+- Unitas ("You-nye-tus"), Ameche ("Uh-mee-chee") and sometimes Marchetti were wrong, slow and different every time. Cause: hyphenated respellings make the voice sound names out syllable by syllable.
+  Test (tests_dec27.json, 3 takes each, whisper): the real spellings Unitas, Ameche, Marchetti were heard as those names in every take. Nick to pick from 3 options in "005 Video 1 audio fix test.m4a" (1 real spelling, 2 Younightus/Ahmeechee/Markettee, 3 Unite-us/Ah-meechee/Mar-ketty).
+  Other names from the same test: real spelling works for Mahomes, Mercein, Stenerud, Coryell, Buoniconti, Benirschke, Ewbank, Yepremian; use Greesee for Griese, Mutcheller for Mutscheller; keep Poe-doe-lack.
+- Joins felt off in many places. Found: every join was about 1.5 s of silence (trailing + 1.0 s + leading) against about 0.9 s for a paragraph pause inside a piece, and several mid-story joins started 5-7 Hz higher (01-02, 03-04, 04-05) that I let through.
+  Fix: trim each piece's edge silence and set the join to 0.95 s; make each piece with the end of the previous paragraph in front of it (cut off after a 1.6 s marker) so the voice is already mid-flow; mid-story joins must be within 3 Hz, otherwise retake and keep the closest.
