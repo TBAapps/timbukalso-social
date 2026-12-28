@@ -42,7 +42,7 @@ The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a c
 
 [art t01e: a snowy football field late on a winter afternoon in the 1950s, seen from behind a kicker looking down the field toward the far goal posts, snow falling and covering the yard lines, a kicker in a dark blue jersey with his foot just striking the ball, the ball rising into the gray sky, the stands full of fans in heavy coats]
 
-The Giants had gotten into this game the hard way. They'd started the season with two wins and two losses. And then they'd won seven of their last eight. In the last game of the regular season, they needed to beat the Cleveland Browns, the great Browns, with the great running back Jim Brown. On a snowy afternoon at Yankee Stadium, the game came down to the very last play. The Giants' kicker, Pat Summerall, lined up for a field goal from forty-nine yards out, a very long kick in those days, on a slippery field. And he made it.
+The Giants had gotten into this game the hard way. They'd started the season with two wins and two losses. And then they'd won seven of their last eight. In the last game of the regular season, they needed to beat the Cleveland Browns, the great Browns, with the great running back Jim Brown. On a snowy afternoon at Yankee Stadium, the score was tied, with about two minutes left. A tie would have sent the Browns to the championship, not the Giants. And a few minutes before, the Giants' kicker, Pat Summerall, had missed a much shorter kick. But now he lined up for a field goal from forty-nine yards out, a very long kick in those days, on a slippery field. And he made it.
 
 That forced a playoff, the very next week, against the Browns again. And the Giants' defense held Jim Brown, the best runner in football, to just eight yards for the whole afternoon. The Giants won, ten to nothing.
 
@@ -104,9 +104,7 @@ The Colts were favored, by three and a half points. But nobody on either side th
 
 [art t01j: a football game underway at Yankee Stadium in 1958, seen from high in the stands behind one end zone, looking down the length of the field toward the far goal posts, the white yard lines running across the field, players in white jerseys on offense and players in dark blue jerseys on defense lined up at the line of scrimmage, the long shadow of the upper deck creeping across the grass]
 
-At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are.
-
-It was a rough, sloppy start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
+At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are. It was a rough start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
 
 The Giants' kicker, Pat Summerall, was the first to score. A thirty-six-yard field goal. Summerall would later become one of the most famous voices in the history of football television, the man who called the Super Bowl again and again. But that afternoon, he was just a kicker. Three to nothing, Giants.
 
@@ -152,7 +150,7 @@ All across the country, people were watching. In living rooms, with the Christma
 
 On television, you could see things you couldn't see from the stands. The faces. The breath steaming out of the players' face masks. Unitas, standing calmly in the pocket with the big men crashing all around him. Pro football, it turned out, looked wonderful on a little black-and-white screen.
 
-The fourth quarter went on, and the Colts couldn't score. Their kicker missed a long field goal. Unitas was sacked twice in a row, once by Andy Robustelli and once by Dick Modzelewski, and lost twenty yards. The Giants' defense was taking over. The shadows were long now. The sun had gone down behind the stadium, and it was getting colder.
+The fourth quarter went on, and the Colts couldn't score. They tried a long field goal, forty-six yards, and missed it. Unitas was sacked twice in a row, once by Andy Robustelli and once by Dick Modzelewski, and lost twenty yards. The Giants' defense was taking over. The shadows were long now. The sun had gone down behind the stadium, and it was getting colder.
 
 [art t01o: the line of scrimmage in a 1950s football game late on a winter afternoon, seen from behind the offense looking down the field toward the far goal posts, the white yard lines running across the picture, a running back in a dark blue jersey taking a handoff and running to the right, big defenders in white jerseys closing in from the side, the stadium shadows long across the grass]
 

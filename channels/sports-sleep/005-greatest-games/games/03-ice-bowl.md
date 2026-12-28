@@ -8,7 +8,7 @@ The two coaches knew each other well. Nine years before, Vince Lombardi and Tom 
 
 Green Bay is a small city on the shore of a bay off Lake Michigan, a place of paper mills and cheese plants and long, hard winters. It was the smallest city in the league then, and it still is. Every other team in the NFL played in a big city. And the Packers were different in another way too. They weren't owned by a rich man. They were owned by the people of the town. Back in the old days, when the team had nearly gone broke more than once, the people of Green Bay had bought shares of stock in it, a few dollars at a time, just to keep it alive. And they still owned it.
 
-The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, a few years later it was named after him. Lambeau Field.
+The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, it was later named after him. Lambeau Field.
 
 [art t03b: a tired old football team in dark green and gold practicing on a muddy field in the late 1950s, a few dozen players running drills under a gray sky, seen from a distance, empty wooden bleachers along one side, bare trees and small houses beyond]
 
@@ -106,7 +106,7 @@ A little later, the Packers' safety, Willie Wood, waited to catch a Dallas punt.
 
 [art t03j: a punt bouncing off the hands of a player in a dark green jersey on a frozen football field, players in white jerseys with blue trim racing in to recover it, the field glazed and shiny with ice in patches, the bundled crowd in the stands behind]
 
-At halftime, in the locker rooms, the players thawed out their hands and feet as best they could. Some of the Packers had frostbite on their fingers and toes. Bart Starr's fingers were frostbitten. The Packers' great middle linebacker, Ray Nitschke, a bald, fierce, gap-toothed man who was gentle as a kitten off the field, had frostbite on his feet so bad that his toenails fell off afterward. On the Dallas side, George Andrie and Willie Townes and others had frostbite too. Willie Townes's hands would hurt him for the rest of his life.
+At halftime, in the locker rooms, the players thawed out their hands and feet as best they could. Some of the Packers had frostbite on their fingers and toes. Bart Starr's fingers were frostbitten. The Packers' great middle linebacker, Ray Nitschke, a bald, fierce, gap-toothed man who was gentle as a kitten off the field, had frostbite on his feet so bad that his toes turned purple and his toenails fell off afterward. On the Dallas side, several of the players had frostbite too, on their hands and feet, and some of them felt it for years afterward.
 
 The third quarter was a long, slow, freezing struggle. Neither team could move the ball very far. The running backs slipped and fell. The receivers couldn't plant their feet to make their cuts. The big linemen pushed against each other on the ice and slid backward. The Cowboys missed a long field goal. Nobody scored.
 
@@ -142,7 +142,7 @@ Then Chuck Mercein ran around the right end, for seven more, and stepped out of 
 
 Now, Chuck Mercein wasn't supposed to be there at all. He'd grown up in Milwaukee, right there in Wisconsin, and gone to college at Yale. He'd played for the New York Giants for a couple of seasons. And in October, just a couple of months earlier, the Giants had cut him. He played a few weeks for a minor league team in New York, just to stay in shape. He was about to sign with the Washington Redskins. His car was packed.
 
-And then the phone rang. It was Wellington Mara, the owner of the Giants, the same family that had owned the Giants back in nineteen fifty-eight. Mara said there was somebody who wanted to talk to him. And he put Vince Lombardi on the line. Lombardi, who'd once coached for the Mara family, told Mercein that the Packers' running backs had gotten hurt, and that Green Bay needed him. Mercein hung up the phone and told his wife to unpack the car.
+And then the phone rang. It was Vince Lombardi, who'd once coached for the Giants himself, and still knew everybody there. Lombardi told Mercein that the Packers' running backs had gotten hurt, and that Green Bay needed him. Mercein hung up the phone and told his wife to unpack the car.
 
 He'd only been a Packer for about seven weeks. And now he was in the middle of the most important drive of the season.
 
@@ -206,8 +206,6 @@ Behind him, Chuck Mercein had come charging forward, expecting to get the ball, 
 
 And it was a touchdown. Green Bay twenty, Dallas seventeen. Thirteen seconds left. The Packers kicked the extra point. Twenty-one to seventeen.
 
-Years later, Starr tried to describe what that last play felt like, down in the middle of that pile of big men, in the bitter cold. He said all he could hear was breathing. And all he could see was steam.
-
 [art t03r: a frozen football stadium erupting at dusk in 1967, thousands of fans in parkas and hunting caps on their feet with their arms raised, scarves and blankets flying, clouds of breath and steam rising up over the crowd into the golden winter light]
 
 The frozen crowd went wild. They jumped up and down in their snowmobile suits and threw their blankets in the air.
@@ -224,9 +222,9 @@ Jerry Kramer had been keeping a diary all season long, for a book. He'd been wri
 
 [art t03t: a team plane on a frozen airport runway at dusk, its windows lit, football players in long overcoats with their collars turned up walking slowly toward it across the icy tarmac, their breath steaming, the sky deep blue and orange]
 
-In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on. About the only joke anybody made came from George Andrie, who said that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
+In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. People would say, for years afterward, that the Cowboys couldn't win the big one. It was a long, quiet flight home to Dallas.
 
-Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he'd expected Starr to roll out, and either run or throw, depending on what he saw. He called the sneak a dumb call. And then he added, with a little smile, that now it was a great play.
+Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he hadn't expected the Packers to try a quarterback sneak, with no timeouts left, and the whole season riding on one play. If it had failed, people would have called it one of the worst decisions ever made. Because it worked, it became one of the most famous plays in football.
 
 But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. That's how Monday Night Football found one of its most famous voices.
 

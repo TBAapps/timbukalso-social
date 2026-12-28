@@ -188,6 +188,6 @@ That fall, outside the Forty-Niners' new stadium, they unveiled a statue. It's a
 
 [art t02s: an old concrete stadium on a point beside San Francisco Bay at dusk on a winter evening, the stadium lights glowing over the empty field, gulls circling in the wind, the bay calm and silver, the lights of the city coming on across the water]
 
-Old Candlestick Park is gone now. It was torn down a few years ago. But on that windy point beside the bay, people still remember that gray January afternoon, when the young quarterback from the little steel town rolled to his right, with three big men chasing him, and threw the ball higher than anyone thought anyone could catch it.
+Old Candlestick Park is gone now. It was torn down in two thousand fifteen. But on that windy point beside the bay, people still remember that gray January afternoon, when the young quarterback from the little steel town rolled to his right, with three big men chasing him, and threw the ball higher than anyone thought anyone could catch it.
 
 And the tall young receiver from the tenth round went up and got it.

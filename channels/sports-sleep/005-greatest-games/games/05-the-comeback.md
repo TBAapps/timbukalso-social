@@ -144,7 +144,7 @@ Then, a little later, he joked to Marv Levy that that was why he'd thrown that i
 
 [art t05r: a quiet press room after a game in 1993, a quarterback in a team sweatshirt standing at a small podium reading from a folded sheet of paper, seen from the back of the room past rows of reporters and a few television cameras on tripods]
 
-The Bills had been behind by thirty-two points. And they'd won. It was the biggest comeback in the history of the National Football League. It stayed that way for almost thirty years, until the Minnesota Vikings came back from thirty-three points down in a regular-season game, in twenty twenty-two. And it's still the biggest comeback there's ever been in the playoffs. The shoe Steve Christie wore to kick the winning field goal is in the Hall of Fame.
+The Bills had been behind by thirty-two points. And they'd won. It was the biggest comeback in the history of the National Football League. It stayed that way for almost thirty years, until the Minnesota Vikings came back from thirty-three points down in a regular-season game, in twenty twenty-two. And it's still the biggest comeback there's ever been in the playoffs.
 
 In Houston, they don't call it the Comeback. They call it the Choke. One of the Oilers' defensive backs said, We definitely choked. A radio station in Houston held a pretend funeral for the team. The next day, the Oilers fired their defensive coach. And the man they hired to replace him was Buddy Ryan, the fiery coach who'd built the great Chicago Bears defense of the mid-nineteen-eighties. A few years after that, the Oilers left Houston altogether, and moved to Tennessee.
 

@@ -18,7 +18,7 @@ The game was played in an old ballpark called Municipal Stadium. It had been bui
 
 This was going to be their last season in it. A brand new stadium was being finished out at the edge of town, a big, beautiful bowl built just for football, called Arrowhead. Next season, the Chiefs would move in. So whatever happened, this would be the very last game the Chiefs ever played in the old ballpark. And it was the only playoff game they ever played there.
 
-It was a mild day for Christmas in Kansas City. Forty-seven degrees, and gray. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church. The field itself wasn't in very good shape. After a long season of baseball and football, it was mostly hard dirt and sand, and the grounds crew had painted it green so it would look nice on television.
+It was a mild day for Christmas in Kansas City, mild enough that nobody needed a heavy coat. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church. The field itself wasn't in very good shape. After a long season of baseball and football, it was mostly hard dirt and sand, and the grounds crew had painted it green so it would look nice on television.
 
 [art t07c: a short, cheerful football coach in a sharp blazer and slacks standing on a sideline with a rolled-up program in his hand, seen from behind and to the side, players in red jerseys and red helmets along the bench, the crowded old ballpark grandstand beyond]
 
@@ -30,11 +30,11 @@ The Chiefs had a great team. Their quarterback, Len Dawson, was smooth and calm 
 
 [art t07d: a determined football coach with a square jaw in a short-sleeved white shirt standing on a sideline in Miami in 1971, seen from behind and to the side, players in aqua jerseys and white helmets standing along the bench, palm trees beyond the stadium, bright sunshine]
 
-The Miami Dolphins were the young team. They'd only existed for six years, and for most of those years, they'd been bad. In their first six seasons, they'd lost more games than they'd won. They'd been to the playoffs once, and lost. They'd never won a playoff game.
+The Miami Dolphins were the young team. They'd only existed for six years, and for most of those years, they'd been bad. In their first four seasons, they never once had a winning record. They'd been to the playoffs once, and lost. They'd never won a playoff game.
 
-But two years earlier, the Dolphins had hired a new coach. And it was a man you've already heard about tonight.
+But two years earlier, the Dolphins had hired a new coach. Don Shula.
 
-Don Shula had been the coach of the Baltimore Colts. Remember the Colts, from the greatest game ever played? A few years after that game, the Colts had hired Shula, and he'd won a great many games there. But in the third Super Bowl, in January of nineteen sixty-nine, Shula's Colts had been the big favorites, and they'd lost, to Joe Namath and the New York Jets. The Jets coached by Weeb Ewbank, the man who'd coached the Colts in the greatest game. It was one of the most shocking upsets in the history of football. And a year later, Shula left Baltimore and came down to Miami.
+Shula had been the coach of the Baltimore Colts, the team that won the nineteen fifty-eight championship game in Yankee Stadium. A few years after that game, the Colts had hired Shula, and he'd won a great many games there. But in the third Super Bowl, in January of nineteen sixty-nine, Shula's Colts had been the big favorites, and they'd lost, to Joe Namath and the New York Jets. The Jets coached by Weeb Ewbank, the man who'd coached the Colts in the greatest game. It was one of the most shocking upsets in the history of football. And a year later, Shula left Baltimore and came down to Miami.
 
 The year before he arrived, the Dolphins had won three games. In his very first year, they won ten. Shula was intense and hard-working and disciplined. He'd hold four practices a day in training camp, in the Florida summer heat. But he was also smart, and fair, and his players believed in him.
 
@@ -86,7 +86,7 @@ And then Ed Podolak did it again.
 
 He caught the kickoff deep in his own territory. And he ran. Straight up the middle, then cutting to the sideline, past one tackler after another. He was going to score. And then, of all people, the Dolphins' little kicker, Garo Yepremian, the last man back, reached out and swiped at him as he went by. Yepremian couldn't tackle him. But he slowed him down, just a step. And that one step was enough for a Miami defensive back named Curtis Johnson to catch up from behind and push Podolak out of bounds, at the Miami twenty-two-yard line.
 
-Seventy-eight yards. But not a touchdown. Remember that little kicker's swipe. It's going to matter.
+Seventy-eight yards. But not a touchdown. The little kicker's swipe had saved the Dolphins, at least for the moment.
 
 The Chiefs ran a few plays, to set the ball up nicely in the middle of the field. And with thirty-five seconds left, they sent out their kicker to win the game.
 
@@ -130,7 +130,7 @@ At one point, deep in the overtime, Ed Podolak found himself at the bottom of a 
 
 [art t07n: an exhausted football player in an aqua jersey sitting alone on the end of a wooden bench in the late afternoon, seen from behind, his helmet beside him, a towel over his head, steam rising faintly from his shoulders, the field and the crowd blurred beyond]
 
-The players were exhausted. They'd been running and hitting each other for more than five quarters now. Their legs were cramping. Some of them could hardly stand up between plays. Larry Csonka said afterward that he lost eighteen pounds that afternoon. His pants were falling down.
+The players were exhausted. They'd been running and hitting each other for more than five quarters now. Their legs were cramping. Some of them could hardly stand up between plays.
 
 Outside, it was getting dark. In the old ballpark, the lights came on.
 
@@ -174,7 +174,7 @@ Jan Stenerud took it hard. He'd missed the kick that would have won it, and anot
 
 And the Chiefs, it turned out, wouldn't play another playoff game for fifteen years. One of their linemen said later that the Chiefs were never quite the same after that day.
 
-But not everyone on the Chiefs remembered it with sadness. Their great linebacker, Willie Lanier, said it was a game he'd put in a time capsule. A few months later, Lanier was invited to a dinner at the White House. And the President of the United States came over and asked him whether he'd gotten tired, playing all that time in that double-overtime game. Lanier smiled and said, Mr. President, you could never get tired playing in a game like that.
+But not everyone on the Chiefs remembered it with sadness. Their great linebacker, Willie Lanier, said it was a game he'd put in a time capsule.
 
 [art t07r: a huge, happy crowd of people in summer clothes waving signs and aqua and orange banners at a Miami airport at night, a jet airplane parked under the lights, football players in jackets coming down the stairs, seen from a distance behind the crowd]
 

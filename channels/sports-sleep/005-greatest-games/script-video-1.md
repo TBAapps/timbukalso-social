@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part One, numbers 1 to 7
 
-About 27,470 spoken words, roughly 3 hours 23 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 27,213 spoken words, roughly 3 hours 21 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -65,7 +65,7 @@ The heart of it was a middle linebacker named Sam Huff. Huff had grown up in a c
 
 [art t01e: a snowy football field late on a winter afternoon in the 1950s, seen from behind a kicker looking down the field toward the far goal posts, snow falling and covering the yard lines, a kicker in a dark blue jersey with his foot just striking the ball, the ball rising into the gray sky, the stands full of fans in heavy coats]
 
-The Giants had gotten into this game the hard way. They'd started the season with two wins and two losses. And then they'd won seven of their last eight. In the last game of the regular season, they needed to beat the Cleveland Browns, the great Browns, with the great running back Jim Brown. On a snowy afternoon at Yankee Stadium, the game came down to the very last play. The Giants' kicker, Pat Summerall, lined up for a field goal from forty-nine yards out, a very long kick in those days, on a slippery field. And he made it.
+The Giants had gotten into this game the hard way. They'd started the season with two wins and two losses. And then they'd won seven of their last eight. In the last game of the regular season, they needed to beat the Cleveland Browns, the great Browns, with the great running back Jim Brown. On a snowy afternoon at Yankee Stadium, the score was tied, with about two minutes left. A tie would have sent the Browns to the championship, not the Giants. And a few minutes before, the Giants' kicker, Pat Summerall, had missed a much shorter kick. But now he lined up for a field goal from forty-nine yards out, a very long kick in those days, on a slippery field. And he made it.
 
 That forced a playoff, the very next week, against the Browns again. And the Giants' defense held Jim Brown, the best runner in football, to just eight yards for the whole afternoon. The Giants won, ten to nothing.
 
@@ -127,9 +127,7 @@ The Colts were favored, by three and a half points. But nobody on either side th
 
 [art t01j: a football game underway at Yankee Stadium in 1958, seen from high in the stands behind one end zone, looking down the length of the field toward the far goal posts, the white yard lines running across the field, players in white jerseys on offense and players in dark blue jerseys on defense lined up at the line of scrimmage, the long shadow of the upper deck creeping across the grass]
 
-At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are.
-
-It was a rough, sloppy start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
+At two o'clock, the game began. And for a while, it was sloppy and nervous, the way big games sometimes are. It was a rough start, for both teams. Each side fumbled the ball away early, and Unitas threw an interception. And when the Colts finally did get close enough to try a field goal, Sam Huff came through the line and blocked it. For most of the first quarter, neither team could get much of anything going.
 
 The Giants' kicker, Pat Summerall, was the first to score. A thirty-six-yard field goal. Summerall would later become one of the most famous voices in the history of football television, the man who called the Super Bowl again and again. But that afternoon, he was just a kicker. Three to nothing, Giants.
 
@@ -175,7 +173,7 @@ All across the country, people were watching. In living rooms, with the Christma
 
 On television, you could see things you couldn't see from the stands. The faces. The breath steaming out of the players' face masks. Unitas, standing calmly in the pocket with the big men crashing all around him. Pro football, it turned out, looked wonderful on a little black-and-white screen.
 
-The fourth quarter went on, and the Colts couldn't score. Their kicker missed a long field goal. Unitas was sacked twice in a row, once by Andy Robustelli and once by Dick Modzelewski, and lost twenty yards. The Giants' defense was taking over. The shadows were long now. The sun had gone down behind the stadium, and it was getting colder.
+The fourth quarter went on, and the Colts couldn't score. They tried a long field goal, forty-six yards, and missed it. Unitas was sacked twice in a row, once by Andy Robustelli and once by Dick Modzelewski, and lost twenty yards. The Giants' defense was taking over. The shadows were long now. The sun had gone down behind the stadium, and it was getting colder.
 
 [art t01o: the line of scrimmage in a 1950s football game late on a winter afternoon, seen from behind the offense looking down the field toward the far goal posts, the white yard lines running across the picture, a running back in a dark blue jersey taking a handoff and running to the right, big defenders in white jerseys closing in from the side, the stadium shadows long across the grass]
 
@@ -546,7 +544,7 @@ That fall, outside the Forty-Niners' new stadium, they unveiled a statue. It's a
 
 [art t02s: an old concrete stadium on a point beside San Francisco Bay at dusk on a winter evening, the stadium lights glowing over the empty field, gulls circling in the wind, the bay calm and silver, the lights of the city coming on across the water]
 
-Old Candlestick Park is gone now. It was torn down a few years ago. But on that windy point beside the bay, people still remember that gray January afternoon, when the young quarterback from the little steel town rolled to his right, with three big men chasing him, and threw the ball higher than anyone thought anyone could catch it.
+Old Candlestick Park is gone now. It was torn down in two thousand fifteen. But on that windy point beside the bay, people still remember that gray January afternoon, when the young quarterback from the little steel town rolled to his right, with three big men chasing him, and threw the ball higher than anyone thought anyone could catch it.
 
 And the tall young receiver from the tenth round went up and got it.
 
@@ -563,7 +561,7 @@ The two coaches knew each other well. Nine years before, Vince Lombardi and Tom 
 
 Green Bay is a small city on the shore of a bay off Lake Michigan, a place of paper mills and cheese plants and long, hard winters. It was the smallest city in the league then, and it still is. Every other team in the NFL played in a big city. And the Packers were different in another way too. They weren't owned by a rich man. They were owned by the people of the town. Back in the old days, when the team had nearly gone broke more than once, the people of Green Bay had bought shares of stock in it, a few dollars at a time, just to keep it alive. And they still owned it.
 
-The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, a few years later it was named after him. Lambeau Field.
+The team had started back in nineteen nineteen, before there even was an NFL. A young man named Curly Lambeau, who'd grown up in Green Bay, talked his boss at a meat-packing company into paying for the team's jerseys. So the team was named after the company. The Packers. They played their early games on an open field with no bleachers, and passed a hat through the crowd for money. Lambeau coached them for thirty years, and won six championships. And when the town built a new stadium in nineteen fifty-seven, it was later named after him. Lambeau Field.
 
 [art t03b: a tired old football team in dark green and gold practicing on a muddy field in the late 1950s, a few dozen players running drills under a gray sky, seen from a distance, empty wooden bleachers along one side, bare trees and small houses beyond]
 
@@ -661,7 +659,7 @@ A little later, the Packers' safety, Willie Wood, waited to catch a Dallas punt.
 
 [art t03j: a punt bouncing off the hands of a player in a dark green jersey on a frozen football field, players in white jerseys with blue trim racing in to recover it, the field glazed and shiny with ice in patches, the bundled crowd in the stands behind]
 
-At halftime, in the locker rooms, the players thawed out their hands and feet as best they could. Some of the Packers had frostbite on their fingers and toes. Bart Starr's fingers were frostbitten. The Packers' great middle linebacker, Ray Nitschke, a bald, fierce, gap-toothed man who was gentle as a kitten off the field, had frostbite on his feet so bad that his toenails fell off afterward. On the Dallas side, George Andrie and Willie Townes and others had frostbite too. Willie Townes's hands would hurt him for the rest of his life.
+At halftime, in the locker rooms, the players thawed out their hands and feet as best they could. Some of the Packers had frostbite on their fingers and toes. Bart Starr's fingers were frostbitten. The Packers' great middle linebacker, Ray Nitschke, a bald, fierce, gap-toothed man who was gentle as a kitten off the field, had frostbite on his feet so bad that his toes turned purple and his toenails fell off afterward. On the Dallas side, several of the players had frostbite too, on their hands and feet, and some of them felt it for years afterward.
 
 The third quarter was a long, slow, freezing struggle. Neither team could move the ball very far. The running backs slipped and fell. The receivers couldn't plant their feet to make their cuts. The big linemen pushed against each other on the ice and slid backward. The Cowboys missed a long field goal. Nobody scored.
 
@@ -697,7 +695,7 @@ Then Chuck Mercein ran around the right end, for seven more, and stepped out of 
 
 Now, Chuck Mercein wasn't supposed to be there at all. He'd grown up in Milwaukee, right there in Wisconsin, and gone to college at Yale. He'd played for the New York Giants for a couple of seasons. And in October, just a couple of months earlier, the Giants had cut him. He played a few weeks for a minor league team in New York, just to stay in shape. He was about to sign with the Washington Redskins. His car was packed.
 
-And then the phone rang. It was Wellington Mara, the owner of the Giants, the same family that had owned the Giants back in nineteen fifty-eight. Mara said there was somebody who wanted to talk to him. And he put Vince Lombardi on the line. Lombardi, who'd once coached for the Mara family, told Mercein that the Packers' running backs had gotten hurt, and that Green Bay needed him. Mercein hung up the phone and told his wife to unpack the car.
+And then the phone rang. It was Vince Lombardi, who'd once coached for the Giants himself, and still knew everybody there. Lombardi told Mercein that the Packers' running backs had gotten hurt, and that Green Bay needed him. Mercein hung up the phone and told his wife to unpack the car.
 
 He'd only been a Packer for about seven weeks. And now he was in the middle of the most important drive of the season.
 
@@ -761,8 +759,6 @@ Behind him, Chuck Mercein had come charging forward, expecting to get the ball, 
 
 And it was a touchdown. Green Bay twenty, Dallas seventeen. Thirteen seconds left. The Packers kicked the extra point. Twenty-one to seventeen.
 
-Years later, Starr tried to describe what that last play felt like, down in the middle of that pile of big men, in the bitter cold. He said all he could hear was breathing. And all he could see was steam.
-
 [art t03r: a frozen football stadium erupting at dusk in 1967, thousands of fans in parkas and hunting caps on their feet with their arms raised, scarves and blankets flying, clouds of breath and steam rising up over the crowd into the golden winter light]
 
 The frozen crowd went wild. They jumped up and down in their snowmobile suits and threw their blankets in the air.
@@ -779,9 +775,9 @@ Jerry Kramer had been keeping a diary all season long, for a book. He'd been wri
 
 [art t03t: a team plane on a frozen airport runway at dusk, its windows lit, football players in long overcoats with their collars turned up walking slowly toward it across the icy tarmac, their breath steaming, the sky deep blue and orange]
 
-In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. Their great tackle, Bob Lilly, said afterward that people were going to say they couldn't win the big one. Lance Rentzel said later that the flight home to Dallas was the quietest flight he'd ever been on. About the only joke anybody made came from George Andrie, who said that Lombardi must have snuck down in the night and turned off that electric blanket under the field.
+In the other locker room, it was quiet. The Cowboys had come so close again. Two years in a row, they'd lost the championship to the Packers at the very end, a yard or two from the goal line. People would say, for years afterward, that the Cowboys couldn't win the big one. It was a long, quiet flight home to Dallas.
 
-Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he'd expected Starr to roll out, and either run or throw, depending on what he saw. He called the sneak a dumb call. And then he added, with a little smile, that now it was a great play.
+Tom Landry, as always, kept his feelings mostly to himself. Years later, he said that he believed the better team had lost that day. He admitted he hadn't expected the Packers to try a quarterback sneak, with no timeouts left, and the whole season riding on one play. If it had failed, people would have called it one of the worst decisions ever made. Because it worked, it became one of the most famous plays in football.
 
 But the Cowboys' quarterback, Don Meredith, gave a long, honest, emotional interview to Frank Gifford after the game, about how much it hurt. People who saw it never forgot it. And a couple of years later, when the people at ABC were starting a brand new show called Monday Night Football, they remembered Don Meredith, and they asked him to come and be one of the announcers. That's how Monday Night Football found one of its most famous voices.
 
@@ -882,9 +878,7 @@ The Dolphins' receiver, Duriel Harris, ran down the field, and then stopped, and
 
 But as they did, the Dolphins' running back, Tony Nathan, was running right past Harris, at full speed. And just before the Chargers got to him, Harris flipped the ball sideways, underhand, to Nathan. Nathan caught it in full stride, running away from everybody. And he ran, all the way down the sideline, into the end zone. Nobody touched him.
 
-The Orange Bowl went crazy. People were jumping up and down in the aisles. One of the Dolphins' defensive linemen had been sitting on the bench with his face in an oxygen mask, catching his breath, and he missed the whole thing. He looked up at the roar and asked what in the world had happened.
-
-Over on the San Diego sideline, Dan Fouts was so angry he threw his helmet, and it nearly hit his own receiver.
+The Orange Bowl went crazy. People were jumping up and down in the aisles. Over on the San Diego sideline, the Chargers just stood there, stunned. They'd been ahead by twenty-four points, and now their lead was down to seven.
 
 At halftime, the score was twenty-four to seventeen. A blowout had turned into a game.
 
@@ -938,7 +932,7 @@ Overtime.
 
 You'd think, after all that, that somebody would win it quickly. Nobody could.
 
-The Chargers won the coin toss, and drove all the way down inside the Miami ten-yard line. Rolf Benirschke came out to kick a short field goal, twenty-seven yards, to win it. But a few of the Chargers who were supposed to be blocking on the field goal team were back on the bench, breathing from oxygen masks. They didn't hear their call, and they were late getting out onto the field. Everything was rushed. The snap was off, and the hold was off, and the kick went wide to the left.
+The Chargers won the coin toss, and drove all the way down inside the Miami ten-yard line. Rolf Benirschke came out to kick a short field goal, twenty-seven yards, to win it. But the snap was off, and the hold was off, and the kick went wide to the left.
 
 Then Miami drove down the field. Uwe von Schamann tried a thirty-five-yarder, to win it for Miami. He kicked it low, and the Chargers' defensive end, Leroy Jones, blocked it.
 
@@ -972,7 +966,7 @@ The most famous picture from that night isn't of a touchdown, or a catch, or a k
 
 A couple of the Chargers' big offensive linemen, Ed White and Don Macek, were walking off the field right behind him. And White turned to Macek and said, look at that, we're forty years old and nobody's helping us off. Their teammate, the huge defensive tackle Louie Kelcher, said, they never help the fat guys off.
 
-He'd caught thirteen passes that night, for a hundred and sixty-six yards. Nobody had ever caught that many in a playoff game. He'd blocked the field goal that sent the game into overtime. And he'd been treated for cramps, and for dehydration, and for a pinched nerve in his shoulder, and he had three stitches in his lip. His body temperature had gone up to a hundred and five degrees. He'd lost thirteen pounds during the game.
+He'd caught thirteen passes that night, for a hundred and sixty-six yards. Nobody had ever caught that many in a playoff game. He'd blocked the field goal that sent the game into overtime. And he'd been treated for cramps, and for dehydration, and for a pinched nerve in his shoulder, and he had three stitches in his lip.
 
 Afterward, he said that he'd never felt so close to death in his life. Somebody said both locker rooms looked like field hospitals.
 
@@ -1141,7 +1135,7 @@ Then, a little later, he joked to Marv Levy that that was why he'd thrown that i
 
 [art t05r: a quiet press room after a game in 1993, a quarterback in a team sweatshirt standing at a small podium reading from a folded sheet of paper, seen from the back of the room past rows of reporters and a few television cameras on tripods]
 
-The Bills had been behind by thirty-two points. And they'd won. It was the biggest comeback in the history of the National Football League. It stayed that way for almost thirty years, until the Minnesota Vikings came back from thirty-three points down in a regular-season game, in twenty twenty-two. And it's still the biggest comeback there's ever been in the playoffs. The shoe Steve Christie wore to kick the winning field goal is in the Hall of Fame.
+The Bills had been behind by thirty-two points. And they'd won. It was the biggest comeback in the history of the National Football League. It stayed that way for almost thirty years, until the Minnesota Vikings came back from thirty-three points down in a regular-season game, in twenty twenty-two. And it's still the biggest comeback there's ever been in the playoffs.
 
 In Houston, they don't call it the Comeback. They call it the Choke. One of the Oilers' defensive backs said, We definitely choked. A radio station in Houston held a pretend funeral for the team. The next day, the Oilers fired their defensive coach. And the man they hired to replace him was Buddy Ryan, the fiery coach who'd built the great Chicago Bears defense of the mid-nineteen-eighties. A few years after that, the Oilers left Houston altogether, and moved to Tennessee.
 
@@ -1379,7 +1373,7 @@ The game was played in an old ballpark called Municipal Stadium. It had been bui
 
 This was going to be their last season in it. A brand new stadium was being finished out at the edge of town, a big, beautiful bowl built just for football, called Arrowhead. Next season, the Chiefs would move in. So whatever happened, this would be the very last game the Chiefs ever played in the old ballpark. And it was the only playoff game they ever played there.
 
-It was a mild day for Christmas in Kansas City. Forty-seven degrees, and gray. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church. The field itself wasn't in very good shape. After a long season of baseball and football, it was mostly hard dirt and sand, and the grounds crew had painted it green so it would look nice on television.
+It was a mild day for Christmas in Kansas City, mild enough that nobody needed a heavy coat. More than fifty thousand people came out, in their jackets and their red Chiefs hats, some of them coming straight from church. The field itself wasn't in very good shape. After a long season of baseball and football, it was mostly hard dirt and sand, and the grounds crew had painted it green so it would look nice on television.
 
 [art t07c: a short, cheerful football coach in a sharp blazer and slacks standing on a sideline with a rolled-up program in his hand, seen from behind and to the side, players in red jerseys and red helmets along the bench, the crowded old ballpark grandstand beyond]
 
@@ -1391,11 +1385,11 @@ The Chiefs had a great team. Their quarterback, Len Dawson, was smooth and calm 
 
 [art t07d: a determined football coach with a square jaw in a short-sleeved white shirt standing on a sideline in Miami in 1971, seen from behind and to the side, players in aqua jerseys and white helmets standing along the bench, palm trees beyond the stadium, bright sunshine]
 
-The Miami Dolphins were the young team. They'd only existed for six years, and for most of those years, they'd been bad. In their first six seasons, they'd lost more games than they'd won. They'd been to the playoffs once, and lost. They'd never won a playoff game.
+The Miami Dolphins were the young team. They'd only existed for six years, and for most of those years, they'd been bad. In their first four seasons, they never once had a winning record. They'd been to the playoffs once, and lost. They'd never won a playoff game.
 
-But two years earlier, the Dolphins had hired a new coach. And it was a man you've already heard about tonight.
+But two years earlier, the Dolphins had hired a new coach. Don Shula.
 
-Don Shula had been the coach of the Baltimore Colts. Remember the Colts, from the greatest game ever played? A few years after that game, the Colts had hired Shula, and he'd won a great many games there. But in the third Super Bowl, in January of nineteen sixty-nine, Shula's Colts had been the big favorites, and they'd lost, to Joe Namath and the New York Jets. The Jets coached by Weeb Ewbank, the man who'd coached the Colts in the greatest game. It was one of the most shocking upsets in the history of football. And a year later, Shula left Baltimore and came down to Miami.
+Shula had been the coach of the Baltimore Colts, the team that won the nineteen fifty-eight championship game in Yankee Stadium. A few years after that game, the Colts had hired Shula, and he'd won a great many games there. But in the third Super Bowl, in January of nineteen sixty-nine, Shula's Colts had been the big favorites, and they'd lost, to Joe Namath and the New York Jets. The Jets coached by Weeb Ewbank, the man who'd coached the Colts in the greatest game. It was one of the most shocking upsets in the history of football. And a year later, Shula left Baltimore and came down to Miami.
 
 The year before he arrived, the Dolphins had won three games. In his very first year, they won ten. Shula was intense and hard-working and disciplined. He'd hold four practices a day in training camp, in the Florida summer heat. But he was also smart, and fair, and his players believed in him.
 
@@ -1447,7 +1441,7 @@ And then Ed Podolak did it again.
 
 He caught the kickoff deep in his own territory. And he ran. Straight up the middle, then cutting to the sideline, past one tackler after another. He was going to score. And then, of all people, the Dolphins' little kicker, Garo Yepremian, the last man back, reached out and swiped at him as he went by. Yepremian couldn't tackle him. But he slowed him down, just a step. And that one step was enough for a Miami defensive back named Curtis Johnson to catch up from behind and push Podolak out of bounds, at the Miami twenty-two-yard line.
 
-Seventy-eight yards. But not a touchdown. Remember that little kicker's swipe. It's going to matter.
+Seventy-eight yards. But not a touchdown. The little kicker's swipe had saved the Dolphins, at least for the moment.
 
 The Chiefs ran a few plays, to set the ball up nicely in the middle of the field. And with thirty-five seconds left, they sent out their kicker to win the game.
 
@@ -1491,7 +1485,7 @@ At one point, deep in the overtime, Ed Podolak found himself at the bottom of a 
 
 [art t07n: an exhausted football player in an aqua jersey sitting alone on the end of a wooden bench in the late afternoon, seen from behind, his helmet beside him, a towel over his head, steam rising faintly from his shoulders, the field and the crowd blurred beyond]
 
-The players were exhausted. They'd been running and hitting each other for more than five quarters now. Their legs were cramping. Some of them could hardly stand up between plays. Larry Csonka said afterward that he lost eighteen pounds that afternoon. His pants were falling down.
+The players were exhausted. They'd been running and hitting each other for more than five quarters now. Their legs were cramping. Some of them could hardly stand up between plays.
 
 Outside, it was getting dark. In the old ballpark, the lights came on.
 
@@ -1535,7 +1529,7 @@ Jan Stenerud took it hard. He'd missed the kick that would have won it, and anot
 
 And the Chiefs, it turned out, wouldn't play another playoff game for fifteen years. One of their linemen said later that the Chiefs were never quite the same after that day.
 
-But not everyone on the Chiefs remembered it with sadness. Their great linebacker, Willie Lanier, said it was a game he'd put in a time capsule. A few months later, Lanier was invited to a dinner at the White House. And the President of the United States came over and asked him whether he'd gotten tired, playing all that time in that double-overtime game. Lanier smiled and said, Mr. President, you could never get tired playing in a game like that.
+But not everyone on the Chiefs remembered it with sadness. Their great linebacker, Willie Lanier, said it was a game he'd put in a time capsule.
 
 [art t07r: a huge, happy crowd of people in summer clothes waving signs and aqua and orange banners at a Miami airport at night, a jet airplane parked under the lights, football players in jackets coming down the stairs, seen from a distance behind the crowd]
 

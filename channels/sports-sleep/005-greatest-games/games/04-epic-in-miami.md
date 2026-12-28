@@ -74,9 +74,7 @@ The Dolphins' receiver, Duriel Harris, ran down the field, and then stopped, and
 
 But as they did, the Dolphins' running back, Tony Nathan, was running right past Harris, at full speed. And just before the Chargers got to him, Harris flipped the ball sideways, underhand, to Nathan. Nathan caught it in full stride, running away from everybody. And he ran, all the way down the sideline, into the end zone. Nobody touched him.
 
-The Orange Bowl went crazy. People were jumping up and down in the aisles. One of the Dolphins' defensive linemen had been sitting on the bench with his face in an oxygen mask, catching his breath, and he missed the whole thing. He looked up at the roar and asked what in the world had happened.
-
-Over on the San Diego sideline, Dan Fouts was so angry he threw his helmet, and it nearly hit his own receiver.
+The Orange Bowl went crazy. People were jumping up and down in the aisles. Over on the San Diego sideline, the Chargers just stood there, stunned. They'd been ahead by twenty-four points, and now their lead was down to seven.
 
 At halftime, the score was twenty-four to seventeen. A blowout had turned into a game.
 
@@ -130,7 +128,7 @@ Overtime.
 
 You'd think, after all that, that somebody would win it quickly. Nobody could.
 
-The Chargers won the coin toss, and drove all the way down inside the Miami ten-yard line. Rolf Benirschke came out to kick a short field goal, twenty-seven yards, to win it. But a few of the Chargers who were supposed to be blocking on the field goal team were back on the bench, breathing from oxygen masks. They didn't hear their call, and they were late getting out onto the field. Everything was rushed. The snap was off, and the hold was off, and the kick went wide to the left.
+The Chargers won the coin toss, and drove all the way down inside the Miami ten-yard line. Rolf Benirschke came out to kick a short field goal, twenty-seven yards, to win it. But the snap was off, and the hold was off, and the kick went wide to the left.
 
 Then Miami drove down the field. Uwe von Schamann tried a thirty-five-yarder, to win it for Miami. He kicked it low, and the Chargers' defensive end, Leroy Jones, blocked it.
 
@@ -164,7 +162,7 @@ The most famous picture from that night isn't of a touchdown, or a catch, or a k
 
 A couple of the Chargers' big offensive linemen, Ed White and Don Macek, were walking off the field right behind him. And White turned to Macek and said, look at that, we're forty years old and nobody's helping us off. Their teammate, the huge defensive tackle Louie Kelcher, said, they never help the fat guys off.
 
-He'd caught thirteen passes that night, for a hundred and sixty-six yards. Nobody had ever caught that many in a playoff game. He'd blocked the field goal that sent the game into overtime. And he'd been treated for cramps, and for dehydration, and for a pinched nerve in his shoulder, and he had three stitches in his lip. His body temperature had gone up to a hundred and five degrees. He'd lost thirteen pounds during the game.
+He'd caught thirteen passes that night, for a hundred and sixty-six yards. Nobody had ever caught that many in a playoff game. He'd blocked the field goal that sent the game into overtime. And he'd been treated for cramps, and for dehydration, and for a pinched nerve in his shoulder, and he had three stitches in his lip.
 
 Afterward, he said that he'd never felt so close to death in his life. Somebody said both locker rooms looked like field hospitals.
 
