@@ -16,7 +16,7 @@ The Rams had a long, wandering history. They'd started out in Cleveland, back in
 
 The Coliseum is a giant, ancient-looking bowl, with a tall stone archway at one end and an Olympic torch on top. It had hosted two Olympic Games. And this was the first Monday Night Football game there in more than thirty years.
 
-It had been a hard few weeks in Southern California. Huge wildfires had been burning in the hills nearby. So the Rams gave away thousands of tickets to firefighters and other first responders, and to families who'd been hurt by the fires. Some of them came after long shifts. One firefighter said that it felt good just to sit down, take a deep breath, and watch some football. Both teams wore caps on the sideline to honor them. And that night, a soft, cool mist drifted in over the old Coliseum, the same kind of night mist that had been helping the firefighters out in the hills.
+It had been a hard few weeks in Southern California. Huge wildfires had been burning in the hills nearby. So the Rams gave away thousands of tickets to firefighters and other first responders, and to families who'd been hurt by the fires.
 
 [art t20c: a young, smiling quarterback in a red jersey with gold trim throwing a sidearm pass on the run under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in blue with gold trim chasing him]
 
@@ -66,7 +66,7 @@ And here's a funny thing. Marcus Peters had played for the Chiefs, just the year
 
 The Rams couldn't quite run out the clock, and they had to punt it back. So Mahomes got one more chance. He scrambled, and threw.
 
-With twenty seconds left, a Rams safety named Lamarcus Joyner picked off a wobbly pass. And that was it. Rams fifty-four, Chiefs fifty-one.
+With just a few seconds left, a Rams safety named Lamarcus Joyner picked off a wobbly pass. And that was it. Rams fifty-four, Chiefs fifty-one.
 
 [art t20i: two teams in blue and in red shaking hands and hugging in the middle of a huge old stadium field under bright night lights at the end of a game, seen from a little distance, the tall stone archway and torch glowing at the far end, confetti-like bits of paper blowing across the field]
 

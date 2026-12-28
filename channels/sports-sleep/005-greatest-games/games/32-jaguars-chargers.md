@@ -28,7 +28,7 @@ It kept getting worse. In the second quarter, Lawrence threw a fourth intercepti
 
 With about five minutes left in the first half, the Chargers were ahead, twenty-seven to nothing.
 
-Twenty-seven to nothing. In a home playoff game. Lawrence had completed five of his first eighteen passes, for thirty-five yards, and four of them had been caught by the other team.
+Twenty-seven to nothing. In a home playoff game. Of Lawrence's first sixteen passes, four had been caught by his own teammates, and four had been caught by the other team.
 
 People at home started changing the channel. One writer said plenty of viewers were looking for a movie to watch instead.
 
@@ -86,7 +86,7 @@ The Chargers' coach said it was the toughest way you can lose in the playoffs. O
 
 [art t32j: a young quarterback in a teal jersey with long hair being mobbed by teammates on the field after a game under bright night lights, seen from a little distance, confetti and towels flying, fans in teal leaning over the railings above]
 
-Trevor Lawrence finished that night with four interceptions, and four touchdown passes. On his last five drives, he completed twenty-three of twenty-nine passes. Doug Pederson, who'd won a Super Bowl, said that other than that Super Bowl, this was the greatest coaching win he'd ever been part of. And he said about his young quarterback, He never flinches.
+Trevor Lawrence finished that night with four interceptions, and four touchdown passes. In the second half alone, he completed eighteen of twenty-three passes, with no interceptions at all. Doug Pederson, who'd won a Super Bowl, said that other than that Super Bowl, this was the greatest coaching win he'd ever been part of. And he said about his young quarterback, He never flinches.
 
 The Jaguars lost the next week, in Kansas City, to Patrick Mahomes and the Chiefs, on a cold afternoon. But in Jacksonville, that didn't matter much. They'd seen something that night by the river that they'd never forget.
 

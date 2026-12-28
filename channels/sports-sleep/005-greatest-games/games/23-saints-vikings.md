@@ -50,7 +50,7 @@ Favre was famous for never missing a game. He'd started every single game for hi
 
 And here's the thing about Brett Favre and New Orleans. He'd grown up in a little town called Kiln, Mississippi, about an hour east of New Orleans, near the Gulf Coast. His whole family were Saints fans. His mother said she'd been a Saints fan all her life.
 
-And when Hurricane Katrina came through, it hit Kiln too. Favre's mother and grandmother rode out the storm up in the attic of the family house. They survived. But the house he grew up in was destroyed.
+And when Hurricane Katrina came through, it hit Kiln hard too. The house Brett Favre grew up in was badly damaged, like so many others along that coast.
 
 So in Kiln, people didn't know who to root for that day. A lot of them had waited their whole lives for the Saints to make it to a Super Bowl. And here was their own Brett, standing in the way.
 
@@ -94,7 +94,7 @@ And a young Saints cornerback named Tracy Porter stepped right in front of Rice,
 
 Interception. Seven seconds left. And the game went to overtime.
 
-On the Vikings' radio broadcast, their announcer couldn't believe it. He asked why Favre would even think about throwing there. After the overtime coin toss, Favre turned to one of the backup quarterbacks on the sideline, and said it plainly. I choked.
+On the Vikings' radio broadcast, their announcer couldn't believe it. He asked why Favre would even think about throwing there.
 
 The rules for overtime back then were simple. Whoever scored first won. Even a field goal.
 

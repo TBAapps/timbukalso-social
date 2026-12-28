@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Three, numbers 20 to 33
 
-About 26,788 spoken words, roughly 3 hours 18 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 26,618 spoken words, roughly 3 hours 17 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -39,7 +39,7 @@ The Rams had a long, wandering history. They'd started out in Cleveland, back in
 
 The Coliseum is a giant, ancient-looking bowl, with a tall stone archway at one end and an Olympic torch on top. It had hosted two Olympic Games. And this was the first Monday Night Football game there in more than thirty years.
 
-It had been a hard few weeks in Southern California. Huge wildfires had been burning in the hills nearby. So the Rams gave away thousands of tickets to firefighters and other first responders, and to families who'd been hurt by the fires. Some of them came after long shifts. One firefighter said that it felt good just to sit down, take a deep breath, and watch some football. Both teams wore caps on the sideline to honor them. And that night, a soft, cool mist drifted in over the old Coliseum, the same kind of night mist that had been helping the firefighters out in the hills.
+It had been a hard few weeks in Southern California. Huge wildfires had been burning in the hills nearby. So the Rams gave away thousands of tickets to firefighters and other first responders, and to families who'd been hurt by the fires.
 
 [art t20c: a young, smiling quarterback in a red jersey with gold trim throwing a sidearm pass on the run under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in blue with gold trim chasing him]
 
@@ -89,7 +89,7 @@ And here's a funny thing. Marcus Peters had played for the Chiefs, just the year
 
 The Rams couldn't quite run out the clock, and they had to punt it back. So Mahomes got one more chance. He scrambled, and threw.
 
-With twenty seconds left, a Rams safety named Lamarcus Joyner picked off a wobbly pass. And that was it. Rams fifty-four, Chiefs fifty-one.
+With just a few seconds left, a Rams safety named Lamarcus Joyner picked off a wobbly pass. And that was it. Rams fifty-four, Chiefs fifty-one.
 
 [art t20i: two teams in blue and in red shaking hands and hugging in the middle of a huge old stadium field under bright night lights at the end of a game, seen from a little distance, the tall stone archway and torch glowing at the far end, confetti-like bits of paper blowing across the field]
 
@@ -134,7 +134,7 @@ Then the Denver Broncos signed him. And John Elway, the same John Elway from the
 
 The other team was the Baltimore Ravens. And the Ravens had a great old linebacker named Ray Lewis. Lewis had played in Baltimore for seventeen years, from the very first season the Ravens ever had. He was loud, and fiery, and he played with so much emotion that his teammates followed him anywhere. He'd torn a muscle in his arm that fall and missed most of the season, and he'd come back just in time for the playoffs. And a few days before the playoffs began, he'd announced that this season would be his last. His last ride, he called it. Every game the Ravens played that winter, people knew, could be the last game of Ray Lewis's career.
 
-Lewis had been with the Ravens from the very beginning. The team had been born in nineteen ninety-six, when the Cleveland Browns' owner moved his team to Baltimore, and gave it a new name. In their very first draft, the Ravens picked two players in the first round. A giant offensive tackle named Jonathan Ogden, and a fast, undersized linebacker from the University of Miami named Ray Lewis. Five years later, Lewis was the Most Valuable Player of the Super Bowl, the year the Ravens won it all, with one of the greatest defenses ever.
+The Ravens themselves were still a young team. They'd been born in nineteen ninety-six, when the Cleveland Browns' owner moved his team to Baltimore, and gave it a new name. In their very first draft, the Ravens picked two players in the first round. A giant offensive tackle named Jonathan Ogden, and a fast, undersized linebacker from the University of Miami named Ray Lewis. Five years later, Lewis was the Most Valuable Player of the Super Bowl, the year the Ravens won it all, with one of the greatest defenses ever.
 
 But that had been twelve years before. This Ravens team wasn't supposed to go far. They'd lost four of their last five games of the regular season, and in the middle of it, they'd fired their offensive coordinator. Their quarterback was Joe Flacco, a tall, quiet young man from New Jersey, so calm all the time that people called him Joe Cool. He'd started college at the University of Pittsburgh, sat on the bench, and transferred to the University of Delaware, a small school, where he became a star. In five seasons, he'd taken the Ravens to the playoffs every single year. But a lot of people still weren't sure he was good enough to win a championship.
 
@@ -275,7 +275,7 @@ Because all over the country, football fans had already started calling NBC. Tho
 
 So the president of the network couldn't get through to Dick Cline. And Dick Cline didn't know anything had changed. His orders said Heidi starts at seven.
 
-So at seven o'clock on the dot, in New York, with sixty-five seconds left in the game, Dick Cline flipped the switch.
+So at seven o'clock on the dot, in New York, with a little over a minute left in the game, Dick Cline flipped the switch.
 
 And all across the eastern half of the country, the football game disappeared. And there was a little girl, in a pinafore, in the mountains of Switzerland.
 
@@ -285,7 +285,7 @@ Now, at that moment, the Jets were winning. So millions of people, watching at h
 
 They did not know how it ended.
 
-Out in Oakland, on the very next play, Daryle Lamonica threw a long pass to his running back, Charlie Smith, and Smith ran forty-three yards for a touchdown. Raiders thirty-six, Jets thirty-two.
+Out in Oakland, Daryle Lamonica threw a pass to his running back, Charlie Smith, for twenty yards. A Jets penalty moved the ball fifteen more. And then Lamonica threw to Smith again, and Smith ran forty-three yards for a touchdown. Raiders thirty-six, Jets thirty-two.
 
 Then the Raiders kicked off. And the Jets' returner, a young man named Earl Christy, fumbled the kick. The ball bounced around near the goal line. And a little-used Raiders backup named Preston Ridlehuber fell on it in the end zone. Another touchdown.
 
@@ -311,7 +311,7 @@ NBC learned its lesson. They put in a special new telephone in the control room,
 
 That's still true today. Every time you watch a game run late, and your show gets pushed back, you can thank the Heidi Game.
 
-And NBC even made fun of itself. For the next Jets game, they ran an advertisement showing Joe Namath carrying little Heidi on his shoulders.
+And NBC even made fun of itself. For the next Jets game, they ran an advertisement with Joe Namath and little Heidi together, with a joking note from Namath saying he hadn't gotten a chance to see the movie, but he heard it was great.
 
 [art t22j: a quarterback in a green jersey with white trim and white shoes holding up one finger to the crowd as he jogs off a muddy field on a gray winter afternoon, seen from behind, teammates around him, the stands full of cheering fans in green]
 
@@ -319,7 +319,7 @@ And here's how the season ended. Six weeks later, the Jets and the Raiders playe
 
 [art t22k: a cozy living room late on a Sunday night in 1968, the television turned off, the room lit by a single lamp, a child asleep on the couch under a blanket with a small stuffed goat beside her, a football resting on the floor by the chair]
 
-The actress who played Heidi was a little girl named Jennifer Edwards. Many years later, she joked that her movie had gotten in the way of football. And Joe Namath, by then an old man, joked right back that he'd never liked that little Heidi girl.
+The actress who played Heidi was a little girl named Jennifer Edwards. Many years later, she joked that, because of that one afternoon, her gravestone would probably say she was a great moment in sports.
 
 In nineteen ninety-seven, football fans voted the Heidi Game the most memorable regular-season game in the history of pro football. A game that most of them, back in nineteen sixty-eight, never got to see the end of.
 
@@ -378,7 +378,7 @@ Favre was famous for never missing a game. He'd started every single game for hi
 
 And here's the thing about Brett Favre and New Orleans. He'd grown up in a little town called Kiln, Mississippi, about an hour east of New Orleans, near the Gulf Coast. His whole family were Saints fans. His mother said she'd been a Saints fan all her life.
 
-And when Hurricane Katrina came through, it hit Kiln too. Favre's mother and grandmother rode out the storm up in the attic of the family house. They survived. But the house he grew up in was destroyed.
+And when Hurricane Katrina came through, it hit Kiln hard too. The house Brett Favre grew up in was badly damaged, like so many others along that coast.
 
 So in Kiln, people didn't know who to root for that day. A lot of them had waited their whole lives for the Saints to make it to a Super Bowl. And here was their own Brett, standing in the way.
 
@@ -422,7 +422,7 @@ And a young Saints cornerback named Tracy Porter stepped right in front of Rice,
 
 Interception. Seven seconds left. And the game went to overtime.
 
-On the Vikings' radio broadcast, their announcer couldn't believe it. He asked why Favre would even think about throwing there. After the overtime coin toss, Favre turned to one of the backup quarterbacks on the sideline, and said it plainly. I choked.
+On the Vikings' radio broadcast, their announcer couldn't believe it. He asked why Favre would even think about throwing there.
 
 The rules for overtime back then were simple. Whoever scored first won. Even a field goal.
 
@@ -581,15 +581,11 @@ Thirty-seven to thirty-seven.
 
 Vinny Testaverde ran into the end zone and tried to lift the big man up off the ground. Elliott said later that he'd once run for a touchdown, back in pee-wee football, as a kid. But he'd never caught a pass. Not ever. It was the only catch of his whole career. And it's one of the most famous catches in the history of the Jets.
 
-On television, one of the announcers joked that you couldn't keep a man like that down forever.
-
 The game went to overtime. And now it was after midnight.
 
 [art t24n: a cornerback in a green jersey with white trim leaping to intercept a pass at night, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white with aqua trim reaching beside him, the bright lights above]
 
-The Dolphins got the ball first. And Jay Fiedler threw a pass, and a Jets cornerback named Marcus Coleman intercepted it. But as Coleman was running with it, a Dolphin hit him, and knocked the ball loose. It was Thurman Thomas, the old running back from Buffalo, making one more big play. Miami got the ball back.
-
-A few plays later, Fiedler threw again. And Marcus Coleman intercepted it again. And this time, he held on.
+The Dolphins got the ball first. And just as they reached midfield, Jay Fiedler threw a pass, and a Jets cornerback named Marcus Coleman intercepted it.
 
 Testaverde hit Chrebet with a pass to get them closer. And John Hall came out to try a forty-yard field goal.
 
@@ -740,7 +736,7 @@ Russell Wilson dropped to his knees on the wet grass, and he started to cry. Jer
 
 [art t25p: a stadium in Seattle in the gray drizzle at the end of a game, fans in blue and lime green rain jackets hugging and jumping and waving towels in the stands, seen from the field, confetti beginning to fall, players in navy celebrating on the wet turf below]
 
-For the Packers, it was one of the hardest losses in their long history. With just over two minutes left, they'd still been ahead by twelve points. They'd had the ball right at the goal line early in the game, and kicked field goals. Their coach gave up calling his own plays the next year. And Aaron Rodgers, one of the greatest quarterbacks ever, would lose in that same game, the NFC Championship, four times in a row, over the next years.
+For the Packers, it was one of the hardest losses in their long history. With about four minutes left, they'd still been ahead by twelve points. They'd had the ball right at the goal line early in the game, and kicked field goals. Their coach gave up calling his own plays the next year. And Aaron Rodgers, one of the greatest quarterbacks ever, would lose in that same game, the NFC Championship, four times in a row, over the next years.
 
 And Chris Matthews, the young man from Foot Locker, played in the Super Bowl two weeks later. And he was one of the best players on the field that night.
 
@@ -976,7 +972,7 @@ Some of the Eagles still say they'd have won that day, and maybe gone all the wa
 
 But Buddy Ryan said something a little different. He said, The fog didn't beat us. The Bears did.
 
-And after the game, Ryan went straight to his locker room. A reporter asked him whether he'd shaken hands with Mike Ditka. And he said, Hell, no.
+And after the game, Ryan went straight to his locker room. He didn't go over to shake hands with Mike Ditka.
 
 [art t27q: a tall, thick-set coach in a green jacket walking alone down a concrete tunnel under an old stadium after a game, seen from behind, his shoulders hunched, the gray fog glowing at the far end of the tunnel behind him]
 
@@ -1010,8 +1006,6 @@ And the next season, on Christmas Eve, in a playoff game in Baltimore, the Raide
 [art t28c: a tall, easygoing tight end in a black jersey with silver trim running under a long, high pass deep down the field on a gray winter afternoon, looking back over his shoulder, seen from behind the play looking toward the far end zone and its goal posts, the white yard lines running across the picture, a defender in white several steps behind him]
 
 Dave Casper was an unusual man, even for a Raider. He'd played his college football at Notre Dame, and he'd been an honor student there. He was big and strong, and smart, and funny, and he didn't care much about rules or fashion or what anyone thought of him. He had a dry, odd sense of humor that reporters never quite knew what to make of. But he was one of the best tight ends who ever lived. He could block like a lineman, and catch like a receiver, and he always seemed to know exactly what to do when a play went wrong.
-
-Remember that. It's going to matter.
 
 [art t28d: a stocky, gray-templed veteran running back in a black jersey with silver trim lowering his shoulder into a pile of defenders at the goal line, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, linemen straining all around him]
 
@@ -1184,7 +1178,7 @@ The Bengals' quarterback was Ken Anderson. He was quiet and smart and steady, an
 
 But in his first years in Cincinnati, Anderson had a quarterbacks coach who taught him how to throw short, quick, precise passes, perfectly timed, to receivers running across the middle of the field. It was a whole new way of playing offense. And Ken Anderson became one of the most accurate passers in football. That season, at the age of thirty-two, he'd been named the league's Most Valuable Player.
 
-That quarterbacks coach's name was Bill Walsh. Remember that name. We'll hear it again in just a few minutes.
+That quarterbacks coach's name was Bill Walsh. He'd left Cincinnati years before, and by now he was a head coach himself, somewhere else.
 
 [art t29h: a quarterback in a white jersey with light blue and gold trim walking slowly back to the sideline on a frozen field, seen from behind, his shoulders hunched against the wind, snow blowing low across the hard ground, the round stadium full of bundled fans in orange beyond]
 
@@ -1287,11 +1281,10 @@ The Eagles needed a field goal to tie. And things went badly. A penalty pushed t
 
 Now it was fourth down. And the Eagles needed twenty-six yards. Twenty-six yards, for a first down. There was a minute and twelve seconds left, and they had one timeout.
 
-On television, the announcer, Joe Buck, said, Certainly they can't pick up a first down on fourth and twenty-six.
+In the stands, people were already starting to head for the exits. Almost nobody makes a first down on fourth and twenty-six.
 
 [art t30g: a huddle of players in dark green jerseys on a cold afternoon, seen from behind the quarterback in the middle of the huddle, the long field stretching ahead toward the far end zone, the stadium packed and on its feet, breath steaming from the players]
 
-In the stands, Donovan McNabb's mother had already left her seat up in the luxury box, because she thought it was bad luck. Now she stood somewhere else, and put her hands over her eyes, and said, I can't look.
 
 In the huddle, McNabb called the play. It was called Seventy-Four Double Go. Two receivers would run deep, straight down the sidelines. And one receiver would run right up the middle of the field. That receiver was Freddie Mitchell.
 
@@ -1505,7 +1498,7 @@ It kept getting worse. In the second quarter, Lawrence threw a fourth intercepti
 
 With about five minutes left in the first half, the Chargers were ahead, twenty-seven to nothing.
 
-Twenty-seven to nothing. In a home playoff game. Lawrence had completed five of his first eighteen passes, for thirty-five yards, and four of them had been caught by the other team.
+Twenty-seven to nothing. In a home playoff game. Of Lawrence's first sixteen passes, four had been caught by his own teammates, and four had been caught by the other team.
 
 People at home started changing the channel. One writer said plenty of viewers were looking for a movie to watch instead.
 
@@ -1563,7 +1556,7 @@ The Chargers' coach said it was the toughest way you can lose in the playoffs. O
 
 [art t32j: a young quarterback in a teal jersey with long hair being mobbed by teammates on the field after a game under bright night lights, seen from a little distance, confetti and towels flying, fans in teal leaning over the railings above]
 
-Trevor Lawrence finished that night with four interceptions, and four touchdown passes. On his last five drives, he completed twenty-three of twenty-nine passes. Doug Pederson, who'd won a Super Bowl, said that other than that Super Bowl, this was the greatest coaching win he'd ever been part of. And he said about his young quarterback, He never flinches.
+Trevor Lawrence finished that night with four interceptions, and four touchdown passes. In the second half alone, he completed eighteen of twenty-three passes, with no interceptions at all. Doug Pederson, who'd won a Super Bowl, said that other than that Super Bowl, this was the greatest coaching win he'd ever been part of. And he said about his young quarterback, He never flinches.
 
 The Jaguars lost the next week, in Kansas City, to Patrick Mahomes and the Chiefs, on a cold afternoon. But in Jacksonville, that didn't matter much. They'd seen something that night by the river that they'd never forget.
 
@@ -1630,7 +1623,7 @@ So now both teams were playing without their quarterbacks.
 
 The Packers' backup was Zeke Bratkowski, a calm, steady veteran who'd spent years waiting on the bench. And the Colts had Tom Matte, the halfback, with the plays on his wrist.
 
-The Packers knew Matte couldn't really throw. So they dared him to. They put everybody close to the line of scrimmage, to stop him from running. And the Colts' defense played its heart out. In the second quarter, the Packers drove all the way down to the one-yard line. Vince Lombardi decided to go for the touchdown, instead of kicking an easy field goal. And his fullback, Jim Taylor, got hit, and fumbled, and the Colts got the ball back.
+The Packers knew Matte couldn't really throw. So they dared him to. They put everybody close to the line of scrimmage, to stop him from running. And the Colts' defense played its heart out. In the second quarter, the Packers drove all the way down to the one-yard line. Vince Lombardi decided to go for the touchdown, instead of kicking an easy field goal. And his fullback, Jim Taylor, got hit, and the ball popped loose. Taylor fell on it, but he was short of the goal line, and the Colts took over.
 
 The Colts kicked a short field goal of their own. At halftime, it was Baltimore ten, Green Bay nothing.
 

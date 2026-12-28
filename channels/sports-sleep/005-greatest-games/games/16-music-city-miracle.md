@@ -54,7 +54,7 @@ The Titans had practiced it once a week, in a slow walk-through, every Saturday,
 
 [art t16g: a young wide receiver in a navy blue jersey with light blue trim standing on a sideline listening closely to a coach who is pointing out at the field, seen from behind and to the side, the stadium full and anxious beyond]
 
-But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
+But there was a problem. Their best kick returner, Derrick Mason, had gotten hurt earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
 
 Jeff Fisher went over to him during the television timeout, and asked him if he remembered Home Run Throwback from practice. And Kevin Dyson said, honestly, that he'd never paid attention to it.
 

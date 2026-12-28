@@ -104,7 +104,7 @@ Brady drove the Patriots up toward midfield. One more play. One more chance.
 
 He threw over the middle, for his tight end. And a young Colts cornerback named Marlin Jackson stepped in front, and caught it, and slid down onto the turf, and held it.
 
-Interception. Twenty-four seconds left.
+Interception. Seventeen seconds left.
 
 [art t11k: a cornerback in a blue jersey with white trim sliding to the turf hugging an intercepted football under the bright lights of a dome, seen from behind the play looking down the field, teammates in blue rushing toward him, the crowd on its feet, confetti starting to fall]
 

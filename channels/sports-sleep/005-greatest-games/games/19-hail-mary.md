@@ -34,13 +34,13 @@ But the Vikings had one sore spot. They'd been to the Super Bowl three times. An
 
 The Cowboys, that year, were a surprise to everybody, maybe even to themselves.
 
-You remember the Cowboys from the Ice Bowl, and their coach, Tom Landry, with his hat. Since then, they'd finally won a Super Bowl, back in January of nineteen seventy-two. But by nineteen seventy-five, a lot of their famous older players had retired or moved on. People expected the Cowboys to have a down year.
+They were still coached by Tom Landry, in his hat, the same Tom Landry who'd lost the Ice Bowl in Green Bay, eight years before. Since then, the Cowboys had finally won a Super Bowl, back in January of nineteen seventy-two. But by nineteen seventy-five, a lot of their famous older players had retired or moved on. People expected the Cowboys to have a down year.
 
 Instead, Landry filled the team with rookies. That summer, twelve rookies made the team. People called them the Dirty Dozen. One of them was a huge, fierce young defensive lineman named Randy White, who'd go on to the Hall of Fame. Another was a fast, flashy, talkative linebacker named Thomas Henderson, who liked to call himself Hollywood.
 
 And Landry tried something else that year. He brought back an old formation that almost every other team had given up on years before. The shotgun. Instead of standing right behind the center, the quarterback would stand five or six yards back, so he could see the whole field before the rush got to him. Plenty of coaches thought it was a gimmick. Landry thought it was smart.
 
-The Cowboys won ten games, and lost four. They didn't win their division. But that year, the NFL let in one extra team from each conference, the best team that hadn't won its division. A wild card. The Cowboys snuck in as the wild card.
+The Cowboys won ten games, and lost four. They didn't win their division. But the NFL let in one extra team from each conference, the best team that hadn't won its division. A wild card. And the Cowboys snuck in as the wild card.
 
 And their reward was a trip to Minnesota, in December, to play the best team in their conference, at the Met.
 
@@ -76,7 +76,7 @@ The Met shook. Fans in purple stocking caps jumped up and down and hugged each o
 
 The Cowboys couldn't do anything with their next try. They punted. The Vikings got the ball back, and ran the ball, and ran time off the clock. But they couldn't run all of it off. They had to punt it back.
 
-The Cowboys got the ball one more time, deep in their own territory, with a minute and fifty-one seconds to go. Down by four. About seventy-five yards from the end zone. They'd need a touchdown.
+The Cowboys got the ball one more time, deep in their own territory, with a minute and fifty-one seconds to go. Down by four. On their own fifteen-yard line, eighty-five yards from the end zone. They'd need a touchdown.
 
 And on the Dallas sideline, Drew Pearson was frustrated. Tom Landry liked to win with defense and the running game, and Pearson felt like he'd hardly been thrown the ball all day. He'd been pacing along the sideline, telling anyone who'd listen that he could get open. Now, finally, the Cowboys had to throw.
 
@@ -104,7 +104,7 @@ Half a minute left. Fifty yards from the end zone. There was only time for one m
 
 And Drew Pearson was tired. He'd been running all day, and he'd just run the length of the field on the last play. He came back to the huddle, breathing hard, and he told Staubach that he could beat Nate Wright deep, down the field. But he asked for a few seconds first, to catch his breath.
 
-Staubach told everybody in the huddle what they were going to do. It was the kind of play you'd draw up in the backyard. In fact, they'd tried something like it once before, on a Thanksgiving Day, against Washington. And then he looked at Pearson. Streak route, he said. Run deep.
+Staubach told everybody in the huddle what they were going to do. It was the kind of play you'd draw up in the backyard. In fact, Pearson had caught a long touchdown on a play like it once before, on a Thanksgiving Day, against Washington. And then he looked at Pearson. Streak route, he said. Run deep.
 
 [art t19k: a quarterback in a white jersey with blue trim throwing a long, high pass from the shotgun formation, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the cold gray picture, his linemen blocking defenders in purple, a receiver in white far down the right side of the field racing alongside a defender in purple]
 

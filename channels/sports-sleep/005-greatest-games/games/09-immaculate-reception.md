@@ -20,7 +20,7 @@ They'd had a few good seasons here and there. But they'd only made the playoffs 
 
 [art t09c: a rundown old football practice field in Pittsburgh in the 1950s, a few players in black and gold jerseys standing around in the rain, mud everywhere, a few empty wooden bleachers, smokestacks in the misty distance]
 
-They'd made some famous mistakes along the way. Remember Johnny Unitas, the quarterback from the greatest game ever played, the Pittsburgh kid who'd been cut and played sandlot football for six dollars a game? The team that cut him was the Pittsburgh Steelers. They'd let the greatest quarterback in the world walk out the door and hitchhike home.
+They'd made some famous mistakes along the way. Back in the nineteen-fifties, a skinny local kid named Johnny Unitas had come to their training camp, and they'd cut him without ever putting him in a game. He went home and played sandlot football for six dollars a game, until the Baltimore Colts gave him a chance, and he became the best quarterback in football. They'd let the greatest quarterback in the world walk out the door and hitchhike home.
 
 Pittsburgh loved the Steelers anyway, all through the losing years. But they loved them the way you love a family member who keeps letting you down.
 
@@ -84,7 +84,7 @@ In the third quarter, the Steelers' kicker, Roy Gerela, kicked a short field goa
 
 Lamonica threw two interceptions, one to Andy Russell and one to Jack Ham. And John Madden had seen enough. He took Lamonica out of the game, and put in his young backup quarterback, a left-hander from Alabama, named Ken Stabler.
 
-Stabler wasn't famous yet. But he would be. You'll hear his name again.
+Stabler wasn't famous yet. But he would be.
 
 At first, Stabler didn't do much better. Early in the fourth quarter, he fumbled the ball, and the Steelers recovered it, and Gerela kicked another field goal. Six to nothing, Pittsburgh.
 
@@ -117,8 +117,6 @@ Now it was fourth down, and ten yards to go, from the Steelers' own forty-yard l
 One more play. That was all they had.
 
 On the other side of the ball, in the Raiders' huddle, the defensive backs reminded each other what they had to do. It's fourth down, they said. Even if somebody catches the ball, all we have to do is tackle him before he gets ten yards, and the game is over.
-
-Down on the Steelers' sideline, working as a part-time equipment man while he was still in college, was Art Rooney's young grandson. He was standing just a few feet away, watching his grandfather's team line up for what looked like the last play of the season.
 
 In the huddle, Bradshaw called a play named Sixty-six Circle Option. It was supposed to go to a rookie receiver named Barry Pearson, running a pattern across the middle of the field. Franco Harris's job on the play was to stay back near Bradshaw and block, in case anyone got through.
 
@@ -176,7 +174,7 @@ They huddled together on the field, talking it over, while the crowd waited and 
 
 Then the referee, a man named Fred Swearingen, walked over to the Steelers' dugout, along the sideline, where there was a telephone. And he called up to the press box, high above the field, where the NFL's supervisor of officials, Art McNally, was sitting.
 
-Up in the press box, the Steelers' publicity man, Joe Gordon, picked up the phone, and handed it to McNally, who was standing right next to him. Gordon could hear McNally's half of the conversation. It only lasted fifteen or twenty seconds. McNally asked the referee, what do you see? And then he said, well, call it.
+Up in the press box, somebody picked up the phone and handed it to McNally. People who were standing nearby said the call was very short.
 
 There was no instant replay in those days, not officially. Years later, McNally said that Swearingen told him two of his officials had seen a Raider touch the ball.
 

@@ -1,6 +1,6 @@
 # Sports Stories for Sleep 005: The 33 Greatest NFL Games Ever, Part Two, numbers 8 to 19
 
-About 28,248 spoken words, roughly 3 hours 29 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
+About 27,945 spoken words, roughly 3 hours 27 minutes at the voice pace of video 004. No Super Bowls. Lines in [brackets] are art notes, and <#2.0#> is a pause, neither is spoken.
 
 ## The fireplace
 
@@ -147,7 +147,7 @@ It went through. Twenty to twenty.
 
 [art t08o: a quiet sideline on a gray winter day seen from behind a bench of players in orange jerseys with blue trim, the players standing and watching the field, steam rising from their breath and the backs of their necks, the packed stadium all around them under a heavy gray sky]
 
-Ninety-eight yards. Fifteen plays. Five minutes and two seconds. In the cold, against one of the best defenses in football, with the whole stadium against them. And the Browns never once got them to a fourth down. People started calling it, simply, the Drive.
+Ninety-eight yards. Fifteen plays. About five minutes. In the cold, against one of the best defenses in football, with the whole stadium against them. And the Browns never once got them to a fourth down. People started calling it, simply, the Drive.
 
 The game went to overtime. And whoever scored first would win.
 
@@ -210,7 +210,7 @@ They'd had a few good seasons here and there. But they'd only made the playoffs 
 
 [art t09c: a rundown old football practice field in Pittsburgh in the 1950s, a few players in black and gold jerseys standing around in the rain, mud everywhere, a few empty wooden bleachers, smokestacks in the misty distance]
 
-They'd made some famous mistakes along the way. Remember Johnny Unitas, the quarterback from the greatest game ever played, the Pittsburgh kid who'd been cut and played sandlot football for six dollars a game? The team that cut him was the Pittsburgh Steelers. They'd let the greatest quarterback in the world walk out the door and hitchhike home.
+They'd made some famous mistakes along the way. Back in the nineteen-fifties, a skinny local kid named Johnny Unitas had come to their training camp, and they'd cut him without ever putting him in a game. He went home and played sandlot football for six dollars a game, until the Baltimore Colts gave him a chance, and he became the best quarterback in football. They'd let the greatest quarterback in the world walk out the door and hitchhike home.
 
 Pittsburgh loved the Steelers anyway, all through the losing years. But they loved them the way you love a family member who keeps letting you down.
 
@@ -274,7 +274,7 @@ In the third quarter, the Steelers' kicker, Roy Gerela, kicked a short field goa
 
 Lamonica threw two interceptions, one to Andy Russell and one to Jack Ham. And John Madden had seen enough. He took Lamonica out of the game, and put in his young backup quarterback, a left-hander from Alabama, named Ken Stabler.
 
-Stabler wasn't famous yet. But he would be. You'll hear his name again.
+Stabler wasn't famous yet. But he would be.
 
 At first, Stabler didn't do much better. Early in the fourth quarter, he fumbled the ball, and the Steelers recovered it, and Gerela kicked another field goal. Six to nothing, Pittsburgh.
 
@@ -307,8 +307,6 @@ Now it was fourth down, and ten yards to go, from the Steelers' own forty-yard l
 One more play. That was all they had.
 
 On the other side of the ball, in the Raiders' huddle, the defensive backs reminded each other what they had to do. It's fourth down, they said. Even if somebody catches the ball, all we have to do is tackle him before he gets ten yards, and the game is over.
-
-Down on the Steelers' sideline, working as a part-time equipment man while he was still in college, was Art Rooney's young grandson. He was standing just a few feet away, watching his grandfather's team line up for what looked like the last play of the season.
 
 In the huddle, Bradshaw called a play named Sixty-six Circle Option. It was supposed to go to a rookie receiver named Barry Pearson, running a pattern across the middle of the field. Franco Harris's job on the play was to stay back near Bradshaw and block, in case anyone got through.
 
@@ -366,7 +364,7 @@ They huddled together on the field, talking it over, while the crowd waited and 
 
 Then the referee, a man named Fred Swearingen, walked over to the Steelers' dugout, along the sideline, where there was a telephone. And he called up to the press box, high above the field, where the NFL's supervisor of officials, Art McNally, was sitting.
 
-Up in the press box, the Steelers' publicity man, Joe Gordon, picked up the phone, and handed it to McNally, who was standing right next to him. Gordon could hear McNally's half of the conversation. It only lasted fifteen or twenty seconds. McNally asked the referee, what do you see? And then he said, well, call it.
+Up in the press box, somebody picked up the phone and handed it to McNally. People who were standing nearby said the call was very short.
 
 There was no instant replay in those days, not officially. Years later, McNally said that Swearingen told him two of his officials had seen a Raider touch the ball.
 
@@ -523,7 +521,7 @@ The ball came loose. And a Raiders linebacker, Greg Biekert, dove on it.
 
 Fumble. Raiders' ball. The game was over. The Raiders on the sideline were jumping and hugging each other. Back in California, in the bars around Oakland, people were cheering.
 
-Drew Bledsoe, standing on the Patriots' sideline, said later that he thought, Well, season's over. I can go to Montana now. He had a home out there.
+Drew Bledsoe, standing on the Patriots' sideline, said later that he figured the season was over.
 
 But the play was close enough that it had to be checked on replay. And so the referee, Walt Coleman, walked over to the sideline, and put his head under a little hood, to watch the replay on a television screen. And he watched it, and watched it again, while the snow kept falling, and the whole stadium waited.
 
@@ -706,7 +704,7 @@ Brady drove the Patriots up toward midfield. One more play. One more chance.
 
 He threw over the middle, for his tight end. And a young Colts cornerback named Marlin Jackson stepped in front, and caught it, and slid down onto the turf, and held it.
 
-Interception. Twenty-four seconds left.
+Interception. Seventeen seconds left.
 
 [art t11k: a cornerback in a blue jersey with white trim sliding to the turf hugging an intercepted football under the bright lights of a dome, seen from behind the play looking down the field, teammates in blue rushing toward him, the crowd on its feet, confetti starting to fall]
 
@@ -743,13 +741,9 @@ The Cleveland Browns had spent the whole year thinking about that afternoon by t
 
 It was called Mile High Stadium. One whole side of it, the big grandstand along the east side of the field, had been built so that it could slide, on a cushion of water, to change the shape of the field for baseball. And when the Broncos' fans got going, stamping their feet, the whole thing would bounce, and sway, and rumble under them, so you could feel the noise coming up through the concrete.
 
-And the people of Cleveland had been through a lot by then. The Browns had once been one of the great teams in football. Back in the nineteen-fifties and the early sixties, with Paul Brown coaching, and the great running back Jim Brown, they'd won championship after championship. But they hadn't won one since nineteen sixty-four. And the losses since then had a way of hurting.
+The people of Cleveland had been waiting a long time. The Browns hadn't won a championship since nineteen sixty-four, and the losses since then had a way of hurting. Seven years before this game, there'd been Red Right Eighty-Eight, the pass intercepted in the end zone on a frozen afternoon by the lake. Then, one year before this game, there'd been the Drive. But the Dawg Pound was still barking, and the city still believed.
 
-Seven years before this game, the Browns had a team people called the Kardiac Kids, because they kept winning games in the last minute, and nearly giving everybody heart attacks. In the playoffs, on a frozen afternoon by the lake, they were driving for the winning field goal. And instead of kicking it, they called a pass play, a play called Red Right Eighty-Eight. The pass was intercepted in the end zone. Season over. Then came the Drive. People in Cleveland had started to feel like something was working against them.
-
-But they loved that team. At the open end of the old stadium by the lake, there were wooden bleachers, the cheapest seats in the place. A couple of the Browns' cornerbacks had started barking at each other, like dogs, to fire each other up, and the fans in the bleachers started barking back. Pretty soon, they were wearing dog masks and dog ears, and throwing dog biscuits, and that end of the stadium became known as the Dawg Pound.
-
-The Browns still had Bernie Kosar, the hometown kid with the sidearm throw. Kosar had grown up in Boardman, Ohio, near Youngstown, about an hour from Cleveland, rooting for the Browns. He went to college at the University of Miami, and won a national championship there. And when it was time to go to the NFL, he did something nobody had really done before. He arranged things, finishing college early, so that he could skip the regular draft and go into a special one, where the Browns had worked out a way to pick him. Bernie Kosar didn't just end up in Cleveland. He chose it. And the people there loved him for it. And they had a running back named Earnest Byner.
+The Browns still had Bernie Kosar, the hometown kid from Boardman, Ohio, with the sidearm throw, the quarterback who'd arranged things so he could come home and play for the team he grew up loving. And they had a running back named Earnest Byner.
 
 [art t12b: a running back in a white jersey with orange and brown trim and an orange helmet running hard through a hole in the line on a sunny winter afternoon, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, defenders in orange jerseys with blue trim diving at him]
 
@@ -872,7 +866,7 @@ Davis didn't care if his players were polite, or if they'd gotten into trouble s
 
 [art t13c: a big, rumpled football coach in a short-sleeved shirt pacing a sideline with his arms out, his mouth open in the middle of a shout, seen from behind and to the side, players in silver helmets and black jerseys along the bench, the packed concrete stadium beyond]
 
-Their coach was John Madden, the big, rumpled man you met at the Immaculate Reception. He was still young, still in his thirties, still waving his arms on the sideline. His players loved him, because he treated them like grown men. He didn't have a lot of rules. He used to say he had three. Be on time. Pay attention. And play like hell when I tell you to.
+Their coach was John Madden, a big, rumpled, excitable man, who'd go on to become the most famous football announcer in America. He was still young, still in his thirties, still waving his arms on the sideline. His players loved him, because he treated them like grown men. He didn't have a lot of rules. He used to say he had three. Be on time. Pay attention. And play like hell when I tell you to.
 
 But Madden and the Raiders had a problem. They kept losing the big ones.
 
@@ -882,7 +876,7 @@ And the year before, in nineteen seventy-three, the team that had beaten them fo
 
 [art t13d: a big, muscular fullback in an aqua jersey and white helmet running hard with the ball, his head down, defenders hanging off him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a stadium full of fans]
 
-The Dolphins, by now, were champions. Remember the young team that won the longest game, on Christmas Day, three years before? Since then, they'd won the Super Bowl two years in a row. And in one of those seasons, nineteen seventy-two, they hadn't lost a single game. Seventeen wins, no losses. The only perfect season in the history of the NFL.
+The Dolphins, by now, were champions. Three years before, on Christmas Day, they'd won the longest game ever played, in Kansas City. Since then, they'd won the Super Bowl two years in a row. And in one of those seasons, nineteen seventy-two, they hadn't lost a single game. Seventeen wins, no losses. The only perfect season in the history of the NFL.
 
 They still had Don Shula on the sideline, and Bob Griese at quarterback, and Larry Csonka running the ball like a runaway truck, and Paul Warfield gliding down the sideline. And they had a defense that people called the No-Name Defense, because it didn't have any big, famous stars. It just never made mistakes.
 
@@ -896,13 +890,13 @@ That spring, a brand new professional football league had started up, called the
 
 So everybody knew that, after this season, the great Dolphins team would be broken up. If they were going to win three Super Bowls in a row, it had to be now. Before the game, a lot of people said that this playoff game in Oakland, between the two best teams in football, was really the Super Bowl. Whoever won would probably win it all.
 
-And the Raiders had a little extra confidence. Earlier that season, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
+And the Raiders had a little extra confidence. Early the season before, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
 
 [art t13f: a left-handed quarterback in a black jersey with silver trim and a silver helmet standing calmly in the pocket with the ball cocked behind his ear, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in black blocking defenders in white jerseys with aqua trim]
 
 And the Raiders had a new weapon now.
 
-Remember the young left-handed quarterback who'd come off the bench in Pittsburgh two years before, and run thirty yards for a touchdown, just before the Immaculate Reception? Ken Stabler. He was the Raiders' starter now. And that season, he'd been named the best player in the whole league.
+Their quarterback now was Ken Stabler, the young left-hander who'd come off the bench in Pittsburgh two years before, and run thirty yards for a touchdown, just before the Immaculate Reception. He was the Raiders' starter now. And that season, he'd been named the best player in the whole league.
 
 Stabler had grown up in a little town on the Gulf Coast of Alabama called Foley. When he was a high school player, he made a long, twisting, zigzagging run for a touchdown, dodging one tackler after another, and his coach said he ran like a snake. The nickname stuck for the rest of his life. Kenny Stabler, the Snake.
 
@@ -912,7 +906,7 @@ He threw to a thin, quiet, nervous receiver named Fred Biletnikoff, who wasn't f
 
 [art t13g: the inside of a big concrete football stadium in Oakland on a mild December afternoon in 1974, seen from high in the stands, the packed crowd in silver and black waving flags and banners, the green field below, the hills beyond the rim]
 
-Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was an overcast California December day, about fifty-three degrees, mild compared with the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
+Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was a mild California December day, nothing like the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
 
 The Raiders kicked off to start the game.
 
@@ -1010,9 +1004,9 @@ The Dolphins' run as champions was over. They'd never get to try for that third 
 
 Up in the broadcast booth, Curt Gowdy had been calling big games for decades. He'd seen World Series, and championship games, and Olympics. And when it was over, he said it was the greatest game he had ever seen.
 
-A sportswriter for the Oakland Tribune, Dave Newhouse, wrote that Davis had caught the ball in a sea of hands. And that's what everyone has called it ever since. The Sea of Hands.
+Davis had caught the ball in a sea of hands. And that's what everyone has called it ever since. The Sea of Hands.
 
-Nobody could quite believe who'd caught it. The Raiders' big guard, Gene Upshaw, laughed afterward that Stabler had thrown it to the guy with the worst hands on the team. One of the Dolphins said that it was probably the only catch Clarence Davis ever made in his career. Phil Villapiano, his own teammate, joked that Davis couldn't catch a cold.
+Nobody could quite believe who'd caught it. The Raiders' big guard, Gene Upshaw, laughed afterward that Stabler had thrown it to the guy with the worst hands on the team. One of the Dolphins' defensive tackles, Manny Fernandez, said it best. Clarence Davis couldn't catch a cold, he said, and he made the big catch anyway.
 
 Clarence Davis just smiled. He said it was the grace of God, and a little luck. And he said he'd simply outwrestled the other guys for it.
 
@@ -1039,8 +1033,6 @@ Clarence Davis was right in the middle of that, too. A quiet man, with supposedl
 [art t13s: a big concrete stadium in Oakland at dusk after a game, the stands emptying, the last light glowing orange over the hills of the East Bay, a few fans in silver and black lingering at the railing, looking down at the empty green field]
 
 That evening in Oakland, the gray day faded into night over the bay, and the fans in silver and black drove home happy. John Madden had finally beaten the Dolphins. And Ken Stabler had done it the way he'd do so many times over the years, at the last possible second, in some strange, impossible way.
-
-He'll come back into our story again, a little later tonight. With an even stranger play.
 
 ## Number 14: The Minneapolis Miracle
 
@@ -1081,7 +1073,7 @@ The Vikings' fans had a cheer. A big, slow, thunderous clap, with everybody rais
 
 [art t14e: a quarterback in a purple jersey with gold trim handing off to a running back inside a huge indoor stadium, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in purple pushing defenders in white backward, the crowd on its feet]
 
-In the first half, the Vikings were wonderful. Their defense swarmed all over Drew Brees. Their offense moved the ball. They scored on a run, and kicked a field goal, and scored on another run. At halftime, it was Minnesota seventeen, New Orleans nothing. The Saints hadn't been shut out in a first half in more than three years.
+In the first half, the Vikings were wonderful. Their defense swarmed all over Drew Brees. Their offense moved the ball. They scored on a run, and kicked a field goal, and scored on another run. At halftime, it was Minnesota seventeen, New Orleans nothing.
 
 But Drew Brees had come back from a lot of things in his life.
 
@@ -1153,7 +1145,7 @@ One of the Vikings' offensive linemen, a big, quiet veteran, said that he didn't
 
 There was one strange, sweet little moment at the very end. Back then, the rules said that after a touchdown, the team has to try the extra point, even if the game is already over. But most of the Saints were so stunned that they'd already walked off the field, to the locker room.
 
-So the officials made them come back. And only a handful of Saints came out, eight of them. One of them was their punter, Thomas Morstead, and people said afterward that it showed real class, to walk back out there after a loss like that. And Case Keenum led the whole stadium in one more Skol chant, and then just knelt down with the ball, and the game was finally over.
+So the officials made them come back. And only a handful of Saints came out. One of them was their punter, Thomas Morstead, and people said afterward that it showed real class, to walk back out there after a loss like that. And Case Keenum led the whole stadium in one more Skol chant, and then just knelt down with the ball, and the game was finally over.
 
 Vikings fans were so touched by the Saints' punter coming back out like that, that they sent donations to his charity. More than two hundred thousand dollars.
 
@@ -1349,7 +1341,7 @@ The Titans had practiced it once a week, in a slow walk-through, every Saturday,
 
 [art t16g: a young wide receiver in a navy blue jersey with light blue trim standing on a sideline listening closely to a coach who is pointing out at the field, seen from behind and to the side, the stadium full and anxious beyond]
 
-But there was a problem. Their best kick returner, Derrick Mason, had gotten a concussion earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
+But there was a problem. Their best kick returner, Derrick Mason, had gotten hurt earlier in the game. And their backup returner had cramps in his legs. So they had to put in a young receiver named Kevin Dyson, who'd never been part of that play. Dyson had been the Titans' first-round draft pick, out of the University of Utah, two years before. He was fast, and smart, but he hardly ever returned kicks.
 
 Jeff Fisher went over to him during the television timeout, and asked him if he remembered Home Run Throwback from practice. And Kevin Dyson said, honestly, that he'd never paid attention to it.
 
@@ -1559,6 +1551,8 @@ And on the Dolphins' sideline, coaching, was the same man who'd coached that per
 
 The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, from Pittsburgh, who threw the ball faster than anybody. Two years before, in the draft, five other quarterbacks had been picked before him, John Elway among them. Marino went twenty-seventh. Teams had worried about rumors about him that turned out to be nothing. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
 
+The Bears had a problem of their own that night. Jim McMahon was hurt, and had been for a few weeks. So their backup, Steve Fuller, was the quarterback.
+
 And Don Shula had a plan. The Bears' famous defense was built to crash in on the quarterback from everywhere. So Shula decided that Marino would get rid of the ball, fast, before they got there. Quick throws. Short drops. And he lined up his little veteran receiver, Nat Moore, in places that forced one of the Bears' linebackers to try to cover him. A linebacker trying to keep up with a receiver.
 
 [art t18e: a small veteran receiver in an aqua jersey catching a quick pass and spinning away from a linebacker in navy blue under bright night lights, seen from behind the quarterback looking down the field, the white yard lines running across the picture, the Orange Bowl crowd on its feet]
@@ -1583,9 +1577,7 @@ These two men were coaching the same team. A team that hadn't lost all year.
 
 [art t18g: a quarterback in an aqua jersey throwing a long pass down the sideline under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in aqua racing deep past a defender in navy]
 
-The second half was a little better for the Bears. Walter Payton ran hard, as always, for more than a hundred yards. They scored two touchdowns in the third quarter.
-
-But Marino answered with a long touchdown pass, forty-two yards, to put it away. And the Dolphins held on.
+The second half was a little better for the Bears. Walter Payton ran hard, as always, for more than a hundred yards. The Bears scored a touchdown. But Marino answered with a long touchdown pass, forty-two yards, to his receiver Mark Clayton. The Bears scored once more, and that was all. The Dolphins held on.
 
 Miami thirty-eight, Chicago twenty-four.
 
@@ -1656,13 +1648,13 @@ But the Vikings had one sore spot. They'd been to the Super Bowl three times. An
 
 The Cowboys, that year, were a surprise to everybody, maybe even to themselves.
 
-You remember the Cowboys from the Ice Bowl, and their coach, Tom Landry, with his hat. Since then, they'd finally won a Super Bowl, back in January of nineteen seventy-two. But by nineteen seventy-five, a lot of their famous older players had retired or moved on. People expected the Cowboys to have a down year.
+They were still coached by Tom Landry, in his hat, the same Tom Landry who'd lost the Ice Bowl in Green Bay, eight years before. Since then, the Cowboys had finally won a Super Bowl, back in January of nineteen seventy-two. But by nineteen seventy-five, a lot of their famous older players had retired or moved on. People expected the Cowboys to have a down year.
 
 Instead, Landry filled the team with rookies. That summer, twelve rookies made the team. People called them the Dirty Dozen. One of them was a huge, fierce young defensive lineman named Randy White, who'd go on to the Hall of Fame. Another was a fast, flashy, talkative linebacker named Thomas Henderson, who liked to call himself Hollywood.
 
 And Landry tried something else that year. He brought back an old formation that almost every other team had given up on years before. The shotgun. Instead of standing right behind the center, the quarterback would stand five or six yards back, so he could see the whole field before the rush got to him. Plenty of coaches thought it was a gimmick. Landry thought it was smart.
 
-The Cowboys won ten games, and lost four. They didn't win their division. But that year, the NFL let in one extra team from each conference, the best team that hadn't won its division. A wild card. The Cowboys snuck in as the wild card.
+The Cowboys won ten games, and lost four. They didn't win their division. But the NFL let in one extra team from each conference, the best team that hadn't won its division. A wild card. And the Cowboys snuck in as the wild card.
 
 And their reward was a trip to Minnesota, in December, to play the best team in their conference, at the Met.
 
@@ -1698,7 +1690,7 @@ The Met shook. Fans in purple stocking caps jumped up and down and hugged each o
 
 The Cowboys couldn't do anything with their next try. They punted. The Vikings got the ball back, and ran the ball, and ran time off the clock. But they couldn't run all of it off. They had to punt it back.
 
-The Cowboys got the ball one more time, deep in their own territory, with a minute and fifty-one seconds to go. Down by four. About seventy-five yards from the end zone. They'd need a touchdown.
+The Cowboys got the ball one more time, deep in their own territory, with a minute and fifty-one seconds to go. Down by four. On their own fifteen-yard line, eighty-five yards from the end zone. They'd need a touchdown.
 
 And on the Dallas sideline, Drew Pearson was frustrated. Tom Landry liked to win with defense and the running game, and Pearson felt like he'd hardly been thrown the ball all day. He'd been pacing along the sideline, telling anyone who'd listen that he could get open. Now, finally, the Cowboys had to throw.
 
@@ -1726,7 +1718,7 @@ Half a minute left. Fifty yards from the end zone. There was only time for one m
 
 And Drew Pearson was tired. He'd been running all day, and he'd just run the length of the field on the last play. He came back to the huddle, breathing hard, and he told Staubach that he could beat Nate Wright deep, down the field. But he asked for a few seconds first, to catch his breath.
 
-Staubach told everybody in the huddle what they were going to do. It was the kind of play you'd draw up in the backyard. In fact, they'd tried something like it once before, on a Thanksgiving Day, against Washington. And then he looked at Pearson. Streak route, he said. Run deep.
+Staubach told everybody in the huddle what they were going to do. It was the kind of play you'd draw up in the backyard. In fact, Pearson had caught a long touchdown on a play like it once before, on a Thanksgiving Day, against Washington. And then he looked at Pearson. Streak route, he said. Run deep.
 
 [art t19k: a quarterback in a white jersey with blue trim throwing a long, high pass from the shotgun formation, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the cold gray picture, his linemen blocking defenders in purple, a receiver in white far down the right side of the field racing alongside a defender in purple]
 

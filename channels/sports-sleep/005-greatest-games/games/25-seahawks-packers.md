@@ -124,7 +124,7 @@ Russell Wilson dropped to his knees on the wet grass, and he started to cry. Jer
 
 [art t25p: a stadium in Seattle in the gray drizzle at the end of a game, fans in blue and lime green rain jackets hugging and jumping and waving towels in the stands, seen from the field, confetti beginning to fall, players in navy celebrating on the wet turf below]
 
-For the Packers, it was one of the hardest losses in their long history. With just over two minutes left, they'd still been ahead by twelve points. They'd had the ball right at the goal line early in the game, and kicked field goals. Their coach gave up calling his own plays the next year. And Aaron Rodgers, one of the greatest quarterbacks ever, would lose in that same game, the NFC Championship, four times in a row, over the next years.
+For the Packers, it was one of the hardest losses in their long history. With about four minutes left, they'd still been ahead by twelve points. They'd had the ball right at the goal line early in the game, and kicked field goals. Their coach gave up calling his own plays the next year. And Aaron Rodgers, one of the greatest quarterbacks ever, would lose in that same game, the NFC Championship, four times in a row, over the next years.
 
 And Chris Matthews, the young man from Foot Locker, played in the Super Bowl two weeks later. And he was one of the best players on the field that night.
 

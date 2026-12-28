@@ -16,7 +16,7 @@ Davis didn't care if his players were polite, or if they'd gotten into trouble s
 
 [art t13c: a big, rumpled football coach in a short-sleeved shirt pacing a sideline with his arms out, his mouth open in the middle of a shout, seen from behind and to the side, players in silver helmets and black jerseys along the bench, the packed concrete stadium beyond]
 
-Their coach was John Madden, the big, rumpled man you met at the Immaculate Reception. He was still young, still in his thirties, still waving his arms on the sideline. His players loved him, because he treated them like grown men. He didn't have a lot of rules. He used to say he had three. Be on time. Pay attention. And play like hell when I tell you to.
+Their coach was John Madden, a big, rumpled, excitable man, who'd go on to become the most famous football announcer in America. He was still young, still in his thirties, still waving his arms on the sideline. His players loved him, because he treated them like grown men. He didn't have a lot of rules. He used to say he had three. Be on time. Pay attention. And play like hell when I tell you to.
 
 But Madden and the Raiders had a problem. They kept losing the big ones.
 
@@ -26,7 +26,7 @@ And the year before, in nineteen seventy-three, the team that had beaten them fo
 
 [art t13d: a big, muscular fullback in an aqua jersey and white helmet running hard with the ball, his head down, defenders hanging off him, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a stadium full of fans]
 
-The Dolphins, by now, were champions. Remember the young team that won the longest game, on Christmas Day, three years before? Since then, they'd won the Super Bowl two years in a row. And in one of those seasons, nineteen seventy-two, they hadn't lost a single game. Seventeen wins, no losses. The only perfect season in the history of the NFL.
+The Dolphins, by now, were champions. Three years before, on Christmas Day, they'd won the longest game ever played, in Kansas City. Since then, they'd won the Super Bowl two years in a row. And in one of those seasons, nineteen seventy-two, they hadn't lost a single game. Seventeen wins, no losses. The only perfect season in the history of the NFL.
 
 They still had Don Shula on the sideline, and Bob Griese at quarterback, and Larry Csonka running the ball like a runaway truck, and Paul Warfield gliding down the sideline. And they had a defense that people called the No-Name Defense, because it didn't have any big, famous stars. It just never made mistakes.
 
@@ -40,13 +40,13 @@ That spring, a brand new professional football league had started up, called the
 
 So everybody knew that, after this season, the great Dolphins team would be broken up. If they were going to win three Super Bowls in a row, it had to be now. Before the game, a lot of people said that this playoff game in Oakland, between the two best teams in football, was really the Super Bowl. Whoever won would probably win it all.
 
-And the Raiders had a little extra confidence. Earlier that season, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
+And the Raiders had a little extra confidence. Early the season before, the Dolphins had come into the Bay Area with an eighteen-game winning streak. And the Raiders had beaten them, twelve to seven, ending it. They knew they could do it.
 
 [art t13f: a left-handed quarterback in a black jersey with silver trim and a silver helmet standing calmly in the pocket with the ball cocked behind his ear, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, his linemen in black blocking defenders in white jerseys with aqua trim]
 
 And the Raiders had a new weapon now.
 
-Remember the young left-handed quarterback who'd come off the bench in Pittsburgh two years before, and run thirty yards for a touchdown, just before the Immaculate Reception? Ken Stabler. He was the Raiders' starter now. And that season, he'd been named the best player in the whole league.
+Their quarterback now was Ken Stabler, the young left-hander who'd come off the bench in Pittsburgh two years before, and run thirty yards for a touchdown, just before the Immaculate Reception. He was the Raiders' starter now. And that season, he'd been named the best player in the whole league.
 
 Stabler had grown up in a little town on the Gulf Coast of Alabama called Foley. When he was a high school player, he made a long, twisting, zigzagging run for a touchdown, dodging one tackler after another, and his coach said he ran like a snake. The nickname stuck for the rest of his life. Kenny Stabler, the Snake.
 
@@ -56,7 +56,7 @@ He threw to a thin, quiet, nervous receiver named Fred Biletnikoff, who wasn't f
 
 [art t13g: the inside of a big concrete football stadium in Oakland on a mild December afternoon in 1974, seen from high in the stands, the packed crowd in silver and black waving flags and banners, the green field below, the hills beyond the rim]
 
-Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was an overcast California December day, about fifty-three degrees, mild compared with the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
+Nearly fifty-three thousand people filled the Oakland Coliseum that Saturday afternoon. It was a mild California December day, nothing like the snow back East. And millions more watched on NBC. The announcers in the booth were Curt Gowdy, who'd been calling big games for decades, and Al DeRogatis, and a third man, a funny, easygoing Texan. Don Meredith. The same Don Meredith who'd been the quarterback for the Cowboys in the Ice Bowl.
 
 The Raiders kicked off to start the game.
 
@@ -154,9 +154,9 @@ The Dolphins' run as champions was over. They'd never get to try for that third 
 
 Up in the broadcast booth, Curt Gowdy had been calling big games for decades. He'd seen World Series, and championship games, and Olympics. And when it was over, he said it was the greatest game he had ever seen.
 
-A sportswriter for the Oakland Tribune, Dave Newhouse, wrote that Davis had caught the ball in a sea of hands. And that's what everyone has called it ever since. The Sea of Hands.
+Davis had caught the ball in a sea of hands. And that's what everyone has called it ever since. The Sea of Hands.
 
-Nobody could quite believe who'd caught it. The Raiders' big guard, Gene Upshaw, laughed afterward that Stabler had thrown it to the guy with the worst hands on the team. One of the Dolphins said that it was probably the only catch Clarence Davis ever made in his career. Phil Villapiano, his own teammate, joked that Davis couldn't catch a cold.
+Nobody could quite believe who'd caught it. The Raiders' big guard, Gene Upshaw, laughed afterward that Stabler had thrown it to the guy with the worst hands on the team. One of the Dolphins' defensive tackles, Manny Fernandez, said it best. Clarence Davis couldn't catch a cold, he said, and he made the big catch anyway.
 
 Clarence Davis just smiled. He said it was the grace of God, and a little luck. And he said he'd simply outwrestled the other guys for it.
 
@@ -183,5 +183,3 @@ Clarence Davis was right in the middle of that, too. A quiet man, with supposedl
 [art t13s: a big concrete stadium in Oakland at dusk after a game, the stands emptying, the last light glowing orange over the hills of the East Bay, a few fans in silver and black lingering at the railing, looking down at the empty green field]
 
 That evening in Oakland, the gray day faded into night over the bay, and the fans in silver and black drove home happy. John Madden had finally beaten the Dolphins. And Ken Stabler had done it the way he'd do so many times over the years, at the last possible second, in some strange, impossible way.
-
-He'll come back into our story again, a little later tonight. With an even stranger play.

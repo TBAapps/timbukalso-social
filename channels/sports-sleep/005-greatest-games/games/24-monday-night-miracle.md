@@ -108,15 +108,11 @@ Thirty-seven to thirty-seven.
 
 Vinny Testaverde ran into the end zone and tried to lift the big man up off the ground. Elliott said later that he'd once run for a touchdown, back in pee-wee football, as a kid. But he'd never caught a pass. Not ever. It was the only catch of his whole career. And it's one of the most famous catches in the history of the Jets.
 
-On television, one of the announcers joked that you couldn't keep a man like that down forever.
-
 The game went to overtime. And now it was after midnight.
 
 [art t24n: a cornerback in a green jersey with white trim leaping to intercept a pass at night, seen from behind the play looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in white with aqua trim reaching beside him, the bright lights above]
 
-The Dolphins got the ball first. And Jay Fiedler threw a pass, and a Jets cornerback named Marcus Coleman intercepted it. But as Coleman was running with it, a Dolphin hit him, and knocked the ball loose. It was Thurman Thomas, the old running back from Buffalo, making one more big play. Miami got the ball back.
-
-A few plays later, Fiedler threw again. And Marcus Coleman intercepted it again. And this time, he held on.
+The Dolphins got the ball first. And just as they reached midfield, Jay Fiedler threw a pass, and a Jets cornerback named Marcus Coleman intercepted it.
 
 Testaverde hit Chrebet with a pass to get them closer. And John Hall came out to try a forty-yard field goal.
 

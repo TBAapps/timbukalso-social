@@ -52,7 +52,7 @@ So now both teams were playing without their quarterbacks.
 
 The Packers' backup was Zeke Bratkowski, a calm, steady veteran who'd spent years waiting on the bench. And the Colts had Tom Matte, the halfback, with the plays on his wrist.
 
-The Packers knew Matte couldn't really throw. So they dared him to. They put everybody close to the line of scrimmage, to stop him from running. And the Colts' defense played its heart out. In the second quarter, the Packers drove all the way down to the one-yard line. Vince Lombardi decided to go for the touchdown, instead of kicking an easy field goal. And his fullback, Jim Taylor, got hit, and fumbled, and the Colts got the ball back.
+The Packers knew Matte couldn't really throw. So they dared him to. They put everybody close to the line of scrimmage, to stop him from running. And the Colts' defense played its heart out. In the second quarter, the Packers drove all the way down to the one-yard line. Vince Lombardi decided to go for the touchdown, instead of kicking an easy field goal. And his fullback, Jim Taylor, got hit, and the ball popped loose. Taylor fell on it, but he was short of the goal line, and the Colts took over.
 
 The Colts kicked a short field goal of their own. At halftime, it was Baltimore ten, Green Bay nothing.
 

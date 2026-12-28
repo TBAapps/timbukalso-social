@@ -124,7 +124,7 @@ Some of the Eagles still say they'd have won that day, and maybe gone all the wa
 
 But Buddy Ryan said something a little different. He said, The fog didn't beat us. The Bears did.
 
-And after the game, Ryan went straight to his locker room. A reporter asked him whether he'd shaken hands with Mike Ditka. And he said, Hell, no.
+And after the game, Ryan went straight to his locker room. He didn't go over to shake hands with Mike Ditka.
 
 [art t27q: a tall, thick-set coach in a green jacket walking alone down a concrete tunnel under an old stadium after a game, seen from behind, his shoulders hunched, the gray fog glowing at the far end of the tunnel behind him]
 

@@ -124,7 +124,7 @@ It went through. Twenty to twenty.
 
 [art t08o: a quiet sideline on a gray winter day seen from behind a bench of players in orange jerseys with blue trim, the players standing and watching the field, steam rising from their breath and the backs of their necks, the packed stadium all around them under a heavy gray sky]
 
-Ninety-eight yards. Fifteen plays. Five minutes and two seconds. In the cold, against one of the best defenses in football, with the whole stadium against them. And the Browns never once got them to a fourth down. People started calling it, simply, the Drive.
+Ninety-eight yards. Fifteen plays. About five minutes. In the cold, against one of the best defenses in football, with the whole stadium against them. And the Browns never once got them to a fourth down. People started calling it, simply, the Drive.
 
 The game went to overtime. And whoever scored first would win.
 

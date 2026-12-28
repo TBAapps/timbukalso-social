@@ -32,6 +32,8 @@ And on the Dolphins' sideline, coaching, was the same man who'd coached that per
 
 The Dolphins weren't a bad team themselves. They'd been to the Super Bowl the year before. And they had a young quarterback named Dan Marino, from Pittsburgh, who threw the ball faster than anybody. Two years before, in the draft, five other quarterbacks had been picked before him, John Elway among them. Marino went twenty-seventh. Teams had worried about rumors about him that turned out to be nothing. He'd let it go almost before you could see him wind up. The year before, he'd thrown forty-eight touchdown passes, more than anyone had ever thrown in a season.
 
+The Bears had a problem of their own that night. Jim McMahon was hurt, and had been for a few weeks. So their backup, Steve Fuller, was the quarterback.
+
 And Don Shula had a plan. The Bears' famous defense was built to crash in on the quarterback from everywhere. So Shula decided that Marino would get rid of the ball, fast, before they got there. Quick throws. Short drops. And he lined up his little veteran receiver, Nat Moore, in places that forced one of the Bears' linebackers to try to cover him. A linebacker trying to keep up with a receiver.
 
 [art t18e: a small veteran receiver in an aqua jersey catching a quick pass and spinning away from a linebacker in navy blue under bright night lights, seen from behind the quarterback looking down the field, the white yard lines running across the picture, the Orange Bowl crowd on its feet]
@@ -56,9 +58,7 @@ These two men were coaching the same team. A team that hadn't lost all year.
 
 [art t18g: a quarterback in an aqua jersey throwing a long pass down the sideline under bright night lights, seen from behind him looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, a receiver in aqua racing deep past a defender in navy]
 
-The second half was a little better for the Bears. Walter Payton ran hard, as always, for more than a hundred yards. They scored two touchdowns in the third quarter.
-
-But Marino answered with a long touchdown pass, forty-two yards, to put it away. And the Dolphins held on.
+The second half was a little better for the Bears. Walter Payton ran hard, as always, for more than a hundred yards. The Bears scored a touchdown. But Marino answered with a long touchdown pass, forty-two yards, to his receiver Mark Clayton. The Bears scored once more, and that was all. The Dolphins held on.
 
 Miami thirty-eight, Chicago twenty-four.
 

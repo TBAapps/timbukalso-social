@@ -18,8 +18,6 @@ And the next season, on Christmas Eve, in a playoff game in Baltimore, the Raide
 
 Dave Casper was an unusual man, even for a Raider. He'd played his college football at Notre Dame, and he'd been an honor student there. He was big and strong, and smart, and funny, and he didn't care much about rules or fashion or what anyone thought of him. He had a dry, odd sense of humor that reporters never quite knew what to make of. But he was one of the best tight ends who ever lived. He could block like a lineman, and catch like a receiver, and he always seemed to know exactly what to do when a play went wrong.
 
-Remember that. It's going to matter.
-
 [art t28d: a stocky, gray-templed veteran running back in a black jersey with silver trim lowering his shoulder into a pile of defenders at the goal line, seen from behind the play looking toward the end zone and its goal posts, the white yard lines running across the picture, linemen straining all around him]
 
 And then there was Pete Banaszak. Banaszak was a running back from a little town in northern Wisconsin. He'd been with the Raiders for a long, long time, since nineteen sixty-six. He wasn't fast, and he wasn't a star. But whenever the Raiders needed one yard, at the goal line, or on fourth down, they'd give the ball to Pete Banaszak, and he'd put his head down and get it. In that Super Bowl the Raiders won, he'd scored two touchdowns. He and Kenny Stabler were roommates on the road. And Banaszak liked to tell a story about John Madden. On Sundays, Madden would take five or six of his players to church with him before games. He must have had a reason, Banaszak said.

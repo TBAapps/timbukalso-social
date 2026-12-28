@@ -42,7 +42,7 @@ Because all over the country, football fans had already started calling NBC. Tho
 
 So the president of the network couldn't get through to Dick Cline. And Dick Cline didn't know anything had changed. His orders said Heidi starts at seven.
 
-So at seven o'clock on the dot, in New York, with sixty-five seconds left in the game, Dick Cline flipped the switch.
+So at seven o'clock on the dot, in New York, with a little over a minute left in the game, Dick Cline flipped the switch.
 
 And all across the eastern half of the country, the football game disappeared. And there was a little girl, in a pinafore, in the mountains of Switzerland.
 
@@ -52,7 +52,7 @@ Now, at that moment, the Jets were winning. So millions of people, watching at h
 
 They did not know how it ended.
 
-Out in Oakland, on the very next play, Daryle Lamonica threw a long pass to his running back, Charlie Smith, and Smith ran forty-three yards for a touchdown. Raiders thirty-six, Jets thirty-two.
+Out in Oakland, Daryle Lamonica threw a pass to his running back, Charlie Smith, for twenty yards. A Jets penalty moved the ball fifteen more. And then Lamonica threw to Smith again, and Smith ran forty-three yards for a touchdown. Raiders thirty-six, Jets thirty-two.
 
 Then the Raiders kicked off. And the Jets' returner, a young man named Earl Christy, fumbled the kick. The ball bounced around near the goal line. And a little-used Raiders backup named Preston Ridlehuber fell on it in the end zone. Another touchdown.
 
@@ -78,7 +78,7 @@ NBC learned its lesson. They put in a special new telephone in the control room,
 
 That's still true today. Every time you watch a game run late, and your show gets pushed back, you can thank the Heidi Game.
 
-And NBC even made fun of itself. For the next Jets game, they ran an advertisement showing Joe Namath carrying little Heidi on his shoulders.
+And NBC even made fun of itself. For the next Jets game, they ran an advertisement with Joe Namath and little Heidi together, with a joking note from Namath saying he hadn't gotten a chance to see the movie, but he heard it was great.
 
 [art t22j: a quarterback in a green jersey with white trim and white shoes holding up one finger to the crowd as he jogs off a muddy field on a gray winter afternoon, seen from behind, teammates around him, the stands full of cheering fans in green]
 
@@ -86,6 +86,6 @@ And here's how the season ended. Six weeks later, the Jets and the Raiders playe
 
 [art t22k: a cozy living room late on a Sunday night in 1968, the television turned off, the room lit by a single lamp, a child asleep on the couch under a blanket with a small stuffed goat beside her, a football resting on the floor by the chair]
 
-The actress who played Heidi was a little girl named Jennifer Edwards. Many years later, she joked that her movie had gotten in the way of football. And Joe Namath, by then an old man, joked right back that he'd never liked that little Heidi girl.
+The actress who played Heidi was a little girl named Jennifer Edwards. Many years later, she joked that, because of that one afternoon, her gravestone would probably say she was a great moment in sports.
 
 In nineteen ninety-seven, football fans voted the Heidi Game the most memorable regular-season game in the history of pro football. A game that most of them, back in nineteen sixty-eight, never got to see the end of.

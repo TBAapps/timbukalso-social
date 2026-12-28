@@ -52,11 +52,10 @@ The Eagles needed a field goal to tie. And things went badly. A penalty pushed t
 
 Now it was fourth down. And the Eagles needed twenty-six yards. Twenty-six yards, for a first down. There was a minute and twelve seconds left, and they had one timeout.
 
-On television, the announcer, Joe Buck, said, Certainly they can't pick up a first down on fourth and twenty-six.
+In the stands, people were already starting to head for the exits. Almost nobody makes a first down on fourth and twenty-six.
 
 [art t30g: a huddle of players in dark green jerseys on a cold afternoon, seen from behind the quarterback in the middle of the huddle, the long field stretching ahead toward the far end zone, the stadium packed and on its feet, breath steaming from the players]
 
-In the stands, Donovan McNabb's mother had already left her seat up in the luxury box, because she thought it was bad luck. Now she stood somewhere else, and put her hands over her eyes, and said, I can't look.
 
 In the huddle, McNabb called the play. It was called Seventy-Four Double Go. Two receivers would run deep, straight down the sidelines. And one receiver would run right up the middle of the field. That receiver was Freddie Mitchell.
 

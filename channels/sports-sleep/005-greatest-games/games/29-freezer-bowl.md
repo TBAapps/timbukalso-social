@@ -66,7 +66,7 @@ The Bengals' quarterback was Ken Anderson. He was quiet and smart and steady, an
 
 But in his first years in Cincinnati, Anderson had a quarterbacks coach who taught him how to throw short, quick, precise passes, perfectly timed, to receivers running across the middle of the field. It was a whole new way of playing offense. And Ken Anderson became one of the most accurate passers in football. That season, at the age of thirty-two, he'd been named the league's Most Valuable Player.
 
-That quarterbacks coach's name was Bill Walsh. Remember that name. We'll hear it again in just a few minutes.
+That quarterbacks coach's name was Bill Walsh. He'd left Cincinnati years before, and by now he was a head coach himself, somewhere else.
 
 [art t29h: a quarterback in a white jersey with light blue and gold trim walking slowly back to the sideline on a frozen field, seen from behind, his shoulders hunched against the wind, snow blowing low across the hard ground, the round stadium full of bundled fans in orange beyond]
 

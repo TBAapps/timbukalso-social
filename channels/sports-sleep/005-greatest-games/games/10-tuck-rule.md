@@ -74,7 +74,7 @@ The ball came loose. And a Raiders linebacker, Greg Biekert, dove on it.
 
 Fumble. Raiders' ball. The game was over. The Raiders on the sideline were jumping and hugging each other. Back in California, in the bars around Oakland, people were cheering.
 
-Drew Bledsoe, standing on the Patriots' sideline, said later that he thought, Well, season's over. I can go to Montana now. He had a home out there.
+Drew Bledsoe, standing on the Patriots' sideline, said later that he figured the season was over.
 
 But the play was close enough that it had to be checked on replay. And so the referee, Walt Coleman, walked over to the sideline, and put his head under a little hood, to watch the replay on a television screen. And he watched it, and watched it again, while the snow kept falling, and the whole stadium waited.
 

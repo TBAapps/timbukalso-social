@@ -34,7 +34,7 @@ The Vikings' fans had a cheer. A big, slow, thunderous clap, with everybody rais
 
 [art t14e: a quarterback in a purple jersey with gold trim handing off to a running back inside a huge indoor stadium, seen from behind the offense looking down the field toward the far end zone and its goal posts, the white yard lines running across the picture, blockers in purple pushing defenders in white backward, the crowd on its feet]
 
-In the first half, the Vikings were wonderful. Their defense swarmed all over Drew Brees. Their offense moved the ball. They scored on a run, and kicked a field goal, and scored on another run. At halftime, it was Minnesota seventeen, New Orleans nothing. The Saints hadn't been shut out in a first half in more than three years.
+In the first half, the Vikings were wonderful. Their defense swarmed all over Drew Brees. Their offense moved the ball. They scored on a run, and kicked a field goal, and scored on another run. At halftime, it was Minnesota seventeen, New Orleans nothing.
 
 But Drew Brees had come back from a lot of things in his life.
 
@@ -106,7 +106,7 @@ One of the Vikings' offensive linemen, a big, quiet veteran, said that he didn't
 
 There was one strange, sweet little moment at the very end. Back then, the rules said that after a touchdown, the team has to try the extra point, even if the game is already over. But most of the Saints were so stunned that they'd already walked off the field, to the locker room.
 
-So the officials made them come back. And only a handful of Saints came out, eight of them. One of them was their punter, Thomas Morstead, and people said afterward that it showed real class, to walk back out there after a loss like that. And Case Keenum led the whole stadium in one more Skol chant, and then just knelt down with the ball, and the game was finally over.
+So the officials made them come back. And only a handful of Saints came out. One of them was their punter, Thomas Morstead, and people said afterward that it showed real class, to walk back out there after a loss like that. And Case Keenum led the whole stadium in one more Skol chant, and then just knelt down with the ball, and the game was finally over.
 
 Vikings fans were so touched by the Saints' punter coming back out like that, that they sent donations to his charity. More than two hundred thousand dollars.
 
