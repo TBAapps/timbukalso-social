@@ -69,5 +69,11 @@
   "endpoint_id": "google/nano-banana-2.1/edit",
   "ref": "yank_zoom_crop",
   "url": "https://v3b.fal.media/files/b/0ab84a70/2oOUwRKmnCO16Mh-P0A2i_7f1ad3cbc94441a9b336a9090eed7a43.png"
+ },
+ "yank_dark": {
+  "request_id": "01a2bf12-e490-7713-a151-be05a76d59ef",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "t01b",
+  "url": "https://v3b.fal.media/files/b/0ab84bdc/4hbgtcUXYmv5i9TT_-fsb_5d1c2f1eb69c4d9ab2a6c80c373fae94.png"
  }
 }

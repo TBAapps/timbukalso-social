@@ -65,3 +65,10 @@
   play is an edit of a master that keeps the camera and stadium and changes only players, light and sky (--keep). Field-level
   shots (sideline, bench) use the master as a look reference (--ref). Yankee Stadium: yank_master, yank_zoom.
 - Test spend about $1.30 (14 images incl. redos).
+- Dec 28 evening, Nick: t01b (first round) was the right Yankee Stadium: a ballpark with the football field across the outfield.
+  yank_master/yank_zoom (a symmetrical bowl) and the plays made from them are dropped. Nick also says his eye is the check:
+  match every stadium to the real layout and to the drawing he approved, before showing anything.
+- New look (Nick): fire-only got almost no views, so keep some pictures, but dark (no bright screen in a dark room) and with
+  captions burned in. Sample: 005 dark captions sample.mp4 (captions from the script words timed by whisper, Lora 62, warm
+  cream, soft dark band at the bottom). About 5 to 6 drawings per game (about 40 in all), each held a few minutes with a slow drift.
+- yank_dark: t01b made dark (dusk, lights on, charcoal paper), layout unchanged. Waiting on Nick's OK before any other game 1 drawing.
