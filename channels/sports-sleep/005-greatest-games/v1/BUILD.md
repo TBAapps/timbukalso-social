@@ -22,3 +22,8 @@
   Other names from the same test: real spelling works for Mahomes, Mercein, Stenerud, Coryell, Buoniconti, Benirschke, Ewbank, Yepremian; use Greesee for Griese, Mutcheller for Mutscheller; keep Poe-doe-lack.
 - Joins felt off in many places. Found: every join was about 1.5 s of silence (trailing + 1.0 s + leading) against about 0.9 s for a paragraph pause inside a piece, and several mid-story joins started 5-7 Hz higher (01-02, 03-04, 04-05) that I let through.
   Fix: trim each piece's edge silence and set the join to 0.95 s; make each piece with the end of the previous paragraph in front of it (cut off after a 1.6 s marker) so the voice is already mid-flow; mid-story joins must be within 3 Hz, otherwise retake and keep the closest.
+
+## Nick's picks and the cheaper plan (Dec 27, later)
+- Unitas = option 2 "Younightus". Marchetti = option 1 (real spelling). Ameche must be "a-mee-chee": none of the first 3 right; new options in "fix test 2" (1 Ameechee, 2 Uhmeechee, 3 Ameechy, 4 A-meechee).
+- Intro gap "the right place to be ... for anyone" and the disjointed subscribe line: the voice itself puts pauses inside sentences, and breath.py made them longer. New tools/shape_pauses.py uses a word-timed whisper transcript to set every pause by the script: middle of a sentence max 0.12 s, comma max 0.30 s, sentence end +0.20 s, paragraph left alone. Subscribe line comma removed.
+- Nick can't afford another $25 miss. Plan: remake only pieces 0, 2-9, 35 (names) and 16, 17, 25, 33 (start >3 Hz above the last piece), about $6-8 with retakes; every other piece is kept and fixed for free (pauses, join gap 0.95 s). Small tests before any spend.
