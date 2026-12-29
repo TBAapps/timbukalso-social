@@ -77,3 +77,7 @@
 - Game 1 drawings (dark, arts.py --dark): t01a, yank_dark (=t01b), t01f, t01i, t01n, t01r, t01z, t01ze. t01r and t01z are
   --keep edits of yank_dark, same camera. Faint yard numbers inherited from t01b were removed from all three (fix edits).
   In the video each picture is leveled to a mean brightness of about 46/255 at most. Spend tonight about $0.75.
+- Nick approved game 1's 8 drawings. Stadium masters for games 2-7 made dark, each written to the real layout (Candlestick
+  enclosed after 1971, checked; Lambeau single-tier bowl; Orange Bowl horseshoe open at one end; Rich Stadium single tier dug
+  into the ground; Arrowhead three tiers with the wavy rim; Municipal Stadium a roofed ballpark grandstand). Fixed: Arrowhead
+  yard numbers, mountains behind Kansas City (there are none), lettering on the Lambeau press box. Waiting on Nick's OK.

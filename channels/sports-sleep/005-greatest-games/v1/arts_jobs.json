@@ -87,5 +87,41 @@
   "endpoint_id": "google/nano-banana-2.1",
   "ref": "dark",
   "url": "https://v3b.fal.media/files/b/0ab84c7d/szCG8YAhujlnjpipV0uF7_9f04df84578442a58bb0fd6eefea9631.png"
+ },
+ "cand_dark": {
+  "request_id": "01a2bf39-8ee0-7dd2-b91b-b97473a59fd0",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": null,
+  "url": "https://v3b.fal.media/files/b/0ab84cda/m3dfzfI9qwk67OuaI62sk_a2e66160bea04f92abe6d83bd8b2dc71.png"
+ },
+ "lamb_dark": {
+  "request_id": "01a2bf3b-2bc6-7171-abca-c44be75930de",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "self",
+  "url": "https://v3b.fal.media/files/b/0ab84ce3/CjCs3tMYM8U9VoY4cTH0R_3852fad3cadd4ae782aa2d96833193e6.png"
+ },
+ "oran_dark": {
+  "request_id": "01a2bf39-8ee1-7042-8200-3345ac3cb687",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": null,
+  "url": "https://v3b.fal.media/files/b/0ab84cda/-z9du7V5UdtzwUiZST-VU_475abb9aa3db4a3096084a291fc9531d.png"
+ },
+ "rich_dark": {
+  "request_id": "01a2bf39-8f15-79d0-8198-c75657742d40",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": null,
+  "url": "https://v3b.fal.media/files/b/0ab84cdb/6L3AccpQmRn73ayy_eJOF_3419535cb7d74d4d87ec3a79ae542de1.png"
+ },
+ "arro_dark": {
+  "request_id": "01a2bf3b-2bc6-7fc0-8ca4-b433e67047a7",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "self",
+  "url": "https://v3b.fal.media/files/b/0ab84ce3/R1JFVEbS_1dQNcmovDXO2_185f4b6b9037450987c1cdd98eb68aa2.png"
+ },
+ "muni_dark": {
+  "request_id": "01a2bf3b-2bc7-73a3-98a0-f89110ba8752",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "self",
+  "url": "https://v3b.fal.media/files/b/0ab84ce4/mLjLKndU7iGPV0nOFRU6j_6a395dbc8b51472f8febf3c4c3d88238.png"
  }
 }
