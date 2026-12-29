@@ -25,3 +25,15 @@
   2 Billitnikoff, 3 Bilittnickoff, then 1 Puhzoolee, 2 Puzoolee, 3 Pazoolee.
 - Nick's last picks: Biletnikoff -> Bilitnikoff (1), Puzzuoli -> Pazoolee (3). pronounce.json and voice_pieces.json updated (159,915 characters). The voice text has no hyphenated names left (only dee-fence and ordinary words).
 - Nick asked to review the script before the narration; sent script-video-2.md (the narration is still on hold).
+
+## Script rewrite for flow (Dec 29, afternoon)
+- Nick: the scripts were too "and" happy and made of super short, quick sentences. He wants them conversational, like his own fix to the game 8
+  line ("and the Browns kept coming, then they were able to tie it to send it to overtime, and then after battling for two overtimes the Browns
+  were able to take home the victory."), without being extra long or padded. His line is in the script word for word ("2" spelled out).
+- Part 2 rewritten game by game (rewrite/sections.py splits the script with the art cues shortened to [[id]] and puts it back together, checking
+  that every art cue and pause marker is still there in order). Facts are unchanged. Narrator asides were taken out too ("by the way", "here's the
+  funny part", "here's how it worked", "yes, those Bills again", "if you've seen our Super Bowl video").
+- Spoken text before -> after: 27,937 -> 28,279 words; 2,320 -> 1,329 sentences; median 10 -> 21 words; under 8 words 786 -> 173; sentences
+  starting with "And" 373 -> 15. All 189 art cues and every 2-second pause are in place. No digits, no "St.", no "49ers".
+- Voice text: 160,516 characters in 37 pieces (about $16). The narration is still on hold for Nick's review of the new script.
+- Next: rewrite Part 3 the same way. It also needs its 4 "here's the thing" asides and its channel-callback lines taken out.
