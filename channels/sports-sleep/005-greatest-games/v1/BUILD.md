@@ -134,3 +134,6 @@
   white, the catch is at the back of the end zone, the end zone is dark red, fans and photographers stand right behind the end line.
 - t06r (coin toss) left as is: Arrowhead's football-shaped video boards sit above the stands in both end zones (Wikipedia; Chiefs.com).
 - About $1.60 for this round.
+- Dec 28 night, Nick's fourth review (rest approved): fix8.py removed the two extra Bills behind the line in t05p (now 11),
+  took the video board out of the coin toss t06r (the view looks across at the far sideline, not an end zone), and put the
+  t06q kicker in full follow-through since the ball is already halfway there.

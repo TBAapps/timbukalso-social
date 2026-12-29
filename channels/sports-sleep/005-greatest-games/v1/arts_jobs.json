@@ -305,10 +305,10 @@
   "url": "https://v3b.fal.media/files/b/0ab84f6a/KYPq4LJdZltvUrgHe1yfr_de9b8b26511b4b0984e08833429e75ff.png"
  },
  "t06q": {
-  "request_id": "01a2bfdf-6812-79b0-ae77-168303be80dd",
+  "request_id": "01a2bff4-33ad-77f0-bf41-b5cef76eb6ff",
   "endpoint_id": "google/nano-banana-2.1/edit",
-  "ref": "fix5",
-  "url": "https://v3b.fal.media/files/b/0ab85119/83Uad20Wg_eeh-M_K5lss_fbaf67cac3e84bdf985988cc697b71d4.png"
+  "ref": "fix8",
+  "url": "https://v3b.fal.media/files/b/0ab851a0/70zvPwkP79MFYx_H3bH2f_d3fbe8c8efeb499a90065535c4d5a6fa.png"
  },
  "t06s": {
   "request_id": "01a2bf65-1ab1-7630-89cb-709cbce9a512",
@@ -695,10 +695,10 @@
   "url": "https://v3b.fal.media/files/b/0ab84f89/UkSR3V1160hr_BrhBHvFC_556371d001dc49c9af3548fab7f9f618.png"
  },
  "t05p": {
-  "request_id": "01a2bfe4-1361-7db1-a18d-af849a4ef767",
+  "request_id": "01a2bff4-33ad-7d32-9a12-b3243cf0af4e",
   "endpoint_id": "google/nano-banana-2.1/edit",
-  "ref": "fix6",
-  "url": "https://v3b.fal.media/files/b/0ab85136/Gn5CMo_Vtc5_KZC3CdKHi_87913916240a454483bf499f5abcb199.png"
+  "ref": "fix8",
+  "url": "https://v3b.fal.media/files/b/0ab851a1/iOSzou6RKEdUmR49PhRbQ_803b7c04ec3144dfa4b2657e273e6ec7.png"
  },
  "t06b": {
   "request_id": "01a2bf9d-a064-73b2-a4e2-86c8d16dcff9",
@@ -731,10 +731,10 @@
   "url": "https://v3b.fal.media/files/b/0ab84f70/IsW_DRsgqvLxhHSFMZbwk_a665b66c5a3c48569992c95cd74fe60f.png"
  },
  "t06r": {
-  "request_id": "01a2bf9e-bc9b-7e92-b35d-470c95315879",
+  "request_id": "01a2bff4-33ad-77f0-bf41-b5d4808aff31",
   "endpoint_id": "google/nano-banana-2.1/edit",
-  "ref": "more",
-  "url": "https://v3b.fal.media/files/b/0ab84f70/-mCDs2n68E-I3lH0BeBA3_d42daa047a7a4fd3ad2651216c97315c.png"
+  "ref": "fix8",
+  "url": "https://v3b.fal.media/files/b/0ab851a0/9QvEi7cU0Ct_M34MESR1u_20ebcc3a81a14962bfaa1c17158fba71.png"
  },
  "t06t": {
   "request_id": "01a2bf9e-bc91-7241-89a7-1be9b6bcc014",
@@ -1203,5 +1203,23 @@
   "endpoint_id": "google/nano-banana-2.1/edit",
   "ref": "fix6",
   "url": "https://v3b.fal.media/files/b/0ab85139/bG5BzdzezMGZGpmp4sw5o_189492b9580740f8b74f6b00a9be0c79.png"
+ },
+ "t05p_x6": {
+  "request_id": "01a2bfe4-1361-7db1-a18d-af849a4ef767",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "fix6",
+  "url": "https://v3b.fal.media/files/b/0ab85136/Gn5CMo_Vtc5_KZC3CdKHi_87913916240a454483bf499f5abcb199.png"
+ },
+ "t06r_x1": {
+  "request_id": "01a2bf9e-bc9b-7e92-b35d-470c95315879",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "more",
+  "url": "https://v3b.fal.media/files/b/0ab84f70/-mCDs2n68E-I3lH0BeBA3_d42daa047a7a4fd3ad2651216c97315c.png"
+ },
+ "t06q_x4": {
+  "request_id": "01a2bfdf-6812-79b0-ae77-168303be80dd",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "fix5",
+  "url": "https://v3b.fal.media/files/b/0ab85119/83Uad20Wg_eeh-M_K5lss_fbaf67cac3e84bdf985988cc697b71d4.png"
  }
 }
