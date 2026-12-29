@@ -106,3 +106,12 @@
   behind Bowman and Kramer on Jethro Pugh; Cowboys in white, silver pants, silver helmets.
 - Game 3 test: 9 new + 3 fixes (Starr's and Landry's faces turned away, numbers removed) + sneak redone 3 more times (field level
   kept mixing the teams; high behind the end zone worked, then one stray football removed). About $1.10.
+- Nick liked the game 3 test ("those are great, now do the same for all other games"). more_art.py: 47 new pictures for games
+  1, 2, 4, 5, 6, 7 (new viewpoints with each stadium master as reference, true scale, full uniforms written in). Uniforms
+  checked: Dolphins wore aqua for night home games (Epic in Miami was at night), Chiefs are red helmets/red jerseys/white pants.
+  Field goals now drawn from directly behind the kicker and holder so the direction can't be wrong.
+- Scrub caught 14, all fixed first try: jersey numbers (t02l, t02o, t05h, t06d, t07c), mixed teams on one sideline (t02i, t05m),
+  a second football (t04c, t05p), tacklers ahead of the returner (t04f), an extra goal post (t04l), 2010s cars in 1993 (t05l),
+  Allen facing the wrong way (t06d), goal post far too close on the 31-yard miss (t07k), Stram's face (t07c), modern jet in
+  1971 (t07r). Pre-fix copies in before_fix/*_pre.png.
+- order.py now holds the full picture order for video 1: 105 pictures (14-15 per game + intro + close). About $4.20 tonight.
