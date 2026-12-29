@@ -72,3 +72,8 @@
   captions burned in. Sample: 005 dark captions sample.mp4 (captions from the script words timed by whisper, Lora 62, warm
   cream, soft dark band at the bottom). About 5 to 6 drawings per game (about 40 in all), each held a few minutes with a slow drift.
 - yank_dark: t01b made dark (dusk, lights on, charcoal paper), layout unchanged. Waiting on Nick's OK before any other game 1 drawing.
+- Nick approved yank_dark and the sample; wants captions wider. tools/captions.py: script words timed by whisper, lines up
+  to 68 characters (break at sentence ends, or at a comma past 40), Lora 60, margins 90.
+- Game 1 drawings (dark, arts.py --dark): t01a, yank_dark (=t01b), t01f, t01i, t01n, t01r, t01z, t01ze. t01r and t01z are
+  --keep edits of yank_dark, same camera. Faint yard numbers inherited from t01b were removed from all three (fix edits).
+  In the video each picture is leveled to a mean brightness of about 46/255 at most. Spend tonight about $0.75.

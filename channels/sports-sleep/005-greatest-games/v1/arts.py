@@ -6,6 +6,9 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 ART = '/home/claude/sports-sleep/005v1-art'; DB = 'arts_jobs.json'
 WRAP = ('Warm soft coloured-pencil drawing on cream paper, rich warm muted vintage colours filling the frame, calm cosy bedtime mood, wide view. '
         'No text, numbers or logos anywhere (blank signs, plain jerseys and helmets, plain grass with only white yard lines and no yard numbers). No close-up faces. Scene: ')
+DARK = ('Dark, low-key coloured-pencil drawing on deep charcoal-brown paper for a bedtime video: evening or night light, the whole picture dim and gentle, '
+        'deep muted warm colours, soft warm glows from lamps and lights, nothing bright or white. Wide view. No text, numbers or logos anywhere '
+        '(blank signs, plain jerseys and helmets, plain grass with only white yard lines and no yard numbers). No close-up faces. Scene: ')
 REFW = ('Use this picture only as the reference for what this stadium looks like (its stands, roof, walls and surroundings) and for the '
         'coloured-pencil style. Draw a completely new picture from a new viewpoint, exactly as the scene below describes; do not copy '
         'this picture\'s framing. No numbers painted on the field. ')
@@ -21,7 +24,7 @@ a = sys.argv[1:]
 if a[0] == 'req':
     ref = a[a.index('--ref') + 1] if '--ref' in a else None; keep = a[a.index('--keep') + 1] if '--keep' in a else None
     note = a[a.index('--note') + 1] + ' ' if '--note' in a else ''
-    keys = [k for k in a[1:] if k not in ('--ref', '--keep', '--note', ref, keep) and not k.startswith(note.strip() or '\0')]
+    keys = [k for k in a[1:] if k not in ('--ref', '--keep', '--note', '--dark', ref, keep) and not k.startswith(note.strip() or '\0')]
     out = []
     for i, k in enumerate(keys):
         if keep:
@@ -29,7 +32,7 @@ if a[0] == 'req':
         elif ref:
             out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': REFW + WRAP + CUES[k], 'image_urls': [db[ref]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
         else:
-            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': WRAP + CUES[k], 'aspect_ratio': '16:9', 'resolution': '2K'}})
+            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': (DARK if '--dark' in a else WRAP) + CUES[k], 'aspect_ratio': '16:9', 'resolution': '2K'}})
     json.dump({'keys': keys, 'ref': ref or keep}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
 elif a[0] == 'fix':  # arts.py fix NEWKEY SRCKEY "instruction": same picture, one change
     out = [{'index': 0, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': 'Keep this drawing exactly the same in every way (camera, stadium, crowd, field, players, colours, style). Change only this: ' + a[3], 'image_urls': [db[a[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}}]
