@@ -23,3 +23,5 @@
   Their hyphenated entries are removed from pronounce.json. All 13 names with one version are good.
 - Neither version worked for Biletnikoff ("Bilitnikoff") or Puzzuoli ("puh-ZOO-lee"). Test 2 ($0.02) has 1 Bilitnikoff,
   2 Billitnikoff, 3 Bilittnickoff, then 1 Puhzoolee, 2 Puzoolee, 3 Pazoolee.
+- Nick's last picks: Biletnikoff -> Bilitnikoff (1), Puzzuoli -> Pazoolee (3). pronounce.json and voice_pieces.json updated (159,915 characters). The voice text has no hyphenated names left (only dee-fence and ordinary words).
+- Nick asked to review the script before the narration; sent script-video-2.md (the narration is still on hold).
