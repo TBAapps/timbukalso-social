@@ -137,3 +137,4 @@
 - Dec 28 night, Nick's fourth review (rest approved): fix8.py removed the two extra Bills behind the line in t05p (now 11),
   took the video board out of the coin toss t06r (the view looks across at the far sideline, not an end zone), and put the
   t06q kicker in full follow-through since the ball is already halfway there.
+- fix9.py: t05p center restored (the Bills player a step behind the line moved into the middle gap); 9 on the line + holder + kicker = 11.
