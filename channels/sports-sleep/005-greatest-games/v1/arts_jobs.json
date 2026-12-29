@@ -123,5 +123,53 @@
   "endpoint_id": "google/nano-banana-2.1/edit",
   "ref": "self",
   "url": "https://v3b.fal.media/files/b/0ab84ce4/mLjLKndU7iGPV0nOFRU6j_6a395dbc8b51472f8febf3c4c3d88238.png"
+ },
+ "t02a": {
+  "request_id": "01a2bf3e-f720-7372-8e1d-052b04bafc58",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfc/WJiZ8bvRCd-CuLUxnk0Df_683b8f7aa1694aa7a3263b552518bf59.png"
+ },
+ "t02c": {
+  "request_id": "01a2bf3e-f722-7973-b8ba-2b3dba85cba2",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfd/eUI43ooiAe-LNNhiIrRB9_9eda1633846046b4bda9f318623f16d5.png"
+ },
+ "t02e": {
+  "request_id": "01a2bf3e-f770-7653-9060-0225253b2a5a",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfd/Z-2ko6Yc0T0sCeZX91jMk_e461148ea3604dc3bedee3a95f2d2614.png"
+ },
+ "t02d": {
+  "request_id": "01a2bf3e-f76a-7401-99a5-4ec7aa08a873",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfd/QKkciO-h6depqZe-f-sgb_23fc2600f4084fe7a39eb289ffce018b.png"
+ },
+ "t02m": {
+  "request_id": "01a2bf3e-f76d-7db3-958e-c7aece73b71b",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfe/KzStBYAAWyfpQ8KMuzoRy_f3d2823bc34249a9a496483f36aab6e1.png"
+ },
+ "t02n": {
+  "request_id": "01a2bf3e-f771-7573-8e8c-78e4327a354e",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfe/Px1uQuV2mHd0HiPgAzwN__cfbe51b350f34a9c8edc3cdfca57dd75.png"
+ },
+ "t02s_openbowl": {
+  "request_id": "01a2bf3e-f76c-7f80-a724-4edc39507754",
+  "endpoint_id": "google/nano-banana-2.1",
+  "ref": "picks",
+  "url": "https://v3b.fal.media/files/b/0ab84cfd/jeYUDk8R689ZTun3pEpuU_0735cc2f2db4474c995db6d159c2ca88.png"
+ },
+ "t02s": {
+  "request_id": "01a2bf40-7b49-77e2-be15-ad802faa067a",
+  "endpoint_id": "google/nano-banana-2.1/edit",
+  "ref": "t02a",
+  "url": "https://v3b.fal.media/files/b/0ab84d07/ZbENuvlQtzPcvcyS-RJfs_02a01038efc845cca6a84f79d5ae6a0c.png"
  }
 }

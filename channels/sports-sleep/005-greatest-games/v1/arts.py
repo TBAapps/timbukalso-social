@@ -34,6 +34,16 @@ if a[0] == 'req':
         else:
             out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': (DARK if '--dark' in a else WRAP) + CUES[k], 'aspect_ratio': '16:9', 'resolution': '2K'}})
     json.dump({'keys': keys, 'ref': ref or keep}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
+elif a[0] == 'batch':  # arts.py batch GAME [GAME...]: the new drawings for those games from picks.py
+    from picks import PICKS
+    items = [p for g in a[1:] for p in PICKS[g if g == 'close' else int(g)] if p[1] in ('D', 'K') and p[0] not in db]
+    out = []
+    for i, it in enumerate(items):
+        if it[1] == 'D':
+            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': DARK + CUES[it[0]], 'aspect_ratio': '16:9', 'resolution': '2K'}})
+        else:
+            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': KEEP + it[3], 'image_urls': [db[it[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
+    json.dump({'keys': [it[0] for it in items], 'ref': 'picks'}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
 elif a[0] == 'fix':  # arts.py fix NEWKEY SRCKEY "instruction": same picture, one change
     out = [{'index': 0, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': 'Keep this drawing exactly the same in every way (camera, stadium, crowd, field, players, colours, style). Change only this: ' + a[3], 'image_urls': [db[a[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}}]
     json.dump({'keys': [a[1]], 'ref': a[2]}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
@@ -51,3 +61,4 @@ elif a[0] == 'get':
         if im: urllib.request.urlretrieve(im['url'], f'{ART}/{k}.png'); db[k]['url'] = im['url']; print('got', k)
         else: print('NOT DONE', k, j.get('status'))
     json.dump(db, open(DB, 'w'), indent=1)
+

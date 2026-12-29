@@ -81,3 +81,7 @@
   enclosed after 1971, checked; Lambeau single-tier bowl; Orange Bowl horseshoe open at one end; Rich Stadium single tier dug
   into the ground; Arrowhead three tiers with the wavy rim; Municipal Stadium a roofed ballpark grandstand). Fixed: Arrowhead
   yard numbers, mountains behind Kansas City (there are none), lettering on the Lambeau press box. Waiting on Nick's OK.
+- Nick OK'd the six stadiums ("looks good"). picks.py now lists every picture per game (D = new drawing from the script cue,
+  K = same-camera edit of the stadium master, with scene text written for that camera). arts.py batch GAME builds the requests;
+  sheet.py makes the darkened contact sheet. Game 2 made (7 + 1 remake): t02s first came out as an open one-level bowl that
+  didn't match Candlestick, remade as an edit of t02a (same outside view, after the game). About $0.55. Sheet sent; waiting on Nick.
