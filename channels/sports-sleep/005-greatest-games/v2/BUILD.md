@@ -37,3 +37,10 @@
   starting with "And" 373 -> 15. All 189 art cues and every 2-second pause are in place. No digits, no "St.", no "49ers".
 - Voice text: 160,516 characters in 37 pieces (about $16). The narration is still on hold for Nick's review of the new script.
 - Next: rewrite Part 3 the same way. It also needs its 4 "here's the thing" asides and its channel-callback lines taken out.
+- Part 3 rewritten the same way (Dec 29): spoken text 26,608 -> 26,750 words; 2,122 -> 1,151 sentences; median 11 -> 22 words; under 8
+  words 669 -> 121; starting with "And" 397 -> 6. Took out the asides ("here's the thing" x4 and other "here's" lines, "if you've seen
+  our video" x3, "every time you watch...", "next time you see...", a moral addressed to the listener at the end of Number 32). Also fixed
+  "St. Johns River" to "Saint Johns River" (it would have been read as "Street"). All art cues and pauses are in place.
+- Part 3 still needs a names test before its narration: 23 names still have hyphenated respellings in pronounce.json (Testaverde,
+  Zendejas, Tomczak, Chrebet, Hauschka, Fiedler, Laveranues, Coughlin, Meachem, Gilliam, Reichenbach, Lundquist, Maroney, Vrabel,
+  Gleason, Pisarcik, Ridlehuber, Vermeil, Bratkowski, Papale, Jaworski, Ebukam, Etienne).
