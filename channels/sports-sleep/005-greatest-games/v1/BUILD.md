@@ -138,3 +138,15 @@
   took the video board out of the coin toss t06r (the view looks across at the far sideline, not an end zone), and put the
   t06q kicker in full follow-through since the ball is already halfway there.
 - fix9.py: t05p center restored (the Bills player a step behind the line moved into the middle gap); 9 on the line + holder + kicker = 11.
+
+## Video 1 render (Dec 28 night)
+- Word timings: final_audio.m4a cut at pieces 0/6/12/18/24/29 into 6 mp3s, fal whisper chunk_level word (27,177 words, no gap
+  over 8 s). Script words (script-video-1.md, art notes and pauses stripped) matched to them: 96.5%; the rest share the gaps evenly.
+- timeline.json: every picture starts at its [art] cue's word time; the stadium masters take the cue of the picture they replaced
+  (yank_dark = t01b, lamb_dark = t03g, oran_dark = t04b, rich_dark = t05e, muni_dark = t07b; cand_dark and arro_dark halfway);
+  each game's first picture at its game cut. 105 pictures, holds 22 s to 7.6 min, median 88 s.
+- caps.ass from tools/captions.py (now: long phrases split into balanced lines, one-word sentences joined to the line before,
+  D. D. Lewis kept whole, unmatched words spaced evenly, first line from the 1.0 s lead). 3,509 lines. SRT made from it.
+- render005.py: leveled pictures (look.py), 4% slow zoom in/out over each hold, 2 s dissolves, bottom gradient, captions burned
+  in, 12 fps, CRF 31 veryfast stillimage; 9 chunks, concat, AAC 72k mono. 3:12:01, 283 MB.
+- Bug for next time: the two-worker loop skipped the last chunk because bounds.txt had no final newline.
