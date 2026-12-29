@@ -95,3 +95,14 @@
   jet), t05s (people on the empty field, snow too bright), t07s (snow, when Christmas 1971 had none), e02 (high-school field;
   the close is about Lambeau still standing, now a big modern stadium). First tries in before_fix/*_r1.png.
 - Intro a00 and close e01 reused from 004. Sheets for all of video 1 sent (intro and close, games 1-7). About $3.45 tonight.
+- Dec 28 night, Nick's review of the full set: players too big in the stadium-wide play shots (t03i, t03q, t04c, t04m, t06l),
+  wrong sneak formation (t03q), Chiefs looked like 49ers (gold trim; Chiefs are red with white, red helmets, no gold),
+  t07k and t07p field goals going the wrong way, and most pictures the same high stadium view. He wants more variety, maybe
+  double the pictures, and suggested using real photos as inspiration. I don't feed press photos of real players into the
+  generator; instead I research how each moment really looked (formation, end zone, uniforms, weather) and write it in.
+- New approach, tested on game 3 (now 15 pictures): new viewpoints drawn with the stadium master as reference (field level,
+  in the stands among fans, sideline, end zone), plus every script cue that isn't a play. Prompts state true scale (a player
+  about two yards tall against the field) and full uniforms. Real-life facts used: Starr's sneak went into the south end zone
+  behind Bowman and Kramer on Jethro Pugh; Cowboys in white, silver pants, silver helmets.
+- Game 3 test: 9 new + 3 fixes (Starr's and Landry's faces turned away, numbers removed) + sneak redone 3 more times (field level
+  kept mixing the teams; high behind the end zone worked, then one stray football removed). About $1.10.
