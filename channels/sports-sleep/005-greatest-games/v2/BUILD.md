@@ -15,3 +15,11 @@
   Every kick picture uses a field_guide.py plan. The posts stand on the goal line before 1974 and on the end line after that.
 - Render: open on fire_a00.mp4, go back to fire_e26.mp4 at "And if you're still awake", and hold it through the end screen (the step that was missed in video 1).
 - Both subscribe lines are checked against the standard and match.
+
+## Nick's name picks (Dec 29, 1:24 pm)
+- Respelling (2) for Vinatieri (Vinnateery), Irsay (Ursay), Gerela (Jerrella) and Fritsch (Fritch).
+- Real spelling (1) for Fuqua, Karlis, Biekert, Keenum, Kamara, Belichick, Sewell, Stabler, Myron, Jonckowski, Minnifield, Moseley,
+  Kubiak, Janikowski, Forbath, Morstead, Lamonica, Hostetler, Bavaro, Seifert, Marchibroda, Castille, Byner and Krause.
+  Their hyphenated entries are removed from pronounce.json. All 13 names with one version are good.
+- Neither version worked for Biletnikoff ("Bilitnikoff") or Puzzuoli ("puh-ZOO-lee"). Test 2 ($0.02) has 1 Bilitnikoff,
+  2 Billitnikoff, 3 Bilittnickoff, then 1 Puhzoolee, 2 Puzoolee, 3 Pazoolee.
