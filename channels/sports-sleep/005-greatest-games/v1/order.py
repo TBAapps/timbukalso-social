@@ -29,7 +29,7 @@ ORDER = {
      ('t05r', 'Frank Reich at the podium'), ('t05s', 'Snow on the empty stadium')],
  6: [('t06a', 'Tailgating outside Arrowhead'), ('arro_dark', 'Arrowhead Stadium'), ('t06b', 'Mahomes on the run'),
      ('t06c', 'Andy Reid on the sideline'), ('t06d', 'Josh Allen throws deep'), ('t06f', 'Tailgating in Buffalo'),
-     ('t06h', 'Gabriel Davis in the corner'), ('t06l', 'Tyreek Hill breaks loose'), ('t06n', 'The Bills sideline celebrates'),
+     ('t06h', 'Gabriel Davis scores'), ('t06l', 'Tyreek Hill breaks loose'), ('t06n', 'The Bills sideline celebrates'),
      ('t06q', 'The tying field goal'), ('t06r', 'The overtime coin toss'), ('t06s', 'Kelce wins it in overtime'),
      ('t06t', 'Allen walks off'), ('t06v', 'Arrowhead late that night')],
  7: [('t07a', 'Kansas City on Christmas afternoon'), ('muni_dark', 'Municipal Stadium'), ('t07c', 'Hank Stram on the sideline'),

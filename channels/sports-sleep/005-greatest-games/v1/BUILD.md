@@ -124,3 +124,13 @@
   the kicking team is on our side with backs to us, the rushing team faces us, and the holder's hands are empty once the ball is in the air.
   About $2.45 for the three rounds. Old versions are in before_fix/ as {key}_x{n}.png.
 - t06f (tailgating) left as is: the script puts it in the Bills backstory, not game day in Kansas City.
+- Dec 28 late, Nick's third review: the kicks still came out 70-100 yards away because the drawing tool guesses distance.
+  New method: field_guide.py draws an exact-to-scale plan (real yard lines, goal post on the goal line in 1971 / end line from
+  1981 on, players at the line of scrimmage, holder 7 yards back) and plans005.py makes one per picture (saved in plans/). The
+  drawing tool gets the plan as the first image and the stadium master as the second. Redrawn this way: t07k, t07p, t06q, t05p,
+  t04o, t04l, t06h, t02l, t02m. Follow-up edits (fix6/fix7) removed a doubled holder (t07k, t05p), an extra goal post (t04l),
+  a second Bills receiver (t06h), a player among the photographers (t02m). t05f now has the QB holding the snap, t05g white pants
+  and white helmets. Nick's three frames of The Catch were used as my layout guide only (not given to the drawing tool): Clark is
+  white, the catch is at the back of the end zone, the end zone is dark red, fans and photographers stand right behind the end line.
+- t06r (coin toss) left as is: Arrowhead's football-shaped video boards sit above the stands in both end zones (Wikipedia; Chiefs.com).
+- About $1.60 for this round.
