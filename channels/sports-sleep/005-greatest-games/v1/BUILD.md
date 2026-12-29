@@ -150,3 +150,7 @@
 - render005.py: leveled pictures (look.py), 4% slow zoom in/out over each hold, 2 s dissolves, bottom gradient, captions burned
   in, 12 fps, CRF 31 veryfast stillimage; 9 chunks, concat, AAC 72k mono. 3:12:01, 283 MB.
 - Bug for next time: the two-worker loop skipped the last chunk because bounds.txt had no final newline.
+- Missed in video 1 (Nick, Dec 28): 001-004 opened on the moving-fire clip (fire_a00.mp4) and ended on the moving embers
+  (fire_e26.mp4) held to the end; render005.py used still drawings for both, and the last picture (e02, the frozen town) ran
+  under "Thank you for sitting by the fire". Video 1 is already uploaded, so it stays. For videos 2 and 3: open on the fire clip,
+  and go back to the embers clip at "And if you're still awake" and hold it through the end screen.
