@@ -85,3 +85,13 @@
   K = same-camera edit of the stadium master, with scene text written for that camera). arts.py batch GAME builds the requests;
   sheet.py makes the darkened contact sheet. Game 2 made (7 + 1 remake): t02s first came out as an open one-level bowl that
   didn't match Candlestick, remade as an edit of t02a (same outside view, after the game). About $0.55. Sheet sent; waiting on Nick.
+- Dec 28 evening: Nick OK'd game 2 but wanted pictures 5 and 6 (t02d, t02m) darker. look.py now holds the video's dark look
+  (used by sheets and the render): level to mean 46, pull the brightest 1% down to 105, DIM per picture (t02d 28, t02m 32),
+  and trim flat paper borders when all four edges are flat. Free.
+- Made every remaining picture (games 3-7 + close e02): 33 drawings. Team colours checked: Oilers wore white on the road
+  (fixed t05n), Dolphins wore white at Kansas City (fixed t07k, t07p). New stadium edits are told to stay as dim as the master.
+- Scrub caught 9, all redone: t03a, t04a, t05a (outside shots that didn't match the approved stadium; redone with the master
+  as reference), t03d (drip coffee maker in 1967), t03t and t04r (modern jets; now 1960s propeller plane and three-engine
+  jet), t05s (people on the empty field, snow too bright), t07s (snow, when Christmas 1971 had none), e02 (high-school field;
+  the close is about Lambeau still standing, now a big modern stadium). First tries in before_fix/*_r1.png.
+- Intro a00 and close e01 reused from 004. Sheets for all of video 1 sent (intro and close, games 1-7). About $3.45 tonight.

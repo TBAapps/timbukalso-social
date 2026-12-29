@@ -1105,7 +1105,7 @@ Then, with a little more than three minutes left, Frank Reich dropped back and t
 
 Buffalo thirty-eight, Houston thirty-five.
 
-[art t05n: a receiver in a blue jersey with red trim catching a pass in the end zone on a gray winter day, seen from behind the play out on the field looking toward the goal posts, a defender in light blue diving behind him, the end zone stands erupting with fans in blue and red]
+[art t05n: a receiver in a blue jersey with red trim catching a pass in the end zone on a gray winter day, seen from behind the play out on the field looking toward the goal posts, a defender in a white jersey with light blue trim diving behind him, the end zone stands erupting with fans in blue and red]
 
 But Warren Moon wasn't done. He brought the Oilers back down the field, and on fourth down, he made a big throw to keep it going. And with twelve seconds left, Al Del Greco kicked a field goal. Thirty-eight to thirty-eight.
 
@@ -1457,7 +1457,7 @@ The snap came back. The holder put the ball down. Stenerud swung his leg.
 
 And the kick sailed wide, to the right.
 
-[art t07k: a field goal sailing just wide of the right goal post in an old ballpark on a gray afternoon, seen from behind the kicker, players in red jerseys standing frozen with their hands on their helmets, players in aqua leaping in celebration, the crowd stunned]
+[art t07k: a field goal sailing just wide of the right goal post in an old ballpark on a gray afternoon, seen from behind the kicker, players in red jerseys standing frozen with their hands on their helmets, players in white with aqua trim leaping in celebration, the crowd stunned]
 
 The crowd groaned, one enormous groan. Stenerud stood there for a moment, looking at the goal posts. He said afterward that it was the worst thing that had ever happened to him.
 
@@ -1501,7 +1501,7 @@ And Larry Csonka was through the line, following his big guard, Larry Little, th
 
 Now the Dolphins were close. A few more plays, and the ball was set up in the middle of the field. And Don Shula sent out Garo Yepremian, one more time.
 
-[art t07p: a field goal in the second overtime under the lights of an old ballpark at dusk, seen from behind the kicker looking toward the goal posts, the white yard lines running across the picture, the ball rising end over end toward the uprights, players in aqua beginning to raise their arms, players in red turning to watch]
+[art t07p: a field goal in the second overtime under the lights of an old ballpark at dusk, seen from behind the kicker looking toward the goal posts, the white yard lines running across the picture, the ball rising end over end toward the uprights, players in white with aqua trim beginning to raise their arms, players in red turning to watch]
 
 Garo Yepremian wasn't nervous. He said later that the only thing he was worried about was that painted dirt, and whether he'd get good footing. He'd even joked, the night before, that he'd been playing cards, and the cards had told him the Dolphins would win.
 

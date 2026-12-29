@@ -42,7 +42,7 @@ elif a[0] == 'batch':  # arts.py batch GAME [GAME...]: the new drawings for thos
         if it[1] == 'D':
             out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1', 'input': {'prompt': DARK + CUES[it[0]], 'aspect_ratio': '16:9', 'resolution': '2K'}})
         else:
-            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': KEEP + it[3], 'image_urls': [db[it[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
+            out.append({'index': i, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': KEEP + it[3] + ' Keep the whole picture as dark and dim as this one: the field only softly lit, never bright.', 'image_urls': [db[it[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}})
     json.dump({'keys': [it[0] for it in items], 'ref': 'picks'}, open('/tmp/arts_last.json', 'w')); print(json.dumps(out))
 elif a[0] == 'fix':  # arts.py fix NEWKEY SRCKEY "instruction": same picture, one change
     out = [{'index': 0, 'endpoint_id': 'google/nano-banana-2.1/edit', 'input': {'prompt': 'Keep this drawing exactly the same in every way (camera, stadium, crowd, field, players, colours, style). Change only this: ' + a[3], 'image_urls': [db[a[2]]['url']], 'aspect_ratio': '16:9', 'resolution': '2K'}}]
