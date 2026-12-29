@@ -78,7 +78,7 @@ P = [  # (key, game, mode, master, scene, scale?)
  ('t07o', 7, 'R', 'muni_dark', 'the second overtime at dusk, seen at field level from behind the Dolphins offense: a big Dolphins fullback running hard through a gap in the middle of the line, Chiefs defenders diving at him, the light towers of this same ballpark glowing.', 1),
  ('t07r', 7, 'D', None, C['t07r'], 0),
 ]
-if __name__ == '__main__':
+if __name__ == "__main__":
     R = []
     for k, g, mode, m, s, sc in P:
         if mode == 'D':

@@ -115,3 +115,12 @@
   Allen facing the wrong way (t06d), goal post far too close on the 31-yard miss (t07k), Stram's face (t07c), modern jet in
   1971 (t07r). Pre-fix copies in before_fix/*_pre.png.
 - order.py now holds the full picture order for video 1: 105 pictures (14-15 per game + intro + close). About $4.20 tonight.
+- Dec 28 night, Nick's review of the full set (18 flagged): fix2.py redrew 14 (exact yards from research: The Catch from the 6, Davis 19 yd,
+  Stenerud 31 from the 24, Yepremian 37 from the 30, Christie 32 from the 15, Butker 49 from the 31, Benirschke 29 from the 12; every kick
+  drawn from behind the kicker; posts on the goal line in 1971, at the back of the end zone from 1981 on) and made 4 small fixes.
+- My scrub of fix2 found more, so fix3.py (3 redraws + 9 fixes) and fix4.py (6 fixes) followed: kicking teams on the wrong side, extra
+  footballs (in holders' hands, at a kicker's foot, in a receiver's arms), yard numbers and jersey numbers, Chargers bolt and Cowboys star
+  helmet logos, a QB and a center facing the wrong way, a painted mark on the Arrowhead grass. Rule for kicks now: say in the prompt that only
+  the kicking team is on our side with backs to us, the rushing team faces us, and the holder's hands are empty once the ball is in the air.
+  About $2.45 for the three rounds. Old versions are in before_fix/ as {key}_x{n}.png.
+- t06f (tailgating) left as is: the script puts it in the Bills backstory, not game day in Kansas City.
